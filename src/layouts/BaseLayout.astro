@@ -42,7 +42,7 @@ const allLd = [...baseLd, ...jsonLd];
 ---
 
 <!doctype html>
-<html lang="en" data-theme={themeName} style={themeVars() || undefined}>
+<html lang="en" data-theme={themeName} class={LAYOUT_DARK.has(layoutName) ? `lv-page-${layoutName}` : undefined} style={themeVars() || undefined}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
