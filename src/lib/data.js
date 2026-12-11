@@ -24,6 +24,20 @@ export const site = YAML.parse(read('site.yaml'));
 // Пер-сайтові кольори theme.primary/secondary йдуть окремо inline-стилем (themeVars).
 const THEME_BY_KEY = { fresno: 'forest', sacramento: 'indigo', clovis: 'copper' };
 export const themeName = (site.theme && site.theme.name) || THEME_BY_KEY[SITE_KEY] || 'forest';
+
+// --- Макет головної сторінки (layout-пресети з design-lab) -------------------
+// classic — оригінальний шаблон; решта — v1..v7 з hemp-sites/design-lab
+export const layoutName = site.layout || 'classic';
+export const LAYOUT_DARK = new Set(['night', 'market', 'reserve', 'automat', 'deco']);
+export const LAYOUT_FONTS = {
+  labsheet: 'Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;700',
+  shelf: 'Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600;700',
+  night: 'Fraunces:wght@400;500&family=Inter:wght@400;600',
+  market: 'Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;700',
+  reserve: 'Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500',
+  automat: 'Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700',
+  deco: 'Cinzel:wght@600;700&family=Jost:wght@300;400;600',
+};
 export const themeVars = () => {
   const t = site.theme || {};
   const parts = [];

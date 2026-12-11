@@ -1,7 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY } from '../lib/data.js';
+import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName } from '../lib/data.js';
+import HomeLabsheet from '../components/home/HomeLabsheet.astro';
+import HomeShelf from '../components/home/HomeShelf.astro';
+import HomeNight from '../components/home/HomeNight.astro';
+import HomeMarket from '../components/home/HomeMarket.astro';
+import HomeReserve from '../components/home/HomeReserve.astro';
+import HomeAutomat from '../components/home/HomeAutomat.astro';
+import HomeDeco from '../components/home/HomeDeco.astro';
+
+const HOME_VARIANTS = { labsheet: HomeLabsheet, shelf: HomeShelf, night: HomeNight, market: HomeMarket, reserve: HomeReserve, automat: HomeAutomat, deco: HomeDeco };
+const HomeVariant = HOME_VARIANTS[layoutName] || null;
 
 const cats = catalogEnabled ? categories() : [];
 const featured = catalogEnabled ? products.slice(0, 8) : [];
@@ -18,6 +28,10 @@ const marquee = [
 ---
 
 <BaseLayout title={`${site.brand} — Premium CBD, Naturally`} description={site.hero?.subtitle}>
+  {HomeVariant ? (
+    <HomeVariant />
+  ) : (
+  <>
   <!-- HERO: редакційна сітка, великий сериф -->
   <section class="border-b-2 border-base-content/10 bg-base-200/40 overflow-hidden">
     <div class="shell grid grid-cols-1 lg:grid-cols-[7fr_5fr] gap-10 items-center py-14 lg:py-20">
@@ -357,5 +371,7 @@ const marquee = [
         </div>
       </div>
     </section>
+  )}
+  </>
   )}
 </BaseLayout>

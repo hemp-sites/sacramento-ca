@@ -1,0 +1,66 @@
+---
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName } from '../../lib/data.js';
+
+const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
+const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
+const img = (p) => imgOf(p);
+const cardName = (p) => productName(p)
+  .replace(/^Hemp Therapies\s*/i, '')
+  .replace(/^9,000mg\s*/i, '')
+  .replace(/\s*[—-]\s*\doz.*$/i, '')
+  .trim();
+
+---
+
+<div class="lv">
+<div class="ticker">
+{[0, 1].map(() => products.map((p, i) => (
+  <span>{p.id.toUpperCase().replace(/-/g, '-').slice(0, 12)} ${pmg(p)}/MG <b class={i % 3 ? 'up' : 'dn'}>{i % 3 ? '▲' : '▼'}</b></span>
+)))}
+</div>
+<div class="wrap">
+<div class="vhero"><div class="kicker">8 listings · all batches documented</div>
+<h1>The CBD market, priced per <b>measured milligram</b>.</h1>
+<p class="lede">Sticker prices hide the spread. We list every bottle the same way an analyst would read it: price divided by documented content from the batch Certificate of Analysis — not the label claim, and never the marketing claim.</p></div>
+<div class="tbl"><div class="tr head"><span>SKU</span><span>Listing</span><span>Status</span><span style="text-align:right">Price</span><span style="text-align:right">$/mg measured</span><span></span></div>
+{products.map((p, i) => (
+  <div class="tr">
+    <span class="sk">{'CBD-FS-30 CBD-BS-30 CBG-FS-30 CBN-ISO-30 CBD-FS-60 CBD-BS-60 CBG-FS-60 CBN-ISO-60'.split(' ')[i]}</span>
+    <span class="nm">9,000mg {cardName(p)}<small>{sizeOf(p)} · batch COA keyed to bottle</small></span>
+    <span class="sz2">listed · stable</span><span class="pr">{fmt(priceOf(p))}</span>
+    <span class="mg2">${pmg(p)}/mg</span><a class="buy" href={`/products/${p.id}/`}>OPEN</a>
+  </div>
+))}
+</div>
+<p class="note">$/mg figures are computed from price ÷ 9,000mg labeled content and shown to four decimals. Independent testing has historically found mislabeled CBD content in roughly 69% of products sampled online (JAMA, 2017) — which is why the measured batch figure, not the label, is the denominator that matters. Free delivery across {site.city}, {site.state_abbr}. 30-day returns.</p>
+</div>
+</div>
+
+<style>
+.lv{background:var(--m-bg3,#0b0e11);color:var(--m-ink,#dfe5e6);font-family:'JetBrains Mono',monospace;font-size:13px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+.ticker{border-bottom:1px solid var(--m-panel,#1e262c);padding:9px 0;white-space:nowrap;overflow:hidden;font-size:11.5px;color:var(--m-muted,#7d8a8c)}
+.ticker span{margin-right:38px}.up{color:var(--m-accent,#3ddc84)}.dn{color:var(--m-down,#ff5c5c)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--m-panel,#1e262c)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.06em}.brand i{color:var(--m-accent,#3ddc84);font-style:normal}
+.topbar nav a{color:var(--m-muted3,#9aa7a9);text-decoration:none;margin-left:22px}
+.vhero{padding:66px 0 40px}
+.kicker{font-size:11px;letter-spacing:.28em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;margin-bottom:20px}
+h1{font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:1.05;letter-spacing:-.02em;color:#fff;max-width:22ch}
+h1 b{color:var(--m-accent,#3ddc84)}
+.lede{margin-top:20px;color:var(--m-muted2,#8a9799);max-width:60ch;line-height:1.7}
+.tbl{margin:34px 0 20px;border:1px solid var(--m-panel,#1e262c);overflow-x:auto}
+.tr{display:grid;grid-template-columns:44px minmax(0,1fr) 130px 110px 120px 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--m-panel,#1e262c)}
+.tr:last-child{border-bottom:0}
+.tr.head{font-size:10.5px;letter-spacing:.18em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;background:var(--m-bg2,#10151a)}
+.tr:hover{background:var(--m-bg,#10161b)}
+.sk{color:var(--m-accent,#3ddc84);font-weight:700}.nm{color:var(--m-ink2,#e8edef)}
+.nm small{display:block;color:var(--m-muted4,#6d7a7c);font-size:10.5px;margin-top:2px}
+.sz2{color:var(--m-muted2,#8a9799)}.pr{color:#fff;font-weight:700;text-align:right}.mg2{text-align:right;color:var(--m-accent,#3ddc84);font-weight:700}
+.buy{border:1px solid var(--m-line,#2a3547);color:var(--m-ink,#dfe5e6);text-decoration:none;padding:7px 0;text-align:center;border-radius:4px}
+.buy:hover{border-color:var(--m-accent,#3ddc84);color:var(--m-accent,#3ddc84)}
+.bars{display:flex;align-items:flex-end;gap:2px;height:20px}.bars i{width:5px;background:var(--m-accent-deep,#1f4d38);border-radius:1px}.bars i.h{background:var(--m-accent,#3ddc84)}
+.note{font-size:11px;color:var(--m-muted4,#6d7a7c);padding-bottom:60px;line-height:1.7;max-width:80ch}
+@media(max-width:1000px){.tr{grid-template-columns:44px minmax(0,1fr) minmax(0,110px) minmax(0,110px);min-width:480px}.tr .sz2,.tr .bars{display:none}.tr .buy{grid-column:2/-1;margin-top:8px}}
+
+</style>

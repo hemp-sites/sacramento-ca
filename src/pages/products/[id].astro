@@ -20,14 +20,17 @@ const catKey = catLow.includes('cbn') ? 'cbn' : catLow.includes('cbg') ? 'cbg' :
 const catName = { full: 'Full-spectrum CBD oil', broad: 'Broad-spectrum CBD oil', cbg: 'CBG oil', cbn: 'CBN oil' }[catKey];
 const pricePerMg = (priceOf(product) / 9000).toFixed(3);
 const tierPhrase = priceOf(product) / 9000 <= 0.01005 ? 'at or below' : 'just above';
+// Нові сайти мережі ще не мають власного голосу — беремо нейтральний default
+const pick = (o) => o[SITE_KEY] ?? o.default;
 
-const siteIntro = {
+const siteIntro = pick({
   fresno: `This listing exists because its paperwork passed. Before a single bottle of this ${catName} reaches the shop, the batch documentation goes through six fixed checks — supplier lot records, CO2 extraction records, the third-party cannabinoid potency panel, the safety screen, the label-claim match, and the batch number printed on the bottle itself. The ${fmt(priceOf(product))} price is attached to a specific batch, not a general product line, and the Certificate of Analysis for your batch is available on request.`,
   sacramento: `The ${fmt(priceOf(product))} price on this bottle computes to about $${pricePerMg} per mg — against a market average of $0.077–$0.166 per mg for CBD oil (Leafreport, analysis of 3,000+ products, 2022). We calculate that figure from the measured content on the batch Certificate of Analysis, not the label claim, because an estimated 69% of CBD products sold online have carried inaccurate CBD or THC values (JAMA, 2017). Per-milligram pricing only means something when the milligrams are documented.`,
   clovis: `One bottle of ${catName.toLowerCase()}, 9,000mg, that's the whole pitch. The label tells you what's in it, the batch number on the bottle matches its published lab report, and if anything about the parcel disappoints you, the 30-day guarantee covers it. We stock this ${catName.toLowerCase()} because it's one of the 8 products that cleared our checks — not because the catalog needed filling.`,
-}[SITE_KEY];
+  default: `This ${catName} ships with its batch documentation tied to the bottle: the batch number printed on the label links your order to the third-party report for that batch, and the report is available on request before or after checkout. Free delivery covers ${site.city} and surrounding areas.`,
+});
 
-const whoItFits = {
+const whoItFits = pick({
   fresno: {
     heading: 'How we verified this batch',
     body: `Verification, not impression, is the standard here. The potency panel on the COA confirms the cannabinoid content printed on the label; the safety panel screens for the contaminants a CO2-extracted hemp product can pick up between field and bottle; the batch number ties the report to the exact bottle in your order. If any document for this batch were missing or mismatched, the product would not appear on this page — that rule has no exceptions, and it is why the catalog stays at 8 products.`,
@@ -40,9 +43,13 @@ const whoItFits = {
     heading: 'Who this bottle suits',
     body: `This suits the plain approach: a measured 9,000mg of ${catName.toLowerCase()}, a dropper with serving marks on it, and a label that says what the batch report says. Start with the serving the label suggests, keep the bottle out of direct sunlight, and keep the batch number somewhere you can find it — it's what ties your bottle to its published report if you ever want to read it.`,
   },
-}[SITE_KEY];
+  default: {
+    heading: 'What comes with the bottle',
+    body: `A dropper with serving marks, a batch number that links the bottle to its third-party report, and storage guidance on the label — keep it upright, out of direct sunlight. Support answers questions by email before or after you order.`,
+  },
+});
 
-const productFaq = {
+const productFaq = pick({
   fresno: [
     { q: `Where is the COA for this exact bottle?`, a: `Every batch has its own report, keyed to the batch number printed on the bottle. Email support with the product name and batch number — before ordering or after delivery — and the COA comes back to you. A mismatch between bottle and report is grounds for a full refund.` },
     { q: `What exactly was checked before this listing went up?`, a: `Six fixed checks: supplier lot records, extraction records, the third-party potency panel, the safety screen, the label-claim match, and the printed batch number. If any document were missing or contradictory, this page would not exist.` },
@@ -58,7 +65,12 @@ const productFaq = {
     { q: `Can I see the lab report before buying?`, a: `Yes — that's kind of our whole thing. Email us the product name and batch number and we'll send the report over, whether you've ordered or not.` },
     { q: `What if I don't like it?`, a: `Send it back within 30 days of delivery for a full refund — opened or not. We'd rather have the bottle back than have you keep something that didn't work out.` },
   ],
-}[SITE_KEY];
+  default: [
+    { q: `Do you deliver to ${site.city}?`, a: `Yes — free shipping on every order to ${site.city} and surrounding areas. Orders dispatch within 24 hours and typically arrive in 3-5 business days.` },
+    { q: `How do I get the lab report for this bottle?`, a: `The batch number printed on the bottle keys the third-party report. Email support with the product name and batch number — before ordering or after delivery — and the report comes back to you.` },
+    { q: `What if I'm not satisfied?`, a: `Send it back within 30 days of delivery for a full refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
+  ],
+});
 const jsonLd = siteUrl
   ? [
       {

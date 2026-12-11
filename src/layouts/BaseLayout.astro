@@ -3,7 +3,7 @@ import '../styles/global.css';
 import '../styles/themes.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
-import { site, siteUrl, themeName, themeVars } from '../lib/data.js';
+import { site, siteUrl, themeName, themeVars, layoutName, LAYOUT_DARK, LAYOUT_FONTS } from '../lib/data.js';
 
 interface Props {
   title: string;
@@ -63,19 +63,31 @@ const allLd = [...baseLd, ...jsonLd];
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&family=Work+Sans:wght@500;600;700&family=Sora:wght@600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet" />
+    {LAYOUT_FONTS[layoutName] && <link href={`https://fonts.googleapis.com/css2?family=${LAYOUT_FONTS[layoutName]}&display=swap`} rel="stylesheet" />}
     <title>{title}</title>
     {allLd.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
-    {/* Пер-сайтова палітра: theme.primary / theme.secondary з site.yaml */}
+    {/* Пер-сайтова палітра: theme.primary / theme.secondary / theme.vars з site.yaml.
+        theme.vars — довільні CSS-змінні макетів (напр. --r-accent: '#b03052'). */}
     {site.theme?.primary && (
       <style
         is:inline
-        set:html={`:root{--color-primary:${site.theme.primary};${
+        set:html={`:root{--color-primary:${site.theme.primary};${(
           site.theme.secondary ? `--color-secondary:${site.theme.secondary};` : ''
-        }}`}
+        )}${Object.entries(site.theme?.vars ?? {})
+          .map(([k, v]) => `${k}:${v};`)
+          .join('')}}`}
+      />
+    )}
+    {!site.theme?.primary && site.theme?.vars && Object.keys(site.theme.vars).length > 0 && (
+      <style
+        is:inline
+        set:html={`:root{${Object.entries(site.theme.vars)
+          .map(([k, v]) => `${k}:${v};`)
+          .join('')}}`}
       />
     )}
   </head>
-  <body class="min-h-screen bg-base-100 text-base-content flex flex-col antialiased">
+  <body class={`min-h-screen bg-base-100 text-base-content flex flex-col antialiased lv-page-${layoutName}`}>
     <Navbar />
     <main class="flex-1">
       <slot />
