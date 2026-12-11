@@ -18,11 +18,11 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       </p>
       {SITE_KEY === 'sacramento' ? (
         <p>
-          The opposite of that market is a shop where every price is derived: batch content measured by a
-          third-party laboratory, price per mg computed from the measurement, catalog capped at 8 products — eight
-          cannabinoid oils at 9,000mg. US-grown hemp under the 2018 Farm Bill, supercritical CO2 extraction in a
-          GMP-certified, FDA-registered facility, and a listing only after the batch documentation checks out. On
-          this page we publish the figures and the method, so the math can be checked line by line.
+          The opposite of that market is a shop that answers the provenance question first: hemp grown on US farms
+          under the 2018 Farm Bill, supercritical CO2 extraction in a GMP-certified, FDA-registered facility, and a
+          catalog capped at 8 products — eight cannabinoid oils at 9,000mg — because a stand this small is a stand
+          we can document. Nothing is listed until its batch paperwork checks out, and on this page we publish the
+          method so every claim can be checked line by line.
         </p>
       ) : SITE_KEY === 'clovis' ? (
         <p>
@@ -63,9 +63,9 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       <h2 class="text-2xl md:text-3xl font-bold tracking-tight">What we read on every Certificate of Analysis</h2>
       {SITE_KEY === 'sacramento' ? (
         <p class="mt-4 leading-relaxed opacity-80">
-          The COA is the source document our per-mg pricing is computed from, so it is worth reading the way an
-          auditor would: standard panels, measured values, pass thresholds. Here is what each panel shows and what
-          must be true before a batch is listed:
+          A COA is the receipt for the bottle: standard panels, measured values, pass thresholds — the same way a
+          farmers-market tag tells you the farm and the certifier. Here is what each panel shows and what must be
+          true before a batch is listed:
         </p>
       ) : SITE_KEY === 'clovis' ? (
         <p class="mt-4 leading-relaxed opacity-80">
@@ -108,9 +108,8 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       <p class="mt-4 leading-relaxed opacity-80">
         {SITE_KEY === 'sacramento' ? (
           <>
-            Every price on this site assumes a measured batch, so the measurement is available on demand: each
-            production batch has its own Certificate of Analysis, keyed to the batch number printed on the bottle.
-            Write to
+            Provenance is only real on demand: each production batch has its own Certificate of Analysis, keyed to
+            the batch number printed on the bottle. Write to
             <a class="link link-primary" href={`mailto:support@${(site.brand || '').toLowerCase().replace(/[^a-z0-9]+/g, '')}.com`}>our support email</a>
             with the product name and batch number — before ordering or after delivery — and the COA comes back to
             you. A bottle whose number fails to match its report is grounds for a full refund under the 30-day
