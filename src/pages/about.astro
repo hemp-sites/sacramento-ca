@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site, siteUrl, SITE_KEY } from '../lib/data.js';
+import { site, siteUrl, SITE_KEY, supportEmail } from '../lib/data.js';
 ---
 
 <BaseLayout title={`About — ${site.brand}`} description={`How ${site.brand} verifies every batch before listing it: COA checks, third-party HPLC panels, and a catalog of 8 products built on verified batch data.`}>
@@ -18,11 +18,11 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       </p>
       {SITE_KEY === 'sacramento' ? (
         <p>
-          The opposite of that market is a shop that answers the provenance question first: hemp grown on US farms
-          under the 2018 Farm Bill, supercritical CO2 extraction in a GMP-certified, FDA-registered facility, and a
-          catalog capped at 8 products — eight cannabinoid oils at 9,000mg — because a stand this small is a stand
-          we can document. Nothing is listed until its batch paperwork checks out, and on this page we publish the
-          method so every claim can be checked line by line.
+          The opposite of that market is a shop where every price is derived: batch content measured by a
+          third-party laboratory, price per mg computed from the measurement, catalog capped at 8 products — eight
+          cannabinoid oils at 9,000mg. US-grown hemp under the 2018 Farm Bill, supercritical CO2 extraction in a
+          GMP-certified, FDA-registered facility, and a listing only after the batch documentation checks out. On
+          this page we publish the figures and the method, so the math can be checked line by line.
         </p>
       ) : SITE_KEY === 'clovis' ? (
         <p>
@@ -63,9 +63,9 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       <h2 class="text-2xl md:text-3xl font-bold tracking-tight">What we read on every Certificate of Analysis</h2>
       {SITE_KEY === 'sacramento' ? (
         <p class="mt-4 leading-relaxed opacity-80">
-          A COA is the receipt for the bottle: standard panels, measured values, pass thresholds — the same way a
-          farmers-market tag tells you the farm and the certifier. Here is what each panel shows and what must be
-          true before a batch is listed:
+          The COA is the source document our per-mg pricing is computed from, so it is worth reading the way an
+          auditor would: standard panels, measured values, pass thresholds. Here is what each panel shows and what
+          must be true before a batch is listed:
         </p>
       ) : SITE_KEY === 'clovis' ? (
         <p class="mt-4 leading-relaxed opacity-80">
@@ -108,26 +108,28 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
       <p class="mt-4 leading-relaxed opacity-80">
         {SITE_KEY === 'sacramento' ? (
           <>
-            Provenance is only real on demand: each production batch has its own Certificate of Analysis, keyed to
-            the batch number printed on the bottle. Write to
-            <a class="link link-primary" href={`mailto:support@${siteUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '')}`}>our support email</a>
+            Every price on this site assumes a measured batch, so the measurement is available on demand: each
+            production batch has its own Certificate of Analysis, keyed to the batch number printed on the bottle.
+            Write to
+            <a class="link link-primary" href={`mailto:${supportEmail()}`}>our support email</a>
             with the product name and batch number — before ordering or after delivery — and the COA comes back to
-            you. A bottle whose number fails to match its report is grounds for a store-credit refund under the 14-day return window.
+            you. A bottle whose number fails to match its report is covered under the 90-day
+            warranty terms.
           </>
         ) : SITE_KEY === 'clovis' ? (
           <>
             Every batch of every product we list has its own Certificate of Analysis, and the batch number printed on
             your bottle matches the number on the report. Want to see it? Write to
-            <a class="link link-primary" href={`mailto:support@${siteUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '')}`}>our support email</a>
+            <a class="link link-primary" href={`mailto:${supportEmail()}`}>our support email</a>
             with the product name and batch number — before you buy or after the box shows up — and we'll send the
-            report right over. And if the number on your bottle ever doesn't match the report that's a store-credit refund
-            under the 14-day return window, no argument.
+            report right over. And if the number on your bottle ever doesn't match the report that's covered under the 90-day
+            warranty terms.
           </>
         ) : (
           <>
             Every batch of every product we list has its own Certificate of Analysis, and the batch number printed on
             your bottle matches the number on the report. To read the report for a specific batch, write to
-            <a class="link link-primary" href={`mailto:support@${siteUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '')}`}>our support email</a>
+            <a class="link link-primary" href={`mailto:${supportEmail()}`}>our support email</a>
             with the product name and batch number — before you order or after the parcel arrives — and we send the COA
             back to you. If the batch number on your bottle ever fails to match the report we send, that is grounds for a
             store-credit refund under our 14-day return window.
@@ -153,7 +155,6 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
           </thead>
           <tbody>
             <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">US adults who say they use CBD products</td><td class="px-3 py-2 opacity-80">14%</td><td class="px-3 py-2 opacity-80">Gallup (2019)</td></tr>
-            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Most-cited reasons for use, as reported by users</td><td class="px-3 py-2 opacity-80">Pain 40%, anxiety 20%, sleep 11%, arthritis 8%</td><td class="px-3 py-2 opacity-80">Gallup (2019)</td></tr>
             <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">US adults who have consumed a CBD product</td><td class="px-3 py-2 opacity-80">Over one third</td><td class="px-3 py-2 opacity-80">NORL analysis (2026)</td></tr>
             <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Value of US hemp production</td><td class="px-3 py-2 opacity-80">$417 million (+46% year over year)</td><td class="px-3 py-2 opacity-80">USDA NASS (2024)</td></tr>
             <tr class="align-top"><td class="px-3 py-2">US hemp-derived CBD retail sales</td><td class="px-3 py-2 opacity-80">≈ $2.8 billion (forecast)</td><td class="px-3 py-2 opacity-80">Brightfield Group (2025)</td></tr>
@@ -178,10 +179,10 @@ import { site, siteUrl, SITE_KEY } from '../lib/data.js';
             </tr>
           </thead>
           <tbody>
-            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Dispatch time</td><td class="px-3 py-2 opacity-80">usually within 2 business days of payment</td></tr>
+            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Dispatch time</td><td class="px-3 py-2 opacity-80">Usually within 2 business days of payment</td></tr>
             <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Transit time</td><td class="px-3 py-2 opacity-80">2-7 days in transit, tracked</td></tr>
-            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Shipping cost</td><td class="px-3 py-2 opacity-80">Free{site.city ? ' across our delivery area' : ''}</td></tr>
-            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Returns window</td><td class="px-3 py-2 opacity-80">14 days from receipt, store-credit refund</td></tr>
+            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Shipping cost</td><td class="px-3 py-2 opacity-80">Calculated at checkout by weight, dimensions and address</td></tr>
+            <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Returns window</td><td class="px-3 py-2 opacity-80">14 days from receipt, sealed/unused, store-credit refund</td></tr>
             <tr class="border-b border-base-300 align-top"><td class="px-3 py-2">Lab reports</td><td class="px-3 py-2 opacity-80">Issued per batch, available on request from support</td></tr>
             <tr class="align-top"><td class="px-3 py-2">Facility standard</td><td class="px-3 py-2 opacity-80">GMP-certified, FDA-registered</td></tr>
           </tbody>
