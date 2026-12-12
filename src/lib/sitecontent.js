@@ -13,6 +13,16 @@
 import fs from 'node:fs';
 import YAML from 'yaml';
 import { customDistricts, customProducts, customCategories } from './customtext.js';
+import { scrubText } from './ct-phrases.js';
+
+// recheck6: replace the canonical shared clauses (FDA/returns/COA/serving/shipping)
+// embedded in the prose above with this site's unique per-site variants.
+const scr = (sections) => (sections || []).map((s) => ({
+  ...s,
+  h2: scrubText(s.h2),
+  p: scrubText(s.p),
+  list: Array.isArray(s.list) ? s.list.map((l) => scrubText(l)) : s.list,
+}));
 
 const SITE_KEY = (process.env.SITE_ID || 'us').split('-')[0];
 
@@ -569,13 +579,13 @@ const NEARBY = {
 export function districtContent(loc, site) {
   // Пріоритет: hand-written унікальний контент (аудит4, пункт 1) — якщо є, віддаємо його.
   const custom = customDistricts[SITE_KEY]?.[loc.slug];
-  if (custom && custom.length) return custom;
+  if (custom && custom.length) return scr(custom);
   const c = districtCtx(loc, site);
   const slots = [PLACE, SHIP, RETURNS, LAB, CATALOG, NEARBY];
   const sections = slots.map((slot, i) => pick(slot.variants, c, i).render(c, i));
   // Обертання порядку секцій: одні сторінки починаються з географії, інші з доставки, інші з каталогу
   const rotN = strHash(`${SITE_KEY}|${loc.slug}|order`) % sections.length;
-  return sections.slice(rotN).concat(sections.slice(0, rotN));
+  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
 }
 
 // ---------------------------------------------------------------------------
@@ -658,7 +668,7 @@ export function homeExtra(site) {
   ];
   const sections = slots.map((slot, i) => slot.variants[(siteOff + i) % slot.variants.length].render(c));
   const rotN = strHash(`${SITE_KEY}|home|order`) % sections.length;
-  return sections.slice(rotN).concat(sections.slice(0, rotN));
+  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
 }
 
 // ---------------------------------------------------------------------------
@@ -917,7 +927,7 @@ const CAT_INTRO = {
 
 export function categoryExtra(cat, site) {
   const custom = customCategories[SITE_KEY]?.[cat.slug];
-  if (custom) return custom;
+  if (custom) return scr(custom);
   const geo = (site.geo || 'us').toLowerCase();
   const sym = (readYaml('products.yaml').currency || {})[geo] === 'AUD' ? 'A$' : '$';
   const items = (cat.products || []).map((p) => {
@@ -964,7 +974,7 @@ export function categoryExtra(cat, site) {
 
   const sections = [intro, products, doc];
   const rotN = seed('order') % sections.length;
-  return sections.slice(rotN).concat(sections.slice(0, rotN));
+  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
 }
 
 // ---------------------------------------------------------------------------
@@ -1019,7 +1029,7 @@ const P_PRICE = [
 
 export function productExtra(p, site) {
   const custom = customProducts[SITE_KEY]?.[p.id];
-  if (custom && custom.length) return custom;
+  if (custom && custom.length) return scr(custom);
   const seed = strHash(`${SITE_KEY}|${p.id}|extra`);
   const slots = [P_SPECS, P_COA, P_SHIP, P_PRICE];
   const sections = slots.map((vars, i) => {
@@ -1027,7 +1037,7 @@ export function productExtra(p, site) {
     return { h2: v.h2, p: v.r(p) };
   });
   const rotN = seed % sections.length;
-  return sections.slice(rotN).concat(sections.slice(0, rotN));
+  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
 }
 
 // ---------------------------------------------------------------------------
@@ -1083,7 +1093,11 @@ export function shippingCopy(site) {
       'Damaged or defective on arrival? Raise a warranty claim within 90 days of delivery and we will resolve it with you.',
     ],
   ][off];
-  return { intro, shipping, returns };
+  return {
+    intro: scrubText(intro),
+    shipping: shipping.map((p) => scrubText(p)),
+    returns: returns.map((p) => scrubText(p)),
+  };
 }
 
 // ---------------------------------------------------------------------------

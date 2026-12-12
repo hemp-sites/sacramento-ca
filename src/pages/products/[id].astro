@@ -4,6 +4,7 @@ import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { productExtra } from '../../lib/sitecontent.js';
 import { customProductShell } from '../../lib/customtext.js';
+import { phraseFor, scrubText } from '../../lib/ct-phrases.js';
 import { marked } from 'marked';
 
 export function getStaticPaths() {
@@ -14,15 +15,18 @@ const { product } = Astro.props;
 // Per-site product-page shell (ct-shell-products.js): FDA disclaimer, batch-COA
 // bullets and the intro paragraph are unique per site; fall back to shared text.
 const shell = customProductShell[SITE_KEY] ?? {};
-const FALLBACK_DISCLAIMER = 'The information provided is for educational purposes only and is not medical advice. Statements regarding dietary supplements and CBD products have not been evaluated by the U.S. Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional before use.';
+// recheck6: per-site unique FDA disclaimer (legal meaning identical on every site).
+const FALLBACK_DISCLAIMER = phraseFor(SITE_KEY, 'fda');
 const shellDisclaimer = shell.disclaimer ?? FALLBACK_DISCLAIMER;
-const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : ['Certificate of Analysis available for every batch']);
+const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : [phraseFor(SITE_KEY, 'coa')]);
 let productMdText = productMd(product.id);
 if (productMdText) {
   // (a) per-site FDA disclaimer replaces the shared italic block in the description
   productMdText = productMdText.replace(/\*The information provided is for educational purposes[\s\S]*?before use\.\*/, () => `*${shellDisclaimer}*`);
   // (b) per-site COA bullet(s) replace the shared "Certificate of Analysis ..." line
   productMdText = productMdText.replace(/^- .*Certificate of Analysis.*$/m, () => shellCoa.map((l) => `- ${l}`).join('\n'));
+  // (c) recheck6: scrub any remaining canonical shared clauses (serving line etc.)
+  productMdText = scrubText(productMdText, SITE_KEY);
 }
 const descriptionHtml = marked.parse(productMdText);
 const related = catalogEnabled
@@ -57,7 +61,7 @@ const pinfo = {
   brand: site.brand,
   citySuffix: site.city ? `${site.city}, ${site.state_abbr || ''}` : null,
 };
-const extraSections = productExtra(pinfo, site);
+const extraSections = productExtra(pinfo, site).map((s) => ({ ...s, h2: scrubText(s.h2, SITE_KEY), p: scrubText(s.p, SITE_KEY) }));
 // Нові сайти мережі ще не мають власного голосу — беремо нейтральний default
 const pick = (o) => o[SITE_KEY] ?? o.default;
 // Галочки під ціною — варіанти per сайт
@@ -66,7 +70,7 @@ const checks = pick({
   sacto: ['✓ Postage computed at checkout for your address', '✓ 14-day return window · store-credit refund', '✓ Per-mg price computed from measured content'],
   fresno: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Batch report matched to the label'],
   default: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Third-party lab tested'],
-});
+}).map((c) => scrubText(c, SITE_KEY));
 
 const siteIntro = shell.intro ?? pick({
   fresno: `This listing exists because its paperwork passed. Before a single bottle of this ${catName} reaches the shop, the batch documentation goes through six fixed checks — supplier lot records, CO2 extraction records, the third-party cannabinoid potency panel, the safety screen, the label-claim match, and the batch number printed on the bottle itself. The ${fmt(priceOf(product))} price is attached to a specific batch, not a general product line, and the Certificate of Analysis for your batch is available on request.`,
@@ -74,8 +78,9 @@ const siteIntro = shell.intro ?? pick({
   clovis: `One bottle of ${catName.toLowerCase()}, 9,000mg, that's the whole pitch. The label tells you what's in it, the batch number on the bottle matches its lab report available on request, and if anything about the parcel disappoints you, the 14-day return window covers it. We stock this ${catName.toLowerCase()} because it's one of the 8 products that cleared our checks — not because the catalog needed filling.`,
   default: `This ${catName} ships with its batch documentation tied to the bottle: the batch number printed on the label links your order to the third-party report for that batch, and the report is available on request before or after checkout. Tracked delivery covers ${site.city} and surrounding areas.`,
 });
+const siteIntroText = scrubText(siteIntro, SITE_KEY);
 
-const whoItFits = pick({
+const whoItFitsRaw = pick({
   fresno: {
     heading: 'How we verified this batch',
     body: `Verification, not impression, is the standard here. The potency panel on the COA confirms the cannabinoid content printed on the label; the safety panel screens for the contaminants a CO2-extracted hemp product can pick up between field and bottle; the batch number ties the report to the exact bottle in your order. If any document for this batch were missing or mismatched, the product would not appear on this page — that rule has no exceptions, and it is why the catalog stays at 8 products.`,
@@ -93,8 +98,9 @@ const whoItFits = pick({
     body: `A dropper with serving marks, a batch number that links the bottle to its third-party report and storage guidance on the label — keep it upright, out of direct sunlight. Support answers questions by email before or after you order.`,
   },
 });
+const whoItFits = { heading: scrubText(whoItFitsRaw.heading, SITE_KEY), body: scrubText(whoItFitsRaw.body, SITE_KEY) };
 
-const productFaq = pick({
+const productFaqRaw = pick({
   fresno: [
     { q: `Where is the COA for this exact bottle?`, a: `Every batch has its own report keyed to the batch number printed on the bottle. Email support with the product name and batch number — before ordering or after delivery — and the COA comes back to you. A mismatch between bottle and report is covered under the warranty terms (90 days).` },
     { q: `What exactly was checked before this listing went up?`, a: `Six fixed checks: supplier lot records, extraction records, the third-party potency panel, the safety screen, the label-claim match, and the printed batch number. If any document were missing or contradictory, this page would not exist.` },
@@ -116,6 +122,7 @@ const productFaq = pick({
     { q: `What if I'm not satisfied?`, a: `Request a return within 14 days of receipt (sealed, unused) for a store-credit refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
   ],
 });
+const productFaq = productFaqRaw.map((f) => ({ q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));
 const jsonLd = siteUrl
   ? [
       {
@@ -178,7 +185,7 @@ const jsonLd = siteUrl
         <div class="mt-6 space-y-1 text-sm opacity-60">
           {checks.map((c) => <p>{c}</p>)}
         </div>
-        <p class="mt-6 text-sm leading-relaxed opacity-80">{siteIntro}</p>
+        <p class="mt-6 text-sm leading-relaxed opacity-80">{siteIntroText}</p>
       </div>
     </div>
 

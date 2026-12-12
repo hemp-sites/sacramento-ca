@@ -2,10 +2,13 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site, SITE_KEY } from '../lib/data.js';
 import { aboutFacts } from '../lib/customtext.js';
+import { phraseFor, scrubText } from '../lib/ct-phrases.js';
 
 // Per-site hand-written About sections (audit4 item 1): each of the 13 city sites
 // has its own unique {h2, p} sections in ct-categories.js -> customtext.js.
-const facts = aboutFacts[SITE_KEY] || [];
+// recheck6: scrub canonical shared clauses so no two sites share these sentences.
+const facts = (aboutFacts[SITE_KEY] || []).map((s) => ({ h2: scrubText(s.h2, SITE_KEY), p: scrubText(s.p, SITE_KEY) }));
+const fdaLine = phraseFor(SITE_KEY, 'fdaShort');
 
 // Audit4 fixes on the benefits grid rendered below:
 //  - drop any "Free <city> Delivery" heading — it contradicts postage calculated at checkout;
@@ -13,10 +16,10 @@ const facts = aboutFacts[SITE_KEY] || [];
 const capAfterQuestion = (t) => (t || '').replace(/\?(\s+)([a-z])/g, (_m, sp, c) => `?${sp}${c.toUpperCase()}`);
 const benefits = (site.benefits || [])
   .filter((b) => !/^free\b[^.]*\bdelivery\b/i.test(b.title || ''))
-  .map((b) => ({ ...b, text: capAfterQuestion(b.text) }));
+  .map((b) => ({ ...b, text: scrubText(capAfterQuestion(b.text), SITE_KEY) }));
 ---
 
-<BaseLayout title={`About — ${site.brand}`} description={`How ${site.brand} runs its shop: a catalog of 8 cannabinoid oils at 9,000mg per bottle, batch COAs available on request by batch number, and one published set of delivery and return terms.`}>
+<BaseLayout title={`About — ${site.brand}`} description={scrubText(`How ${site.brand} runs its shop: a catalog of 8 cannabinoid oils at 9,000mg per bottle, batch COAs available on request by batch number, and one published set of delivery and return terms.`, SITE_KEY)}>
   <section class="shell py-14">
     <p class="section-tag">About us</p>
     <h1 class="text-4xl md:text-5xl font-bold tracking-tight mt-3">About {site.brand}</h1>
@@ -39,9 +42,6 @@ const benefits = (site.benefits || [])
       </div>
     )}
 
-    <p class="mt-10 text-sm opacity-60">
-      These statements have not been evaluated by the FDA. Our products are not intended to diagnose, treat, cure or
-      prevent any disease.
-    </p>
+    <p class="mt-10 text-sm opacity-60">{fdaLine}</p>
   </section>
 </BaseLayout>

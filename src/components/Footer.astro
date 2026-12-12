@@ -1,7 +1,10 @@
 ---
-import { site, catalogEnabled, locations, nearbyCities, isCitySite, citySuffix } from '../lib/data.js';
+import { site, catalogEnabled, locations, nearbyCities, isCitySite, citySuffix, SITE_KEY } from '../lib/data.js';
 import { siteNav } from '../lib/sitecontent.js';
+import { phraseFor } from '../lib/ct-phrases.js';
 const { brand } = site;
+// Per-site FDA legal line (recheck6): unique wording per site, fallback to site.yaml legal.
+const legalLine = phraseFor(SITE_KEY, 'fdaShort') || site.legal;
 const nav = siteNav();
 const year = new Date().getFullYear();
 const topLocations = (isCitySite ? nearbyCities : locations).slice(0, 6);
@@ -15,7 +18,7 @@ const topLocations = (isCitySite ? nearbyCities : locations).slice(0, 6);
       {site.city && (
         <p class="mt-2 text-sm opacity-80">Serving {site.city}{site.state_abbr ? `, ${site.state_abbr}` : ''} and nearby areas · <a class="underline hover:opacity-100" href="/locations/">all delivery locations</a></p>
       )}
-      <p class="mt-4 text-xs opacity-40 max-w-md">{site.legal}</p>
+      <p class="mt-4 text-xs opacity-40 max-w-md">{legalLine}</p>
     </div>
     <nav>
       <h2 class="text-xs font-bold uppercase tracking-[0.2em] opacity-90">{nav.shopHead}</h2>

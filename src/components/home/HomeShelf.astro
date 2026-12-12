@@ -1,6 +1,8 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeFor } from '../../lib/customtext.js';
 
+const home = homeFor(SITE_KEY);
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
 const img = (p) => imgOf(p);
@@ -16,8 +18,8 @@ const cardName = (p) => productName(p)
 <div class="wrap">
 <div class="vhero">
   <div><span class="vbadge">✓ Tracked delivery across {site.city}, {site.state_abbr}</span>
-  <h1>Choose your compound,<br>not a <span>marketing fog</span>.</h1>
-  <p class="lede">One strength — 9,000mg — in four compounds and two formats. The dropper has marks; the bottle has a batch number; the batch has a lab report. That's the whole navigation system you need.</p></div>
+  <h1>{home.shelfH}</h1>
+  <p class="lede">{home.shelfP}</p></div>
   <div class="dropper">
     <svg viewBox="0 0 190 360" width="185" role="img" aria-label="Marked dropper">
       <ellipse cx="95" cy="38" rx="36" ry="30" fill="var(--s-tone,#3a352c)"/><ellipse cx="85" cy="30" rx="12" ry="8" fill="var(--s-muted3,#57503f)" opacity=".7"/>
@@ -40,9 +42,9 @@ const cardName = (p) => productName(p)
 ))}
 </div><div class="plank"></div></div></div>
 <div class="wrap"><div class="threes">
-<div><h3><i>CBD</i>The everyday one</h3><p>Full or broad spectrum, plain or liposomal. The compound most people start with — measured milligrams, marked dropper, batch report in the box. <a href="/full-spectrum-cbd-oil/">Shop CBD →</a></p></div>
-<div><h3><i>CBG</i>The daily one</h3><p>Full-spectrum cannabigerol in the same 9,000mg strength. Same farm, same extraction, same paperwork standard as the rest of the shelf. <a href="/cbg-oil/">Shop CBG →</a></p></div>
-<div><h3><i>CBN</i>The evening one</h3><p>An isolate with non-detectable THC, liposomal or plain. Kept in the cupboard, away from sunlight — the label says the rest. <a href="/cbn-oil/">Shop CBN →</a></p></div>
+<div><h3><i>CBD</i>Full or broad spectrum</h3><p>9,000mg per bottle, 300mg/ml MCT or 150mg/ml liposomal. <a href="/full-spectrum-cbd-oil/">Shop CBD →</a></p></div>
+<div><h3><i>CBG</i>Full spectrum</h3><p>9,000mg per bottle in the same two formats. <a href="/cbg-oil/">Shop CBG →</a></p></div>
+<div><h3><i>CBN</i>Isolate, ND THC</h3><p>9,000mg per bottle, plain or liposomal. <a href="/cbn-oil/">Shop CBN →</a></p></div>
 </div></div>
 </div>
 

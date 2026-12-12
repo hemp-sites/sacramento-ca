@@ -1,5 +1,9 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeFor } from '../../lib/customtext.js';
+import { scrub } from '../../lib/ct-phrases.js';
+
+const home = homeFor(SITE_KEY);
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -23,9 +27,9 @@ const slots = products.map((p, i) => ({
 <div class="lv">
 <div class="wrap">
 <div class="vhero">
-  <div><div class="kicker">Batch-fresh · restocked from the lab, not a warehouse</div>
-  <h1>Eight listings.<br>Zero <span>filler</span>.</h1>
-  <p class="lede">The whole catalog fits in one machine, and every slot is labeled with what actually matters: the compound, the strength, the price — and a batch number whose lab report is one email away.</p>
+  <div><div class="kicker">{home.kicker}</div>
+  <h1>{home.ctaH}</h1>
+  <p class="lede">{home.ctaP}</p>
   <p class="mono" style="margin-top:24px;font-size:12px;color:var(--a-accent,#d8a548);letter-spacing:.1em">▶ CLICK A SLOT — THE DISPLAY LOADS IT</p></div>
   <div class="machine" data-slots={JSON.stringify(slots)}>
     <div class="head"><b>{site.city.toUpperCase()} Catalog · 9,000MG SERIES</b><i>Batch COA-8</i></div>
@@ -44,13 +48,13 @@ const slots = products.map((p, i) => ({
       </div>
     ))}
     </div>
-    <div class="slot"><span>Batch number on the label → receive report by email</span><b>LOCAL DELIVERY IN {site.city.toUpperCase()}</b></div>
+    <div class="slot"><span>Batch number on the label → receive report by email</span><b>TRACKED DELIVERY TO {site.city.toUpperCase()}</b></div>
   </div>
 </div>
 <div class="strip">
-  <div><h2>■ One strength, four compounds</h2><p>CBD, CBG and CBN at the same measured 9,000mg — plain or liposomal. Compare without doing arithmetic on serving sizes.</p></div>
-  <div><h2>■ Paperwork before the listing</h2><p>A slot exists only if its batch cleared the third-party panel. No report no slot — that rule keeps the grid at eight cells.</p></div>
-  <div><h2>■ No subscription traps</h2><p>Order one bottle or four; the per-bottle price does not move. 14-day return window, dispatch within 2 business days.</p></div>
+  <div><h2>■ One strength, four compounds</h2><p>All slots at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
+  <div><h2>■ Paperwork before the listing</h2><p>Batch COA on request by batch number.</p></div>
+  <div><h2>■ No subscription traps</h2><p>{scrub("Postage at checkout; dispatch within 2 business days; 14-day returns.")}</p></div>
 </div>
 </div>
 </div>

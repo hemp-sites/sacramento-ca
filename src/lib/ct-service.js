@@ -421,4 +421,16 @@ export const serviceFacts = {
 };
 
 // Fallback helper for pages: unknown SITE_KEY gets the tucson variant.
-export const serviceFor = (key) => serviceFacts[key] || serviceFacts.tucson;
+// recheck6: scrub the canonical shared clauses (FDA/returns/COA/shipping) so each
+// site renders its own unique wording from ct-phrases.js.
+import { scrubText } from './ct-phrases.js';
+const scrSvc = (o, key) => ({
+  ...o,
+  privacy: (o.privacy || []).map((p) => scrubText(p, key)),
+  terms: (o.terms || []).map((p) => scrubText(p, key)),
+  shipping: (o.shipping || []).map((p) => scrubText(p, key)),
+  faqIntro: scrubText(o.faqIntro, key),
+  productsIndex: scrubText(o.productsIndex, key),
+  locationsIndex: scrubText(o.locationsIndex, key),
+});
+export const serviceFor = (key) => scrSvc(serviceFacts[key] || serviceFacts.tucson, key || 'default');

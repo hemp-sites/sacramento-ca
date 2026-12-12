@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf, SITE_KEY } from '../../lib/data.js';
 import { locShell } from '../../lib/customtext.js';
+import { scrubText } from '../../lib/ct-phrases.js';
 
 // Локальний сайт: сусідні міста доставки; національний: штати + великі міста
 export function getStaticPaths() {
@@ -20,10 +21,10 @@ const sections = locationSections(loc);
 // Per-site unique shell prose (no shared boilerplate between network sites)
 const shell = locShell[SITE_KEY] ?? locShell.default;
 const shellCtx = { abbr: locAbbr, isCity: isCitySite, brand: site.brand };
-const h1 = shell.h1(loc, shellCtx) + ` — ${site.brand}`;
-const h1extra = shell.h1extra(loc, shellCtx);
-const intro = shell.intro(loc, shellCtx);
-const metaDesc = shell.desc(loc, shellCtx);
+const h1 = scrubText(shell.h1(loc, shellCtx), SITE_KEY) + ` — ${site.brand}`;
+const h1extra = scrubText(shell.h1extra(loc, shellCtx), SITE_KEY);
+const intro = scrubText(shell.intro(loc, shellCtx), SITE_KEY);
+const metaDesc = scrubText(shell.desc(loc, shellCtx), SITE_KEY);
 const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
 ---
 

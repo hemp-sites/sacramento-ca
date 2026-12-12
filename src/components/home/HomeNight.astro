@@ -1,5 +1,8 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeFor } from '../../lib/customtext.js';
+
+const home = homeFor(SITE_KEY);
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -15,13 +18,13 @@ const cardName = (p) => productName(p)
 <div class="lv">
 <div class="wrap">
 <div class="vhero">
-  <div><div class="kicker">One bottle · four moments</div><h1>The day,<br>in four <em>drops</em>.</h1>
-  <p class="lede">No routines written by a marketing department — just four moments where a marked dropper fits naturally, and the same 9,000mg strength across all of them so the math never changes.</p></div>
+  <div><div class="kicker">{home.kicker}</div><h1>{home.nightH}</h1>
+  <p class="lede">{home.nightP}</p></div>
   <div class="vtimeline">
-  <div class="tl-item"><div class="t">7:00 AM · ☀</div><h2>Grounding</h2><p>One marked dropper serving with breakfast. The plain full-spectrum bottle lives on the kitchen shelf, not in a drawer.</p><a href="/full-spectrum-cbd-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">12:00 PM · ◐</div><h2>Steady</h2><p>The liposomal format for the middle of the day — same measured milligrams, lighter footprint in the bag.</p><a href="/broad-spectrum-cbd-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">7:00 PM · ◑</div><h2>Unwinding</h2><p>CBG or broad spectrum while the day winds down. The batch number stays on the label; the report stays one email away.</p><a href="/cbg-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">10:30 PM · ☾</div><h2>Lights out</h2><p>The CBN isolate — non-detectable THC — on the nightstand. Cupboard storage, upright, out of direct sunlight.</p><a href="/cbn-oil/">Shop this moment →</a></div>
+  <div class="tl-item"><div class="t">7:00 AM · ☀</div><h2>Full-spectrum CBD</h2><p>9,000mg, 300mg/ml MCT format, batch COA on request.</p><a href="/full-spectrum-cbd-oil/">Shop CBD →</a></div>
+  <div class="tl-item"><div class="t">12:00 PM · ◐</div><h2>Broad-spectrum CBD</h2><p>9,000mg liposomal at 150mg/ml, ND THC on the COA.</p><a href="/broad-spectrum-cbd-oil/">Shop broad spectrum →</a></div>
+  <div class="tl-item"><div class="t">7:00 PM · ◑</div><h2>CBG oil</h2><p>9,000mg full-spectrum CBG, same paperwork standard.</p><a href="/cbg-oil/">Shop CBG →</a></div>
+  <div class="tl-item"><div class="t">10:30 PM · ☾</div><h2>CBN isolate</h2><p>9,000mg, non-detect THC, plain or liposomal.</p><a href="/cbn-oil/">Shop CBN →</a></div>
   </div>
 </div>
 <div class="shelfgrid">
@@ -33,7 +36,7 @@ const cardName = (p) => productName(p)
   </div>
 ))}
 </div>
-<div class="foot"><span>Local delivery in {site.city}, {site.state_abbr} · 14-day return window</span><span>Third-party batch reports on request</span></div>
+<div class="foot"><span>Tracked delivery to {site.city}, {site.state_abbr} · 2–7 days</span><span>Batch reports on request</span></div>
 </div>
 </div>
 

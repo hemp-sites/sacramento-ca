@@ -2,9 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site, defaultFaq, siteUrl, SITE_KEY, citySuffix } from '../lib/data.js';
 import { serviceFor } from '../lib/ct-service.js';
+import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
-const siteFaq = site.faq || [];
+const siteFaq = (site.faq || []).map((f) => ({ ...f, q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));
 const seen = new Set(siteFaq.map((f) => (f.q || '').toLowerCase()));
 const faqs = [...siteFaq, ...defaultFaq.filter((f) => f.q && !seen.has(f.q.toLowerCase()))];
 

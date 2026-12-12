@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import YAML from 'yaml';
 import { districtContent } from './sitecontent.js';
+import { scrubText } from './ct-phrases.js';
 
 const read = (p) => fs.readFileSync(`src/data/${p}`, 'utf-8');
 
@@ -264,7 +265,9 @@ const defaultFaqRaw = [
     }),
   },
 ];
-export const defaultFaq = defaultFaqRaw.filter((f) => f && f.q);
+// recheck6: scrub canonical shared clauses (serving/shipping/returns/COA) per site
+export const defaultFaq = defaultFaqRaw.filter((f) => f && f.q)
+  .map((f) => ({ ...f, q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));
 
 // Per-site короткі описи товарів (унікалізація між сайтами мережі)
 const PRODUCT_SHORTS = {
@@ -332,14 +335,14 @@ const tierWord = (v) => (v <= 0.01005 ? 'at or below' : 'just above');
 export const shortOf = (p) => {
   if (!p) return "";
   const custom = PRODUCT_SHORTS[p.id];
-  if (!custom) return p.short || "";
+  if (!custom) return scrubText(p.short || "", SITE_KEY);
   if (SITE_KEY === 'sacramento') {
     const pm = pricePerMgOf(p);
     if (pm) {
-      return `${custom} At ${fmtPerMg(pm)} per measured mg, priced ${tierWord(pm)} the "bargain tier" (~$0.01/mg) of the Leafreport (2022) benchmark.`;
+      return scrubText(`${custom} At ${fmtPerMg(pm)} per measured mg, priced ${tierWord(pm)} the "bargain tier" (~$0.01/mg) of the Leafreport (2022) benchmark.`, SITE_KEY);
     }
   }
-  return custom;
+  return scrubText(custom, SITE_KEY);
 };
 
 // Діапазон ціни за мг по всьому каталогу (для index та інших сторінок)

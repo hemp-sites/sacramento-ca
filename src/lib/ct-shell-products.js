@@ -7,6 +7,12 @@
 // legal advice, no metaphors. Shipping facts only: postage at checkout, dispatch
 // within 2 business days, tracked 2-7 days, 14-day returns (sealed/unused,
 // store credit, customer-paid return postage). COA on request by batch number.
+//
+// recheck6: the disclaimer of every site is replaced below by the UNIQUE per-site
+// variant from ct-phrases.js (phraseFor(sitekey, 'fda')) and coa/intro are scrubbed
+// of the canonical shared clauses, so no FDA/COA sentence is shared between sites.
+
+import { phraseFor, scrubText } from './ct-phrases.js';
 
 export const productShell = {
   tucson: {
@@ -114,3 +120,10 @@ export const productShell = {
     intro: "The label's batch number ties the bottle to its third-party Certificate of Analysis, available on request by that number. The postage is calculated at checkout for your exact address, the order dispatches within 2 business days, and tracking covers 2 to 7 days of transit.",
   },
 };
+
+// recheck6: per-site UNIQUE disclaimer + scrubbed coa/intro (no shared FDA/COA sentences).
+for (const key of Object.keys(productShell)) {
+  productShell[key].disclaimer = phraseFor(key, 'fda');
+  if (Array.isArray(productShell[key].coa)) productShell[key].coa = productShell[key].coa.map((l) => scrubText(l, key));
+  if (productShell[key].intro) productShell[key].intro = scrubText(productShell[key].intro, key);
+}
