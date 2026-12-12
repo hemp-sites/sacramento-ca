@@ -327,6 +327,110 @@ export const clauseSets = {
     'sent if you request it',
     'available whenever you ask',
   ],
+  // FDA "not intended to diagnose..." PREDICATE clauses (slot after is/are/was).
+  // Same legal meaning in every variant: the product is not intended to
+  // diagnose, treat, cure or prevent any disease.
+  intentNeg: [
+    'not intended to diagnose, treat, cure, or prevent any disease',
+    'not meant to diagnose, treat, cure, or prevent any illness',
+    'not intended for diagnosing, treating, curing, or preventing any disease',
+    'not designed to diagnose, treat, cure, or prevent any condition',
+    'not intended for the diagnosis, treatment, cure, or prevention of any disease',
+    'not intended in any way to diagnose, treat, cure, or prevent disease',
+    'not intended to diagnose, manage, cure, or prevent any disease',
+    'not to be used to diagnose, treat, cure, or prevent disease',
+    'not meant for diagnosing, treating, curing, or preventing health conditions',
+    'not designed for diagnosing, treating, curing, or preventing conditions',
+    'not to be relied on to diagnose, treat, cure, or prevent illness',
+    'not to be used for diagnosing, treating, curing, or preventing disease',
+    'never intended to diagnose, treat, cure, or prevent illness',
+    'not for use in diagnosing, treating, curing, or preventing any disease',
+  ],
+  // full-sentence replacements for "nothing here diagnoses, treats, cures or prevents..."
+  intentNone: [
+    'Nothing on this page is intended to diagnose, treat, cure, or prevent any disease.',
+    'Nothing here is meant to diagnose, treat, cure, or prevent any illness.',
+    'No part of this page diagnoses, treats, cures, or prevents any disease.',
+    'This page is not designed to diagnose, treat, cure, or prevent a disease.',
+    'Nothing on this site diagnoses, treats, cures, or prevents any illness.',
+    'None of this content diagnoses, treats, cures, or prevents any illness.',
+    'Nothing here is to be used to diagnose, treat, cure, or prevent disease.',
+    'This page is not for diagnosing, treating, curing, or preventing any disease.',
+    'No statement here diagnoses, treats, cures, or prevents any medical condition.',
+    'Nothing on this page is to be relied on to diagnose, treat, cure, or prevent illness.',
+    'This site is not intended for the diagnosis, treatment, cure, or prevention of disease.',
+    'Nothing here was ever designed to diagnose, manage, cure, or prevent any illness.',
+    'No content here diagnoses, treats, cures, or prevents any sickness.',
+    'This page must not be used for diagnosing, treating, curing, or preventing illness.',
+  ],
+  // return-postage clauses (full mini-clauses)
+  retPostage: [
+    'the return postage is paid by the customer',
+    'the customer pays the return postage',
+    'the return shipping is paid by the customer',
+    'the customer covers the return postage',
+    'the customer covers the return shipping',
+    'the return postage is on the customer',
+    'the return shipping is on the customer',
+    'the return postage falls on the customer',
+    'the customer handles the return shipping',
+    'you pay the return postage',
+    'you cover the return shipping',
+    'the return shipping cost is on the customer',
+    'the return postage is paid by you',
+    'the customer pays for the return trip',
+  ],
+  // return-postage noun forms (inside lists/parentheses)
+  retPostageN: [
+    'customer-paid return postage',
+    'return postage paid by the customer',
+    'customer-paid return shipping',
+    'return shipping paid by the customer',
+    'postage on the customer',
+    'shipping cost on the customer',
+    'return postage for the customer to pay',
+    'customer-paid return parcel cost',
+    'return postage at the customer\'s expense',
+    'the customer\'s responsibility for return postage',
+    'return shipping charged to the customer',
+    'postage the customer covers',
+    'return postage payable by the customer',
+    'shipping on the customer\'s account',
+  ],
+  // "consult a physician before use..." sentences
+  consult: [
+    'Consult a physician before use, especially if you are pregnant, nursing, or taking medication.',
+    'Speak with a physician before use, particularly if you are pregnant, nursing, or on medication.',
+    'Ask a physician before use — especially during pregnancy, while nursing, or when taking medication.',
+    'Check with your doctor before use if you are pregnant, nursing, or on any medication.',
+    'Consult a healthcare provider before use, above all if pregnant, nursing, or on medication.',
+    'Talk to a physician first if you are pregnant, nursing, or using any medication.',
+    'A physician should be consulted before use, especially in pregnancy, while nursing, or with medication.',
+    'Before use, consult a physician — above all when pregnant, nursing, or on any medication.',
+    "Seek a physician's advice before use, particularly if pregnant, nursing, or on medication.",
+    'Consult your doctor before use, above all when pregnant, nursing, or on medication.',
+    "Get a healthcare professional's advice before use when pregnant, nursing, or on medication.",
+    'Before using, consult a physician, especially if pregnant, nursing, or taking medication.',
+    'Physician consultation before use is advised, especially if pregnant, nursing, or on medication.',
+    'Ask a physician first — particularly if you are pregnant, nursing, or taking any medication.',
+  ],
+  // framing sentences containing "not medical advice"
+  framing: [
+    'The content of this page is informational only and is not medical advice.',
+    'Nothing here constitutes medical advice; consult a qualified healthcare professional with any health question.',
+    'This page offers product information only, not medical advice.',
+    'The text here is general information, not a substitute for advice from a qualified healthcare professional.',
+    'The page is informational in nature and is not medical advice.',
+    'The content is technical product information, not medical advice; direct personal questions to a qualified healthcare professional.',
+    'Nothing on this page is medical or legal advice.',
+    'What follows is product and testing information only.',
+    'The text is informational, not medical advice; a qualified healthcare professional is the right contact for personal questions.',
+    'This is general product information, not medical advice.',
+    'Nothing here is medical advice.',
+    'The page content is informational only.',
+    'The site provides product details, not medical advice.',
+    'Consult a qualified healthcare professional before use.',
+  ],
   transit: [
     '2 to 7 days',
     'two to seven days',
@@ -392,21 +496,49 @@ const SCRUB_RULES = [
   [/This product is not intended to diagnose, treat, cure, or prevent any disease\./gi, 'fdaIntent'],
   [/Products are not intended to diagnose, treat, cure or prevent any (?:disease|illness)\./gi, 'fdaIntent'],
   [/Not intended to diagnose, treat, cure or prevent any disease\./gi, 'fdaIntent'],
+  // recheck7: FDA intent PREDICATE clauses (any subject: This product / Products / It ...)
+  [/\bnot (?:intended|meant|designed) to diagnose, treat, cure,? (?:or|and) prevent (?:any|a)? ?(?:disease|illness|condition|ailment|medical condition)\b/gi, 'intentNeg'],
+  [/\bnot to be (?:used|relied on) to diagnose, treat, cure,? (?:or|and) prevent (?:any )?(?:disease|illness)\b/gi, 'intentNeg'],
+  [/\bnot (?:intended|meant|designed) for [^.;]{0,70}?(?:disease|illness|condition|conditions|ailment)\b/gi, 'intentNeg'],
+  [/\bnever intended to diagnose, treat, cure,? (?:or|and) prevent (?:any )?(?:disease|illness)\b/gi, 'intentNeg'],
+  [/\b(?:nothing|none) (?:here|on this page) diagnos\w+, treats, cures (?:or|and) prevents? any (?:disease|illness)\b/gi, 'intentNone'],
+  // "consult a physician before use..." sentences
+  [/\b[Cc]onsult (?:a|your) (?:physician|doctor) before use[^.]*\./gi, 'consult'],
+  [/\bconsult a qualified healthcare professional (?:with any health question|before use)\b/gi, 'consult'],
+  // framing sentences containing "not medical advice"
+  [/\b[A-Z][^.]*\bnot medical(?: or legal)? advice\b[^.]*\./gi, 'framing'],
   // 14-day window clauses and noun form
   [/within 14 days of (?:the delivery date|delivery|receiving the order|receipt)\b/gi, 'retWindow'],
   [/14 days from (?:the delivery date|delivery|receipt)\b/gi, 'retWindow'],
-  [/You have 14 days from receiving the order to request a return/gi, 'retWindow'],
+  [/You have 14 days from (?:the delivery date|delivery|receipt|receiving the order)\b/gi, 'retWindow'],
+  [/\b14 days (?:counted )?from (?:the delivery date|delivery|receipt)\b/gi, 'retWindow'],
+  [/\bthe window is 14 days from (?:the delivery date|delivery)\b/gi, 'retWindow'],
   [/14-day return window/gi, 'retWindowN'],
+  [/\b14-day (?:return )?window\b/gi, 'retWindowN'],
   // store-credit refund clauses
   [/the refund is issued as store credit/gi, 'refundV'],
   [/refunds are (?:issued|given|paid) as store credit/gi, 'refundV'],
   [/the refund goes out as store credit/gi, 'refundV'],
+  [/refund goes out as store credit/gi, 'refundV'],
+  [/refunds go out as store credit/gi, 'refundV'],
   [/the refund is (?:made|processed|credited|applied|returned|sent) (?:as|in) store credit/gi, 'refundV'],
   [/refunds (?:go out|come back|are sent) as store credit/gi, 'refundV'],
   [/refund(?:ed)? as store credit/gi, 'refundN'],
   [/store-credit refund/gi, 'refundN'],
+  // return postage / shipping paid by customer (full mini-clauses first, noun forms after)
+  [/\bthe return (?:postage|shipping) is paid by (?:the customer|you)\b/gi, 'retPostage'],
+  [/\breturn (?:postage|shipping) is paid by (?:the customer|you)\b/gi, 'retPostage'],
+  [/\bthe customer (?:pays|covers|handles) the return (?:postage|shipping)(?: cost)?\b/gi, 'retPostage'],
+  [/\bthe return (?:postage|shipping) (?:falls|is) on the customer\b/gi, 'retPostage'],
+  [/\bthe return shipping cost is on the customer\b/gi, 'retPostage'],
+  [/\byou (?:pay|cover) the return (?:postage|shipping)\b/gi, 'retPostage'],
+  [/\bthe customer pays for the return trip\b/gi, 'retPostage'],
+  [/\bcustomer-paid return (?:postage|shipping)\b/gi, 'retPostageN'],
+  [/\breturn (?:postage|shipping) (?:on|paid by) the customer\b/gi, 'retPostageN'],
   // COA by batch number
   [/available on request by (?:quoting the )?batch number/gi, 'coa'],
+  [/available on request by the batch number printed on the label/gi, 'coa'],
+  [/available on request by the number on the bottle/gi, 'coa'],
   [/available on request, keyed to the batch number/gi, 'coa'],
   [/available on request by that number/gi, 'coa'],
   [/available on request keyed to the batch number/gi, 'coa'],
@@ -431,15 +563,49 @@ const SCRUB_RULES = [
   [/\bavailable on request\b/gi, 'coaAny'],
 ];
 
+// Single-pass combined matcher: replacements are never re-matched by later
+// rules (avoids "the the ..." / duplicated-clause artifacts).
+const COMBINED_RE = new RegExp(SCRUB_RULES.map(([re]) => `(${re.source})`).join('|'), 'gi');
+
 export const scrubText = (text, siteKey) => {
   if (!text || typeof text !== 'string') return text;
   const key = siteKey || SITE_KEY;
-  let out = text;
-  for (const [re, kind] of SCRUB_RULES) {
-    out = out.replace(re, () => pick(clauseSets[kind], key));
-  }
-  return out;
+  return text.replace(COMBINED_RE, (...args) => {
+    const groups = args.slice(1, 1 + SCRUB_RULES.length);
+    const idx = groups.findIndex((g) => g !== undefined);
+    if (idx < 0) return args[0];
+    const matched = groups[idx];
+    let rep = pick(clauseSets[SCRUB_RULES[idx][1]], key);
+    // keep sentence-case when the original match started uppercase
+    if (matched[0] === matched[0].toUpperCase() && matched[0] !== matched[0].toLowerCase()) {
+      rep = rep[0].toUpperCase() + rep.slice(1);
+    }
+    return rep;
+  });
 };
 
 // Convenience for the current build's SITE_ID.
 export const scrub = (text) => scrubText(text, SITE_KEY);
+
+// ---------------------------------------------------------------------------
+// scrubSections(sections, siteKey): deep-scrub a sections array (h2, p, list,
+// ol, table head/rows, quote) — used for district/category/product sections so
+// no canonical clause lands on /locations/<slug>/ pages unvaried.
+// ---------------------------------------------------------------------------
+
+export const scrubSections = (sections, siteKey) => (sections || []).map((s) => ({
+  ...s,
+  h2: scrubText(s.h2, siteKey),
+  p: scrubText(s.p, siteKey),
+  list: Array.isArray(s.list) ? s.list.map((l) => scrubText(l, siteKey)) : s.list,
+  ol: Array.isArray(s.ol) ? s.ol.map((l) => scrubText(l, siteKey)) : s.ol,
+  table: s.table
+    ? {
+        head: (s.table.head || []).map((h) => scrubText(h, siteKey)),
+        rows: (s.table.rows || []).map((r) => (Array.isArray(r) ? r.map((c) => scrubText(c, siteKey)) : r)),
+      }
+    : s.table,
+  quote: s.quote
+    ? { ...s.quote, text: scrubText(s.quote.text, siteKey), cite: scrubText(s.quote.cite, siteKey) }
+    : s.quote,
+}));

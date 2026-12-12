@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
 import { site, categories, catalogEnabled, citySuffix, siteUrl, productName, categorySections } from '../lib/data.js';
 import { categoryExtra } from '../lib/sitecontent.js';
+import { scrubSections } from '../lib/ct-phrases.js';
+import { SITE_KEY } from '../lib/data.js';
 
 // Динамічний маршрут верхнього рівня: /full-spectrum-cbd-oil/, /cbg-oil/ тощо.
 // Статичні сторінки (about, faq...) мають пріоритет над [category], конфліктів немає.
@@ -39,8 +41,8 @@ const jsonLd = siteUrl
       },
     ]
   : [];
-const sections = categorySections(cat.slug);
-const extraSections = categoryExtra(cat, site);
+const sections = scrubSections(categorySections(cat.slug), SITE_KEY);
+const extraSections = scrubSections(categoryExtra(cat, site), SITE_KEY);
 ---
 
 <BaseLayout title={titleCap(h1)} description={citySuffix ? `${cat.blurb} Delivered to ${citySuffix}.` : cat.blurb} jsonLd={jsonLd}>

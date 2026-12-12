@@ -13,16 +13,12 @@
 import fs from 'node:fs';
 import YAML from 'yaml';
 import { customDistricts, customProducts, customCategories } from './customtext.js';
-import { scrubText } from './ct-phrases.js';
+import { scrubText, scrubSections } from './ct-phrases.js';
 
-// recheck6: replace the canonical shared clauses (FDA/returns/COA/serving/shipping)
-// embedded in the prose above with this site's unique per-site variants.
-const scr = (sections) => (sections || []).map((s) => ({
-  ...s,
-  h2: scrubText(s.h2),
-  p: scrubText(s.p),
-  list: Array.isArray(s.list) ? s.list.map((l) => scrubText(l)) : s.list,
-}));
+// recheck6/recheck7: replace the canonical shared clauses (FDA/returns/COA/
+// serving/shipping) embedded in the prose above with this site's unique
+// per-site variants — all section fields (h2, p, list, ol, table, quote).
+const scr = (sections) => scrubSections(sections);
 
 const SITE_KEY = (process.env.SITE_ID || 'us').split('-')[0];
 

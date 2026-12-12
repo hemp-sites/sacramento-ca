@@ -17,8 +17,10 @@ const { product } = Astro.props;
 const shell = customProductShell[SITE_KEY] ?? {};
 // recheck6: per-site unique FDA disclaimer (legal meaning identical on every site).
 const FALLBACK_DISCLAIMER = phraseFor(SITE_KEY, 'fda');
-const shellDisclaimer = shell.disclaimer ?? FALLBACK_DISCLAIMER;
-const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : [phraseFor(SITE_KEY, 'coa')]);
+// recheck7: scrub the disclaimer/COA lines too - the intent clause
+// ("not intended to diagnose, treat, cure or prevent...") must also be unique per site.
+const shellDisclaimer = scrubText(shell.disclaimer ?? FALLBACK_DISCLAIMER, SITE_KEY);
+const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : [phraseFor(SITE_KEY, 'coa')]).map((l) => scrubText(l, SITE_KEY));
 let productMdText = productMd(product.id);
 if (productMdText) {
   // (a) per-site FDA disclaimer replaces the shared italic block in the description

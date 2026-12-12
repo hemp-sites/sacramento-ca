@@ -6,6 +6,8 @@ import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
 const metaDesc = scrubText("Terms of use: orders completed on third-party storefronts, shipping calculated at checkout, 14-day return window, limitation of liability.", SITE_KEY);
+// recheck7: scrub every terms paragraph so no canonical clause is shared across sites
+const terms = svc.terms.map((p) => scrubText(p, SITE_KEY));
 ---
 
 <BaseLayout title={`Terms of Service — ${site.brand}`} description={metaDesc}>
@@ -14,7 +16,7 @@ const metaDesc = scrubText("Terms of use: orders completed on third-party storef
     <p class="mt-2 text-sm">Last updated: {new Date().getFullYear()}</p>
 
     <div class="mt-8 space-y-6">
-      {svc.terms.map((p) => <p>{p}</p>)}
+      {terms.map((p) => <p>{p}</p>)}
     </div>
   </article>
 </BaseLayout>

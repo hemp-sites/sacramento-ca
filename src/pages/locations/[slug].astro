@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf, SITE_KEY } from '../../lib/data.js';
 import { locShell } from '../../lib/customtext.js';
-import { scrubText } from '../../lib/ct-phrases.js';
+import { scrubText, scrubSections } from '../../lib/ct-phrases.js';
 
 // Локальний сайт: сусідні міста доставки; національний: штати + великі міста
 export function getStaticPaths() {
@@ -17,10 +17,26 @@ const featured = catalogEnabled ? products.slice(0, 4) : [];
 const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug).slice(0, 12);
 const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
-const sections = locationSections(loc);
+const sections = scrubSections(locationSections(loc), SITE_KEY);
 // Per-site unique shell prose (no shared boilerplate between network sites)
-const shell = locShell[SITE_KEY] ?? locShell.default;
+const shellRaw = locShell[SITE_KEY] ?? locShell.default;
 const shellCtx = { abbr: locAbbr, isCity: isCitySite, brand: site.brand };
+// recheck7: scrub every shell field (ship/returns/cta included) so no shared
+// block lands identically on /locations/<slug>/ pages across the network.
+const shell = {
+  ...shellRaw,
+  h1: (loc, ctx) => scrubText(shellRaw.h1(loc, ctx), SITE_KEY),
+  h1extra: (loc, ctx) => scrubText(shellRaw.h1extra(loc, ctx), SITE_KEY),
+  intro: (loc, ctx) => scrubText(shellRaw.intro(loc, ctx), SITE_KEY),
+  desc: (loc, ctx) => scrubText(shellRaw.desc(loc, ctx), SITE_KEY),
+  shipH: (loc, ctx) => scrubText(shellRaw.shipH(loc, ctx), SITE_KEY),
+  ship: (loc, ctx) => scrubText(shellRaw.ship(loc, ctx), SITE_KEY),
+  retH: (loc, ctx) => scrubText(shellRaw.retH(loc, ctx), SITE_KEY),
+  returns: (loc, ctx) => scrubText(shellRaw.returns(loc, ctx), SITE_KEY),
+  ctaH: (loc, ctx) => scrubText(shellRaw.ctaH(loc, ctx), SITE_KEY),
+  cta: (loc, ctx) => scrubText(shellRaw.cta(loc, ctx), SITE_KEY),
+  ctaBtn: scrubText(shellRaw.ctaBtn, SITE_KEY),
+};
 const h1 = scrubText(shell.h1(loc, shellCtx), SITE_KEY) + ` — ${site.brand}`;
 const h1extra = scrubText(shell.h1extra(loc, shellCtx), SITE_KEY);
 const intro = scrubText(shell.intro(loc, shellCtx), SITE_KEY);
