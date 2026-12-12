@@ -2,7 +2,7 @@
 // рахує категорії, ціни й зображення. Використовується всіма сторінками.
 import fs from 'node:fs';
 import YAML from 'yaml';
-import { localLocationSections, localCategoryNote } from './local.js';
+import { localLocationSections, localCategoryNote, applyLocSections, locIntro } from './local.js';
 
 const read = (p) => fs.readFileSync(`src/data/${p}`, 'utf-8');
 
@@ -1200,25 +1200,29 @@ export function locationSections(loc) {
     default: `The most common questions we hear from ${name} customers are about strength, testing and law. Strength: our oils run 9,000mg per bottle — 300mg per ml in MCT formats, 150mg per ml in liposomal ones — which is high-strength by any market standard. Testing: every batch has a third-party COA with an HPLC potency panel and safety screens. Law: hemp-derived products with delta-9 THC below 0.3% are federally legal under the 2018 Farm Bill. The full FAQ covers all three in detail, and support answers product-specific questions before you buy.`,
   });
   const cityFact = isCitySite ? cityFactParagraph(name) : '';
-  const localSecs = localLocationSections();
-  return [
+  const localSecs = localLocationSections(loc, nearbyCities);
+  const arr = [
     ...localSecs,
     {
+      key: 'lead',
       h2: `${site.brand} delivery area: ${name}`,
       p: (uLead ? uLead + ' ' : '') + intro,
     },
-    ...(cityFact ? [{ h2: `${name} in brief`, p: cityFact }] : []),
-    deliveryTable(),
+    ...(cityFact ? [{ key: 'cityfact', h2: `${name} in brief`, p: cityFact }] : []),
+    Object.assign(deliveryTable(), { key: 'delivery' }),
     {
+      key: 'market',
       h2: `The CBD market numbers behind an online order in ${name}`,
       p: marketNumbers,
     },
     {
+      key: 'how',
       h2: `How CBD oil delivery ${where} works`,
       p: howWorks,
     },
-    ...catBlocks,
+    ...catBlocks.map((b, i) => ({ key: 'cat' + i, ...b })),
     {
+      key: 'coa',
       h2: `Certificates of Analysis for ${name} orders`,
       p: coaSec,
       quote: {
@@ -1227,11 +1231,13 @@ export function locationSections(loc) {
       },
     },
     {
+      key: 'legality',
       h2: `Is hemp oil legal in ${name}?`,
       p: legality,
     },
-    legalitySteps(),
+    Object.assign(legalitySteps(), { key: 'legalitySteps' }),
     {
+      key: 'threeSteps',
       h2: `Three steps to order from ${name}`,
       p: threeSteps,
       ol: [
@@ -1241,6 +1247,7 @@ export function locationSections(loc) {
       ],
     },
     {
+      key: 'checkpoints',
       h2: `Order checkpoints for ${name} parcels`,
       p: checkpoints,
       ol: [
@@ -1252,6 +1259,7 @@ export function locationSections(loc) {
       ],
     },
     {
+      key: 'storage',
       h2: `Storing your order after delivery in ${name}`,
       p: storage,
       list: [
@@ -1262,10 +1270,12 @@ export function locationSections(loc) {
       ],
     },
     {
+      key: 'questions',
       h2: `Questions from ${name} customers`,
       p: cityQuestions,
     },
-  ].map((sec) => Object.fromEntries(Object.entries(sec).map(([k, v]) => [k, _fix(v)])));
+  ];
+  return applyLocSections(arr, name, locAbbr, site.brand, categories()).map((sec) => Object.fromEntries(Object.entries(sec).map(([k, v]) => [k, _fix(v)])));
 }
 
 export function categorySections(slug) {

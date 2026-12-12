@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf } from '../../lib/data.js';
+import { locIntro } from '../../lib/local.js';
 
 // Локальний сайт: сусідні міста доставки; національний: штати + великі міста
 export function getStaticPaths() {
@@ -11,21 +12,19 @@ export function getStaticPaths() {
 
 const { loc } = Astro.props;
 const cats = catalogEnabled ? categories() : [];
-const featured = catalogEnabled ? products.slice(0, 8) : [];
+const featured = catalogEnabled ? products.slice(0, 4) : [];
 const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug).slice(0, 12);
 const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
 const sections = locationSections(loc);
 const h1 = isCitySite ? `CBD Oil Delivery to ${loc.name}` : `Buy CBD Oil in ${loc.name}`;
 const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
-const intro = isCitySite
-  ? `${site.brand} ships its full catalog of third-party lab-tested hemp products to ${loc.name} — full spectrum and broad spectrum CBD oils, CBG and CBN oils. Tracked delivery across the ${area} service area, orders usually dispatched within 2 business days and backed by a 14-day return window.`
-  : `${loc.name} customers get ${site.brand}'s full catalog of third-party lab-tested hemp products — full spectrum and broad spectrum CBD oils, CBG and CBN oils — with Shipping calculated at checkout anywhere in the USA. Every order ships within 2 business days and is backed by a 14-day return window.`;
+const intro = locIntro(loc.name, locAbbr, site.brand, isCitySite);
 ---
 
 <BaseLayout
   title={titleCap(`${h1} — ${site.brand}`)}
-  description={`Lab-tested CBD, CBG and CBN oils delivered to ${loc.name}. Shipping calculated at checkout, dispatch within 2 business days, 14-day return window.`}
+  description={`Lab-tested CBD, CBG and CBN oils delivered to ${loc.name}, ${locAbbr}. Shipping calculated at checkout, dispatch within 2 business days.`}
 >
   <section class="bg-gradient-to-b from-primary/10 to-base-100">
     <div class="max-w-6xl mx-auto px-4 py-16">
@@ -43,15 +42,6 @@ const intro = isCitySite
       </div>
     </div>
   </section>
-
-  {featured.length > 0 && (
-    <section class="max-w-6xl mx-auto px-4 py-12">
-      <h2 class="text-2xl font-bold tracking-tight">Popular in {loc.name}</h2>
-      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        {featured.map((p) => <ProductCard product={p} />)}
-      </div>
-    </section>
-  )}
 
   <section class="max-w-6xl mx-auto px-4 pb-12">
     <h2 class="text-2xl font-bold tracking-tight">Shop by Category in {loc.name}</h2>
@@ -107,15 +97,4 @@ const intro = isCitySite
     )}
   </section>
 
-  <section class="bg-base-200/50">
-    <div class="max-w-6xl mx-auto px-4 py-12">
-      <h2 class="text-xl font-bold">Also delivering to</h2>
-      <div class="mt-4 flex flex-wrap gap-2">
-        {others.map((l) => (
-          <a href={`/locations/${l.slug}/`} class="link link-hover text-sm opacity-70">{l.name}</a>
-        ))}
-        <a href="/locations/" class="link link-primary text-sm inline-block py-1">All locations →</a>
-      </div>
-    </div>
-  </section>
 </BaseLayout>
