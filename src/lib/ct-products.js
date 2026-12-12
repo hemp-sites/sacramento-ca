@@ -6,7 +6,7 @@
 // 2-7 days / 14-day returns (sealed+unused, store credit, customer-paid
 // return postage); COA on request by batch number; prices with cents; US spelling.
 export const productFacts = {
-  "tucson-az": {
+  "tucson": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Format and strength of this oil",
@@ -120,7 +120,7 @@ export const productFacts = {
       }
     ]
   },
-  "omaha-ne": {
+  "omaha": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "What is in the bottle",
@@ -234,7 +234,7 @@ export const productFacts = {
       }
     ]
   },
-  "kansascity-mo": {
+  "kansascity": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Specifications at a glance",
@@ -348,7 +348,7 @@ export const productFacts = {
       }
     ]
   },
-  "louisville-ky": {
+  "louisville": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "This product's makeup",
@@ -462,7 +462,7 @@ export const productFacts = {
       }
     ]
   },
-  "coloradosprings-co": {
+  "coloradosprings": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Format, content and price",
@@ -576,7 +576,7 @@ export const productFacts = {
       }
     ]
   },
-  "tulsa-ok": {
+  "tulsa": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "The numbers behind this oil",
@@ -690,7 +690,7 @@ export const productFacts = {
       }
     ]
   },
-  "raleigh-nc": {
+  "raleigh": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Product specifics",
@@ -804,7 +804,7 @@ export const productFacts = {
       }
     ]
   },
-  "longbeach-ca": {
+  "longbeach": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Inside this product",
@@ -918,7 +918,7 @@ export const productFacts = {
       }
     ]
   },
-  "virginiabeach-va": {
+  "virginiabeach": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Bottle format and concentration",
@@ -1032,7 +1032,7 @@ export const productFacts = {
       }
     ]
   },
-  "albuquerque-nm": {
+  "albuquerque": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "What distinguishes this item",
@@ -1146,7 +1146,7 @@ export const productFacts = {
       }
     ]
   },
-  "sacramento-ca": {
+  "sacramento": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Key product facts",
@@ -1260,7 +1260,7 @@ export const productFacts = {
       }
     ]
   },
-  "fresno-ca": {
+  "fresno": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "This product in detail",
@@ -1374,7 +1374,7 @@ export const productFacts = {
       }
     ]
   },
-  "sacto-ca": {
+  "sacto": {
     "9000mg-full-spectrum-cbd-oil": [
       {
         "h2": "Product breakdown",

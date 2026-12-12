@@ -1,7 +1,7 @@
 // Hand-written UNIQUE district content, group C: virginiabeach, albuquerque, sacramento, sacto.
 // Filled by agent fix-uniq-districts-c.
 export const districtFacts = {
-  "virginiabeach-va": {
+  "virginiabeach": {
     "norfolk-va": [
       { h2: "Norfolk, an independent city in Hampton Roads", p: "Norfolk is an independent city in Virginia on the southern shore of Hampton Roads, in the South Hampton Roads area of the Hampton Roads metropolitan region. Virginia independent cities sit outside any county, so a Norfolk delivery address always falls inside the city itself. Every Norfolk address gets the same eight-oil catalog, the batch COA on request, and the published delivery terms." },
       { h2: "The catalog that ships to Norfolk, VA", p: "All eight oils at 9,000mg per bottle are available to Norfolk addresses: full spectrum and broad spectrum CBD plus CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml. Product cards print prices with cents, running from $79.95 to $145.90 across the shelf." },
@@ -101,7 +101,7 @@ export const districtFacts = {
       { h2: "14-day return window in Currituck", p: "Returns within 14 days of the delivery date are handled as store-credit refunds for sealed, unused product, with return postage paid by the customer; COAs are provided on request by batch number." }
     ]
   },
-  "albuquerque-nm": {
+  "albuquerque": {
     "rio-rancho-nm": [
       { h2: "Rio Rancho in Sandoval County", p: "Rio Rancho is a city in Sandoval County, New Mexico, and the largest city in that county, sitting west of Albuquerque along the Rio Grande in the Albuquerque metropolitan area. The whole metro — Bernalillo, Sandoval, Valencia, and Torrance counties — shares one delivery zone." },
       { h2: "The eight-oil shelf for Rio Rancho", p: "All eight oils at 9,000mg per bottle ship to Rio Rancho addresses: full spectrum and broad spectrum CBD plus CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml, with prices printed with cents from $79.95 to $145.90 on the product cards." },
@@ -201,7 +201,7 @@ export const districtFacts = {
       { h2: "The 14-day return window in Sandia Park", p: "Sealed, unused product returned within 14 days of delivery receives a store-credit refund with customer-paid return postage; the batch COA is available on request by batch number." }
     ]
   },
-  "sacramento-ca": {
+  "sacramento": {
     "elk-grove": [
       { h2: "Elk Grove in Sacramento County", p: "Elk Grove is a city in Sacramento County, California, south of the city of Sacramento in the Sacramento metropolitan area. The metro's core counties — Sacramento, Placer, El Dorado, and Yolo — all sit inside one shared delivery zone." },
       { h2: "The catalog that reaches Elk Grove", p: "All eight oils at 9,000mg per bottle are deliverable to Elk Grove addresses: full spectrum and broad spectrum CBD plus CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml, with prices with cents from $79.95 to $145.90 on the product cards." },
@@ -245,7 +245,7 @@ export const districtFacts = {
       { h2: "Citrus Heights returns", p: "Bottles that are still sealed and unused can be sent back within 14 days of the delivery date for a store-credit refund, with the customer covering return postage; the batch COA is available on request by batch number." }
     ]
   },
-  "sacto-ca": {
+  "sacto": {
     "midtown-sacramento": [
       { h2: "Midtown, a neighborhood of the city of Sacramento", p: "Midtown Sacramento is a neighborhood of the city of Sacramento, in Sacramento County, California, sitting just east of downtown within the Sacramento metropolitan area. Because it is inside the city limits, every Midtown address shares the metro delivery zone." },
       { h2: "The eight-oil catalog for Midtown addresses", p: "Deliveries to Midtown Sacramento can include any of the eight oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG, and CBN — in MCT 30ml bottles at 300mg per ml or liposomal 60ml bottles at 150mg per ml, with each product card printing its price with cents, from $79.95 to $145.90." },

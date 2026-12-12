@@ -6,7 +6,7 @@
 // 14-day return window from delivery, sealed/unused, store-credit refund, customer-paid return postage);
 // COA on request by batch number; prices with cents.
 export const districtFacts = {
-  "fresno-ca": {
+  "fresno": {
     "clovis": [
       {
         h2: "Clovis sits northeast of Fresno in Fresno County",
