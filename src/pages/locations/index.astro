@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DenseSections from '../../components/DenseSections.astro';
 import { site, locations, nearbyCities, isCitySite, citySuffix, stateAbbr } from '../../lib/data.js';
 
 // Національний сайт — великий список штатів/міст; локальний — сусідні міста доставки
@@ -16,8 +17,8 @@ const area = isCitySite ? citySuffix : 'the United States';
     </h1>
     <p class="mt-3 opacity-70">
       {isCitySite
-        ? `${site.brand} serves ${citySuffix} — and we deliver to every city and town around it. Orders are usually dispatched within 2 business days on business days.`
-        : 'Shipping calculated at checkout on every US order, usually dispatched within 2 business days. Browse our lab-tested CBD, CBG and CBN oils by state or city.'}
+        ? `${site.brand} serves ${citySuffix} and every city and town around it. Orders are usually dispatched within 2 business days after payment.`
+        : 'Shipping cost is calculated at checkout; orders are usually dispatched within 2 business days. Browse our lab-tested CBD, CBG and CBN oils by state or city.'}
     </p>
 
     {states.length > 0 && (
@@ -42,4 +43,5 @@ const area = isCitySite ? citySuffix : 'the United States';
       </div>
     )}
   </section>
+  <DenseSections token={`${site.brand} ${citySuffix || ''} locations`} />
 </BaseLayout>

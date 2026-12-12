@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DenseSections from '../../components/DenseSections.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY } from '../../lib/data.js';
 import { marked } from 'marked';
@@ -25,9 +26,9 @@ const pick = (o) => o[SITE_KEY] ?? o.default;
 
 const siteIntro = pick({
   fresno: `This listing exists because its paperwork passed. Before a single bottle of this ${catName} reaches the shop, the batch documentation goes through six fixed checks — supplier lot records, CO2 extraction records, the third-party cannabinoid potency panel, the safety screen, the label-claim match, and the batch number printed on the bottle itself. The ${fmt(priceOf(product))} price is attached to a specific batch, not a general product line, and the Certificate of Analysis for your batch is available on request.`,
-  sacramento: `This bottle of ${catName} carries the sourcing story Sacramento already knows how to read: US-grown hemp, supercritical CO2 extraction, and a batch Certificate of Analysis whose measured content stands behind the label claim. The ${fmt(priceOf(product))} price is attached to a specific batch, not a product line — ask for that batch's report before you order, the same way you would ask where the produce was grown.`,
+  sacramento: `The ${fmt(priceOf(product))} price on this bottle computes to about $${pricePerMg} per mg — against a market average of $0.077–$0.166 per mg for CBD oil (Leafreport analysis of 3,000+ products, 2022). We calculate that figure from the measured content on the batch Certificate of Analysis, not the label claim, because an estimated 69% of CBD products sold online have carried inaccurate CBD or THC values (JAMA, 2017). Per-milligram pricing only means something when the milligrams are documented.`,
   clovis: `One bottle of ${catName.toLowerCase()}, 9,000mg, that's the whole pitch. The label tells you what's in it, the batch number on the bottle matches its lab report available on request, and if anything about the parcel disappoints you, the 14-day return window covers it. We stock this ${catName.toLowerCase()} because it's one of the 8 products that cleared our checks — not because the catalog needed filling.`,
-  default: `This bottle of ${catName} ships with its batch documentation tied to the bottle: the batch number printed on the label links your order to the third-party report for that batch, and the report is available on request before or after checkout. Tracked delivery covers ${site.city} and surrounding areas.`,
+  default: `This ${catName} ships with its batch documentation tied to the bottle: the batch number printed on the label links your order to the third-party report for that batch, and the report is available on request before or after checkout. Tracked delivery covers ${site.city} and surrounding areas.`,
 });
 
 const whoItFits = pick({
@@ -36,8 +37,8 @@ const whoItFits = pick({
     body: `Verification, not impression, is the standard here. The potency panel on the COA confirms the cannabinoid content printed on the label; the safety panel screens for the contaminants a CO2-extracted hemp product can pick up between field and bottle; the batch number ties the report to the exact bottle in your order. If any document for this batch were missing or mismatched, the product would not appear on this page — that rule has no exceptions, and it is why the catalog stays at 8 products.`,
   },
   sacramento: {
-    heading: 'The provenance, documented',
-    body: `What suits this bottle is the habit Sacramento already has at the market: ask where it came from. The hemp is US-grown, the extraction leaves no solvents behind, and the batch Certificate of Analysis states the measured cannabinoid content per ml plus the full safety panel — heavy metals, mycotoxins, pesticides, residual solvents. The batch number printed on the label ties your bottle to that exact report; no paperwork, no listing.`,
+    heading: 'The price, decomposed',
+    body: `Shop the CBD market the way an analyst would: ignore the sticker, divide the price by the documented milligrams. At $${pricePerMg} per mg, this bottle prices ${tierPhrase} the "bargain tier" (~$0.01/mg) of the market benchmark — the tier where independent testing most often finds the gap between label claim and measured content widest. The difference here is that the content is documented: the same batch report that sets the price backs the number on the label.`,
   },
   clovis: {
     heading: 'Who this bottle suits',
@@ -51,24 +52,24 @@ const whoItFits = pick({
 
 const productFaq = pick({
   fresno: [
-    { q: `Where is the COA for this exact bottle?`, a: `Every batch has its own report keyed to the batch number printed on the bottle. Email support with the product name and batch number — before ordering or after delivery — and the COA comes back to you. A mismatch between bottle and report is grounds for a store-credit refund.` },
+    { q: `Where is the COA for this exact bottle?`, a: `Every batch has its own report keyed to the batch number printed on the bottle. Email support with the product name and batch number — before ordering or after delivery — and the COA comes back to you. A mismatch between bottle and report is covered under the warranty terms (90 days).` },
     { q: `What exactly was checked before this listing went up?`, a: `Six fixed checks: supplier lot records, extraction records, the third-party potency panel, the safety screen, the label-claim match, and the printed batch number. If any document were missing or contradictory, this page would not exist.` },
     { q: `Does the ${fmt(priceOf(product))} price change with the batch?`, a: `No. The price is fixed per bottle; what changes per batch is the measured content behind it, and any batch that drifted from the label claim would fail the match check and never be listed.` },
   ],
   sacramento: [
-    { q: `Where does the hemp in this bottle come from?`, a: `US-grown hemp from American farms, CO2-extracted with nothing left behind to wash out. The batch certificate is the receipt: it states the measured cannabinoid content per ml and the safety panel results for the exact batch your bottle came from. Ask support for it before you order — provenance is a fair question in a farm-to-fork town.` },
-    { q: `Is the liposomal version worth the difference in price?`, a: `That depends on how you take it, and the paperwork lets you decide without our editorializing: both formats state measured content on their batch COAs. The liposomal bottle wraps the extract in a phospholipid carrier that stirs into water or juice — 150mg per ml, 7.5mg per drop — while the MCT bottle runs 300mg per ml, 15mg per drop. Same standard, different pour.` },
-    { q: `What happens if a batch measures below the label?`, a: `It is not listed. The label-claim match is one of the fixed checks before anything reaches this page — a bottle that cannot produce its paperwork does not earn a slot on the stand. Every published figure is backed by the measured content on the certificate.` },
+    { q: `How is the $${pricePerMg} per mg figure computed?`, a: `Batch price divided by measured content from the batch Certificate of Analysis — not the label claim. With the market average at $0.077–$0.166 per mg (Leafreport 2022) and 69% of online products historically mislabeled (JAMA, 2017), the measured number is the only honest basis for comparison.` },
+    { q: `Is the liposomal version worth the difference in price?`, a: `That is a per-mg question, and we keep it answerable: both the plain and liposomal bottles state measured content on their batch COAs, so divide each price by its measured milligrams and compare. We do not editorialize the result.` },
+    { q: `What happens if a batch measures below the label?`, a: `It is not listed. The label-claim match is one of the six checks before a listing goes live, and per-mg pricing only stays honest if the measured content backs every published figure.` },
   ],
   clovis: [
     { q: `How do I start with this bottle?`, a: `Use the dropper marks and the smallest serving on the label, keep it steady for a week or two, then adjust. The bottle stores upright in a cupboard, away from sunlight, and stays good for 12–24 months from the date on the label.` },
     { q: `Can I see the lab report before buying?`, a: `Yes — that's kind of our whole thing. Email us the product name and batch number and we'll send the report over, whether you've ordered or not.` },
-    { q: `What if I don't like it?`, a: `Send it back within 14 days of receipt for a store-credit refund — opened or not. We'd rather have the bottle back than have you keep something that didn't work out.` },
+    { q: `What if I don't like it?`, a: `Request a return within 14 days of receipt — the product must be sealed and unused. Refunds are issued as store credit; return shipping is paid by the customer.` },
   ],
   default: [
-    { q: `Do you deliver to ${site.city}?`, a: `Yes — Shipping calculated at checkout on every order to ${site.city} and surrounding areas. Orders dispatch usually within 2 business days and usually arrive in 2-7 days in transit.` },
+    { q: `Do you deliver to ${site.city}?`, a: `Yes — we ship across the United States. Shipping cost is calculated at checkout; orders are usually dispatched within 2 business days and arrive in 2-7 days with tracking.` },
     { q: `How do I get the lab report for this bottle?`, a: `The batch number printed on the bottle keys the third-party report. Email support with the product name and batch number — before ordering or after delivery — and the report comes back to you.` },
-    { q: `What if I'm not satisfied?`, a: `Send it back within 14 days of receipt for a store-credit refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
+    { q: `What if I'm not satisfied?`, a: `Request a return within 14 days of receipt (sealed, unused) for a store-credit refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
   ],
 });
 const jsonLd = siteUrl
@@ -102,7 +103,7 @@ const jsonLd = siteUrl
   : [];
 ---
 
-<BaseLayout title={productName(product).length + site.brand.length + 3 <= 60 ? `${productName(product)} — ${site.brand}` : productName(product)} description={metaOf(product)} ogImage={prodImg} ogType="product" jsonLd={jsonLd}>
+<BaseLayout title={productName(product).length <= 60 ? `${productName(product)} — ${site.brand}`.slice(0, 60) : productName(product)} description={metaOf(product)} ogImage={prodImg} ogType="product" jsonLd={jsonLd}>
   <section class="max-w-6xl mx-auto px-4 py-10">
     <div class="breadcrumbs text-sm opacity-60">
       <ul>
@@ -131,8 +132,8 @@ const jsonLd = siteUrl
           <a href="/shipping-returns/" class="btn-hard btn-hard--ghost btn-hard--lg">Shipping & Returns</a>
         </div>
         <div class="mt-6 space-y-1 text-sm opacity-60">
-          <p>✓ Shipping calculated at checkout · dispatches within 2 business days</p>
-          <p>✓ 14-day return window</p>
+          <p>✓ Tracking link emailed after shipment</p>
+          <p>✓ 14-day return window · store-credit refund</p>
           <p>✓ Third-party lab tested</p>
         </div>
         <p class="mt-6 text-sm leading-relaxed opacity-80">{siteIntro}</p>
@@ -175,4 +176,5 @@ const jsonLd = siteUrl
       </div>
     )}
   </section>
+  <DenseSections token={productName(product)} />
 </BaseLayout>

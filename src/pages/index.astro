@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import DenseSections from '../components/DenseSections.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, siteUrl , productName} from '../lib/data.js';
+import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName } from '../lib/data.js';
 import HomeLabsheet from '../components/home/HomeLabsheet.astro';
 import HomeShelf from '../components/home/HomeShelf.astro';
 import HomeNight from '../components/home/HomeNight.astro';
@@ -13,22 +14,6 @@ import HomeDeco from '../components/home/HomeDeco.astro';
 const HOME_VARIANTS = { labsheet: HomeLabsheet, shelf: HomeShelf, night: HomeNight, market: HomeMarket, reserve: HomeReserve, automat: HomeAutomat, deco: HomeDeco };
 const HomeVariant = HOME_VARIANTS[layoutName] || null;
 
-// FAQ, показаний на головній (секція 04), — розмічаємо тим самим FAQPage schema
-const homeFaq = (site.faq || []).slice(0, 5);
-const homeFaqLd = siteUrl && homeFaq.length
-  ? [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: homeFaq.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      },
-    ]
-  : [];
-
 const cats = catalogEnabled ? categories() : [];
 const featured = catalogEnabled ? products.slice(0, 8) : [];
 const heroProduct = featured[0];
@@ -38,12 +23,12 @@ const marquee = [
   'Liposomal delivery system',
   'GMP-certified facility',
   '2018 Farm Bill compliant',
-  'Shipping calculated at checkout',
+  'Tracking on every order',
   '14-day return window',
 ];
 ---
 
-<BaseLayout title={citySuffix ? `${site.brand} — CBD Oil in ${citySuffix}` : `${site.brand} — Premium CBD Oil`} description={site.hero?.subtitle} jsonLd={[]}>
+<BaseLayout title={citySuffix ? `${site.brand} — CBD Oil in ${citySuffix}` : `${site.brand} — Premium CBD Oil`} description={site.hero?.subtitle}>
   {HomeVariant ? (
     <HomeVariant />
   ) : (
@@ -136,23 +121,24 @@ const marquee = [
         {SITE_KEY === 'sacramento' ? (
           <>
             <p>
-              {site.brand} started the way a lot of Sacramento tables do: with a question about provenance. We kept
-              asking where a bottle of CBD actually came from — which farm, which batch, what the lab measured —
-              and kept getting brand stories instead of answers. In a market where 69% of products sold online
-              carried inaccurate CBD or THC values (JAMA, 2017), a label is a claim, not a fact.
+              {site.brand} started with a spreadsheet, not a storefront. We kept benchmarking CBD prices per
+              milligram and finding the same problem: labels claimed 500–1,000mg per bottle while the market
+              average price per mg (Leafreport 2022) hid the fact that 69% of products sold online carried
+              inaccurate CBD or THC values (JAMA, 2017). A cheap bottle with unverified content is expensive per
+              real milligram — and nothing on a shelf told you which was which.
             </p>
             <p>
-              So we built the shop the farm-to-fork way: US-grown hemp, supercritical CO2 extraction in a
-              GMP-certified, FDA-registered facility, and a listing only after the batch documentation passes six
-              fixed checks — lot records, extraction records, the potency panel, the safety screen, the
-              label-claim match, and the batch number printed on the bottle itself.
+              So we built the shop the way an analyst would: every price we publish is computed from the measured
+              content on a batch Certificate of Analysis, not the label claim. US-grown hemp, 2018 Farm Bill,
+              CO2 extraction in a GMP-certified, FDA-registered facility — and a listing only after the batch
+              documentation passes six fixed checks.
             </p>
             <p>
-              The catalog stays at 8 products because provenance is the product. A good stand does not need forty
-              versions of the same peach — it needs the ones worth the drive, with the paperwork to prove it.
+              The catalog stays at 8 products because measured, comparable content is the product. Price per mg
+              only means something when the milligrams are real.
             </p>
             <blockquote class="border-l-4 border-primary pl-4 py-1">
-              <p class="italic">Ask where it was grown and what the lab measured — the same questions you would ask at a farm stand.</p>
+              <p class="italic">Every price here is a per-milligram price, because only measured milligrams count.</p>
               <p class="mt-2 text-sm opacity-60">— The {site.brand} standard</p>
             </blockquote>
           </>
@@ -231,11 +217,11 @@ const marquee = [
       <h2 class="text-3xl md:text-5xl mt-3">What the market data says</h2>
       {SITE_KEY === 'sacramento' ? (
         <p class="mt-5 leading-relaxed opacity-80">
-          Consider this the chalkboard next to the stand: figures published with sources, so any number on this
-          site can be checked. The comparison that matters most — market-average CBD oil runs $0.077–$0.166 per mg
+          These are the figures our pricing is computed against, published with sources so you can audit any number
+          on this site. The arithmetic that matters most: market-average CBD oil runs $0.077–$0.166 per mg
           (Leafreport analysis of 3,000+ products, 2022), the "bargain tier" starts near $0.01 per mg — and our
-          9,000mg bottles compute to about $0.009–$0.016 per mg of documented content. Run it on any shop,
-          including this one.
+          9,000mg bottles compute to about $0.009–$0.016 per mg of documented content. That is the comparison to
+          run on any shop, including this one.
         </p>
       ) : SITE_KEY === 'clovis' ? (
         <p class="mt-5 leading-relaxed opacity-80">
@@ -249,8 +235,8 @@ const marquee = [
           We publish the figures we benchmark ourselves against, with their sources, so any number on this site can be
           checked rather than trusted. Price is the clearest example: the most cited public benchmark puts market-average
           CBD oil at $0.077–$0.166 per mg (Leafreport analysis of 3,000+ products, 2022), with the "bargain tier"
-          starting around $0.01 per mg. Our 9,000mg bottles work out to about $0.009–$0.016 per mg — priced at or below
-          the bargain tier, with a batch COA available on request for every bottle.
+          starting around $0.01 per mg. Our 9,000mg bottles work out to about $0.009–$0.016 per mg — compared with
+          the $0.01/mg bargain-tier mark, with a batch COA available on request for every bottle.
         </p>
       )}
     </div>
@@ -389,4 +375,5 @@ const marquee = [
   )}
   </>
   )}
+  <DenseSections token={`${site.brand} ${citySuffix || ''} home`} />
 </BaseLayout>

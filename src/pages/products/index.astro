@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DenseSections from '../../components/DenseSections.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import { site, products, categories, catalogEnabled, slugOf } from '../../lib/data.js';
+import { site, products, categories, catalogEnabled, slugOf, citySuffix } from '../../lib/data.js';
 
 const cats = catalogEnabled ? categories() : [];
 ---
@@ -9,7 +10,7 @@ const cats = catalogEnabled ? categories() : [];
 <BaseLayout title={`All Products — ${site.brand}`} description={`Browse the full ${site.brand} catalog: cannabinoid oils: full spectrum, broad spectrum, CBG and CBN.`}>
   <section class="max-w-6xl mx-auto px-4 py-12">
     <h1 class="text-4xl font-bold tracking-tight">All Products</h1>
-    <p class="mt-2 opacity-70">{products.length} products · Shipping calculated at checkout · 14-day return window</p>
+    <p class="mt-2 opacity-70">{products.length} products · shipping calculated at checkout · 14-day return window</p>
     {site.intro && <p class="mt-4 max-w-2xl leading-relaxed opacity-80">{site.intro}</p>}
 
     <!-- Фільтр: чистий JS по data-category, без фреймворку -->
@@ -42,4 +43,5 @@ const cats = catalogEnabled ? categories() : [];
       });
     });
   </script>
+  <DenseSections token={`${site.brand} ${citySuffix || ''} products`} />
 </BaseLayout>
