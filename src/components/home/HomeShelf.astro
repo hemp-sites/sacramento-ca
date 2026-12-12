@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -35,7 +35,7 @@ const cardName = (p) => productName(p)
 <div class="shelf">
 {products.map((p) => (
   <div class="bottle"><span class="tag">{fmt(priceOf(p))}</span>
-  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="150px" alt={productName(p)} width="150" height="210" loading="lazy" />}
+  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="150px" alt={productAlt(p)} width="150" height="210" loading="lazy" />}
   <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div><a href={`/products/${p.id}/`}>View →</a></div>
 ))}
 </div><div class="plank"></div></div></div>

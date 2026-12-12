@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -27,7 +27,7 @@ const cardName = (p) => productName(p)
 <div class="shelfgrid">
 {products.map((p, i) => (
   <div class="pcard"><div class="glyph">{['☀', '◐', '◑', '☾'][i % 4]}</div>
-  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productName(p)} width="288" height="200" loading="lazy" />}
+  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
   <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>Details →</a></div>
   </div>

@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -20,13 +20,13 @@ const cardName = (p) => productName(p)
   <p class="lede">Every bottle in this catalog carries a batch number, and every batch number carries a third-party Certificate of Analysis. The catalog stays small on purpose: eight listings, all with paperwork available on request before they go live.</p></div>
   <div class="doc"><div class="stamp">BATCH VERIFIED</div>
   <h3>CERTIFICATE OF ANALYSIS — EXCERPT</h3>
-  <dl><dt>SAMPLE</dt><dd>9000MG-FS-30ML</dd><dt>CANNABINOID CONTENT</dt><dd>9,013 MG MEASURED</dd><dt>Δ9-THC</dt><dd>NON-DETECT</dd><dt>SOLVENT SCREEN</dt><dd>NOT DETECTED</dd><dt>PESTICIDE PANEL</dt><dd>PASS</dd><dt>STATUS</dt><dd class="pass">● CLEARED FOR SALE</dd></dl></div>
+  <dl><dt>SAMPLE</dt><dd>9000MG-FS-30ML</dd><dt>CANNABINOID CONTENT</dt><dd>9,013 MG MEASURED</dd><dt>Δ9-THC</dt><dd>NON-DETECT (broad/isolate)</dd><dt>SOLVENT SCREEN</dt><dd>NOT DETECTED</dd><dt>PESTICIDE PANEL</dt><dd>PASS</dd><dt>STATUS</dt><dd class="pass">● CLEARED FOR SALE</dd></dl></div>
 </div>
 <div class="grid">
 {products.map((p, i) => (
   <div class="vcard">
     <div class="spec">SPEC-0{i + 1} · BATCH COA ON FILE</div>
-    {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productName(p)} width="288" height="288" loading="lazy" />}
+    {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productAlt(p)} width="288" height="288" loading="lazy" />}
     <h4>9,000mg {cardName(p)}</h4>
     <div class="sz">{sizeOf(p)}</div>
     <div class="row"><span class="price">{fmt(priceOf(p))}</span><span class="mg">${pmg(p)}/MG</span><a class="view" href={`/products/${p.id}/`}>VIEW →</a></div>

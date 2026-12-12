@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt } from '../../lib/data.js';
 
 const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
@@ -20,12 +20,12 @@ const cardName = (p) => productName(p)
 <h1>NINE THOUSAND<br>MILLIGRAMS, STRAIGHT</h1>
 <p class="lede">No bluffing, no fine print: one strength across eight compounds, every bottle carrying a batch number and a third-party report. The paperwork speaks for the bottle.</p>
 <a class="cta" href="/products/">Shop the catalog</a>
-<div class="limits"><span>Strength <b>9,000 MG</b></span><span>Δ9-THC <b>NON-DETECT</b></span><span>COA <b>ON FILE</b></span><span>THC <b>≤0.3% DW</b></span></div>
+<div class="limits"><span>Strength <b>9,000 MG</b></span><span>Δ9-THC <b>≤0.3% DW</b></span><span>COA <b>ON REQUEST</b></span><span>THC <b>≤0.3% DW</b></span></div>
 </div>
 <div class="cards">
 {products.map((p, i) => (
   <div class="gcard"><div class="in"><div class="suit">{['◆', '♠', '♣', '♦'][i % 4]}</div>
-  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productName(p)} width="288" height="200" loading="lazy" />}
+  {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
   <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p).toUpperCase()} · BATCH ON FILE</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div></div></div>
 ))}

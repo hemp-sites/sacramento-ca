@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import DenseSections from '../../components/DenseSections.astro';
 import { productToken } from '../../lib/local.js';
 import ProductCard from '../../components/ProductCard.astro';
-import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { marked } from 'marked';
 
 export function getStaticPaths() {
@@ -118,7 +118,7 @@ const jsonLd = siteUrl
     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-10">
       <div class="border border-base-content/15 bg-white p-8 flex items-center justify-center">
         {imgOf(product) && (
-          <img src={imgOf(product)} srcset={srcsetOf(imgOf(product))} sizes="(max-width: 768px) 100vw, 448px" alt={productName(product)} class="max-h-96 w-auto object-contain" width="384" height="384" />
+          <img src={imgOf(product)} srcset={srcsetOf(imgOf(product))} sizes="(max-width: 768px) 100vw, 448px" alt={productAlt(product)} class="max-h-96 w-auto object-contain" width="384" height="384" />
         )}
       </div>
 
@@ -152,5 +152,5 @@ const jsonLd = siteUrl
       </div>
     )}
   </section>
-  <DenseSections token={productToken(product.id)} />
+  <DenseSections token={`${site.brand} ${productName(product)} page`} />
 </BaseLayout>

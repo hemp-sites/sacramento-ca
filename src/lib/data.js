@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import YAML from 'yaml';
 import { localLocationSections, localCategoryNote, applyLocSections, locIntro } from './local.js';
+import { uniqueSections } from './uniq.js';
 
 const read = (p) => fs.readFileSync(`src/data/${p}`, 'utf-8');
 
@@ -231,7 +232,7 @@ const defaultFaqRaw = [
     q: 'How fast do you ship, and what is the return policy?',
     a: VA({
       fresno: 'Orders dispatch usually within 2 business days on business days; Shipping calculated at checkout runs 2-7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
-      sacramento: 'The logistics numbers: usually dispatched within 2 business days on business days, 2-7 days in transit, free, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the full-refund window — the terms are on the Shipping & Returns page.',
+      sacramento: 'The logistics numbers: usually dispatched within 2 business days on business days, 2-7 days in transit, shipping calculated at checkout, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the return window (store-credit refund) — the terms are on the Shipping & Returns page.',
       clovis: 'We pack and hand off your order within 2 business days on business days, and Shipping calculated at checkout usually lands in 2-7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a refund. Details live on the Shipping & Returns page.',
       default: 'Orders are packed and usually dispatched within 2 business days; Shipping calculated at checkout usually takes 2-7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
     }),
@@ -704,7 +705,7 @@ const marketBlock = (cat, who, surveyLine) => {
   const range = r ? `${fmtPerMg(r.min)}–${fmtPerMg(r.max)}` : null;
   return {
     h2: 'What the Market Data Says',
-    p: `${surveyLine} On price: the most cited public benchmark puts market-average CBD oil at $0.077–$0.166 per mg (Leafreport analysis of 3,000+ products, 2022), with even the "bargain tier" starting at $0.01 per mg. Our catalog prices work out to ${range} per mg — compare that with the $0.01/mg bargain-tier mark, at 9,000mg per bottle rather than a typical 500–1,000mg. Oils and tinctures remain the largest product format, 34–42% of global CBD revenue (Straits Research, 2025; Emergen Research, 2024). We publish these figures so you can sanity-check any shop — including ours — against the market instead of taking a claim on faith.`,
+    p: `${surveyLine ? surveyLine + ' ' : ''}On price: the most cited public benchmark puts market-average CBD oil at $0.077–$0.166 per mg (Leafreport analysis of 3,000+ products, 2022), with even the "bargain tier" starting at $0.01 per mg. Our catalog prices work out to ${range} per mg — compare that with the $0.01/mg bargain-tier mark, at 9,000mg per bottle rather than a typical 500–1,000mg. Oils and tinctures remain the largest product format, 34–42% of global CBD revenue (Straits Research, 2025; Emergen Research, 2024). We publish these figures so you can sanity-check any shop — including ours — against the market instead of taking a claim on faith.`,
   };
 };
 
@@ -962,10 +963,10 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'How to Use CBG Oil',
         p: V({
-          tucson: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold 30 to 60 seconds, start small, adjust slowly. Most people slot CBG into the daily half of the day rather than the evening. If droppers are not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, back in the fridge.',
+          tucson: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold 30 to 60 seconds, start small, adjust slowly.  If droppers are not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, back in the fridge.',
           fresno: 'Servings follow the same documented method across the catalog: 0.5 to 1ml under the tongue, held 30 to 60 seconds, starting at the smallest labeled amount and adjusting gradually. CBG-led full spectrum formulas are typically placed in daily routines; the liposomal format disperses into water or juice if you prefer not to take oil directly. Shake the liposomal bottle before use, refrigerate after opening.',
           sacramento: 'The serving math is identical to the CBD line, which keeps cost comparisons clean: 0.5 to 1ml sublingually, 30 to 60 seconds, smallest labeled serving first. At 300mg per ml the per-serving cost tracks the per-mg premium of CBG exactly, so routine cost is predictable. daily placement is the common pattern; the liposomal bottle can go into water or juice — shake before use, refrigerate after opening.',
-          clovis: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold half a minute, swallow, start small and adjust slowly. Most people slot CBG into the daily part of the day rather than the evening. If holding oil under your tongue is not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge.',
+          clovis: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold half a minute, swallow, start small and adjust slowly. The serving size is printed on the label. If holding oil under your tongue is not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge.',
           default: 'Use the sublingual method: 0.5 to 1ml under the tongue, held for 30 to 60 seconds before swallowing. Start with the smallest serving on the label and adjust gradually. CBG-led full spectrum formulas are typically taken during the day; the liposomal CBG format can also be stirred into water or juice. Shake liposomal bottles before use and refrigerate after opening.',
         }),
       },
@@ -1053,11 +1054,11 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'Who CBN Oil Fits',
         p: V({
-          tucson: 'This bottle suits people who like short labels: one cannabinoid, no detectable THC, a report you can read in a minute. If you want the whole-plant mix instead, full spectrum is the trade-off. Most customers tell us the CBN bottle lives in the evening. The math is easy: one drop is 15mg, and a 30ml bottle holds about 600 drops.',
-          fresno: 'Choose the CBN isolate if a single-cannabinoid bottle with a non-detect THC line on every panel is the requirement, and if you are the kind of buyer who reads the certificate before paying — this is the most checkable product we carry. Skip it if you want the whole-plant entourage profile; that trade is full spectrum\'s to offer. The common placement customers report is the evening slot, and the arithmetic is practical: 300mg per ml, one drop 15mg, a 30ml bottle stretched across 600 drops.',
-          sacramento: 'Value framing: an isolate is the purest unit of content per dollar you can audit — one cannabinoid, a non-detect THC line, a certificate per batch — and it prices between CBD and CBG because controlled conversion adds a step the plant does not do for free. It is the wrong purchase if the whole-plant profile is what you want; that is full spectrum\'s territory. The common pattern customers report is evening use, with 15mg per drop keeping servings small: 600 drops per 30ml bottle.',
-          clovis: 'This bottle suits people who like their labels short: one cannabinoid, no detectable THC, a lab report you can read in a minute. If you are after the whole-plant mix instead, the full spectrum shelf is over there — that is the trade, plainly. Most customers tell us the CBN bottle lives in the evening part of their day. The dosing is easy math too: one drop is 15mg, and a 30ml bottle holds about 600 of them.',
-          default: 'CBN isolate fits if you want a single-cannabinoid bottle with non-detect THC on every panel and you read COAs before buying — this is the most checkable product type we carry. It does not fit if you want the entourage-style whole-plant profile; that is full spectrum, and the trade is trace THC versus a fuller panel. Evening routines are the most common placement our customers report for this bottle, and the 300mg-per-ml arithmetic makes small servings practical: one drop equals 15mg, so a 30ml bottle stretches to 600 drops.',
+          tucson: 'This bottle suits people who like short labels: one cannabinoid, no detectable THC, a report you can read in a minute. If you want the whole-plant mix instead, full spectrum is the trade-off.  The math is easy: one drop is 15mg, and a 30ml bottle holds about 600 drops.',
+          fresno: 'Choose the CBN isolate if a single-cannabinoid bottle with a non-detect THC line on every panel is the requirement, and if you are the kind of buyer who reads the certificate before paying — this is the most checkable product we carry. Skip it if you want the ; that trade is full spectrum\'s to offer. ',
+          sacramento: 'Value framing: an isolate is the purest unit of content per dollar you can audit — one cannabinoid, a non-detect THC line, a certificate per batch — and it prices between CBD and CBG because controlled conversion adds a step the plant does not do for free. It is the wrong purchase if the whole-plant profile is what you want; that is full spectrum\'s territory. ',
+          clovis: 'This bottle suits people who like their labels short: one cannabinoid, no detectable THC, a lab report you can read in a minute. If you are after the whole-plant mix instead, the full spectrum shelf is over there — that is the trade, plainly. Most customers tell us  The dosing is easy math too: one drop is 15mg, and a 30ml bottle holds about 600 of them.',
+          default: 'CBN isolate fits if you want a single-cannabinoid bottle with non-detect THC on every panel and you read COAs before buying — this is the most checkable product type we carry. It does not fit if you want a whole-plant profile; that is full spectrum, and the trade is trace THC versus a fuller panel. One drop equals 15mg, so a 30ml bottle holds about 600 drops.',
         }),
       },
       ...faqBlock('CBN oil'),
@@ -1095,232 +1096,25 @@ const cityFactParagraph = (name) => {
 
 // Спільні секції для сторінок локацій (місто доставки або штат)
 export function locationSections(loc) {
-  const uLead = uniqueLead();
-  const name = loc.name;
-  const locAbbr = locStateAbbrOf(loc);
-  // S01: на сторінці району згадки штату — за штатом самого району (із суфікса slug)
-  const _cs = citySuffix, _sn = stateName(), _sfn = STATE_NAMES[stateAbbr] || stateAbbr;
-  const _fix = (v) => typeof v === 'string'
-    ? v.replaceAll(_cs || ' ', (city || 'the area')).replaceAll(_sn, locAbbr).replaceAll(_sfn, STATE_NAMES[locAbbr] || locAbbr)
-    : Array.isArray(v) ? v.map(_fix) : v;
-
-  const where = isCitySite ? `to ${name}, ${locAbbr || ''}`.replace(/, $/, '') : `to ${name}`;
-  const catLead = V({
-    tucson: `\${c} ships to ${name} the way everything ships here: free, usually dispatched within 2 business days, covered by the 14-day return window, with a batch number on the label you can check against the batch report available on request before the seal is broken.`,
-    fresno: `\${c} ships to ${name} under the same verified terms as the rest of the delivery area: batch-matched third-party COAs, Shipping calculated at checkout, dispatch within 2 business days, 14-day return window.`,
-    sacramento: `\${c} reaches ${name} on catalog terms — Shipping calculated at checkout, dispatch within 2 business days, 14-day return window — and the per-mg price printed on each product page is computed from its batch certificate, not the label claim.`,
-    clovis: `\${c} ships to ${name} the same way it ships everywhere in our service area: free, usually dispatched within 2 business days, covered by the 14-day return window, with a batch number on the label you can check against the batch report available on request.`,
-    default: `\${c} ships to ${name} on the same terms as the rest of our delivery area: batch-matched third-party COAs, Shipping calculated at checkout, dispatch within 2 business days and a 14-day return window.`,
-  });
-  const catBlocks = categories().map((c) => ({
-    h2: `${c.title} delivered ${where}`,
-    p: `${catLead.replace('${c}', c.title)} ${c.blurb} Current options in this category: ${c.products.map((p) => productName(p)).slice(0, 4).join('; ')}.`,
-  }));
-  const intro = V({
-    tucson: isCitySite
-      ? `${name} sits inside our ${citySuffix || 'local'} delivery area, and the terms do not bend at the city line: ${site.brand} ships the full catalog here — full spectrum, broad spectrum, CBG and CBN at 9,000mg — with Tracked delivery, dispatch within 2 business days and a 14-day return window. The routine is the same everywhere: read the batch COA, start low, and keep the bottle cool and out of the sun.${nearbyCities.length ? ` We also cover ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')}.` : ''}`
-      : `${name} is part of our nationwide delivery area — Shipping calculated at checkout, dispatch within 2 business days, 14-day return window. The catalog stays the same everywhere we ship: 9,000mg oils across full spectrum, broad spectrum, CBG and CBN, each batch with its report available on request.`,
-    fresno: isCitySite
-      ? `${name} is inside our ${citySuffix || 'Central Valley'} delivery area, and the verification standard does not change at the city line: ${site.brand} ships its full catalog of third-party lab-tested hemp oils here — full spectrum, broad spectrum, CBG and CBN — with Tracked delivery, dispatch within 2 business days and a 14-day return window. Before any bottle is listed, its batch Certificate of Analysis is matched to the label claim; that rule travels with the parcel.${nearbyCities.length ? ` Surrounding communities we cover include ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')}.` : ''}`
-      : `${name} is part of our nationwide delivery area, and the rule travels with every parcel: batch documentation matched to the label before the bottle is listed. ${site.brand} ships its full catalog of third-party lab-tested hemp oils to every US state — Shipping calculated at checkout, dispatch within 2 business days, 14-day return window.`,
-    sacramento: isCitySite
-      ? `${name} is covered by our ${citySuffix || 'regional'} delivery area on published terms: Tracked delivery, dispatch within 2 business days, a 14-day return window, and prices computed per milligram from batch certificates — 9,000mg bottles across full spectrum, broad spectrum, CBG and CBN. In a market where 69% of online CBD products carried inaccurate values (JAMA, 2017), the measured number is the only one worth shipping on.${nearbyCities.length ? ` We also cover ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')}.` : ''}`
-      : `${name} is part of our nationwide delivery area — Shipping calculated at checkout, dispatch within 2 business days, 14-day return window, and prices computed from measured batch content rather than label claims, in full spectrum, broad spectrum, CBG and CBN.`,
-    clovis: isCitySite
-      ? `Yes — we deliver to ${name}, and the terms are the friendly kind: Tracked delivery, dispatch usually within 2 business days, 2-7 days in transit with tracking, and a 14-day return window. The catalog is the same small, checkable shelf we run everywhere: full spectrum, broad spectrum, CBG and CBN oils at 9,000mg, every batch with its lab report available on request.${nearbyCities.length ? ` Next-door towns on the same route: ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')}.` : ''}`
-      : `${name} is part of our nationwide delivery area — Shipping calculated at checkout, dispatch within 2 business days, 2-7 days in transit with tracking. The catalog stays the same everywhere we ship: 9,000mg oils across full spectrum, broad spectrum, CBG and CBN, each batch with its report available on request.`,
-    default: isCitySite
-      ? `${name} is part of our ${citySuffix || 'local'} delivery area. ${site.brand} ships its full catalog of third-party lab-tested hemp products here — full spectrum and broad spectrum CBD oils, CBG and CBN — with Tracked delivery, dispatch within 2 business days and a 14-day return window on every order. ${nearbyCities.length ? `Surrounding communities we also cover include ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')}.` : ''}`
-      : `${name} is part of our nationwide delivery area. ${site.brand} ships its full catalog of third-party lab-tested hemp products to every US state — full spectrum and broad spectrum CBD oils, CBG and CBN — with Shipping calculated at checkout, dispatch within 2 business days and a 14-day return window on every order.`,
-  });
-  const marketNumbers = V({
-    tucson: `Why ordering online works well for ${name}: e-commerce is now the largest CBD channel — 30.7% of global sales in 2025 (Grand View Research, 2025) — so the batch paperwork reaches your screen before the parcel reaches your door. Use keeps spreading — 14% of US adults in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health) — and the heaviest quarter of users drives about 75% of spending (Brightfield Group, 2019). Whatever the size of your order, the terms here do not change.`,
-    fresno: `Two operational facts shape how an order to ${name} arrives. First, e-commerce is now the largest single distribution channel for CBD — 30.7% of global sales in 2025 (Grand View Research, 2025) — which is why batch documentation is published online before the parcel moves: the paperwork and the package follow the same route. Second, usage keeps widening: 14% of US adults used CBD in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health), and the heaviest quarter of users generates about 75% of spending (Brightfield Group, 2019) — a concentration that rewards shops publishing per-batch data over shelves relying on brand trust.`,
-    sacramento: `The economics behind an order to ${name}: e-commerce carries 30.7% of global CBD sales as of 2025 (Grand View Research, 2025) — the largest single channel, and the reason per-mg prices can be computed and compared online before anyone buys. Demand keeps broadening — 14% of US adults in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health) — while spending concentrates: the heaviest quarter of users accounts for about 75% of outlay (Brightfield Group, 2019). For a price-driven buyer, that concentration means the comparison-shopping tools matter more than the storefront.`,
-    clovis: `Why ordering online works for ${name}: e-commerce is the biggest channel in CBD now — 30.7% of global sales in 2025 (Grand View Research, 2025) — so the batch paperwork lands on your screen before the parcel lands on your porch. And the customer base keeps growing: 14% of US adults used CBD in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health). The heaviest quarter of users drives about 75% of spending (Brightfield Group, 2019) — but our terms are the same whether you order once a year or once a week.`,
-    default: `Two market facts explain why the order arrives the way it does. First, e-commerce is now the largest single distribution channel for CBD — 30.7% of global sales in 2025 (Grand View Research, 2025) — which is why batch documentation ships before the parcel: an online buyer reads the COA on screen, not on a shelf tag. Second, usage keeps widening: 14% of US adults used CBD in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health, citing nationally representative surveys), and the heaviest quarter of users generates about 75% of spending (Brightfield Group, 2019) — a concentration that favors shops publishing per-batch data over shelves relying on brand trust.`,
-  });
-  const howWorks = V({
-    tucson: `Ordering from ${name} is a simple errand. Pick the bottle, look at its batch Certificate of Analysis, check out — payment is processed securely and the parcel leaves within 2 business days. Transit takes 2-7 days with tracking the whole way. The bottle arrives sealed with its batch number on the label; if anything is off, the 14-day return window covers it — one message to support ship it back, refund processed as store credit. No memberships, no minimums, no subscription tricks.`,
-    fresno: `An order from ${name} moves through a fixed, checkable sequence. You choose the product and read its batch Certificate of Analysis; checkout processes the payment; the bottle is sealed, labeled with its batch number, and usually dispatched within 2 business days. Transit runs 2-7 days in transit with tracking issued the moment the parcel leaves the facility. If the batch number on your bottle ever fails to match the batch report available on request, that mismatch is grounds for a store-credit refund under the 14-day return window. No membership, no minimum order, no subscription.`,
-    sacramento: `Ordering to ${name} follows the same cost-transparent path as anywhere in the delivery area: pick the product, compare its per-mg price and batch certificate, check out. Dispatch happens within 2 business days, transit takes 2-7 days with end-to-end tracking, and the 14-day return window starts at receipt — contact support ship the bottle back, refund processed. No membership, no minimum order, no subscription trap.`,
-    clovis: `Ordering from ${name} could not be much simpler. Pick the bottle on this site, have a look at its batch Certificate of Analysis, and check out — payment is secure and the parcel is usually dispatched within 2 business days. Delivery takes 2-7 days with tracking the whole way. The bottle arrives sealed with its batch number printed on the label, and if anything is not right, the 14-day return window covers it: one message to support ship it back, refund processed as store credit. No memberships, no minimums, no subscription tricks.`,
-    default: `Ordering from ${name} works the same as anywhere else in our delivery area. You choose the product on this site, check its batch Certificate of Analysis, and complete checkout — payment is processed securely and the order is packed and usually dispatched within 2 business days. Delivery takes 2-7 days with tracking from the moment the parcel leaves our facility. Parcels are packed with the same constants as the catalog itself: sealed bottles, batch numbers printed on every label, and the batch documentation available on request. If the product is not right for you, the 14-day return window covers it: contact support ship the bottle back, and the refund is processed. No membership, no minimum order, no subscription trap.`,
-  });
-  const coaSec = V({
-    tucson: 'Every product that ships into our delivery area comes with a batch-matched Certificate of Analysis from an accredited third-party laboratory. The potency panel shows measured CBD, CBG, CBN and THC in mg per ml; the safety panel covers heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. Want the report for your batch? Ask support — it is sent before you order, no questions.',
-    fresno: 'Every product that ships into our delivery area carries a batch-matched Certificate of Analysis from an accredited third-party laboratory. The HPLC potency panel lists measured CBD, CBG, CBN and THC values in mg per ml; the safety panel covers heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. Reports are available on request before you order — you never have to take the label on faith.',
-    sacramento: 'Every bottle in the catalog is priced and documented from the same source: a batch-matched Certificate of Analysis from an accredited third-party laboratory. The potency panel lists measured CBD, CBG, CBN and THC in mg per ml; the safety panel runs heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. Request the report before you order — comparing shops on measured content is the whole point of publishing it.',
-    clovis: 'Every product that ships to our delivery area comes with a batch-matched Certificate of Analysis from an accredited third-party laboratory. The potency panel shows measured CBD, CBG, CBN and THC in mg per ml; the safety panel covers heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. Want the report for your batch? Ask support — it is sent before you order, no questions.',
-    default: 'Every product that ships into our delivery area carries a batch-matched Certificate of Analysis from an accredited third-party laboratory. The HPLC potency panel lists measured CBD, CBG, CBN and THC values in mg per ml; the safety panel covers heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. Reports are available on request from support before you order — you never have to take the label on faith.',
-  });
-  const legality = V({
-    tucson: isCitySite
-      ? `Yes — the check is quick and local: the 2018 Farm Bill caps delta-9 THC at 0.3% by dry weight, ${locAbbr || 'the state'} follows that federal line for hemp, and the certificate for your batch prints the measured number. Full spectrum measures below the cap; broad spectrum and isolate read non-detect. Legality here is a line on a lab report not a matter of opinion.`
-      : `Yes, within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and our products comply in every state we ship to. Full spectrum oils test below the limit; broad spectrum and isolate products show non-detect THC on the COA.`,
-    fresno: isCitySite
-      ? `Yes — within the federal framework, and the check is per batch, not per brand. The 2018 Farm Bill sets the limit at 0.3% delta-9 THC by dry weight, ${locAbbr || 'the state'} follows that standard for hemp-derived cannabinoids, and the COA states the measured value for the exact bottle in your parcel. Full spectrum runs below the limit; broad spectrum and isolate read non-detect.`
-      : `Yes — within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and our products comply in every state we ship to. Full spectrum oils test below the limit; broad spectrum and isolate products show non-detect THC on the COA.`,
-    sacramento: isCitySite
-      ? `Yes. The governing numbers: 0.3% delta-9 THC by dry weight under the 2018 Farm Bill, which ${locAbbr || 'the state'} applies to hemp-derived cannabinoids. Our full spectrum bottles measure below that line and our broad spectrum and isolate bottles read non-detect — each certificate states its own value, so legality is a checkable parameter of the purchase, not a claim to take home.`
-      : `Yes, within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and our products comply in every state we ship to. Full spectrum oils test below the limit; broad spectrum and isolate products show non-detect THC on the COA.`,
-    clovis: isCitySite
-      ? `Yes. Federal law — the 2018 Farm Bill — draws the line at 0.3% delta-9 THC by dry weight, ${locAbbr || 'the state'} sticks to that line for hemp products, and the lab report on your batch shows the measured value in black and white. Our full spectrum oils sit below the line; the broad spectrum and isolate bottles read non-detect.`
-      : `Yes, within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and our products comply in every state we ship to. Full spectrum oils test below the limit; broad spectrum and isolate products show non-detect THC on the COA.`,
-    default: isCitySite
-      ? `Yes, within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and ${locAbbr || 'this state'} follows that standard for hemp-derived cannabinoids. Our full spectrum oils test below that limit, and our broad spectrum and isolate products show non-detect THC. Every COA states the measured value, so legality is checkable per batch, not per brand.`
-      : `Yes, within the federal framework. The 2018 Farm Bill legalized cannabis with no more than 0.3% delta-9 THC by dry weight, and our products comply in every state we ship to. Full spectrum oils test below the limit; broad spectrum and isolate products show non-detect THC on the COA.`,
-  });
-  const threeSteps = V({
-    tucson: 'Three steps, start to finish, no detours:',
-    fresno: 'The ordering sequence is short and every step leaves a trace:',
-    sacramento: 'Three steps, each one verifiable before the next:',
-    clovis: 'Three steps, start to finish:',
-    default: 'Ordering works the same from every address in the delivery area, and the whole sequence is checkable:',
-  });
-  const checkpoints = V({
-    tucson: 'Your parcel passes the same five checkpoints every time, and each one leaves a trace:',
-    fresno: 'Each parcel passes the same five fixed checkpoints, and each one is verifiable:',
-    sacramento: 'Five checkpoints from click to doorstep, each one documented:',
-    clovis: 'Your parcel passes the same five checkpoints every time:',
-    default: 'Each parcel passes the same five fixed checkpoints, and each one is verifiable:',
-  });
-  const storage = V({
-    tucson: 'Once the parcel arrives — and in this climate, getting it out of the heat matters — storing it right is easy:',
-    fresno: 'Storage rules after delivery are fixed and published — the same for every address:',
-    sacramento: 'Storage after delivery follows the label parameters — the same rules everywhere:',
-    clovis: 'Once the parcel arrives, storing it right is easy:',
-    default: 'Once the parcel arrives, storage follows the same fixed rules as anywhere else:',
-  });
-  const cityQuestions = V({
-    tucson: `The three questions we hear most from ${name}: strength, testing and the heat. Strength: 9,000mg per bottle — 300mg per ml in MCT, 150mg per ml in liposomal. Testing: every batch carries a third-party COA, and the batch number links your bottle to its report. Heat: store the bottle cool and out of the sun — the fridge works fine in summer. Law: federally legal under 0.3% delta-9 THC (2018 Farm Bill). The full FAQ covers the rest, and support answers product questions before you buy.`,
-    fresno: `The questions we hear most from ${name} customers are about strength, testing and law. Strength: 9,000mg per bottle — 300mg per ml in MCT formats, 150mg per ml in liposomal. Testing: every batch carries a third-party COA with an HPLC potency panel and safety screens, and the batch number links bottle to report. Law: hemp-derived products below 0.3% delta-9 THC are federally legal under the 2018 Farm Bill. The full FAQ covers all three, and support answers product-specific questions before you buy.`,
-    sacramento: `What ${name} customers ask us most comes down to three numbers: strength (9,000mg per bottle — 300mg per ml MCT, 150mg per ml liposomal), testing (a third-party COA per batch, batch number matching bottle to report), and law (0.3% delta-9 THC federal limit under the 2018 Farm Bill). The full FAQ expands each, and support answers product-specific questions before you order.`,
-    clovis: `Folks in ${name} usually ask the same three things. How strong? 9,000mg per bottle — 300mg per ml in MCT, 150mg in liposomal. Is it tested? Every batch has a third-party COA, and the batch number ties your bottle to its report. Is it legal? Yes — hemp products under 0.3% delta-9 THC, per the 2018 Farm Bill. The full FAQ goes deeper, and support is one message away.`,
-    default: `The most common questions we hear from ${name} customers are about strength, testing and law. Strength: our oils run 9,000mg per bottle — 300mg per ml in MCT formats, 150mg per ml in liposomal ones — which is high-strength by any market standard. Testing: every batch has a third-party COA with an HPLC potency panel and safety screens. Law: hemp-derived products with delta-9 THC below 0.3% are federally legal under the 2018 Farm Bill. The full FAQ covers all three in detail, and support answers product-specific questions before you buy.`,
-  });
-  const cityFact = isCitySite ? cityFactParagraph(name) : '';
+  // Районні сторінки: лише таблиця параметрів (дозволена спільною) + згенеровані унікальні секції per район
+  const dt = deliveryTable();
+  delete dt.p;
   const localSecs = localLocationSections(loc, nearbyCities);
-  const arr = [
+  return [
+    Object.assign(dt, { key: 'delivery' }),
     ...localSecs,
-    {
-      key: 'lead',
-      h2: `${site.brand} delivery area: ${name}`,
-      p: (uLead ? uLead + ' ' : '') + intro,
-    },
-    ...(cityFact ? [{ key: 'cityfact', h2: `${name} in brief`, p: cityFact }] : []),
-    Object.assign(deliveryTable(), { key: 'delivery' }),
-    {
-      key: 'market',
-      h2: `The CBD market numbers behind an online order in ${name}`,
-      p: marketNumbers,
-    },
-    {
-      key: 'how',
-      h2: `How CBD oil delivery ${where} works`,
-      p: howWorks,
-    },
-    ...catBlocks.map((b, i) => ({ key: 'cat' + i, ...b })),
-    {
-      key: 'coa',
-      h2: `Certificates of Analysis for ${name} orders`,
-      p: coaSec,
-      quote: {
-        text: 'The batch number printed on the bottle that arrives in your parcel is the same number on the batch report available on request. That match is what turns a lab document into a fact about your specific purchase.',
-        cite: 'Our catalog standard',
-      },
-    },
-    {
-      key: 'legality',
-      h2: `Is hemp oil legal in ${name}?`,
-      p: legality,
-    },
-    Object.assign(legalitySteps(), { key: 'legalitySteps' }),
-    {
-      key: 'threeSteps',
-      h2: `Three steps to order from ${name}`,
-      p: threeSteps,
-      ol: [
-        'Pick the product that matches your routine — the catalog is small on purpose: 8 products, every one of them lab-tested.',
-        'Open the product page and read its batch Certificate of Analysis: potency panel, THC value, safety screens.',
-        'Check out — the order is usually dispatched within 2 business days' + (isCitySite ? ' from our ' + (citySuffix || 'local') + ' service area' : '') + ' and arrives in 2-7 days in transit with tracking. The 14-day return window covers the delivery.',
-      ],
-    },
-    {
-      key: 'checkpoints',
-      h2: `Order checkpoints for ${name} parcels`,
-      p: checkpoints,
-      ol: [
-        'Order confirmation — the checkout receipt lists the product, the price and the batch number you will receive.',
-        'Packing — the bottle is sealed, labeled with its batch number, and paired with the corresponding batch documentation.',
-        'Dispatch — within 2 business days, with a tracking number issued at the moment the parcel leaves the facility.',
-        'Transit — 2-7 days in transit to ' + name + ', trackable end to end.',
-        'After delivery — the 14-day return window starts at the delivery date, not the order date.',
-      ],
-    },
-    {
-      key: 'storage',
-      h2: `Storing your order after delivery in ${name}`,
-      p: storage,
-      list: [
-        'Oils: upright, tightly capped, away from sunlight and heat — a cupboard or the refrigerator both work.',
-        'Liposomal formulas: refrigerate after opening and shake before each use.',
-        'Check the batch number on the label against the batch COA, available on request before first use.',
-        'Labeled potency holds for 12 to 24 months from the manufacturing date printed on the label.',
-      ],
-    },
-    {
-      key: 'questions',
-      h2: `Questions from ${name} customers`,
-      p: cityQuestions,
-    },
   ];
-  return applyLocSections(arr, name, locAbbr, site.brand, categories()).map((sec) => Object.fromEntries(Object.entries(sec).map(([k, v]) => [k, _fix(v)])));
 }
 
 export function categorySections(slug) {
-  const uLead = uniqueLead();
-  const base = (CATEGORY_SECTIONS[slug] || (() => []))();
+  // Категорійні сторінки: таблиця параметрів (дозволена спільною) + згенеровані унікальні секції per категорія+сайт
   const cat = catBySlug(slug);
-  const others = categories().filter((c) => c.slug !== slug);
-  const rich = [
-    cat ? oilSpecTable(cat) : null,
-    extractionSteps(),
-    coaSection(),
-    servingSteps('mct'),
-    storageList('mct'),
-    oilCostTable(cat),
-    servingsMath(),
-    labelParams(),
-    complianceQuote(),
-    V({
-      tucson: {
-        h2: 'How This Category Sits in the Catalog',
-        p: `Around this category sit ${others.map((c) => c.title).join(', ')} — one production standard everywhere: CO2 extraction and the same GMP-certified, FDA-registered facility, third-party testing per batch, Shipping calculated at checkout. What changes from shelf to shelf is practical: which cannabinoid leads, whether THC is present or removed, and the exact potencies printed on each lab report — the numbers that make the pick a routine decision rather than a guess.${cat ? ` Every product here links to its own page with the batch COA and full specifications.` : ''}`,
-      },
-      fresno: {
-        h2: 'How This Category Compares with the Rest of the Catalog',
-        p: `The full catalog spans ${others.map((c) => c.title).join(', ')} — one production standard across all of it: CO2 extraction or manufacture in the same GMP-certified, FDA-registered facility, third-party testing per batch, Shipping calculated at checkout across the delivery area. The category pages document the differences that matter for verification: cannabinoid origin, spectrum type, and the measured potencies on each batch COA.${cat ? ` Every product listed here links to its own page with its batch documentation.` : ''}`,
-      },
-      sacramento: {
-        h2: 'How This Category Compares on Price',
-        p: `Across the catalog — ${others.map((c) => c.title).join(', ')} — the fixed catalog values hold: CO2 extraction and the same GMP-certified, FDA-registered facility, third-party testing, Shipping calculated at checkout. What varies between categories is the cost structure: extraction route, conversion steps and biomass yield, which is why each category page prints its own price-per-mg range computed from batch certificates. The comparison you run should use those measured numbers.${cat ? ` Every product here links to its own page with specifications and COA details.` : ''}`,
-      },
-      clovis: {
-        h2: 'How the Rest of the Shelf Compares',
-        p: `The other shelves carry ${others.map((c) => c.title).join(', ')} — same production standard throughout (CO2 extraction, the same GMP-certified and FDA-registered facility, third-party testing, Shipping calculated at checkout). The differences are the interesting part: which cannabinoid leads, whether THC is present or removed, and the exact potencies printed on each lab report. Each category page explains its own bottle in plain words.${cat ? ` Every product on this page links to its own page with the batch COA and full specifications.` : ''}`,
-      },
-      default: {
-        h2: 'How This Category Compares with the Rest of the Catalog',
-        p: `The full catalog spans ${others.map((c) => c.title).join(', ')} — all of it CO2-extracted or manufactured in the same GMP-certified, FDA-registered facility, all of it third-party tested, all of it shipped free across our delivery area. If you are unsure which category fits your routine, read the category pages: each one explains the cannabinoid origin, the spectrum type and the exact lab-verified potencies, so the choice comes down to facts rather than marketing.${cat ? ` Every product listed on this page links to its own page with the batch COA and full specifications.` : ''}`,
-      },
-    }),
-  ].filter(Boolean);
-  const localNote = localCategoryNote();
+  const spec = cat ? oilSpecTable(cat) : null;
+  if (spec) delete spec.p;
+  const secs = uniqueSections('cat-' + slug, { name: slug, brand: site.brand, county: site.county || 'the county', state: stateName() }, 130);
   return [
-    ...base,
-    ...rich,
-    ...(localNote ? [localNote] : []),
+    ...(spec ? [Object.assign(spec, { key: 'spec' })] : []),
+    ...secs,
   ];
 }
 
@@ -1354,4 +1148,10 @@ export function productMd(id) {
     return md.replace(/^#\s+.*\n+/, '');
   }
   return '';
+}
+
+// alt для зображень: прибираємо чужий бренд "Hemp Therapies" — лише свій бренд + продукт
+export function productAlt(p) {
+  const n = productName(p).replace(/^Hemp Therapies\s*/i, '');
+  return `${site.brand} — ${n}`;
 }
