@@ -2,8 +2,7 @@
 // рахує категорії, ціни й зображення. Використовується всіма сторінками.
 import fs from 'node:fs';
 import YAML from 'yaml';
-import { localLocationSections, localCategoryNote, applyLocSections, locIntro } from './local.js';
-import { uniqueSections } from './uniq.js';
+import { districtContent } from './sitecontent.js';
 
 const read = (p) => fs.readFileSync(`src/data/${p}`, 'utf-8');
 
@@ -199,7 +198,7 @@ const defaultFaqRaw = [
   {
     q: 'How should I store CBD oil?',
     a: VA({
-      fresno: 'Storage is a stability question, and the handling is the same for every bottle we list: upright, closed, out of direct sunlight and heat. A cupboard or the refrigerator both qualify. Cold oil may cloud or thicken — that reverses at room temperature and does not affect the batch content. Labeled potency holds for 12–24 months from the manufacture date when stored this way.',
+      fresno: 'Storage is a stability question, and the handling is the same for every bottle we list: upright, closed, out of direct sunlight and heat. A cupboard or the refrigerator both qualify. Cold oil may cloud or thicken — that reverses at room temperature and does not affect the batch content. Labeled potency holds for 12 to 24 months from the manufacture date when stored this way.',
       sacramento: 'Protect the milligrams you paid for: store the bottle upright, sealed, away from light and heat — a cupboard works, a refrigerator works too. Refrigeration can cloud or thicken the oil, which reverses at room temperature and changes nothing in the measured content. Kept properly, the labeled potency holds for 12 to 24 months from the manufacturing date.',
       clovis: 'Keep it like you\'d keep good cooking oil: upright, lid on, out of the sun, away from the stove. A cupboard or the fridge — either is fine. If it goes cloudy in the fridge, don\'t worry, that\'s normal and clears at room temperature. Stored like that, the label potency stays good for a year to two years from the date on the bottle.',
       default: 'Store the bottle upright, tightly closed, away from direct sunlight and heat — a cupboard or refrigerator both work. Refrigeration can make the oil turn cloudy or thicken; that is normal and reverses at room temperature. Properly stored, hemp oils typically keep their labeled potency for 12 to 24 months from the manufacturing date on the label.',
@@ -231,10 +230,10 @@ const defaultFaqRaw = [
   {
     q: 'How fast do you ship, and what is the return policy?',
     a: VA({
-      fresno: 'Orders dispatch usually within 2 business days on business days; Shipping calculated at checkout runs 2-7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
-      sacramento: 'The logistics numbers: usually dispatched within 2 business days on business days, 2-7 days in transit, shipping calculated at checkout, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the return window (store-credit refund) — the terms are on the Shipping & Returns page.',
-      clovis: 'We pack and hand off your order within 2 business days on business days, and Shipping calculated at checkout usually lands in 2-7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a refund. Details live on the Shipping & Returns page.',
-      default: 'Orders are packed and usually dispatched within 2 business days; Shipping calculated at checkout usually takes 2-7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
+      fresno: 'Orders dispatch usually within 2 business days on business days; Shipping calculated at checkout runs 2 to 7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
+      sacramento: 'The logistics numbers: usually dispatched within 2 business days on business days, 2 to 7 days in transit, shipping calculated at checkout, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the return window (store-credit refund) — the terms are on the Shipping & Returns page.',
+      clovis: 'We pack and hand off your order within 2 business days on business days, and Shipping calculated at checkout usually lands in 2 to 7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a refund. Details live on the Shipping & Returns page.',
+      default: 'Orders are packed and usually dispatched within 2 business days; Shipping calculated at checkout usually takes 2 to 7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
     }),
   },
   {
@@ -459,8 +458,8 @@ const uniqueLead = () => {
 
 const kwWhere = () => (citySuffix ? `in ${citySuffix}` : 'in the United States');
 const kwShip = () => (citySuffix
-  ? `Delivery to ${citySuffix}: shipping cost is calculated at checkout by weight, dimensions and address; orders are usually dispatched within 2 business days and spend 2-7 days in transit with tracking.`
-  : `Shipping cost is calculated at checkout by weight, dimensions and address; orders are usually dispatched within 2 business days and spend 2-7 days in transit with tracking.`);
+  ? `Delivery to ${citySuffix}: shipping cost is calculated at checkout by weight, dimensions and address; orders are usually dispatched within 2 business days and spend 2 to 7 days in transit with tracking.`
+  : `Shipping cost is calculated at checkout by weight, dimensions and address; orders are usually dispatched within 2 business days and spend 2 to 7 days in transit with tracking.`);
 const kwNearby = () => (isCitySite && nearbyCities.length
   ? ` We also deliver to ${nearbyCities.slice(0, 5).map((l) => l.name).join(', ')} and other nearby communities.`
   : '');
@@ -642,7 +641,7 @@ const labelParams = () => ({
     'Total cannabinoid content — 9,000mg per bottle for every oil in the current line.',
     'Bottle size — 1 fl oz (30ml) for MCT formats, 2 fl oz (60ml) for liposomal ones.',
     'Batch number — the key that links your bottle to its batch Certificate of Analysis, available on request.',
-    'Manufacturing date — the anchor for the 12–24 month potency window.',
+    'Manufacturing date — the anchor for the 12 to 24 month potency window.',
     'Compliance line — the federal 0.3% delta-9 THC statement and the FDA disclaimer.',
   ],
 });
@@ -654,7 +653,7 @@ const deliveryTable = () => ({
     head: ['Parameter', 'Value'],
     rows: [
       ['Dispatch time', 'Usually within 2 business days of payment (warehouse works Mon-Fri, business hours)'],
-      ['Transit time', 'Usually 2-7 days, tracked'],
+      ['Transit time', 'Usually 2 to 7 days, tracked'],
       ['Shipping cost', 'Calculated at checkout by weight, dimensions and address'],
       ['Returns window', '14 days from receipt; sealed and unused; refund as store credit; return shipping paid by customer'],
       ['Lab reports', 'Available on request, keyed to the batch number on the bottle'],
@@ -843,9 +842,9 @@ const CATEGORY_SECTIONS = {
         h2: `Ordering Full Spectrum CBD Oil ${kwWhere()}`,
         p: V({
           tucson: `Ordering is a two-minute errand: pick the bottle, glance at its batch COA, check out. ${kwShip()}${kwNearby()} Dispatch runs within 2 business days and every order sits under the 14-day return window.`,
-          fresno: `Ordering runs through the same verifiable sequence as everything else here: pick the bottle, request or review its batch COA, check out — dispatch usually within 2 business days, tracked transit in 2-7 days in transit. ${kwShip()}${kwNearby()} The 14-day return window covers every order.`,
+          fresno: `Ordering runs through the same verifiable sequence as everything else here: pick the bottle, request or review its batch COA, check out — dispatch usually within 2 business days, tracked transit in 2 to 7 days in transit. ${kwShip()}${kwNearby()} The 14-day return window covers every order.`,
           sacramento: `Check the per-mg math, then order: catalog prices work out to ${r ? fmtPerMg(r.min) + '–' + fmtPerMg(r.max) : 'under $0.02'} per mg against a market average of $0.077–$0.166 (Leafreport 2022), so the prices are the pitch. ${kwShip()}${kwNearby()} Dispatch is within 2 business days, with a 14-day return window on top.`,
-          clovis: `Order today and the parcel is usually dispatched within 2 business days, delivery in 2-7 days in transit with tracking — same terms from the smallest address to the biggest one in the service area. ${kwShip()}${kwNearby()} If the bottle is not right for you, the 14-day return window handles it.`,
+          clovis: `Order today and the parcel is usually dispatched within 2 business days, delivery in 2 to 7 days in transit with tracking — same terms from the smallest address to the biggest one in the service area. ${kwShip()}${kwNearby()} If the bottle is not right for you, the 14-day return window handles it.`,
           default: `Ordering takes two minutes: pick a strength, check the COA, and check out. ${kwShip()}${kwNearby()} Every order is covered by a 14-day return window.`,
         }),
       },
@@ -1086,36 +1085,23 @@ const cityFactParagraph = (name) => {
   const f = CITY_FACTS[name];
   if (!f) return '';
   return V({
-    tucson: `${name} is ${f.note} — desert country, and we mention that because it matters for storage: a parcel left in a hot car or on a sun-baked porch is the one thing that shortens an oil's life. Delivery terms are the same as anywhere — dispatch within 2 business days, 2-7 days in transit, batch COA on request — and the batch number on the label checks against the batch report available on request.`,
-    fresno: `${name} sits in ${f.county} — ${f.note}. Our dispatch point in ${'the Central Valley'} puts most ${name} addresses within a 2-7 day transit window, and every bottle on the truck carries the same batch-matched documentation we publish here.`,
-    sacramento: `${name} — ${f.note}. For an order placed here, the relevant local numbers are the delivery terms (dispatch within 2 business days, 2-7 days in transit) and the price per mg on the batch certificate; the population growth of ${f.county} towns like this one is part of why e-commerce now carries 30.7% of CBD sales (Grand View Research, 2025).`,
+    tucson: `${name} is ${f.note} — desert country, and we mention that because it matters for storage: a parcel left in a hot car or on a sun-baked porch is the one thing that shortens an oil's life. Delivery terms are the same as anywhere — dispatch within 2 business days, 2 to 7 days in transit, batch COA on request — and the batch number on the label checks against the batch report available on request.`,
+    fresno: `${name} sits in ${f.county} — ${f.note}. Our dispatch point in ${'the Central Valley'} puts most ${name} addresses within a 2 to 7 day transit window, and every bottle on the truck carries the same batch-matched documentation we publish here.`,
+    sacramento: `${name} — ${f.note}. For an order placed here, the relevant local numbers are the delivery terms (dispatch within 2 business days, 2 to 7 days in transit) and the price per mg on the batch certificate; the population growth of ${f.county} towns like this one is part of why e-commerce now carries 30.7% of CBD sales (Grand View Research, 2025).`,
     clovis: `${name} is ${f.note} — the kind of town where neighbors compare notes before they buy. Our answer to that habit is documentation: every order to ${name} arrives with a batch number you can check against the batch report available on request before the seal is broken.`,
-    default: `${name} is part of our delivery area in ${f.county} — ${f.note}. Orders are usually dispatched within 2 business days and arrive in 2-7 days in transit with the batch COA available on request before purchase.`,
+    default: `${name} is part of our delivery area in ${f.county} — ${f.note}. Orders are usually dispatched within 2 business days and arrive in 2 to 7 days in transit with the batch COA available on request before purchase.`,
   });
 };
 
-// Спільні секції для сторінок локацій (місто доставки або штат)
+// Секції сторінок локацій: реальний унікальний текст району від districtContent
+// (P5 — без автосклеєних фраз; факти доставки/повернення включені в секції текстом).
 export function locationSections(loc) {
-  // Районні сторінки: лише таблиця параметрів (дозволена спільною) + згенеровані унікальні секції per район
-  const dt = deliveryTable();
-  delete dt.p;
-  const localSecs = localLocationSections(loc, nearbyCities);
-  return [
-    Object.assign(dt, { key: 'delivery' }),
-    ...localSecs,
-  ];
+  return districtContent(loc, site);
 }
 
 export function categorySections(slug) {
-  // Категорійні сторінки: таблиця параметрів (дозволена спільною) + згенеровані унікальні секції per категорія+сайт
   const cat = catBySlug(slug);
-  const spec = cat ? oilSpecTable(cat) : null;
-  if (spec) delete spec.p;
-  const secs = uniqueSections('cat-' + slug, { name: slug, brand: site.brand, county: site.county || 'the county', state: stateName() }, 130);
-  return [
-    ...(spec ? [Object.assign(spec, { key: 'spec' })] : []),
-    ...secs,
-  ];
+  return cat ? [oilSpecTable(cat)] : [];
 }
 
 export function slugOf(category) {

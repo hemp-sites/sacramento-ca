@@ -26,7 +26,7 @@ const cardName = (p) => productName(p)
 {products.map((p, i) => (
   <div class="gcard"><div class="in"><div class="suit">{['◆', '♠', '♣', '♦'][i % 4]}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
-  <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p).toUpperCase()} · BATCH ON FILE</div>
+  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p).toUpperCase()} · BATCH ON FILE</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div></div></div>
 ))}
 </div>

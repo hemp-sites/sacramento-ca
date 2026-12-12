@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf } from '../../lib/data.js';
-import { locIntro } from '../../lib/local.js';
 
 // Локальний сайт: сусідні міста доставки; національний: штати + великі міста
 export function getStaticPaths() {
@@ -19,7 +18,9 @@ const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
 const sections = locationSections(loc);
 const h1 = isCitySite ? `CBD Oil Delivery to ${loc.name}` : `Buy CBD Oil in ${loc.name}`;
 const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
-const intro = locIntro(loc.name, locAbbr, site.brand, isCitySite);
+const intro = isCitySite
+  ? `${site.brand} delivers its full catalog of lab-tested oils to ${loc.name}, ${locAbbr}.`
+  : `${loc.name} customers get ${site.brand}'s full catalog of lab-tested oils.`;
 ---
 
 <BaseLayout
@@ -44,13 +45,6 @@ const intro = locIntro(loc.name, locAbbr, site.brand, isCitySite);
   </section>
 
   <section class="max-w-6xl mx-auto px-4 pb-12">
-    <h2 class="text-2xl font-bold tracking-tight">Shop by Category in {loc.name}</h2>
-    <div class="mt-4 flex flex-wrap gap-2">
-      {cats.map((c) => (
-        <a href={`/${c.slug}/`} class="btn-hard btn-hard--ghost btn-hard--sm">{c.title}</a>
-      ))}
-    </div>
-
     {sections.length > 0 && (
       <div class="mt-14">
         {sections.map((s) => (

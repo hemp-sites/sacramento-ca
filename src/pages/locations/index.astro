@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import DenseSections from '../../components/DenseSections.astro';
-import { pageToken } from '../../lib/local.js';
 import { site, locations, nearbyCities, isCitySite, citySuffix, stateAbbr } from '../../lib/data.js';
 
 // Національний сайт — великий список штатів/міст; локальний — сусідні міста доставки
@@ -44,5 +42,4 @@ const area = isCitySite ? citySuffix : 'the United States';
       </div>
     )}
   </section>
-  <DenseSections count={60} token={`${site.brand} locations page `} />
 </BaseLayout>

@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import DenseSections from '../components/DenseSections.astro';
-import { pageToken } from '../lib/local.js';
 import { site, SITE_KEY, citySuffix } from '../lib/data.js';
 ---
 
@@ -43,5 +41,4 @@ import { site, SITE_KEY, citySuffix } from '../lib/data.js';
       </section>
     </div>
   </article>
-  <DenseSections count={60} token={`${site.brand} privacy page `} />
 </BaseLayout>

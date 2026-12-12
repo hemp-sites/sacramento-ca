@@ -18,17 +18,17 @@ const cardName = (p) => productName(p)
   <div><div class="kicker">One bottle · four moments</div><h1>The day,<br>in four <em>drops</em>.</h1>
   <p class="lede">No routines written by a marketing department — just four moments where a marked dropper fits naturally, and the same 9,000mg strength across all of them so the math never changes.</p></div>
   <div class="vtimeline">
-  <div class="tl-item"><div class="t">7:00 AM · ☀</div><h4>Grounding</h4><p>One marked dropper serving with breakfast. The plain full-spectrum bottle lives on the kitchen shelf, not in a drawer.</p><a href="/full-spectrum-cbd-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">12:00 PM · ◐</div><h4>Steady</h4><p>The liposomal format for the middle of the day — same measured milligrams, lighter footprint in the bag.</p><a href="/broad-spectrum-cbd-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">7:00 PM · ◑</div><h4>Unwinding</h4><p>CBG or broad spectrum while the day winds down. The batch number stays on the label; the report stays one email away.</p><a href="/cbg-oil/">Shop this moment →</a></div>
-  <div class="tl-item"><div class="t">10:30 PM · ☾</div><h4>Lights out</h4><p>The CBN isolate — non-detectable THC — on the nightstand. Cupboard storage, upright, out of direct sunlight.</p><a href="/cbn-oil/">Shop this moment →</a></div>
+  <div class="tl-item"><div class="t">7:00 AM · ☀</div><h2>Grounding</h2><p>One marked dropper serving with breakfast. The plain full-spectrum bottle lives on the kitchen shelf, not in a drawer.</p><a href="/full-spectrum-cbd-oil/">Shop this moment →</a></div>
+  <div class="tl-item"><div class="t">12:00 PM · ◐</div><h2>Steady</h2><p>The liposomal format for the middle of the day — same measured milligrams, lighter footprint in the bag.</p><a href="/broad-spectrum-cbd-oil/">Shop this moment →</a></div>
+  <div class="tl-item"><div class="t">7:00 PM · ◑</div><h2>Unwinding</h2><p>CBG or broad spectrum while the day winds down. The batch number stays on the label; the report stays one email away.</p><a href="/cbg-oil/">Shop this moment →</a></div>
+  <div class="tl-item"><div class="t">10:30 PM · ☾</div><h2>Lights out</h2><p>The CBN isolate — non-detectable THC — on the nightstand. Cupboard storage, upright, out of direct sunlight.</p><a href="/cbn-oil/">Shop this moment →</a></div>
   </div>
 </div>
 <div class="shelfgrid">
 {products.map((p, i) => (
   <div class="pcard"><div class="glyph">{['☀', '◐', '◑', '☾'][i % 4]}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
-  <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div>
+  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p)}</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>Details →</a></div>
   </div>
 ))}

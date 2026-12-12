@@ -1,7 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import DenseSections from '../../components/DenseSections.astro';
-import { productToken } from '../../lib/local.js';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { marked } from 'marked';
@@ -63,12 +61,12 @@ const productFaq = pick({
     { q: `What happens if a batch measures below the label?`, a: `It is not listed. The label-claim match is one of the six checks before a listing goes live, and per-mg pricing only stays honest if the measured content backs every published figure.` },
   ],
   clovis: [
-    { q: `How do I start with this bottle?`, a: `Use the dropper marks and the smallest serving on the label, keep it steady for a week or two, then adjust. The bottle stores upright in a cupboard, away from sunlight, and stays good for 12–24 months from the date on the label.` },
+    { q: `How do I start with this bottle?`, a: `Use the dropper marks and the smallest serving on the label, keep it steady for a week or two, then adjust. The bottle stores upright in a cupboard, away from sunlight, and stays good for 12 to 24 months from the date on the label.` },
     { q: `Can I see the lab report before buying?`, a: `Yes — that's kind of our whole thing. Email us the product name and batch number and we'll send the report over, whether you've ordered or not.` },
     { q: `What if I don't like it?`, a: `Request a return within 14 days of receipt — the product must be sealed and unused. Refunds are issued as store credit; return shipping is paid by the customer.` },
   ],
   default: [
-    { q: `Do you deliver to ${site.city}?`, a: `Yes — we ship across the United States. Shipping cost is calculated at checkout; orders are usually dispatched within 2 business days and arrive in 2-7 days with tracking.` },
+    { q: `Do you deliver to ${site.city}?`, a: `Yes — we ship across the United States. Shipping cost is calculated at checkout; orders are usually dispatched within 2 business days and arrive in 2 to 7 days with tracking.` },
     { q: `How do I get the lab report for this bottle?`, a: `The batch number printed on the bottle keys the third-party report. Email support with the product name and batch number — before ordering or after delivery — and the report comes back to you.` },
     { q: `What if I'm not satisfied?`, a: `Request a return within 14 days of receipt (sealed, unused) for a store-credit refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
   ],
@@ -147,10 +145,5 @@ const jsonLd = siteUrl
         <Fragment set:html={descriptionHtml} />
       </article>
     )}
-
-        </div>
-      </div>
-    )}
   </section>
-  <DenseSections token={`${site.brand} ${productName(product)} page`} />
 </BaseLayout>

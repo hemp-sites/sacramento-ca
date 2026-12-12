@@ -19,7 +19,7 @@ const cardName = (p) => productName(p)
   <div><h1>Nine thousand milligrams,<br><em>documented</em> — not promised.</h1>
   <p class="lede">Every bottle in this catalog carries a batch number, and every batch number carries a third-party Certificate of Analysis. The catalog stays small on purpose: eight listings, all with paperwork available on request before they go live.</p></div>
   <div class="doc"><div class="stamp">BATCH VERIFIED</div>
-  <h3>CERTIFICATE OF ANALYSIS — EXCERPT</h3>
+  <h2>CERTIFICATE OF ANALYSIS — EXCERPT</h2>
   <dl><dt>SAMPLE</dt><dd>9000MG-FS-30ML</dd><dt>CANNABINOID CONTENT</dt><dd>9,013 MG MEASURED</dd><dt>Δ9-THC</dt><dd>NON-DETECT (broad/isolate)</dd><dt>SOLVENT SCREEN</dt><dd>NOT DETECTED</dd><dt>PESTICIDE PANEL</dt><dd>PASS</dd><dt>STATUS</dt><dd class="pass">● CLEARED FOR SALE</dd></dl></div>
 </div>
 <div class="grid">
@@ -27,7 +27,7 @@ const cardName = (p) => productName(p)
   <div class="vcard">
     <div class="spec">SPEC-0{i + 1} · BATCH COA ON FILE</div>
     {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productAlt(p)} width="288" height="288" loading="lazy" />}
-    <h4>9,000mg {cardName(p)}</h4>
+    <h3>9,000mg {cardName(p)}</h3>
     <div class="sz">{sizeOf(p)}</div>
     <div class="row"><span class="price">{fmt(priceOf(p))}</span><span class="mg">${pmg(p)}/MG</span><a class="view" href={`/products/${p.id}/`}>VIEW →</a></div>
   </div>

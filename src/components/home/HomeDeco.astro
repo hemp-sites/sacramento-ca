@@ -27,7 +27,7 @@ const cardName = (p) => productName(p)
   <div class="dcard"><div class="corners"><i></i><i></i><i></i><i></i></div>
   <div class="no">№ {i + 1 < 10 ? '0' + (i + 1) : i + 1}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productAlt(p)} width="288" height="210" loading="lazy" />}
-  <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div>
+  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p)}</div>
   <div class="row"><span class="price goldtxt">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div>
   </div>
 ))}

@@ -36,7 +36,7 @@ const cardName = (p) => productName(p)
 {products.map((p) => (
   <div class="bottle"><span class="tag">{fmt(priceOf(p))}</span>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="150px" alt={productAlt(p)} width="150" height="210" loading="lazy" />}
-  <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div><a href={`/products/${p.id}/`}>View →</a></div>
+  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p)}</div><a href={`/products/${p.id}/`}>View →</a></div>
 ))}
 </div><div class="plank"></div></div></div>
 <div class="wrap"><div class="threes">
