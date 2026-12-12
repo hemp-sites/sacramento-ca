@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { site, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, SITE_KEY } from '../../lib/data.js';
 import { locShell } from '../../lib/customtext.js';
+import { scrubText } from '../../lib/ct-phrases.js';
 
 // Per-site unique shell prose for the locations index (no shared boilerplate)
 const shell = locShell[SITE_KEY] ?? locShell.default;
@@ -11,8 +12,9 @@ const list = isCitySite ? nearbyCities.map((c) => ({ ...c, type: c.type || 'city
 const states = list.filter((l) => l.type === 'state');
 const cities = list.filter((l) => l.type !== 'state');
 const area = isCitySite ? citySuffix : 'the United States';
-const listH = shell.listH(area) + ` — ${site.brand}`;
-const listIntro = shell.listIntro(area, site.brand);
+// recheck8: scrub the heading/intro so no shared label (e.g. "Delivery Areas") lands verbatim
+const listH = scrubText(shell.listH(area), SITE_KEY) + ` — ${site.brand}`;
+const listIntro = scrubText(shell.listIntro(area, site.brand), SITE_KEY);
 ---
 
 <BaseLayout title={listH} description={listIntro}>

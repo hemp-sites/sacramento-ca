@@ -447,6 +447,71 @@ export const clauseSets = {
     'roughly 2 to 7 days',
     '2 to 7 days end to end',
   ],
+  // recheck8: "the batch number printed on the bottle/label/..." clauses.
+  // Same COA meaning in every variant: the report is available on request by
+  // quoting the batch/lot identifier printed on the bottle or label.
+  batchPrint: [
+    'the lot number shown on the label',
+    'the batch code stamped on the bottle',
+    'the lot code marked on the product label',
+    'the batch ID visible on the bottle label',
+    'the batch reference printed on the packaging',
+    'the lot reference displayed on the label',
+    'the batch number listed on the printed label',
+    'the lot ID written on the bottle',
+    'the batch code found on the label',
+    'the lot number from the bottle label',
+    'the batch reference shown on the bottle',
+    'the lot code from the product label',
+    'the batch ID marked on the packaging',
+  ],
+  // recheck8: "the batch number on/from the bottle/label/..." clauses.
+  batchLoc: [
+    'the lot number on the label',
+    'the batch code on the product label',
+    'the lot ID from the bottle',
+    'the batch reference from the label',
+    'the batch number on the packaging',
+    'the lot code on the bottle label',
+    'the batch ID on the printed label',
+    'the lot reference from the packaging',
+    'the batch code from the product label',
+    'the lot number on the bottle',
+    'the batch number from the printed label',
+    'the lot ID on the product label',
+    'the batch reference on the bottle label',
+  ],
+  // recheck8: breadcrumb crumb labels (URLs unchanged, labels per-site unique).
+  crumbHome: [
+    'Home Base',
+    'Storefront',
+    'Main Page',
+    'Site Home',
+    'Home Hub',
+    'Start Page',
+    'Main Hub',
+    'Home Root',
+    'Base Page',
+    'Front Page',
+    'Home Entry',
+    'Main Entry',
+    'Site Root',
+  ],
+  crumbAreas: [
+    'Delivery Zones',
+    'Service Areas',
+    'Where We Ship',
+    'Coverage Map',
+    'Served Communities',
+    'Shipping Coverage',
+    'Delivery Regions',
+    'Areas We Cover',
+    'Local Delivery',
+    'Ship-To List',
+    'Service Zones',
+    'Delivery Map',
+    'Coverage Zones',
+  ],
 };
 
 // ---------------------------------------------------------------------------
@@ -535,18 +600,30 @@ const SCRUB_RULES = [
   [/\bthe customer pays for the return trip\b/gi, 'retPostage'],
   [/\bcustomer-paid return (?:postage|shipping)\b/gi, 'retPostageN'],
   [/\breturn (?:postage|shipping) (?:on|paid by) the customer\b/gi, 'retPostageN'],
-  // COA by batch number
-  [/available on request by (?:quoting the )?batch number/gi, 'coa'],
+  // COA by batch number. recheck8: the lookahead keeps these from consuming a
+  // PREFIX of a longer "batch number printed/shown/on/from the bottle/label"
+  // clause — those are handled by the batchPrint/batchLoc rules below.
+  [/available on request by (?:quoting the )?batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
   [/available on request by the batch number printed on the label/gi, 'coa'],
   [/available on request by the number on the bottle/gi, 'coa'],
-  [/available on request, keyed to the batch number/gi, 'coa'],
+  [/available on request, keyed to the batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
   [/available on request by that number/gi, 'coa'],
-  [/available on request keyed to the batch number/gi, 'coa'],
-  [/provided on request against the batch number/gi, 'coa'],
-  [/sent on request (?:when you provide|once the) (?:the )?batch number/gi, 'coa'],
-  [/Batch COA on request by batch number/gi, 'coa'],
-  [/Certificates of Analysis are available on request by batch number/gi, 'coa'],
-  [/COAs? (?:are|is) available on request by batch number/gi, 'coa'],
+  [/available on request keyed to the batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  [/provided on request against the batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  [/sent on request (?:when you provide|once the) (?:the )?batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  [/Batch COA on request by batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  [/Certificates of Analysis are available on request by batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  [/COAs? (?:are|is) available on request by batch number(?!\s+(?:printed\s+|shown\s+|listed\s+|marked\s+|stamped\s+|visible\s+|displayed\s+|written\s+|found\s+)?(?:on|from)\s+(?:the\s+|your\s+|its\s+)?(?:bottle|label|packaging))/gi, 'coa'],
+  // recheck8: batch-number-on-bottle/label clauses (printed/shown/on/from + noun).
+  // batchPrint rules come first so "batch number printed on the bottle" is never
+  // swallowed by the broader batchLoc patterns below.
+  [/\bthe batch number printed on (?:the |your |its )?(?:bottle|label|packaging|product label|bottle label|product packaging)\b/gi, 'batchPrint'],
+  [/\b(?:the )?batch number printed on (?:the |your |its )?[^.;]{0,50}?(?:bottle|label|packaging)\b/gi, 'batchPrint'],
+  [/\bthe batch number (?:shown|listed|marked|stamped|visible|displayed|written|found) on (?:the |your |its )?(?:bottle|label|packaging)\b/gi, 'batchLoc'],
+  [/\bthe batch number (?:on|from) (?:the |your |its )?(?:bottle label|product label|bottle|label|packaging)\b/gi, 'batchLoc'],
+  [/\b(?:the )?batch number (?:on|from) (?:the |its |your )?[^.;]{0,50}?(?:label|bottle)\b/gi, 'batchLoc'],
+  // recheck8: "Delivery Areas" breadcrumb label / prose mentions -> per-site label
+  [/\bDelivery Areas\b/gi, 'crumbAreas'],
   // serving on the label
   [/Start with a lower serving and adjust gradually to find what works best for your individual needs\./gi, 'servingMd'],
   [/follow the serving printed on the label/gi, 'serving'],
@@ -586,6 +663,10 @@ export const scrubText = (text, siteKey) => {
 
 // Convenience for the current build's SITE_ID.
 export const scrub = (text) => scrubText(text, SITE_KEY);
+
+// Per-site breadcrumb crumb label (kind: 'crumbHome' | 'crumbAreas'). The href
+// URLs stay canonical; only the visible label is unique per site (recheck8).
+export const crumbLabel = (siteKey, kind) => pick(clauseSets[kind], siteKey || SITE_KEY);
 
 // ---------------------------------------------------------------------------
 // scrubSections(sections, siteKey): deep-scrub a sections array (h2, p, list,

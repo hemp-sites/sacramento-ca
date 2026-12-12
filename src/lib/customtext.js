@@ -14,5 +14,5 @@ export { aboutFacts } from './ct-categories.js';
 export { serviceFacts, serviceFor } from './ct-service.js';
 export { locShell } from './ct-locshell.js';
 export { productShell as customProductShell } from './ct-shell-products.js';
-export { phraseSets, phraseFor, scrubText, scrub, scrubSections } from './ct-phrases.js';
+export { phraseSets, clauseSets, phraseFor, scrubText, scrub, scrubSections, crumbLabel } from './ct-phrases.js';
 export { homeShell, homeFor } from './ct-home.js';
