@@ -38,6 +38,27 @@ export const LAYOUT_FONTS = {
   automat: 'Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400;700',
   deco: 'Cinzel:wght@600;700&family=Jost:wght@300;400;600',
 };
+
+// S19: підключаємо лише шрифти, які реально використовує тема+макет (+ Inter для основного тексту)
+const THEME_FONT_CSS = {
+  indigo: 'Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700',
+  copper: 'Zilla+Slab:wght@500;600;700',
+  coastal: 'Lora:wght@500;600;700',
+  desert: 'Work+Sans:wght@500;600;700',
+  sage: 'Lora:wght@500;600;700',
+  modern: 'Sora:wght@600;700',
+  forest: 'Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700',
+  hemp: 'Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700',
+};
+export const fontFamilies = () => {
+  const parts = ['Inter:wght@400;500;600;700'];
+  const tf = THEME_FONT_CSS[themeName];
+  if (tf) parts.push(tf);
+  const lf = LAYOUT_FONTS[layoutName];
+  if (lf) parts.push(lf);
+  return [...new Set(parts)].join('&family=');
+};
+
 export const themeVars = () => {
   const t = site.theme || {};
   const parts = [];
@@ -448,7 +469,7 @@ const thcOf = (p) => (/broad|isolate|non[\s-]?detect/i.test(`${p.name} ${p.id}`)
 
 const oilSpecTable = (cat) => ({
   h2: 'Specifications at a Glance',
-  p: 'Every number below is a production constant for the current catalog, not a marketing estimate — the same values are printed on the label and verified on the batch Certificate of Analysis:',
+  p: 'Every number below is a fixed catalog value for the current catalog, not a marketing estimate — the same values are printed on the label and verified on the batch Certificate of Analysis:',
   table: {
     head: ['Product', 'Strength', 'Bottle', 'Per 1ml', 'THC on COA', 'Format', 'Price'],
     rows: cat.products.map((p) => {
@@ -493,7 +514,7 @@ const coaSection = () => ({
   ],
   quote: {
     text: 'A COA is not a certificate for a brand. It is a certificate for one batch, produced on one day, in one vessel. If the batch number on your bottle matches the report, the values on it are the composition of the liquid in your hand.',
-    cite: 'Catalog quality standard',
+    cite: 'Our catalog standard',
   },
 });
 
@@ -540,7 +561,7 @@ const storageList = (format) => ({
 });
 
 const complianceQuote = () => ({
-  h2: 'Compliance Parameters',
+  h2: 'Compliance',
   p: 'Compliance here is a set of documents rather than a promise: the 2018 Farm Bill defines the hemp line, the batch COA shows where your bottle sits relative to it, and the FDA disclaimer below sets the boundary of what a retailer may say. Every claim on this page points back to one of those documents — the Farm Bill text, the batch Certificate of Analysis, or the state registration of the facility that produced it.',
 });
 
@@ -565,7 +586,7 @@ const oilCostTable = (cat) => ({
   },
   quote: {
     text: 'Liposomal formats carry roughly half the mg per ml of their MCT counterparts at a higher bottle price — that difference is formulation cost, not strength. The COA states the actual content of either format.',
-    cite: 'Pricing note',
+    cite: 'How the price is set',
   },
 });
 
@@ -582,7 +603,7 @@ const servingsMath = () => ({
   },
   quote: {
     text: 'A 30ml MCT bottle holds about 600 drops at the standard 20 drops per milliliter — roughly 15mg of cannabinoids per drop; a 60ml liposomal bottle holds about 1,200 drops at 7.5mg per drop.',
-    cite: 'Dropper arithmetic',
+    cite: 'How drops are counted',
   },
 });
 
@@ -600,7 +621,7 @@ const labelParams = () => ({
 });
 
 const deliveryTable = () => ({
-  h2: 'Delivery Parameters',
+  h2: 'Delivery terms',
   p: 'The logistics behind every order are fixed and published — the same terms apply to the whole delivery area:',
   table: {
     head: ['Parameter', 'Value'],
@@ -1136,7 +1157,7 @@ export function locationSections(loc) {
       p: coaSec,
       quote: {
         text: 'The batch number printed on the bottle that arrives in your parcel is the same number on the batch report, available on request. That match is what turns a lab document into a fact about your specific purchase.',
-        cite: 'Catalog quality standard',
+        cite: 'Our catalog standard',
       },
     },
     {

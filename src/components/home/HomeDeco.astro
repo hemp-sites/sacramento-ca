@@ -28,7 +28,7 @@ const cardName = (p) => productName(p)
   <div class="no">№ {i + 1 < 10 ? '0' + (i + 1) : i + 1}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productName(p)} width="288" height="210" loading="lazy" />}
   <h4>9,000mg {cardName(p)}</h4><div class="sz">{sizeOf(p)}</div>
-  <div class="row"><span class="price goldtxt">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>Acquire →</a></div>
+  <div class="row"><span class="price goldtxt">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div>
   </div>
 ))}
 </div>
@@ -72,13 +72,13 @@ h1{font-family:'Cinzel',serif;font-size:60px;font-weight:700;line-height:1.1;let
 .dcard .corners i:nth-child(2){top:-1px;right:-1px;border-top-width:2px;border-right-width:2px}
 .dcard .corners i:nth-child(3){bottom:-1px;left:-1px;border-bottom-width:2px;border-left-width:2px}
 .dcard .corners i:nth-child(4){bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px}
-.dcard .no{font-size:10.5px;letter-spacing:.3em;color:var(--d-muted,#8f8767);text-align:center}
+.dcard .no{font-size:12px;letter-spacing:.3em;color:var(--d-muted,#8f8767);text-align:center}
 .dcard img{width:100%;height:150px;object-fit:contain;margin:14px 0}
 .dcard h4{font-family:'Cinzel',serif;font-size:16px;font-weight:600;text-align:center;line-height:1.4;color:var(--d-ink2,#efe7cd)}
-.dcard .sz{font-size:10.5px;letter-spacing:.2em;color:var(--d-muted,#8f8767);text-align:center;margin:6px 0 16px;text-transform:uppercase}
+.dcard .sz{font-size:12px;letter-spacing:.2em;color:var(--d-muted,#8f8767);text-align:center;margin:6px 0 16px;text-transform:uppercase}
 .dcard .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:14px;border-top:1px solid var(--d-tone3,#2c2917)}
 .dcard .price{font-family:'Cinzel',serif;font-size:20px;font-weight:700}
-.dcard a{font-size:11px;letter-spacing:.22em;color:var(--d-accent,#caa02f);text-decoration:none;text-transform:uppercase}
+.dcard a{font-size:12px;letter-spacing:.22em;color:var(--d-accent,#caa02f);text-decoration:none;text-transform:uppercase}
 .dcard a:hover{color:var(--d-accent-mid,#f0dc9a)}
 .foot{border-top:1px solid var(--d-tone4,#33301f);margin-top:34px;padding:26px 0 54px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--d-muted,#8f8767)}
 @media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:38px}.vstats{flex-wrap:wrap}}

@@ -28,7 +28,7 @@ const cardName = (p) => productName(p)
     <span class="sk">{'CBD-FS-30 CBD-BS-30 CBG-FS-30 CBN-ISO-30 CBD-FS-60 CBD-BS-60 CBG-FS-60 CBN-ISO-60'.split(' ')[i]}</span>
     <span class="nm">9,000mg {cardName(p)}<small>{sizeOf(p)} · batch COA keyed to bottle</small></span>
     <span class="sz2">listed · stable</span><span class="pr">{fmt(priceOf(p))}</span>
-    <span class="mg2">${pmg(p)}/mg</span><a class="buy" href={`/products/${p.id}/`}>OPEN</a>
+    <span class="mg2">${pmg(p)}/mg</span><a class="buy" href={`/products/${p.id}/`}>View</a>
   </div>
 ))}
 </div>
@@ -45,22 +45,22 @@ const cardName = (p) => productName(p)
 .brand{font-size:16px;font-weight:700;letter-spacing:.06em}.brand i{color:var(--m-accent,#3ddc84);font-style:normal}
 .topbar nav a{color:var(--m-muted3,#9aa7a9);text-decoration:none;margin-left:22px}
 .vhero{padding:66px 0 40px}
-.kicker{font-size:11px;letter-spacing:.28em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;margin-bottom:20px}
+.kicker{font-size:12px;letter-spacing:.28em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;margin-bottom:20px}
 h1{font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:1.05;letter-spacing:-.02em;color:#fff;max-width:22ch}
 h1 b{color:var(--m-accent,#3ddc84)}
 .lede{margin-top:20px;color:var(--m-muted2,#8a9799);max-width:60ch;line-height:1.7}
 .tbl{margin:34px 0 20px;border:1px solid var(--m-panel,#1e262c);overflow-x:auto}
 .tr{display:grid;grid-template-columns:44px minmax(0,1fr) 130px 110px 120px 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--m-panel,#1e262c)}
 .tr:last-child{border-bottom:0}
-.tr.head{font-size:10.5px;letter-spacing:.18em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;background:var(--m-bg2,#10151a)}
+.tr.head{font-size:12px;letter-spacing:.18em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;background:var(--m-bg2,#10151a)}
 .tr:hover{background:var(--m-bg,#10161b)}
 .sk{color:var(--m-accent,#3ddc84);font-weight:700}.nm{color:var(--m-ink2,#e8edef)}
-.nm small{display:block;color:var(--m-muted4,#6d7a7c);font-size:10.5px;margin-top:2px}
+.nm small{display:block;color:var(--m-muted4,#6d7a7c);font-size:12px;margin-top:2px}
 .sz2{color:var(--m-muted2,#8a9799)}.pr{color:#fff;font-weight:700;text-align:right}.mg2{text-align:right;color:var(--m-accent,#3ddc84);font-weight:700}
 .buy{border:1px solid var(--m-line,#2a3547);color:var(--m-ink,#dfe5e6);text-decoration:none;padding:7px 0;text-align:center;border-radius:4px}
 .buy:hover{border-color:var(--m-accent,#3ddc84);color:var(--m-accent,#3ddc84)}
 .bars{display:flex;align-items:flex-end;gap:2px;height:20px}.bars i{width:5px;background:var(--m-accent-deep,#1f4d38);border-radius:1px}.bars i.h{background:var(--m-accent,#3ddc84)}
-.note{font-size:11px;color:var(--m-muted4,#6d7a7c);padding-bottom:60px;line-height:1.7;max-width:80ch}
+.note{font-size:12px;color:var(--m-muted4,#6d7a7c);padding-bottom:60px;line-height:1.7;max-width:80ch}
 @media(max-width:1000px){.tr{grid-template-columns:44px minmax(0,1fr) minmax(0,110px) minmax(0,110px);min-width:480px}.tr .sz2,.tr .bars{display:none}.tr .buy{grid-column:2/-1;margin-top:8px}}
 
 </style>
