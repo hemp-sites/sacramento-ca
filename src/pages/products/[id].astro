@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { productExtra } from '../../lib/sitecontent.js';
+import { customProductShell } from '../../lib/customtext.js';
 import { marked } from 'marked';
 
 export function getStaticPaths() {
@@ -10,7 +11,20 @@ export function getStaticPaths() {
 }
 
 const { product } = Astro.props;
-const descriptionHtml = marked.parse(productMd(product.id));
+// Per-site product-page shell (ct-shell-products.js): FDA disclaimer, batch-COA
+// bullets and the intro paragraph are unique per site; fall back to shared text.
+const shell = customProductShell[SITE_KEY] ?? {};
+const FALLBACK_DISCLAIMER = 'The information provided is for educational purposes only and is not medical advice. Statements regarding dietary supplements and CBD products have not been evaluated by the U.S. Food and Drug Administration (FDA). This product is not intended to diagnose, treat, cure, or prevent any disease. Always consult a qualified healthcare professional before use.';
+const shellDisclaimer = shell.disclaimer ?? FALLBACK_DISCLAIMER;
+const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : ['Certificate of Analysis available for every batch']);
+let productMdText = productMd(product.id);
+if (productMdText) {
+  // (a) per-site FDA disclaimer replaces the shared italic block in the description
+  productMdText = productMdText.replace(/\*The information provided is for educational purposes[\s\S]*?before use\.\*/, () => `*${shellDisclaimer}*`);
+  // (b) per-site COA bullet(s) replace the shared "Certificate of Analysis ..." line
+  productMdText = productMdText.replace(/^- .*Certificate of Analysis.*$/m, () => shellCoa.map((l) => `- ${l}`).join('\n'));
+}
+const descriptionHtml = marked.parse(productMdText);
 const related = catalogEnabled
   ? products.filter((p) => p.category === product.category && p.id !== product.id).slice(0, 4)
   : [];
@@ -54,7 +68,7 @@ const checks = pick({
   default: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Third-party lab tested'],
 });
 
-const siteIntro = pick({
+const siteIntro = shell.intro ?? pick({
   fresno: `This listing exists because its paperwork passed. Before a single bottle of this ${catName} reaches the shop, the batch documentation goes through six fixed checks — supplier lot records, CO2 extraction records, the third-party cannabinoid potency panel, the safety screen, the label-claim match, and the batch number printed on the bottle itself. The ${fmt(priceOf(product))} price is attached to a specific batch, not a general product line, and the Certificate of Analysis for your batch is available on request.`,
   sacramento: `The ${fmt(priceOf(product))} price on this bottle computes to about $${pricePerMg} per mg — against a market average of $0.077–$0.166 per mg for CBD oil (Leafreport analysis of 3,000+ products, 2022). We calculate that figure from the measured content on the batch Certificate of Analysis, not the label claim, because an estimated 69% of CBD products sold online have carried inaccurate CBD or THC values (JAMA, 2017). Per-milligram pricing only means something when the milligrams are documented.`,
   clovis: `One bottle of ${catName.toLowerCase()}, 9,000mg, that's the whole pitch. The label tells you what's in it, the batch number on the bottle matches its lab report available on request, and if anything about the parcel disappoints you, the 14-day return window covers it. We stock this ${catName.toLowerCase()} because it's one of the 8 products that cleared our checks — not because the catalog needed filling.`,

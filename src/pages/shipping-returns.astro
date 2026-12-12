@@ -1,37 +1,23 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site, supportEmail, citySuffix } from '../lib/data.js';
-import { shippingCopy } from '../lib/sitecontent.js';
+import { site, supportEmail, SITE_KEY } from '../lib/data.js';
+import { serviceFor } from '../lib/ct-service.js';
 
-const copy = shippingCopy(site);
+const svc = serviceFor(SITE_KEY);
 ---
 
 <BaseLayout title={`Shipping & Returns — ${site.brand}`} description="How orders ship and how returns work: shipping calculated at checkout, dispatch within 2 business days, 2 to 7 days in transit, 14-day return window with store-credit refund.">
   <section class="max-w-3xl mx-auto px-4 py-14">
     <h1 class="text-4xl font-bold tracking-tight">Shipping &amp; Returns — {site.brand}</h1>
-    <p class="mt-3 opacity-70">{copy.intro}</p>
+    <div class="mt-3 space-y-3 opacity-70 leading-relaxed">
+      {svc.shipping.map((p) => <p>{p}</p>)}
+    </div>
 
-    <div class="mt-10 space-y-10">
-      <div>
-        <h2 class="text-2xl font-bold">Shipping</h2>
-        <div class="mt-4 space-y-3 opacity-80 leading-relaxed">
-          {copy.shipping.map((p) => <p>{p}</p>)}
-        </div>
-      </div>
-
-      <div>
-        <h2 class="text-2xl font-bold">Returns & Guarantee</h2>
-        <div class="mt-4 space-y-3 opacity-80 leading-relaxed">
-          {copy.returns.map((p) => <p>{p}</p>)}
-        </div>
-      </div>
-
-      <div>
-        <h2 class="text-2xl font-bold">Contact</h2>
-        <p class="mt-4 opacity-80">
-          Questions about an order? Reach us at <a class="link link-primary" href={`mailto:${supportEmail()}`}>our support email</a>.
-        </p>
-      </div>
+    <div class="mt-10">
+      <h2 class="text-2xl font-bold">Contact</h2>
+      <p class="mt-4 opacity-80">
+        Questions about an order? Reach us at <a class="link link-primary" href={`mailto:${supportEmail()}`}>our support email</a>.
+      </p>
     </div>
   </section>
 </BaseLayout>

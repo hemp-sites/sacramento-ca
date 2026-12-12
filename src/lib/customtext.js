@@ -11,3 +11,6 @@ export const customDistricts = { ...da, ...db, ...dc, ...dd };
 export const customProducts = productFacts;
 export const customCategories = categoryFacts;
 export { aboutFacts } from './ct-categories.js';
+export { serviceFacts, serviceFor } from './ct-service.js';
+export { locShell } from './ct-locshell.js';
+export { productShell as customProductShell } from './ct-shell-products.js';
