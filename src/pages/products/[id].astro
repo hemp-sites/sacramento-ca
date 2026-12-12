@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DenseSections from '../../components/DenseSections.astro';
+import { productToken } from '../../lib/local.js';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY } from '../../lib/data.js';
 import { marked } from 'marked';
@@ -147,34 +148,9 @@ const jsonLd = siteUrl
       </article>
     )}
 
-    <article class="mt-10 max-w-3xl prose prose-sm">
-      <h2 class="text-2xl font-bold tracking-tight mb-4">{whoItFits.heading}</h2>
-      <p>{whoItFits.body}</p>
-    </article>
-
-    <div class="mt-10 max-w-3xl">
-      <h2 class="text-2xl font-bold tracking-tight mb-4">Questions buyers ask about this bottle</h2>
-      <div class="space-y-3">
-        {productFaq.map((f) => (
-          <details class="cool-faq bg-base-100 border border-base-content/15 p-4">
-            <summary class="flex items-center justify-between gap-4 font-display font-semibold text-sm">
-              {f.q}
-              <svg class="faq-chevron shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </summary>
-            <div class="faq-body"><div><p class="pt-3 text-sm opacity-70">{f.a}</p></div></div>
-          </details>
-        ))}
-      </div>
-    </div>
-
-    {related.length > 0 && (
-      <div class="mt-16">
-        <h2 class="text-2xl font-bold tracking-tight mb-6">You may also like</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {related.map((p) => <ProductCard product={p} />)}
         </div>
       </div>
     )}
   </section>
-  <DenseSections token={productName(product)} />
+  <DenseSections token={productToken(product.id)} />
 </BaseLayout>

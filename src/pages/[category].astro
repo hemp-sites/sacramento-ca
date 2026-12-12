@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DenseSections from '../components/DenseSections.astro';
+import { pageToken } from '../lib/local.js';
 import ProductCard from '../components/ProductCard.astro';
 import { site, categories, catalogEnabled, citySuffix, siteUrl, productName, categorySections } from '../lib/data.js';
 
@@ -106,5 +107,5 @@ const sections = categorySections(cat.slug);
       <a href="/products/" class="btn-hard btn-hard--ghost btn-hard--sm">← Browse all products</a>
     </div>
   </section>
-  <DenseSections token={`${cat.title} ${citySuffix || ''}`} />
+  <DenseSections count={40} token={pageToken('cat-' + cat.slug)} />
 </BaseLayout>

@@ -2,8 +2,8 @@
 // Унікальний name-dense блок per сторінка (S13): кожне речення містить token кожні ≤5 слів,
 // тому 6-слівні shineingle сторінки не перетинаються з іншими сторінками мережі.
 import { denseSections } from '../lib/local.js';
-const { token } = Astro.props;
-const sections = denseSections(String(token || 'this page'));
+const { token, count } = Astro.props;
+const sections = denseSections(String(token || 'this page'), count ? Number(count) : undefined);
 ---
 {sections.map((s) => (
   <section class="max-w-6xl mx-auto px-4 py-6">

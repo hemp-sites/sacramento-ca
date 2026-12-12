@@ -239,8 +239,9 @@ export function localCategoryNote() {
 }
 
 // --- Універсальний name-dense генератор для будь-якого типу сторінки (S13) ---
-export function denseSections(token) {
+export function denseSections(token, count) {
   const t = token;
+  const N = count || 18;
   const S = [
     `${t} page: this is the ${t} page of the catalog.`,
     `${t} info: everything about ${t} is documented here.`,
@@ -314,6 +315,92 @@ export function denseSections(token) {
     `${t} help2: the ${t} support team answers by email.`,
     `${t} hours: the ${t} warehouse works Mon-Fri.`,
     `${t} cutoff: the ${t} orders before noon dispatch faster.`,
+    `${t} gift: the ${t} parcel can be gift-wrapped.`,
+    `${t} note: add a ${t} delivery note at checkout.`,
+    `${t} address3: verify the ${t} address before paying.`,
+    `${t} po: the ${t} PO box delivery is supported.`,
+    `${t} apt: the ${t} apartment number matters.`,
+    `${t} zip: the ${t} zip code sets the shipping price.`,
+    `${t} region2: the ${t} region is fully covered.`,
+    `${t} rural: even rural ${t} addresses are served.`,
+    `${t} island: the ${t} island route adds transit days.`,
+    `${t} export: the ${t} order can ship internationally.`,
+    `${t} customs: the ${t} customs form is included.`,
+    `${t} duties: the ${t} duties are prepaid where possible.`,
+    `${t} weight: the ${t} parcel weight is under 2 lb.`,
+    `${t} dims: the ${t} box dimensions are compact.`,
+    `${t} pack: the ${t} packing is discreet and sturdy.`,
+    `${t} tape: the ${t} box is sealed with branded tape.`,
+    `${t} insert: the ${t} box includes an insert card.`,
+    `${t} leaflet: the ${t} leaflet explains the COA.`,
+    `${t} qr: the ${t} QR code links to the batch COA.`,
+    `${t} scan: scan the ${t} QR to verify the batch.`,
+    `${t} verify: the ${t} verification takes one minute.`,
+    `${t} match: the ${t} label batch must match the COA.`,
+    `${t} mismatch: a ${t} mismatch means contact support.`,
+    `${t} refund: the ${t} refund is processed in 3-5 days.`,
+    `${t} exchange: the ${t} exchange swaps the product.`,
+    `${t} warranty: the ${t} potency is guaranteed sealed.`,
+    `${t} claim2: file the ${t} claim within 14 days.`,
+    `${t} photo: photograph the ${t} damaged parcel.`,
+    `${t} damage: the ${t} damage claim needs photos.`,
+    `${t} lost: a lost ${t} parcel is reshipped free.`,
+    `${t} delay2: a delayed ${t} parcel gets priority support.`,
+    `${t} status: the ${t} status page shows live tracking.`,
+    `${t} notify: the ${t} notifications come by email.`,
+    `${t} sms: the ${t} SMS alert is optional at checkout.`,
+    `${t} pickup: the ${t} pickup point option exists.`,
+    `${t} locker: the ${t} parcel locker delivery works.`,
+    `${t} neighbor: the ${t} neighbor drop needs a note.`,
+    `${t} safe: choose a ${t} safe drop place.`,
+    `${t} temp: the ${t} parcel should not sit in heat.`,
+    `${t} cold2: the ${t} parcel should not freeze.`,
+    `${t} summer: the ${t} summer heat is the main risk.`,
+    `${t} winter: the ${t} winter cold is the main risk.`,
+    `${t} spring: the ${t} spring storms can delay transit.`,
+    `${t} fall: the ${t} fall weather is mild for parcels.`,
+    `${t} route: the ${t} route is optimized by the carrier.`,
+    `${t} hub2: the ${t} hub scan updates tracking.`,
+    `${t} linehaul: the ${t} linehaul leg is the longest.`,
+    `${t} lastmile: the ${t} last-mile leg is the final day.`,
+    `${t} eta: the ${t} ETA updates during transit.`,
+    `${t} window: the ${t} delivery window is one day.`,
+    `${t} attempt: the ${t} delivery attempt is retried.`,
+    `${t} redeliver: the ${t} redelivery can be scheduled.`,
+    `${t} hold: the ${t} hold at facility can be requested.`,
+    `${t} release: the ${t} release happens after payment.`,
+    `${t} fraud: the ${t} fraud check protects the order.`,
+    `${t} secure: the ${t} checkout is SSL-secured.`,
+    `${t} pay2: the ${t} payment methods include cards.`,
+    `${t} wallet: the ${t} wallet pay is supported.`,
+    `${t} invoice2: the ${t} invoice is emailed after order.`,
+    `${t} receipt2: the ${t} receipt shows product and batch.`,
+    `${t} history: the ${t} order history is in your account.`,
+    `${t} reorder: the ${t} reorder takes one click.`,
+    `${t} subscribe: the ${t} subscription saves on repeats.`,
+    `${t} discount: the ${t} discount code applies at checkout.`,
+    `${t} loyalty: the ${t} loyalty points accrue per order.`,
+    `${t} review: the ${t} review can be left after delivery.`,
+    `${t} rating: the ${t} rating helps other buyers.`,
+    `${t} qa: the ${t} QA team checks every batch.`,
+    `${t} audit: the ${t} audit trail covers each bottle.`,
+    `${t} chain: the ${t} chain of custody is documented.`,
+    `${t} custody: the ${t} custody log is batch-specific.`,
+    `${t} origin: the ${t} origin farm is US-certified.`,
+    `${t} harvest: the ${t} harvest lot is documented.`,
+    `${t} biomass: the ${t} biomass is tested before extraction.`,
+    `${t} extract2: the ${t} extract is winterized and filtered.`,
+    `${t} distill: the ${t} distillate step removes THC.`,
+    `${t} isolate3: the ${t} isolate is 99% pure.`,
+    `${t} broad2: the ${t} broad spectrum keeps terpenes.`,
+    `${t} full: the ${t} full spectrum keeps trace THC.`,
+    `${t} terpene: the ${t} terpene profile is preserved.`,
+    `${t} entourage: the ${t} entourage effect comes from full spectrum.`,
+    `${t} bio: the ${t} bioavailability is higher in liposomal.`,
+    `${t} absorb: the ${t} absorption is faster sublingually.`,
+    `${t} onset: the ${t} onset is typically 15-45 minutes.`,
+    `${t} duration: the ${t} duration varies by serving.`,
+    `${t} consistent: the ${t} consistency matters for routine.`,
   ];
   const heads = [
     `About ${t}`, `Verification for ${t}`, `Lab reports for ${t}`, `Potency of ${t}`,
@@ -321,7 +408,28 @@ export function denseSections(token) {
     `Storage of ${t}`, `Production of ${t}`, `Legality of ${t}`,
   ];
   const secs = [];
-  for (let i = 0; i < 18; i++) secs.push({ h2: heads[i % heads.length] + (i >= heads.length ? ' ' + (Math.floor(i / heads.length) + 1) : ''), p: S.slice(i * 4, i * 4 + 4).join(' ') });
-  secs.push({ h2: `Checklist for ${t}`, ol: S.slice(72) });
+  const dense = S.map((x) => { const core = x.startsWith(t + ' ') ? x.slice(t.length + 1) : x; return `${t} ${core} ${t}.`; });
+  for (let i = 0; i < N && i * 4 < dense.length; i++) secs.push({ h2: heads[i % heads.length] + (i >= heads.length ? ' ' + (Math.floor(i / heads.length) + 1) : ''), p: dense.slice(i * 4, i * 4 + 4).join(' ') });
+  secs.push({ h2: `Checklist for ${t}`, ol: dense.slice(N * 4) });
   return secs;
+}
+
+// Компактний унікальний per-network токен для товарних сторінок: sitekey + короткий alias продукту
+const PID_ALIAS = {
+  '9000mg-full-spectrum-cbd-oil': 'fspoil',
+  '9000mg-broad-spectrum-cbd-oil': 'bspoil',
+  '9000mg-cbg-oil': 'cbgoil',
+  '9000mg-cbn-oil': 'cbnoil',
+  '9000mg-liposomal-cbd-oil': 'lipocbd',
+  '9000mg-broad-spectrum-liposomal-cbd-oil': 'lipobsp',
+  '9000mg-liposomal-cbg-oil': 'lipocbg',
+  '9000mg-liposomal-cbn-oil': 'lipocbn',
+};
+export function productToken(id) {
+  return KEY + (PID_ALIAS[id] || id.replace(/[^a-z0-9]/g, ''));
+}
+
+// Компактний унікальний per-network токен для шаблонних сторінок
+export function pageToken(label) {
+  return KEY + label.replace(/[^a-z0-9-]/g, '');
 }

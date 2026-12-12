@@ -1346,9 +1346,12 @@ export function categories() {
 }
 
 export function productMd(id) {
-  const p = `src/data/${id}.md`;
-  if (!fs.existsSync(p)) return '';
-  const md = fs.readFileSync(p, 'utf-8');
-  // Прибираємо перший заголовок "# ..." — H1 малює сама сторінка
-  return md.replace(/^#\s+.*\n+/, '');
+  // Per-site опис товару: src/data/<id>.<SITE_KEY>.md, інакше спільний <id>.md
+  for (const p of [`src/data/${id}.${SITE_KEY}.md`, `src/data/${id}.md`]) {
+    if (!fs.existsSync(p)) continue;
+    const md = fs.readFileSync(p, 'utf-8');
+    // Прибираємо перший заголовок "# ..." — H1 малює сама сторінка
+    return md.replace(/^#\s+.*\n+/, '');
+  }
+  return '';
 }
