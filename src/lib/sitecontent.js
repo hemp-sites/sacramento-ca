@@ -12,6 +12,7 @@
 // Заборонено: health claims, dosing advice, legal claims, invented facts, метафори.
 import fs from 'node:fs';
 import YAML from 'yaml';
+import { customDistricts, customProducts, customCategories } from './customtext.js';
 
 const SITE_KEY = (process.env.SITE_ID || 'us').split('-')[0];
 
@@ -530,7 +531,7 @@ const NEARBY = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Service area around ${c.name}`,
-        p: `The delivery area around ${c.name}, ${c.st} also includes ${c.towns(k, 4)}. Each of those communities is served with the same eight-oil catalog, the same checkout and the same terms — dispatch happening within 2 business days, tracked transit of 2 to 7 days, postage worked out at checkout — so the only thing that changes from page to page is the name of the community.`,
+        p: `The delivery area around ${c.name}, ${c.st} also includes ${c.towns(k, 4)}. Each of those communities is served with the same eight-oil catalog, the same checkout and the same terms — dispatch happening within 2 business days, tracked transit of 2 to 7 days, postage worked out at checkout; every covered community ships under those same published terms.`,
       }),
     },
 
@@ -566,6 +567,9 @@ const NEARBY = {
 };
 
 export function districtContent(loc, site) {
+  // Пріоритет: hand-written унікальний контент (аудит4, пункт 1) — якщо є, віддаємо його.
+  const custom = customDistricts[SITE_KEY]?.[loc.slug];
+  if (custom && custom.length) return custom;
   const c = districtCtx(loc, site);
   const slots = [PLACE, SHIP, RETURNS, LAB, CATALOG, NEARBY];
   const sections = slots.map((slot, i) => pick(slot.variants, c, i).render(c, i));
@@ -912,6 +916,8 @@ const CAT_INTRO = {
 };
 
 export function categoryExtra(cat, site) {
+  const custom = customCategories[SITE_KEY]?.[cat.slug];
+  if (custom) return custom;
   const geo = (site.geo || 'us').toLowerCase();
   const sym = (readYaml('products.yaml').currency || {})[geo] === 'AUD' ? 'A$' : '$';
   const items = (cat.products || []).map((p) => {
@@ -1012,6 +1018,8 @@ const P_PRICE = [
 ];
 
 export function productExtra(p, site) {
+  const custom = customProducts[SITE_KEY]?.[p.id];
+  if (custom && custom.length) return custom;
   const seed = strHash(`${SITE_KEY}|${p.id}|extra`);
   const slots = [P_SPECS, P_COA, P_SHIP, P_PRICE];
   const sections = slots.map((vars, i) => {
@@ -1048,14 +1056,14 @@ export function shippingCopy(site) {
       'After payment the parcel is usually dispatched within 2 business days; the warehouse operates Monday to Friday during business hours.',
       'In transit the parcel usually takes 2 to 7 days depending on the destination, and a tracking link is emailed as soon as it ships.',
       'Delivery covers the United States; international orders are also possible (usually 4 to 22 days in transit). PO boxes receive mail only; military addresses (APO/FPO/DPO) ship via USPS only.',
-      'The delivery address can be changed, or the order cancelled, any time before the parcel ships.',
+      'The delivery address can be changed, or the order canceled, any time before the parcel ships.',
     ],
     [
       'No hidden fees at checkout: the shipping cost is computed there from the weight, dimensions and address of the order.',
       'Dispatch usually happens within 2 business days of payment (warehouse hours: Monday to Friday, business hours).',
       'Transit is usually 2 to 7 days depending on the destination, with a tracking link emailed after shipment.',
       'We deliver across the United States, and international orders are also possible (usually 4 to 22 days). PO boxes receive mail only; military addresses (APO/FPO/DPO) go via USPS only.',
-      'Changed your mind about the address? It can be updated, or the order cancelled, any time before dispatch.',
+      'Changed your mind about the address? It can be updated, or the order canceled, any time before dispatch.',
     ],
   ][off];
   const returns = [
