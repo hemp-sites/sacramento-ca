@@ -3,8 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { site, defaultFaq, siteUrl, SITE_KEY } from '../lib/data.js';
 
 const siteFaq = site.faq || [];
-const seen = new Set(siteFaq.map((f) => f.q.toLowerCase()));
-const faqs = [...siteFaq, ...defaultFaq.filter((f) => !seen.has(f.q.toLowerCase()))];
+const seen = new Set(siteFaq.map((f) => (f.q || '').toLowerCase()));
+const faqs = [...siteFaq, ...defaultFaq.filter((f) => f.q && !seen.has(f.q.toLowerCase()))];
 
 const jsonLd = siteUrl
   ? [

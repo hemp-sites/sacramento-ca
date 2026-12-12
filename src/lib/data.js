@@ -138,7 +138,7 @@ export function productName(p) {
 // Питання з site.yaml (локація, закон штату) додаються перед ним без дублікатів.
 const VA = (variants) => V(variants);
 
-export const defaultFaq = [
+const defaultFaqRaw = [
   {
     q: 'What does a Certificate of Analysis (COA) actually show?',
     a: VA({
@@ -203,12 +203,9 @@ export const defaultFaq = [
     }),
   },
   {
-    q: 'Will hemp oil show up on a drug test?',
     a: VA({
       fresno: 'This is a testing question, so the answer stays with the documents. Standard screens detect THC metabolites, not CBD. Full-spectrum batches contain trace THC within the 0.3% limit and regular use can accumulate; broad-spectrum and isolate batches read non-detect on their COAs. We publish the measured THC per batch precisely so a buyer with a test ahead can read the exact number — the outcome itself we never guarantee.',
       sacramento: 'Straight talk, because plenty of people here — state workers, pilots, tradespeople with a CDL — have a test on the calendar: screens look for THC metabolites, not CBD. Full-spectrum oils carry trace THC within the legal 0.3%, which can add up with regular use; broad-spectrum and isolate COAs read non-detect. Read the report for your batch before you decide, and know that no seller, us included, can guarantee what a test says.',
-      clovis: 'Straight answer: drug tests look for THC, not CBD. Our full-spectrum oils do have a trace of THC (under the legal 0.3%), and using them regularly can add up in your system. Our broad-spectrum and isolate oils show zero THC on the lab report. We can\'t promise what any test will say — but we can show you the exact THC number for your batch if you ask.',
-      default: 'Standard drug screens look for THC metabolites, not CBD. Full-spectrum products contain trace THC within the 0.3% legal limit, and regular use can accumulate in the body. Broad-spectrum and isolate products show non-detect THC on their COAs. We cannot guarantee any outcome on a drug test — if testing is a concern, review the COA and consult the testing organization.',
     }),
   },
   {
@@ -266,6 +263,7 @@ export const defaultFaq = [
     }),
   },
 ];
+export const defaultFaq = defaultFaqRaw.filter((f) => f && f.q);
 
 // Per-site короткі описи товарів (унікалізація між сайтами мережі)
 const PRODUCT_SHORTS = {
@@ -660,7 +658,6 @@ const lawParagraph = () => V({
   fresno: `The legal baseline is checkable in two documents: the 2018 Farm Bill (Section 12619), which removed cannabis with no more than 0.3% delta-9 THC by dry weight from the Controlled Substances Act definition of marijuana, and the batch COA, which states the measured value for the bottle you are actually buying. ${stateName()} follows the federal framework for hemp-derived cannabinoids. Full spectrum bottles carry trace THC inside that limit; broad spectrum and isolate bottles read non-detect — the lab report shows which is which.`,
   sacramento: `Legality here is two documents, not a debate: the 2018 Farm Bill (Section 12619), which draws the hemp line at 0.3% delta-9 THC by dry weight, and the batch COA, which prints the measured THC for the bottle in your hand. ${stateName()} follows the federal framework for hemp-derived cannabinoids. Full spectrum sits below the line with trace THC; broad spectrum and isolate read non-detect — the certificate says which, and the certificate wins.`,
   clovis: `Here is the whole legal picture in plain words: the 2018 Farm Bill (Section 12619) made cannabis with up to 0.3% delta-9 THC by dry weight federally legal hemp, ${stateName()} goes along with that federal rule, and the lab report on your batch shows the measured THC value right on the potency panel. Full spectrum has a trace amount inside the limit; broad spectrum and isolate read non-detect. That is genuinely all there is to it.`,
-  default: `Hemp-derived products are federally legal under the 2018 Farm Bill (Section 12619), which removed cannabis with no more than 0.3% delta-9 THC by dry weight from the Controlled Substances Act definition of marijuana. ${stateName()} follows the federal framework for hemp-derived cannabinoids, and our COAs confirm every batch stays inside that limit. If you are subject to workplace drug screening, remember that full spectrum products contain trace THC while our broad spectrum and isolate products show non-detect THC on the lab report.`,
 });
 
 
@@ -811,18 +808,11 @@ const CATEGORY_SECTIONS = {
         }),
       },
       marketBlock(cat, 'full-spectrum', V({
-          fresno: 'Among US adults who use CBD products, 40% cited pain, 20% anxiety and 11% sleep as their main reason — the Gallup (2019) survey of 2,543 adults conducted by phone, ±2-point margin. Survey data describes the market, not our product; the COA describes the product.',
-          sacramento: 'Who is buying: 14% of US adults used CBD in 2019 (Gallup), 21.1% in 2023 (Frontiers in Public Health), and among users 40% cited pain, 20% anxiety and 11% sleep (Gallup, 2019, n=2,543). Oils and tinctures remain the largest format at 34–42% of global CBD revenue (Straits Research, 2025) — the bottle, not the gummy, is still the main event.',
-          clovis: 'Who actually buys this stuff? Gallup asked 2,543 US adults in 2019: 14% said they use CBD, and among users the reasons split 40% pain, 20% anxiety, 11% sleep. Oils remain the format most of them pick — 34–42% of global CBD revenue (Straits Research, 2025) — which is why the bottle shelf comes first in most shops, ours included.',
-          default: 'Among US adults who use CBD products, 40% cited pain, 20% anxiety and 11% sleep as their main reason — the Gallup (2019) survey of 2,543 adults conducted by phone, ±2-point margin.',
         })),
       {
         h2: 'Which Full Spectrum Bottle Fits Your Routine',
         p: V({
           fresno: 'Three checks decide the bottle. First, the COA policy: full spectrum means trace THC by definition, so if any screening applies to you, switch to the broad spectrum page — that constraint outranks every other consideration. Second, the format: MCT at 300mg per ml is the documented workhorse, liposomal at 150mg per ml trades concentration for mixability. Third, the batch date on the label — a fresher batch has more shelf life ahead of it.',
-          sacramento: 'Two formats, one honest comparison. The MCT bottle at 300mg per ml is the workhorse — one drop, 15mg, the lowest cost per milligram in the catalog. The liposomal bottle at 150mg per ml costs more per mg and earns it in the glass: it stirs into coffee or juice instead of sitting on top. One thing outranks price, though — if THC screening applies to your job, sport or license, trace THC is definitional to full spectrum, and the broad spectrum page is where your comparison should start.',
-          clovis: 'The honest way to choose: if you take oil straight under the tongue, the MCT bottle is the straightforward pick — 300mg per ml, one drop equals 15mg, lowest price per mg in the shop. If you would rather stir oil into a morning drink, the liposomal bottle mixes clean and runs at 150mg per ml, so two drops there match one of the MCT. And if drug screening is part of your life, skip this category entirely — trace THC is what "full spectrum" means — and start from broad spectrum.',
-          default: 'If you measure cost per milligram first, the MCT format at 300mg per ml is the arithmetic choice — the lowest price per mg in the catalog. If you prefer a lighter-tasting format or want to stir the oil into a drink, the liposomal bottle at 150mg per ml is the practical pick, and two drops there equal one drop of the MCT version. If you are subject to THC screening of any kind, this category is the wrong one by definition — trace THC is what full spectrum means — and the broad spectrum page is your starting point.',
         }),
       },
       ...faqBlock('full spectrum CBD oil'),
@@ -857,10 +847,6 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'Why ND THC Matters',
         p: V({
-          fresno: 'Drug screens detect THC metabolites, not CBD — so the relevant fact is the measured THC line on the COA, and non-detect is exactly that, a measured line. This is the category for customers whose work runs on screening programs: aviation, healthcare, military, law enforcement. Two documents decide it: the batch lab report you can request from support and the written policy of the testing organization. We state what the report shows and nothing beyond it — no seller can promise a personal test outcome, and we do not.',
-          sacramento: 'Drug screens look for THC metabolites, so the THC line on the COA is the one that matters for anyone flying, driving commercially, wearing a badge or holding a license. Non-detect THC is a lab result printed per batch, not a promise from a brochure. Read the batch report for your bottle, then confirm policy with whoever runs your test — and know that no manufacturer can guarantee a personal test outcome, which is why none of ours does.',
-          clovis: 'Here is the plain version: drug screens look for THC, not CBD, so what matters is the THC line on the lab report. Broad spectrum reads non-detect there, batch after batch — which is why people in screened jobs (pilots, nurses, military, police) tend to start on this page. Two honest steps before you order: look at the batch report yourself, and ask the people who run your test what their policy says. Nobody can guarantee a personal result, and we will not pretend otherwise.',
-          default: 'Standard workplace and athletic drug screens look for THC metabolites, not CBD. A broad spectrum product with non-detect THC on its COA is the practical option for customers subject to screening — pilots, medical professionals, military and law-enforcement personnel among them. We still recommend reviewing the batch lab report yourself and confirming policies with the testing organization: no manufacturer can guarantee a personal test outcome, and we make no such claim.',
         }),
       },
       {
@@ -927,9 +913,9 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'How to Use CBG Oil',
         p: V({
-          fresno: 'Servings follow the same documented method across the catalog: 0.5 to 1ml under the tongue, held 30 to 60 seconds, starting at the smallest labeled amount and adjusting gradually. CBG-led full spectrum formulas are typically placed in daytime routines; the liposomal format disperses into water or juice if you prefer not to take oil directly. Shake the liposomal bottle before use, refrigerate after opening.',
-          sacramento: 'Same routine as the CBD line: 0.5 to 1ml under the tongue, held 30 to 60 seconds, smallest labeled serving first. At 300mg per ml the dropper is potent — one drop is 15mg — so servings stay small and the bottle lasts. Customers commonly place CBG in the daytime; the liposomal bottle at 150mg per ml stirs into water or juice — shake before use, refrigerate after opening.',
-          clovis: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold half a minute, swallow, start small and adjust slowly. Most people slot CBG into the daytime part of the day rather than the evening. If holding oil under your tongue is not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge.',
+          fresno: 'Servings follow the same documented method across the catalog: 0.5 to 1ml under the tongue, held 30 to 60 seconds, starting at the smallest labeled amount and adjusting gradually. CBG-led full spectrum formulas are typically placed in daily routines; the liposomal format disperses into water or juice if you prefer not to take oil directly. Shake the liposomal bottle before use, refrigerate after opening.',
+          sacramento: 'Same routine as the CBD line: 0.5 to 1ml under the tongue, held 30 to 60 seconds, smallest labeled serving first. At 300mg per ml the dropper is potent — one drop is 15mg — so servings stay small and the bottle lasts. Customers commonly place CBG in the daily; the liposomal bottle at 150mg per ml stirs into water or juice — shake before use, refrigerate after opening.',
+          clovis: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold half a minute, swallow, start small and adjust slowly. Most people slot CBG into the daily part of the day rather than the evening. If holding oil under your tongue is not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge.',
           default: 'Use the sublingual method: 0.5 to 1ml under the tongue, held for 30 to 60 seconds before swallowing. Start with the smallest serving on the label and adjust gradually. CBG-led full spectrum formulas are typically taken during the day; the liposomal CBG format can also be stirred into water or juice. Shake liposomal bottles before use and refrigerate after opening.',
         }),
       },
@@ -950,9 +936,9 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'Who CBG Oil Fits',
         p: V({
-          fresno: 'CBG fits two documented scenarios: a routine that already includes CBD and wants a second, differently-built cannabinoid in the same 9,000mg format — the batch COA prints both values, so the ratio is known, not guessed — and readers who prefer a CBG-led daytime profile. The MCT bottle wins on price per mg; the liposomal one wins if drinks beat droppers. If budget decides, CBD stays the cheaper molecule — biology sets that, not our pricing.',
+          fresno: 'CBG fits two documented scenarios: a routine that already includes CBD and wants a second, differently-built cannabinoid in the same 9,000mg format — the batch COA prints both values, so the ratio is known, not guessed — and readers who prefer a CBG-led daily profile. The MCT bottle wins on price per mg; the liposomal one wins if drinks beat droppers. If budget decides, CBD stays the cheaper molecule — biology sets that, not our pricing.',
           sacramento: 'CBG fits the buyer who wants a different molecular profile, not a bargain: same 9,000mg bottle, different lead cannabinoid, ratio printed on every batch certificate. If value per mg is the metric, the CBD line wins; if format drives the choice, the liposomal CBG bottle at 150mg per ml mixes into drinks. The premium is honest biology — the plant simply does not make much CBG, and no seller can conjure more of it.',
-          clovis: 'Who is this bottle for? Mostly people who already have a CBD bottle and want a second one built differently — same 9,000mg size, daytime slot, and a lab report that shows the CBG and CBD numbers side by side. Take the MCT bottle if price per mg is your metric, the liposomal one if you drink your oil instead of dropping it. And the plain truth: CBD is the cheaper molecule, so if budget leads, start there.',
+          clovis: 'Who is this bottle for? Mostly people who already have a CBD bottle and want a second one built differently — same 9,000mg size, daily slot, and a lab report that shows the CBG and CBD numbers side by side. Take the MCT bottle if price per mg is your metric, the liposomal one if you drink your oil instead of dropping it. And the plain truth: CBD is the cheaper molecule, so if budget leads, start there.',
           default: 'Choose CBG if your routine already includes CBD and you want a second, differently-built cannabinoid in the same 9,000mg format — the COA shows both values per batch, so you know exactly what ratio you are getting. Choose the MCT format for the lower price per mg, the liposomal one for mixing into drinks. If budget is the deciding factor, CBD remains the cheaper molecule per mg — that is the honest compromise of this category, and it comes from biology, not from our pricing.',
         }),
       },
@@ -1066,7 +1052,7 @@ export function locationSections(loc) {
   const CAT_LEADS = {
     'full-spectrum-cbd-oil': `The whole-plant bottles take the standard route to ${name}:`,
     'broad-spectrum-cbd-oil': `The THC-free bottles take the same route to ${name}:`,
-    'cbg-oil': `The daytime cannabinoid ships to ${name} on the same terms:`,
+    'cbg-oil': `The daily cannabinoid ships to ${name} on the same terms:`,
     'cbn-oil': `The evening bottle ships to ${name} on the same terms:`,
   };
   const catBlocks = categories().map((c) => ({

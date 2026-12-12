@@ -17,13 +17,14 @@ const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
 const sections = locationSections(loc);
 const h1 = isCitySite ? `CBD Oil Delivery to ${loc.name}` : `Buy CBD Oil in ${loc.name}`;
+const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
 const intro = isCitySite
   ? `${site.brand} ships its full catalog of third-party lab-tested hemp products to ${loc.name} — full spectrum and broad spectrum CBD oils, CBG and CBN oils. Tracked delivery across the ${area} service area, orders usually dispatched within 2 business days and backed by a 14-day return window.`
   : `${loc.name} customers get ${site.brand}'s full catalog of third-party lab-tested hemp products — full spectrum and broad spectrum CBD oils, CBG and CBN oils — with Shipping calculated at checkout anywhere in the USA. Every order ships within 2 business days and is backed by a 14-day return window.`;
 ---
 
 <BaseLayout
-  title={`${h1} — ${site.brand}`}
+  title={titleCap(`${h1} — ${site.brand}`)}
   description={`Lab-tested CBD, CBG and CBN oils delivered to ${loc.name}. Shipping calculated at checkout, dispatch within 2 business days, 14-day return window.`}
 >
   <section class="bg-gradient-to-b from-primary/10 to-base-100">
