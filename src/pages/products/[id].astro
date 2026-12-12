@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
+import { productExtra } from '../../lib/sitecontent.js';
 import { marked } from 'marked';
 
 export function getStaticPaths() {
@@ -20,8 +21,38 @@ const catKey = catLow.includes('cbn') ? 'cbn' : catLow.includes('cbg') ? 'cbg' :
 const catName = { full: 'Full-spectrum CBD oil', broad: 'Broad-spectrum CBD oil', cbg: 'CBG oil', cbn: 'CBN oil' }[catKey];
 const pricePerMg = (priceOf(product) / 9000).toFixed(3);
 const tierPhrase = priceOf(product) / 9000 <= 0.01005 ? 'at or below' : 'just above';
+// Нормалізований опис для productExtra (sitecontent.js): факти картки товару
+const lipo = /liposomal/i.test(`${product.name} ${product.id}`);
+const thcLine = /broad|isolate|non/i.test(`${product.name} ${product.id}`) ? 'non-detect THC' : 'trace THC within the 0.3% federal limit';
+const perMgRaw = priceOf(product) / 9000;
+const perMgFmt = perMgRaw.toFixed(perMgRaw < 0.01 ? 4 : 3).replace(/0+$/, '').replace(/\.$/, '');
+const pinfo = {
+  id: product.id,
+  label: productName(product),
+  price: fmt(priceOf(product)),
+  perMg: perMgFmt,
+  per1000: (priceOf(product) / 9).toFixed(2),
+  perDropCost: (perMgRaw * (lipo ? 7.5 : 15)).toFixed(2),
+  mg: '9,000mg',
+  volume: lipo ? '60ml (2 fl oz)' : '30ml (1 fl oz)',
+  perMl: lipo ? '150mg' : '300mg',
+  perDrop: lipo ? '7.5mg' : '15mg',
+  carrier: lipo ? 'a liposomal phospholipid carrier' : 'an MCT oil base',
+  thc: thcLine,
+  catName: catName.toLowerCase(),
+  brand: site.brand,
+  citySuffix: site.city ? `${site.city}, ${site.state_abbr || ''}` : null,
+};
+const extraSections = productExtra(pinfo, site);
 // Нові сайти мережі ще не мають власного голосу — беремо нейтральний default
 const pick = (o) => o[SITE_KEY] ?? o.default;
+// Галочки під ціною — варіанти per сайт
+const checks = pick({
+  tucson: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Batch COA on request by batch number'],
+  sacto: ['✓ Postage computed at checkout for your address', '✓ 14-day return window · store-credit refund', '✓ Per-mg price computed from measured content'],
+  fresno: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Batch report matched to the label'],
+  default: ['✓ Tracking link emailed after shipment', '✓ 14-day return window · store-credit refund', '✓ Third-party lab tested'],
+});
 
 const siteIntro = pick({
   fresno: `This listing exists because its paperwork passed. Before a single bottle of this ${catName} reaches the shop, the batch documentation goes through six fixed checks — supplier lot records, CO2 extraction records, the third-party cannabinoid potency panel, the safety screen, the label-claim match, and the batch number printed on the bottle itself. The ${fmt(priceOf(product))} price is attached to a specific batch, not a general product line, and the Certificate of Analysis for your batch is available on request.`,
@@ -121,7 +152,7 @@ const jsonLd = siteUrl
       </div>
 
       <div>
-        <h1 class="text-3xl md:text-4xl font-bold tracking-tight leading-tight">{productName(product)}</h1>
+        <h1 class="text-3xl md:text-4xl font-bold tracking-tight leading-tight">{productName(product)} — {site.brand}</h1>
         <p class="mt-4 text-lg opacity-70">{shortOf(product)}</p>
         <p class="mt-6 text-3xl font-bold">{fmt(priceOf(product))}</p>
         <div class="mt-6 flex gap-3 flex-wrap">
@@ -131,9 +162,7 @@ const jsonLd = siteUrl
           <a href="/shipping-returns/" class="btn-hard btn-hard--ghost btn-hard--lg">Shipping & Returns</a>
         </div>
         <div class="mt-6 space-y-1 text-sm opacity-60">
-          <p>✓ Tracking link emailed after shipment</p>
-          <p>✓ 14-day return window · store-credit refund</p>
-          <p>✓ Third-party lab tested</p>
+          {checks.map((c) => <p>{c}</p>)}
         </div>
         <p class="mt-6 text-sm leading-relaxed opacity-80">{siteIntro}</p>
       </div>
@@ -144,6 +173,17 @@ const jsonLd = siteUrl
         <h2 class="text-2xl font-bold tracking-tight mb-4">Product Details</h2>
         <Fragment set:html={descriptionHtml} />
       </article>
+    )}
+
+    {extraSections.length > 0 && (
+      <div class="mt-14 max-w-3xl">
+        {extraSections.map((s) => (
+          <div class="mt-10">
+            <h2 class="text-2xl font-bold tracking-tight">{s.h2}</h2>
+            {s.p && <p class="mt-4 leading-relaxed opacity-80">{s.p}</p>}
+          </div>
+        ))}
+      </div>
     )}
   </section>
 </BaseLayout>

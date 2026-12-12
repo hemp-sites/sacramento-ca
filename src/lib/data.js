@@ -1141,3 +1141,6 @@ export function productAlt(p) {
   const n = productName(p).replace(/^Hemp Therapies\s*/i, '');
   return `${site.brand} — ${n}`;
 }
+
+// видима назва товару (підпис/бейдж): чужий бренд "Hemp Therapies" замінюємо на свій бренд
+export const brandedName = (p) => productName(p).replace(/^Hemp Therapies\s*/i, site.brand + ' ');

@@ -12,7 +12,8 @@ export function getStaticPaths() {
 }
 
 const { cat } = Astro.props;
-const h1 = citySuffix ? `${cat.title} in ${citySuffix}` : cat.title;
+// H1 включає бренд сайту: сторінки клонів (sacto-ca vs sacramento-ca) мають різні H1
+const h1 = `${cat.title} — ${site.brand}`;
 const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
 const jsonLd = siteUrl
   ? [

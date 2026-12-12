@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName } from '../lib/data.js';
+import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName, brandedName } from '../lib/data.js';
 import { homeExtra } from '../lib/sitecontent.js';
 import HomeLabsheet from '../components/home/HomeLabsheet.astro';
 import HomeShelf from '../components/home/HomeShelf.astro';
@@ -27,6 +27,9 @@ const marquee = [
   'Tracking on every order',
   '14-day return window',
 ];
+// Порядок marquee обертається per сайт (детерміновано за SITE_KEY)
+const _h = (s) => { let x = 0; for (const ch of s) x = (x * 31 + ch.charCodeAt(0)) | 0; return Math.abs(x); };
+const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee.slice(0, _h(SITE_KEY) % marquee.length));
 ---
 
 <BaseLayout title={citySuffix ? `${site.brand} — CBD Oil in ${citySuffix}` : `${site.brand} — Premium CBD Oil`} description={site.hero?.subtitle}>
@@ -69,7 +72,7 @@ const marquee = [
         </div>
         {heroProduct && (
           <div class="hero-badge absolute -bottom-4 -right-2 bg-primary text-primary-content px-4 py-2 font-display text-sm font-semibold shadow-[4px_4px_0_0_var(--color-secondary)]">
-            {heroProduct.name.split('|')[0].trim()}
+            {brandedName(heroProduct)}
           </div>
         )}
       </div>
@@ -82,7 +85,7 @@ const marquee = [
     <div class="marquee-track">
       {[0, 1].map(() => (
         <div class="flex shrink-0">
-          {marquee.map((m) => (
+          {marqueeRot.map((m) => (
             <span class="flex items-center gap-3 px-6 text-xs font-bold uppercase tracking-[0.2em] whitespace-nowrap">
               <svg width="10" height="10" viewBox="0 0 24 24" class="text-secondary" fill="currentColor" aria-hidden="true"><rect x="8" y="8" width="8" height="8"/></svg>
               {m}
