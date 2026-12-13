@@ -50,8 +50,8 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           {site.hero?.title_prefix}<br/>
           <span class="title-underline">{site.hero?.title_highlight}</span>
         </h1>
-        <p class="rise rise-3 mt-6 text-lg opacity-70 max-w-xl">{site.hero?.subtitle}</p>
-        {site.intro && <p class="rise rise-3 mt-4 opacity-55 max-w-xl text-base">{site.intro}</p>}
+        <p class="rise rise-3 mt-6 text-lg opacity-70">{site.hero?.subtitle}</p>
+        {site.intro && <p class="rise rise-3 mt-4 opacity-55 text-base">{site.intro}</p>}
         <div class="rise rise-4 mt-8 flex gap-4 flex-wrap">
           <a href="/products/" class="btn-hard">Shop Products
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -388,7 +388,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
   {homeSections.length > 0 && (
     <section class="shell py-16 border-t-2 border-base-content/10">
       {homeSections.map((s) => (
-        <div class="mt-10 max-w-3xl">
+        <div class="mt-10 w-full">
           <h2 class="text-2xl font-bold tracking-tight">{s.h2}</h2>
           {s.p && <p class="mt-4 leading-relaxed opacity-80">{s.p}</p>}
           {s.list && (

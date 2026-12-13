@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import YAML from 'yaml';
 import { customDistricts, customProducts, customCategories } from './customtext.js';
 import { scrubText, scrubSections } from './ct-phrases.js';
+import { homeLongAll, catLongAll } from './ct-long-all.js';
 
 // recheck6/recheck7: replace the canonical shared clauses (FDA/returns/COA/
 // serving/shipping) embedded in the prose above with this site's unique
@@ -664,7 +665,8 @@ export function homeExtra(site) {
   ];
   const sections = slots.map((slot, i) => slot.variants[(siteOff + i) % slot.variants.length].render(c));
   const rotN = strHash(`${SITE_KEY}|home|order`) % sections.length;
-  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  const base = scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  return base.concat(scr(homeLongAll[SITE_KEY] || []));
 }
 
 // ---------------------------------------------------------------------------
@@ -923,7 +925,7 @@ const CAT_INTRO = {
 
 export function categoryExtra(cat, site) {
   const custom = customCategories[SITE_KEY]?.[cat.slug];
-  if (custom) return scr(custom);
+  if (custom) return scr(custom).concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || []));
   const geo = (site.geo || 'us').toLowerCase();
   const sym = (readYaml('products.yaml').currency || {})[geo] === 'AUD' ? 'A$' : '$';
   const items = (cat.products || []).map((p) => {
@@ -970,7 +972,8 @@ export function categoryExtra(cat, site) {
 
   const sections = [intro, products, doc];
   const rotN = seed('order') % sections.length;
-  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  const base = scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  return base.concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || []));
 }
 
 // ---------------------------------------------------------------------------

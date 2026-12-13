@@ -3,7 +3,7 @@ import '../styles/global.css';
 import '../styles/themes.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
-import { site, siteUrl, themeName, themeVars, layoutName, LAYOUT_DARK, fontFamilies } from '../lib/data.js';
+import { site, siteUrl, themeName, themeVars, layoutName, LAYOUT_DARK, fontFamilies, SITE_KEY } from '../lib/data.js';
 
 interface Props {
   title: string;
@@ -61,7 +61,7 @@ const allLd = [...baseLd, ...jsonLd];
     <meta name="twitter:description" content={desc} />
     {ogImg && <meta name="twitter:image" content={ogImg} />}
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={`/favicon-${SITE_KEY}.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href={`https://fonts.googleapis.com/css2?family=${fontFamilies()}&display=swap`} rel="stylesheet" />

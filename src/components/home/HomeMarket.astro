@@ -22,7 +22,7 @@ const cardName = (p) => productName(p)
 </div>
 <div class="wrap">
 <div class="vhero"><div class="kicker">{home.kicker}</div>
-<h1>{home.marketH}</h1>
+<h1>{site.brand}</h1>
 <p class="lede">{home.marketP}</p></div>
 <div class="tbl"><div class="tr head"><span>SKU</span><span>Listing</span><span>Status</span><span style="text-align:right">Price</span><span style="text-align:right">$/mg measured</span><span></span></div>
 {products.map((p, i) => (
@@ -50,7 +50,7 @@ const cardName = (p) => productName(p)
 .kicker{font-size:12px;letter-spacing:.28em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;margin-bottom:20px}
 h1{font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:1.05;letter-spacing:-.02em;color:#fff;max-width:22ch}
 h1 b{color:var(--m-accent,#3ddc84)}
-.lede{margin-top:20px;color:var(--m-muted2,#8a9799);max-width:60ch;line-height:1.7}
+.lede{margin-top:20px;color:var(--m-muted2,#8a9799);line-height:1.7}
 .tbl{margin:34px 0 20px;border:1px solid var(--m-panel,#1e262c);overflow-x:auto}
 .tr{display:grid;grid-template-columns:44px minmax(0,1fr) 130px 110px 120px 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--m-panel,#1e262c)}
 .tr:last-child{border-bottom:0}

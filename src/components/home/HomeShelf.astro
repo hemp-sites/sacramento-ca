@@ -18,7 +18,7 @@ const cardName = (p) => productName(p)
 <div class="wrap">
 <div class="vhero">
   <div><span class="vbadge">✓ Tracked delivery across {site.city}, {site.state_abbr}</span>
-  <h1>{home.shelfH}</h1>
+  <h1>{site.brand}</h1>
   <p class="lede">{home.shelfP}</p></div>
   <div class="dropper">
     <svg viewBox="0 0 190 360" width="185" role="img" aria-label="Marked dropper">
@@ -59,7 +59,7 @@ const cardName = (p) => productName(p)
 .vhero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding:48px 0 36px}
 h1{font-family:'Fraunces',serif;font-size:64px;line-height:1.02;letter-spacing:-.015em}
 h1 span{color:var(--s-accent,#b3542e);font-style:italic}
-.lede{margin-top:18px;font-size:17px;color:var(--s-muted,#5c574d);max-width:46ch}
+.lede{margin-top:18px;font-size:17px;color:var(--s-muted,#5c574d);}
 .vbadge{display:inline-block;background:var(--s-sand,#e7ddc8);border:1.5px solid var(--s-olive,#6b5b34);padding:7px 16px;font-size:13px;font-weight:600;color:var(--s-olive,#6b5b34);margin-bottom:20px;letter-spacing:.04em}
 .dropper{justify-self:center}
 .shelfzone{padding:30px 0 70px}

@@ -14,7 +14,7 @@ const productsIndex = scrubText(svc.productsIndex, SITE_KEY);
   <section class="max-w-6xl mx-auto px-4 py-12">
     <h1 class="text-4xl font-bold tracking-tight">All Products — {site.brand}</h1>
     <p class="mt-2 opacity-70">{products.length} products · {productsIndex}</p>
-    {site.intro && <p class="mt-4 max-w-2xl leading-relaxed opacity-80">{site.intro}</p>}
+    {site.intro && <p class="mt-4 leading-relaxed opacity-80">{site.intro}</p>}
 
     <!-- Фільтр: чистий JS по data-category, без фреймворку -->
     <div class="mt-8 flex flex-wrap gap-2" id="cat-filter">

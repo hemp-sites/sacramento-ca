@@ -13,7 +13,7 @@ export function getStaticPaths() {
 
 const { loc } = Astro.props;
 const cats = catalogEnabled ? categories() : [];
-const featured = catalogEnabled ? products.slice(0, 4) : [];
+const featured = catalogEnabled ? products : [];
 const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug).slice(0, 12);
 const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
@@ -137,6 +137,16 @@ const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '
       </div>
     )}
   </section>
+
+  {catalogEnabled && featured.length > 0 && (
+    <section class="max-w-6xl mx-auto px-4 pb-12">
+      <h2 class="text-2xl font-bold tracking-tight">The full catalog delivered to {loc.name}</h2>
+      <p class="mt-3 leading-relaxed opacity-70">All eight 9,000mg oils ship to {area} on the terms above. Prices are the same as everywhere on this site, printed to the cent on each card.</p>
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {featured.map((p) => (<ProductCard product={p} />))}
+      </div>
+    </section>
+  )}
 
   <section class="max-w-6xl mx-auto px-4 pb-16">
     {!shellShipCovered && (

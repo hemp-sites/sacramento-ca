@@ -28,7 +28,7 @@ const slots = products.map((p, i) => ({
 <div class="wrap">
 <div class="vhero">
   <div><div class="kicker">{home.kicker}</div>
-  <h1>{home.ctaH}</h1>
+  <h1>{site.brand}</h1>
   <p class="lede">{home.ctaP}</p>
   <p class="mono" style="margin-top:24px;font-size:12px;color:var(--a-accent,#d8a548);letter-spacing:.1em">▶ SELECT A PRODUCT — THE PANEL SHOWS PRICE AND PRICE PER MG</p></div>
   <div class="machine" data-slots={JSON.stringify(slots)}>
@@ -66,7 +66,7 @@ const slots = products.map((p, i) => ({
 .kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:var(--a-accent,#d8a548);text-transform:uppercase;margin-bottom:18px}
 h1{font-size:58px;line-height:1.04;font-weight:800;letter-spacing:-.02em;color:#fff}
 h1 span{color:var(--a-accent,#d8a548)}
-.lede{margin-top:20px;color:var(--a-muted,#9aa09a);font-size:16px;line-height:1.7;max-width:46ch}
+.lede{margin-top:20px;color:var(--a-muted,#9aa09a);font-size:16px;line-height:1.7;line-height:1.7}
 .vhero .mono{font-family:'JetBrains Mono',monospace}
 .machine{border:4px solid var(--a-line,#3a4048);border-radius:14px;background:linear-gradient(var(--a-panel1,#232830),var(--a-panel2,#1b2027));box-shadow:0 30px 60px -30px #000, inset 0 1px 0 var(--a-hi,#4a5158);padding:26px 26px 20px}
 .machine .head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--a-line,#3a4048);padding-bottom:14px;margin-bottom:20px}
