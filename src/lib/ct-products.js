@@ -180,7 +180,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "What is in the bottle",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil sold by Omaha CBD Oil is a full-spectrum CBD extract in liposomal, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $129.95."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil sold by Omaha CBD Oil is a full-spectrum CBD extract in liposomal oil, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $129.95."
       },
       {
         "h2": "How the content is verified",
@@ -194,7 +194,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "What is in the bottle",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil sold by Omaha CBD Oil is a broad-spectrum CBD extract in liposomal, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $135.90."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil sold by Omaha CBD Oil is a broad-spectrum CBD extract in liposomal oil, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $135.90."
       },
       {
         "h2": "How the content is verified",
@@ -208,7 +208,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "What is in the bottle",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil sold by Omaha CBD Oil is a CBG-rich full-spectrum extract in liposomal, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $139.90."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil sold by Omaha CBD Oil is a CBG-rich full-spectrum extract in liposomal oil, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $139.90."
       },
       {
         "h2": "How the content is verified",
@@ -222,7 +222,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "What is in the bottle",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate sold by Omaha CBD Oil is a CBN isolate in liposomal, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $145.90."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate sold by Omaha CBD Oil is a CBN isolate in liposomal oil, filled to 60ml (2oz). That works out to 9,000mg per bottle, 150mg per ml and 7.5mg per drop. It is listed at $145.90."
       },
       {
         "h2": "How the content is verified",
@@ -298,7 +298,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this full-spectrum CBD extract in liposomal (60ml (2oz), $129.95)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this full-spectrum CBD extract in liposomal oil (60ml (2oz), $129.95)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -312,7 +312,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this broad-spectrum CBD extract in liposomal (60ml (2oz), $135.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this broad-spectrum CBD extract in liposomal oil (60ml (2oz), $135.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -326,7 +326,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBG-rich full-spectrum extract in liposomal (60ml (2oz), $139.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBG-rich full-spectrum extract in liposomal oil (60ml (2oz), $139.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -340,7 +340,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBN isolate in liposomal (60ml (2oz), $145.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBN isolate in liposomal oil (60ml (2oz), $145.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -408,7 +408,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "This product's makeup",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil from Louisville CBD Oil comes as liposomal (a full-spectrum CBD extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $129.95."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil from Louisville CBD Oil comes as a liposomal oil (a full-spectrum CBD extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $129.95."
       },
       {
         "h2": "Batch-level documentation",
@@ -422,7 +422,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "This product's makeup",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil from Louisville CBD Oil comes as liposomal (a broad-spectrum CBD extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $135.90."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil from Louisville CBD Oil comes as a liposomal oil (a broad-spectrum CBD extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $135.90."
       },
       {
         "h2": "Batch-level documentation",
@@ -436,7 +436,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "This product's makeup",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil from Louisville CBD Oil comes as liposomal (a CBG-rich full-spectrum extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $139.90."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil from Louisville CBD Oil comes as a liposomal oil (a CBG-rich full-spectrum extract) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $139.90."
       },
       {
         "h2": "Batch-level documentation",
@@ -450,7 +450,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "This product's makeup",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate from Louisville CBD Oil comes as liposomal (a CBN isolate) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $145.90."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate from Louisville CBD Oil comes as a liposomal oil (a CBN isolate) in a 60ml (2oz) bottle holding 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $145.90."
       },
       {
         "h2": "Batch-level documentation",
@@ -750,7 +750,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Product specifics",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil is a full-spectrum CBD extract in liposomal, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $129.95."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil is a full-spectrum CBD extract in liposomal oil, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $129.95."
       },
       {
         "h2": "Lab report on request",
@@ -764,7 +764,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Product specifics",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil is a broad-spectrum CBD extract in liposomal, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $135.90."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil is a broad-spectrum CBD extract in liposomal oil, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $135.90."
       },
       {
         "h2": "Lab report on request",
@@ -778,7 +778,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Product specifics",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil is a CBG-rich full-spectrum extract in liposomal, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $139.90."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil is a CBG-rich full-spectrum extract in liposomal oil, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $139.90."
       },
       {
         "h2": "Lab report on request",
@@ -792,7 +792,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Product specifics",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate is a CBN isolate in liposomal, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $145.90."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate is a CBN isolate in liposomal oil, 60ml (2oz) per bottle, with 9,000mg total content — 150mg per ml, 7.5mg per drop. Raleigh CBD Oil lists it at $145.90."
       },
       {
         "h2": "Lab report on request",
@@ -1434,7 +1434,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Product breakdown",
-        "p": "On this storefront the 9,000mg Full Spectrum Liposomal CBD Oil appears as liposomal (a full-spectrum CBD extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $129.95."
+        "p": "On this storefront the 9,000mg Full Spectrum Liposomal CBD Oil appears as a liposomal oil (a full-spectrum CBD extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $129.95."
       },
       {
         "h2": "Certificate on request",
@@ -1448,7 +1448,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Product breakdown",
-        "p": "On this storefront the 9,000mg Broad Spectrum Liposomal CBD Oil appears as liposomal (a broad-spectrum CBD extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $135.90."
+        "p": "On this storefront the 9,000mg Broad Spectrum Liposomal CBD Oil appears as a liposomal oil (a broad-spectrum CBD extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $135.90."
       },
       {
         "h2": "Certificate on request",
@@ -1462,7 +1462,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Product breakdown",
-        "p": "On this storefront the 9,000mg Liposomal CBG-Rich Extract Oil appears as liposomal (a CBG-rich full-spectrum extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $139.90."
+        "p": "On this storefront the 9,000mg Liposomal CBG-Rich Extract Oil appears as a liposomal oil (a CBG-rich full-spectrum extract), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $139.90."
       },
       {
         "h2": "Certificate on request",
@@ -1476,7 +1476,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Product breakdown",
-        "p": "On this storefront the 9,000mg Liposomal CBN Oil Isolate appears as liposomal (a CBN isolate), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $145.90."
+        "p": "On this storefront the 9,000mg Liposomal CBN Oil Isolate appears as a liposomal oil (a CBN isolate), 60ml (2oz) per bottle, 9,000mg total content — 150mg per ml and 7.5mg per drop. The price shown is $145.90."
       },
       {
         "h2": "Certificate on request",

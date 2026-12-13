@@ -837,7 +837,7 @@ export const aboutFacts = {
   albuquerque: [
     {
       h2: 'The catalog behind Albuquerque CBD Oil',
-      p: 'The whole shelf is eight cannabinoid oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD, CBG and CBN, in a 30ml MCT format at 300mg per ml or a 60ml liposomal format at 150mg per ml. Every product page prints its exact price with cents, and every batch carries a Certificate of Analysis available on request by the batch number printed on the bottle.',
+      p: 'The whole shelf is eight cannabinoid oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD, CBG and CBN, in a 30ml MCT format at 300mg per ml or a 60ml liposomal format at 150mg per ml. Every product page prints its exact price to the cent, and every batch carries a Certificate of Analysis available on request by the batch number printed on the bottle.',
     },
     {
       h2: 'How an order reaches Albuquerque',
@@ -859,7 +859,7 @@ export const aboutFacts = {
   coloradosprings: [
     {
       h2: 'What Colorado Springs CBD Oil stocks',
-      p: 'Eight oils make up the entire catalog, all 9,000mg per bottle: full spectrum and broad spectrum CBD plus CBG and CBN. Half are 30ml MCT bottles at 300mg per ml, half are 60ml liposomal bottles at 150mg per ml, and each product card shows its price with cents — from $79.95 up to $145.90 across the shelf. Every batch COA is available on request by batch number.',
+      p: 'Eight oils make up the entire catalog, all 9,000mg per bottle: full spectrum and broad spectrum CBD plus CBG and CBN. Half are 30ml MCT bottles at 300mg per ml, half are 60ml liposomal bottles at 150mg per ml, and each product card shows its price to the cent — from $79.95 up to $145.90 across the shelf. Every batch COA is available on request by batch number.',
     },
     {
       h2: 'Delivery terms for Colorado Springs orders',
@@ -925,7 +925,7 @@ export const aboutFacts = {
   longbeach: [
     {
       h2: 'Inside the Long Beach CBD Oil catalog',
-      p: 'The full range is eight cannabinoid oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — in two carriers: MCT oil 30ml at 300mg per ml and liposomal 60ml at 150mg per ml. Each product page prints its price with cents, and the batch number on the bottle unlocks its Certificate of Analysis on request.',
+      p: 'The full range is eight cannabinoid oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — in two carriers: MCT oil 30ml at 300mg per ml and liposomal 60ml at 150mg per ml. Each product page prints its price to the cent, and the batch number on the bottle unlocks its Certificate of Analysis on request.',
     },
     {
       h2: 'Delivery terms to Long Beach, CA',
@@ -947,7 +947,7 @@ export const aboutFacts = {
   louisville: [
     {
       h2: 'The Louisville CBD Oil range',
-      p: 'The catalog holds eight oils, all 9,000mg per bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT bottles are 30ml at 300mg per ml (15mg per drop), liposomal bottles are 60ml at 150mg per ml (7.5mg per drop), and every product card carries its exact price with cents. The batch COA for any bottle is available on request by batch number.',
+      p: 'The catalog holds eight oils, all 9,000mg per bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT bottles are 30ml at 300mg per ml (15mg per drop), liposomal bottles are 60ml at 150mg per ml (7.5mg per drop), and every product card carries its exact price to the cent. The batch COA for any bottle is available on request by batch number.',
     },
     {
       h2: 'Shipping to Louisville, KY',
@@ -1013,7 +1013,7 @@ export const aboutFacts = {
   sacramento: [
     {
       h2: 'The Sacramento CBD Oil lineup',
-      p: 'The entire range is eight oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — split between 30ml MCT bottles at 300mg per ml and 60ml liposomal bottles at 150mg per ml. Every product page prints its price with cents, and the batch number on the label unlocks that batch\'s Certificate of Analysis on request.',
+      p: 'The entire range is eight oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — split between 30ml MCT bottles at 300mg per ml and 60ml liposomal bottles at 150mg per ml. Every product page prints its price to the cent, and the batch number on the label unlocks that batch\'s Certificate of Analysis on request.',
     },
     {
       h2: 'Delivery terms for Sacramento, CA',
@@ -1079,7 +1079,7 @@ export const aboutFacts = {
   tulsa: [
     {
       h2: 'Inside the Tulsa CBD Oil catalog',
-      p: 'The range is eight cannabinoid oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — in 30ml MCT bottles at 300mg per ml or 60ml liposomal bottles at 150mg per ml. Every card prints its price with cents, and every bottle\'s batch number keys its Certificate of Analysis, available on request.',
+      p: 'The range is eight cannabinoid oils at 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN — in 30ml MCT bottles at 300mg per ml or 60ml liposomal bottles at 150mg per ml. Every card prints its price to the cent, and every bottle\'s batch number keys its Certificate of Analysis, available on request.',
     },
     {
       h2: 'Shipping to Tulsa, OK',
@@ -1101,7 +1101,7 @@ export const aboutFacts = {
   virginiabeach: [
     {
       h2: 'The Virginia Beach CBD Oil range',
-      p: 'The catalog is eight oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT versions are 30ml at 300mg per ml (15mg per drop), liposomal versions are 60ml at 150mg per ml (7.5mg per drop), and each product page shows its exact price with cents. The batch number on any bottle unlocks its Certificate of Analysis on request.',
+      p: 'The catalog is eight oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT versions are 30ml at 300mg per ml (15mg per drop), liposomal versions are 60ml at 150mg per ml (7.5mg per drop), and each product page shows its exact price to the cent. The batch number on any bottle unlocks its Certificate of Analysis on request.',
     },
     {
       h2: 'Delivery terms to Virginia Beach, VA',

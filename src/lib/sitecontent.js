@@ -439,7 +439,7 @@ const CATALOG = {
       needs: ['priceMin', 'priceMax'],
       render: (c, k) => ({
         h2: 'Two formats, one strength',
-        p: `All eight oils hold 9,000mg of cannabinoids per bottle; what differs between them is the compound and the carrier. MCT oil versions measure 300mg per ml in a 30ml bottle, liposomal versions 150mg per ml in a 60ml bottle, and each product card prints its own price with cents — across the catalog that range is ${c.priceMin} to ${c.priceMax}. Orders to ${c.name}, ${c.st} can mix formats freely in a single checkout — the same is true for ${c.towns(k)}.`,
+        p: `All eight oils hold 9,000mg of cannabinoids per bottle; what differs between them is the compound and the carrier. MCT oil versions measure 300mg per ml in a 30ml bottle, liposomal versions 150mg per ml in a 60ml bottle, and each product card prints its own price to the cent — across the catalog that range is ${c.priceMin} to ${c.priceMax}. Orders to ${c.name}, ${c.st} can mix formats freely in a single checkout — the same is true for ${c.towns(k)}.`,
       }),
     },
     {
@@ -475,7 +475,7 @@ const CATALOG = {
       needs: [],
       render: (c, k) => ({
         h2: 'Eight oils, one price list',
-        p: `The catalog delivered to ${c.name}, ${c.st} is the full shelf of eight oils at 9,000mg per bottle. Each product page prints its own price with cents and its format — MCT 30ml at 300mg per ml or liposomal 60ml at 150mg per ml — so the card, not this paragraph, is the place to compare.`,
+        p: `The catalog delivered to ${c.name}, ${c.st} is the full shelf of eight oils at 9,000mg per bottle. Each product page prints its own price to the cent and its format — MCT 30ml at 300mg per ml or liposomal 60ml at 150mg per ml — so the card, not this paragraph, is the place to compare.`,
       }),
     },
     {
@@ -611,7 +611,7 @@ export function homeExtra(site) {
           needs: ['priceMin'],
           render: () => ({
             h2: 'A deliberately small catalog',
-            p: `${c.brand} serves ${c.citySuffix} with eight cannabinoid oils, 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN. Every batch's Certificate of Analysis is available on request keyed to the batch number printed on the bottle, and each product card prints its price with cents, from ${c.priceMin} to ${c.priceMax} across the shelf.`,
+            p: `${c.brand} serves ${c.citySuffix} with eight cannabinoid oils, 9,000mg per bottle — full spectrum and broad spectrum CBD, CBG and CBN. Every batch's Certificate of Analysis is available on request keyed to the batch number printed on the bottle, and each product card prints its price to the cent, from ${c.priceMin} to ${c.priceMax} across the shelf.`,
           }),
         },
         {
@@ -717,7 +717,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Choosing within this category',
-        p: `Compare the two product cards below: same 9,000mg, different carrier and bottle size. The honest comparison is price divided by content — each card prints its price with cents, so the per-mg figure for either bottle is its price over 9,000mg.`,
+        p: `Compare the two product cards below: same 9,000mg, different carrier and bottle size. The honest comparison is price divided by content — each card prints its price to the cent, so the per-mg figure for either bottle is its price over 9,000mg.`,
       }),
     },
     {
@@ -948,7 +948,7 @@ export function categoryExtra(cat, site) {
     { h2: `The ${cat.title} products, itemized`, p: `Below is the complete ${cat.title.toLowerCase()} selection — ${cat.products.length} product${cat.products.length === 1 ? '' : 's'}, 9,000mg per bottle, each with the batch number on the label and its Certificate of Analysis available on request. The price next to each name is the checkout price:`, list: items },
     { h2: 'Choose from this category', p: `The products in ${cat.title} are listed below with their current prices. ${cat.products.length === 2 ? 'One is the 30ml MCT bottle at 300mg per ml, the other the 60ml liposomal bottle at 150mg per ml — same 9,000mg total.' : 'Each card carries format, strength and price.'} Delivery terms are identical for all of them:`, list: items },
     { h2: `Everything in ${cat.title}, with prices`, p: `${cat.products.length} product${cat.products.length === 1 ? '' : 's'} make up this category${catRange ? `, with prices from ${catRange}` : ''}. Names and prices below are exactly what appears on the product pages and at checkout:`, list: items },
-    { h2: 'The category at a glance', p: `For ${cat.title.toLowerCase()}, this shop lists ${cat.products.length} product${cat.products.length === 1 ? '' : 's'} — the full range of this category, not a sample. Each entry below shows the product name and its price with cents; batch COA available on request for any of them:`, list: items },
+    { h2: 'The category at a glance', p: `For ${cat.title.toLowerCase()}, this shop lists ${cat.products.length} product${cat.products.length === 1 ? '' : 's'} — the full range of this category, not a sample. Each entry below shows the product name and its price to the cent; batch COA available on request for any of them:`, list: items },
     { h2: `Prices in the ${cat.title} category`, p: `${catRange ? `Within ${cat.title.toLowerCase()} the prices run ${catRange}. ` : ''}The list below is the authoritative one — product name plus exact price, matching the product pages:`, list: items },
     { h2: 'Stock list for this category', p: `The ${cat.title} stock list is short on purpose: ${cat.products.length} product${cat.products.length === 1 ? '' : 's'}, every one a 9,000mg bottle whose batch documentation is checked before listing. Names and checkout prices:`, list: items },
   ];

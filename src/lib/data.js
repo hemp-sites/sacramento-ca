@@ -231,10 +231,10 @@ const defaultFaqRaw = [
   {
     q: 'How fast do you ship, and what is the return policy?',
     a: VA({
-      fresno: 'Orders dispatch usually within 2 business days; Shipping is calculated at checkout and runs 2 to 7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
+      fresno: 'Orders dispatch usually within 2 business days; shipping is calculated at checkout and runs 2 to 7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
       sacramento: 'The logistics numbers: usually dispatched within 2 business days, 2 to 7 days in transit, shipping calculated at checkout, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the return window (store-credit refund) — the terms are on the Shipping & Returns page.',
       clovis: 'We pack and hand off your order within 2 business days, and Shipping is calculated at checkout and usually lands in 2 to 7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a refund. Details live on the Shipping & Returns page.',
-      default: 'Orders are packed and usually dispatched within 2 business days; Shipping is calculated at checkout and usually takes 2 to 7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
+      default: 'Orders are packed and usually dispatched within 2 business days; shipping is calculated at checkout and usually takes 2 to 7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
     }),
   },
   {
@@ -717,7 +717,7 @@ const faqBlock = (subject) => {
     tucson: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Go low and steady: the smallest serving printed on the label, held at the same amount for two weeks before you change anything. For scale — the 9,000mg bottles run 300mg per ml (about 15mg a drop) in MCT formats and 150mg per ml (7.5mg a drop) in liposomal, so one bottle covers months of small servings. Label information, not medical advice — check with your doctor if you take prescriptions.',
+        p: 'Go low and steady: the smallest serving printed on the label, held at the same amount for two weeks before you change anything. For scale — the 9,000mg bottles run 300mg per ml (about 15mg a drop) in MCT formats and 150mg per ml (7.5mg a drop) in liposomal oil, so one bottle covers months of small servings. Label information, not medical advice — check with your doctor if you take prescriptions.',
       },
       {
         h2: 'Is there a lab report for every batch?',
@@ -759,7 +759,7 @@ const faqBlock = (subject) => {
     clovis: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Go small at first: the smallest serving printed on the label, kept the same for a couple of weeks, then adjusted if you feel like it. For scale — our 9,000mg bottles hold 300mg per ml in the MCT versions (about 15mg a drop) or 150mg per ml in liposomal (7.5mg a drop), so one bottle goes a long way at modest servings. That is label info, not medical advice — loop in your doctor if you take prescriptions.',
+        p: 'Go small at first: the smallest serving printed on the label, kept the same for a couple of weeks, then adjusted if you feel like it. For scale — our 9,000mg bottles hold 300mg per ml in the MCT versions (about 15mg a drop) or 150mg per ml in liposomal oil (7.5mg a drop), so one bottle goes a long way at modest servings. That is label info, not medical advice — loop in your doctor if you take prescriptions.',
       },
       {
         h2: 'Is there a lab report for every batch?',
