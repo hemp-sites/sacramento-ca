@@ -490,7 +490,7 @@ export const clauseSets = {
     'Home Hub',
     'Start Page',
     'Main Hub',
-    'Home Root',
+    'Home',
     'Base Page',
     'Front Page',
     'Home Entry',
@@ -644,22 +644,18 @@ const SCRUB_RULES = [
 // rules (avoids "the the ..." / duplicated-clause artifacts).
 const COMBINED_RE = new RegExp(SCRUB_RULES.map(([re]) => `(${re.source})`).join('|'), 'gi');
 
+// AUDIT6 DECISION: the clause-scrubber (regex replacement of canonical phrases
+// with per-site variants inside arbitrary sentences) BROKE GRAMMAR network-wide
+// (~16% of sentences: missing subjects, double articles, orphaned fragments).
+// It is now DISABLED: scrubText/scrubSections return the text unchanged.
+// Uniqueness comes from the hand-written per-site files (ct-district-*,
+// ct-products, ct-categories, ct-service, ct-home, ct-locshell, ct-shell-products),
+// NOT from automated in-sentence substitution. Never re-enable in-sentence
+// substitution: it cannot be made grammatical by regex.
+
 export const scrubText = (text, siteKey) => {
   if (!text || typeof text !== 'string') return text;
-  const key = siteKey || SITE_KEY;
-  const result = text.replace(COMBINED_RE, (...args) => {
-    const groups = args.slice(1, 1 + SCRUB_RULES.length);
-    const idx = groups.findIndex((g) => g !== undefined);
-    if (idx < 0) return args[0];
-    const matched = groups[idx];
-    let rep = pick(clauseSets[SCRUB_RULES[idx][1]], key);
-    // keep sentence-case when the original match started uppercase
-    if (matched[0] === matched[0].toUpperCase() && matched[0] !== matched[0].toLowerCase()) {
-      rep = rep[0].toUpperCase() + rep.slice(1);
-    }
-    return rep;
-  });
-  return collapseRepeats(result);
+  return text;
 };
 
 // Post-pass: collapse immediate repeated word sequences left when a source

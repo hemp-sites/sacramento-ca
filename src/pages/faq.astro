@@ -7,7 +7,9 @@ import { scrubText } from '../lib/ct-phrases.js';
 const svc = serviceFor(SITE_KEY);
 const siteFaq = (site.faq || []).map((f) => ({ ...f, q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));
 const seen = new Set(siteFaq.map((f) => (f.q || '').toLowerCase()));
-const faqs = [...siteFaq, ...defaultFaq.filter((f) => f.q && !seen.has(f.q.toLowerCase()))];
+// audit6: "Is CBD legal in my state?" дублює site-питання "Is CBD legal in <State>?"
+const hasLegalQ = siteFaq.some((f) => /^is cbd legal in/i.test(f.q || ''));
+const faqs = [...siteFaq, ...defaultFaq.filter((f) => f.q && !seen.has(f.q.toLowerCase()) && !(hasLegalQ && /^is cbd legal in my state\??$/i.test(f.q)))];
 
 const jsonLd = siteUrl
   ? [
