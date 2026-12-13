@@ -105,7 +105,7 @@ export const serviceFacts = {
       "Returns must be requested within 14 days of delivery: product sealed and unused, refund as store credit, return postage paid by the customer. Batch Certificates of Analysis are provided on request against the batch number on the bottle."
     ],
     faqIntro: "{count} questions, answered factually — covering COAs, extraction and spectrum types, hemp law, shipping and returns. This is information, not medical advice; consult your physician for health decisions.",
-    productsIndex: "The full catalog is eight oils at 9,000mg per bottle, priced with cents. Each batch's COA is available on request by batch number. Postage is calculated at checkout, dispatch happens within 2 business days, and sealed, unused items can be returned within 14 days.",
+    productsIndex: "The full catalog is eight oils at 9,000mg per bottle, priced to the cent. Each batch's COA is available on request by batch number. Postage is calculated at checkout, dispatch happens within 2 business days, and sealed, unused items can be returned within 14 days.",
     locationsIndex: "We deliver to Kansas City and surrounding areas, and across the United States. Postage is shown at checkout, orders usually dispatch within 2 business days, and tracked transit runs 2 to 7 days."
   },
 
@@ -260,7 +260,7 @@ export const serviceFacts = {
       "Returns are accepted within 14 days of delivery — product sealed and unused, refund as store credit, return postage on the customer. COAs are provided on request by batch number from the label."
     ],
     faqIntro: "{count} questions, answered plainly — lab reports, extraction and spectrum, hemp law, shipping and returns. Information only, not medical advice; consult your physician for health decisions.",
-    productsIndex: "Eight oils at 9,000mg per bottle, all priced with cents. Batch COAs can be requested by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and the 14-day return window covers sealed, unused products.",
+    productsIndex: "Eight oils at 9,000mg per bottle, all priced to the cent. Batch COAs can be requested by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and the 14-day return window covers sealed, unused products.",
     locationsIndex: "Long Beach and nearby cities, plus nationwide delivery. Postage is shown at checkout, dispatch is usually within 2 business days, and tracked transit takes 2 to 7 days."
   },
 

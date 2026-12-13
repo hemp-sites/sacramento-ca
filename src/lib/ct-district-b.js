@@ -11,7 +11,7 @@ export const districtFacts = {
     "fountain-co": [
       { h2: "Fountain, Colorado: El Paso County, ZIP 80817", p: "Fountain is a city in El Paso County, Colorado, at the southern edge of the Colorado Springs metropolitan area, served by ZIP code 80817. The 2020 census counted 29,802 residents, and the city lies just north of Fort Carson along the I-25 corridor, with Security-Widefield and Colorado Springs to its north." },
       { h2: "Postage and transit for Fountain orders", p: "Postage for a Fountain address (80817) is calculated at checkout from weight, dimensions and address. Orders are dispatched within 2 business days and tracked for 2 to 7 days in transit; Security-Widefield to the north ships on the same terms." },
-      { h2: "The 9,000mg catalog delivered to Fountain", p: "All eight 9,000mg oils are deliverable to Fountain (80817): full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
+      { h2: "The 9,000mg catalog delivered to Fountain", p: "All eight 9,000mg oils are deliverable to Fountain (80817): full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
       { h2: "Returning an order from Fountain", p: "Within 14 days of the delivery date, a Fountain customer may return sealed, unused product. The refund is issued as store credit and the return postage is paid by the customer." },
     ],
     "monument-co": [
@@ -89,7 +89,7 @@ export const districtFacts = {
     "calhan-co": [
       { h2: "Calhan: small town in northeast El Paso County, ZIP 80808", p: "Calhan is a town in the rural northeastern corner of El Paso County, Colorado, served by ZIP code 80808, with a town population of roughly 700 and a wider ZIP area of about 7,000 people. It sits well east of the Colorado Springs metro core, near the Elbert County line." },
       { h2: "Postage and transit for Calhan orders", p: "Postage for a Calhan address (80808) is calculated at checkout from weight, dimensions and address. Dispatch is within 2 business days, and tracked transit runs 2 to 7 days." },
-      { h2: "Products for Calhan addresses", p: "The full catalog of eight oils at 9,000mg per bottle ships to Calhan: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
+      { h2: "Products for Calhan addresses", p: "The full catalog of eight oils at 9,000mg per bottle ships to Calhan: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
       { h2: "The 14-day return window for Calhan", p: "The 14-day return window runs from the delivery date: sealed, unused items only, refund as store credit, with the customer covering return postage." },
     ],
     "green-mountain-falls-co": [
@@ -109,7 +109,7 @@ export const districtFacts = {
     "broken-arrow-ok": [
       { h2: "Broken Arrow, Oklahoma: Tulsa County, ZIP 74012-74013", p: "Broken Arrow is a city in Tulsa County, Oklahoma, in the Tulsa metropolitan area southeast of downtown, served mainly by ZIP codes 74012 and 74013 (74013 is PO-box only). The 2020 census counted about 113,000 residents, and recent estimates place the city above 120,000, making it one of the largest suburbs of Tulsa." },
       { h2: "Postage and transit for Broken Arrow orders", p: "Postage for a Broken Arrow address (74012) is calculated at checkout from weight, dimensions and address. Orders are dispatched within 2 business days and tracked for 2 to 7 days in transit; Bixby to the south ships on the same schedule." },
-      { h2: "The 9,000mg catalog delivered to Broken Arrow", p: "All eight 9,000mg oils are deliverable to Broken Arrow in Tulsa County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
+      { h2: "The 9,000mg catalog delivered to Broken Arrow", p: "All eight 9,000mg oils are deliverable to Broken Arrow in Tulsa County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
       { h2: "Returning an order from Broken Arrow", p: "Within 14 days of the delivery date, a Broken Arrow customer may return sealed, unused product. The refund is issued as store credit and the return postage is paid by the customer." },
     ],
     "jenks-ok": [
@@ -169,7 +169,7 @@ export const districtFacts = {
     "glenpool-ok": [
       { h2: "Glenpool, Oklahoma: southern Tulsa County suburb, ZIP 74033", p: "Glenpool is a city in Tulsa County, Oklahoma, south of Tulsa in the Tulsa metropolitan statistical area, served by ZIP code 74033, which it shares with Catoosa. The 2020 census counted 13,691 residents." },
       { h2: "Postage and transit for Glenpool orders", p: "Postage for a Glenpool address (74033) is calculated at checkout from weight, dimensions and address. Dispatch is within 2 business days, and tracked transit runs 2 to 7 days." },
-      { h2: "The 9,000mg catalog for Glenpool", p: "The full catalog of eight oils at 9,000mg per bottle ships to Glenpool: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
+      { h2: "The 9,000mg catalog for Glenpool", p: "The full catalog of eight oils at 9,000mg per bottle ships to Glenpool: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
       { h2: "The 14-day return window for Glenpool", p: "The 14-day return window runs from the delivery date: sealed, unused items only, refund as store credit, with the customer covering return postage." },
     ],
     "coweta-ok": [
@@ -207,7 +207,7 @@ export const districtFacts = {
     "cary-nc": [
       { h2: "Cary, North Carolina: Wake County, ZIP 27511-27519", p: "Cary is a town in Wake County, North Carolina, west of Raleigh and part of the Raleigh-Cary metropolitan area and the Research Triangle, served by ZIP codes 27511, 27513, 27518 and 27519 (27512 is PO-box only). The 2020 census counted 174,721 residents." },
       { h2: "Postage and transit for Cary orders", p: "Postage for a Cary address (27511-27519) is calculated at checkout from weight, dimensions and address. Orders are dispatched within 2 business days and tracked for 2 to 7 days in transit; Apex to the southwest ships on the same schedule." },
-      { h2: "The 9,000mg catalog delivered to Cary", p: "All eight 9,000mg oils are deliverable to Cary in Wake County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
+      { h2: "The 9,000mg catalog delivered to Cary", p: "All eight 9,000mg oils are deliverable to Cary in Wake County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
       { h2: "Returning an order from Cary", p: "Within 14 days of the delivery date, a Cary customer may return sealed, unused product. The refund is issued as store credit and the return postage is paid by the customer." },
     ],
     "durham-nc": [
@@ -267,7 +267,7 @@ export const districtFacts = {
     "wendell-nc": [
       { h2: "Wendell, North Carolina: east of Raleigh, ZIP 27591", p: "Wendell is a town in Wake County, North Carolina, east of Raleigh with US-64 Business running through it and Zebulon to its east, served by ZIP code 27591, whose area population is about 24,700. The town counted 9,793 residents at the 2020 census." },
       { h2: "Postage and transit for Wendell orders", p: "Postage for a Wendell address (27591) is calculated at checkout from weight, dimensions and address. Dispatch is within 2 business days, and tracked transit runs 2 to 7 days." },
-      { h2: "The 9,000mg catalog for Wendell", p: "The full catalog of eight oils at 9,000mg per bottle ships to Wendell: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
+      { h2: "The 9,000mg catalog for Wendell", p: "The full catalog of eight oils at 9,000mg per bottle ships to Wendell: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
       { h2: "The 14-day return window for Wendell", p: "The 14-day return window runs from the delivery date: sealed, unused items only, refund as store credit, with the customer covering return postage." },
     ],
     "clayton-nc": [
@@ -299,7 +299,7 @@ export const districtFacts = {
     "signal-hill-ca": [
       { h2: "Signal Hill, California: enclave inside Long Beach, ZIP 90755", p: "Signal Hill is a city in Los Angeles County, California, completely surrounded by Long Beach and served by ZIP code 90755. The 2020 census counted 11,848 residents, and the hilltop area above the Rancho Los Alamitos lowlands gives the city its name." },
       { h2: "Postage and transit for Signal Hill orders", p: "Postage for a Signal Hill address (90755) is calculated at checkout from weight, dimensions and address. Orders are dispatched within 2 business days and tracked for 2 to 7 days in transit." },
-      { h2: "The 9,000mg catalog delivered to Signal Hill", p: "All eight 9,000mg oils are deliverable to Signal Hill in Los Angeles County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
+      { h2: "The 9,000mg catalog delivered to Signal Hill", p: "All eight 9,000mg oils are deliverable to Signal Hill in Los Angeles County: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for a batch is available on request by the batch number printed on the bottle." },
       { h2: "Returning an order from Signal Hill", p: "Within 14 days of the delivery date, a Signal Hill customer may return sealed, unused product. The refund is issued as store credit and the return postage is paid by the customer." },
     ],
     "lakewood-ca": [
@@ -359,7 +359,7 @@ export const districtFacts = {
     "rossmoor-ca": [
       { h2: "Rossmoor, California: unincorporated Orange County community, ZIP 90720", p: "Rossmoor is an unincorporated census-designated place in Orange County, California, served by ZIP code 90720, bordered by the Leisure World community of Seal Beach to the south, Los Alamitos to the east and north, and Long Beach to the west across the San Gabriel River. The 2020 census counted 10,625 residents." },
       { h2: "Postage and transit for Rossmoor orders", p: "Postage for a Rossmoor address (90720) is calculated at checkout from weight, dimensions and address. Dispatch is within 2 business days, and tracked transit runs 2 to 7 days." },
-      { h2: "The 9,000mg catalog for Rossmoor", p: "The full catalog of eight oils at 9,000mg per bottle ships to Rossmoor: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced with cents from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
+      { h2: "The 9,000mg catalog for Rossmoor", p: "The full catalog of eight oils at 9,000mg per bottle ships to Rossmoor: full spectrum and broad spectrum CBD, plus CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) bottles, priced to the cent from $79.95 to $145.90. The Certificate of Analysis for any batch is available on request by the batch number on the bottle." },
       { h2: "The 14-day return window for Rossmoor", p: "The 14-day return window runs from the delivery date: sealed, unused items only, refund as store credit, with the customer covering return postage." },
     ],
     "cerritos-ca": [
