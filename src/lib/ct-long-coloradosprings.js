@@ -8,7 +8,7 @@
 export const home = [
   {
     h2: "How an order reaches Colorado Springs",
-    p: "Every order placed on this site is packed and dispatched from one operation, and the postage is calculated at checkout from the weight, the dimensions and the delivery address rather than a flat rate. Orders are usually dispatched within 2 business days, then spend 2 to 7 days in tracked transit. A parcel addressed to Colorado Springs travels the same network as one bound for Fountain, Monument or Manitou Springs, and the tracking link arrives as soon as the parcel leaves.",
+    p: "Every order placed in this store is packed and dispatched from one operation, and the postage is calculated at checkout from the weight, the dimensions and the delivery address rather than a flat rate. Orders are usually dispatched within 2 business days, then spend 2 to 7 days in tracked transit. A parcel addressed to Colorado Springs travels the same network as one bound for Fountain, Monument or Manitou Springs, and the tracking link arrives as soon as the parcel leaves.",
   },
   {
     h2: "How the eight-oil shelf is organized",
@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Batch numbers and traceability",
-    p: "Traceability on this site starts with the batch number printed on each label. That number ties an individual bottle to one production batch and therefore to one laboratory report: the values on the Certificate of Analysis describe the liquid in the bottles of that batch, not a product line in general. Quote the number in a request and the matching report comes back, which is how any customer in Colorado Springs can verify the paperwork behind a specific purchase.",
+    p: "Traceability across the catalog starts with the batch number printed on each label. That number ties an individual bottle to one production batch and therefore to one laboratory report: the values on the Certificate of Analysis describe the liquid in the bottles of that batch, not a product line in general. Quote the number in a request and the matching report comes back, which is how any customer in Colorado Springs can verify the paperwork behind a specific purchase.",
   },
   {
     h2: "Comparing the MCT and liposomal formats",
@@ -64,7 +64,7 @@ export const cat = {
     },
     {
       h2: "Returns on full spectrum orders",
-      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is sealed and unused. The refund is issued as store credit, and the customer covers the return postage. Those are the whole conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
+      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is sealed and unused. The refund is issued as store credit, and the customer covers the return postage. Those are all the conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
     },
     {
       h2: "The 0.3% line and the 2018 Farm Bill",
@@ -102,17 +102,17 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "The return conditions are short: 14 days from the delivery date, the bottle sealed and unused, the refund issued as store credit, and the return postage paid by the customer. That is the complete procedure for a broad spectrum order delivered anywhere in the area covered by this site, from downtown Colorado Springs to the smaller communities on the delivery list. Store credit issued this way can be spent on any product in the catalog.",
+      p: "The return conditions are short: 14 days from the delivery date, the bottle sealed and unused, the refund issued as store credit, and the return postage paid by the customer. That is the complete procedure for a broad spectrum order delivered anywhere in the delivery area, from downtown Colorado Springs to the smaller communities on the Delivery Areas list. Store credit issued this way can be spent on any product in the catalog.",
     },
     {
       h2: "How this category sits in the wider shelf",
-      p: "The broad spectrum pair is one of four categories on this site, alongside full spectrum CBD, CBG and CBN, each holding two 9,000mg bottles. Reading across the shelf, the categories differ by cannabinoid profile: full spectrum keeps trace THC within the federal limit, broad spectrum reads non-detect for THC, and the CBG and CBN lines have their own definitions. The batch report is where those differences are measured, available on request for any bottle.",
+      p: "The broad spectrum pair is one of four categories in the catalog, alongside full spectrum CBD, CBG and CBN, each holding two 9,000mg bottles. Reading across the shelf, the categories differ by cannabinoid profile: full spectrum keeps trace THC within the federal limit, broad spectrum reads non-detect for THC, and the CBG and CBN lines have their own definitions. The batch report is where those differences are measured, available on request for any bottle.",
     },
   ],
   "cbg-oil": [
     {
       h2: "What the CBG category holds",
-      p: "CBG stands for cannabigerol, the compound often described as the mother cannabinoid, and the oils in this category come from CBG-rich hemp cultivars grown for that profile. Two bottles fill the category, and both contain 9,000mg of cannabinoids: an MCT-based version at 30ml and 300mg per ml, and a liposomal version at 60ml and 150mg per ml, with each card printing its price to the cent as on every other card on this site.",
+      p: "CBG stands for cannabigerol, the compound often described as the mother cannabinoid, and the oils in this category come from CBG-rich hemp cultivars grown for that profile. Two bottles fill the category, and both contain 9,000mg of cannabinoids: an MCT-based version at 30ml and 300mg per ml, and a liposomal version at 60ml and 150mg per ml, with each card printing its price to the cent as on every other card in the catalog.",
     },
     {
       h2: "How the two CBG bottles compare",
@@ -128,7 +128,7 @@ export const cat = {
     },
     {
       h2: "Ordering CBG oil to a Colorado Springs address",
-      p: "A CBG order addressed to Colorado Springs is processed like any other order on this site. The postage comes from the checkout calculation on weight, dimensions and address; the parcel is usually dispatched within 2 business days; and the tracked journey to the city, or to Woodland Park or Fountain beyond it, takes 2 to 7 days. A tracking number is provided when the parcel ships, so the delivery can be followed to the door.",
+      p: "A CBG order addressed to Colorado Springs is processed like any other order from the catalog. The postage comes from the checkout calculation on weight, dimensions and address; the parcel is usually dispatched within 2 business days; and the tracked journey to the city, or to Woodland Park or Fountain beyond it, takes 2 to 7 days. A tracking number is provided when the parcel ships, so the delivery can be followed to the door.",
     },
     {
       h2: "Returns on CBG orders",
@@ -136,7 +136,7 @@ export const cat = {
     },
     {
       h2: "Why cultivars matter for CBG",
-      p: "CBG carries the nickname mother cannabinoid because of its position in the plant's chemistry, and that position has a practical consequence: mature hemp ordinarily holds only a small share of it. CBG-rich cultivars are grown to change that balance, which is why the oils in this category come from them. The measured CBG content of each batch appears on the batch Certificate of Analysis, available on request by batch number printed on the bottle.",
+      p: "CBG carries the nickname mother cannabinoid because of its position in the plant's chemistry, and that position has a practical consequence: mature hemp ordinarily holds only a small share of it. CBG-rich cultivars are grown to change that balance, which is why the oils in this category come from them. The measured CBG content of each batch appears on the batch Certificate of Analysis, available on request by the batch number printed on the bottle.",
     },
     {
       h2: "Checking the paperwork for a CBG order",
@@ -162,7 +162,7 @@ export const cat = {
     },
     {
       h2: "Prices across the CBN pair",
-      p: "The two CBN cards print their prices to the cent, and the figures fall inside the catalog-wide span of $79.95 to $145.90. No price on this site is rounded or estimated, and none changes with the delivery address: what a customer in Colorado Springs sees on the card is what the same customer in Manitou Springs sees, and the checkout applies it without a local adjustment. Postage, as always, is calculated separately at checkout.",
+      p: "The two CBN cards print their prices to the cent, and the figures fall inside the catalog-wide span of $79.95 to $145.90. No price in this catalog is rounded or estimated, and none changes with the delivery address: what a customer in Colorado Springs sees on the card is what a customer in Manitou Springs sees, and the checkout applies it without a local adjustment. Postage, as always, is calculated separately at checkout.",
     },
     {
       h2: "Getting a CBN order to the city",
@@ -170,7 +170,7 @@ export const cat = {
     },
     {
       h2: "The return window for CBN purchases",
-      p: "Four conditions govern a CBN return: the request goes in within 14 days of the delivery date, the bottle is sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Nothing in the policy is specific to this category, and nothing in it is specific to Colorado Springs — the same four conditions answer a return from any address in the delivery area, whatever the product on the receipt.",
+      p: "Four conditions govern a CBN return: the request goes in within 14 days of the delivery date, the bottle is sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Nothing in the policy is specific to this category, and nothing in it is specific to Colorado Springs — the same four conditions apply to a return from any address in the delivery area, whatever the product on the receipt.",
     },
     {
       h2: "The batch number on an isolate bottle",

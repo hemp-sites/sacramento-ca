@@ -16,7 +16,7 @@ export const home = [
   },
   {
     h2: "Reading a batch Certificate of Analysis",
-    p: "Each production batch has its own Certificate of Analysis, and the report follows a standard structure. The HPLC potency panel lists the measured cannabinoids for that batch, and behind it sit the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, and it is keyed to the batch number printed on the bottle, so the values on the page describe the liquid in that specific bottle rather than a product line in general.",
+    p: "Each production batch has its own Certificate of Analysis, and the report follows a standard structure. The HPLC potency panel lists the measured cannabinoids for that batch, and behind it sit the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, and it is keyed to the batch number printed on the bottle, so the values on the report describe the liquid in that specific bottle rather than a product line in general.",
   },
   {
     h2: "Why the batch number on the label matters",
@@ -32,7 +32,7 @@ export const home = [
   },
   {
     h2: "Keeping a bottle after it arrives",
-    p: "The label carries the facts worth keeping: the total content, the bottle size, the batch number and the price paid at checkout. A bottle that stays sealed keeps its printed figures. Store it at room temperature, upright with the cap closed, and away from direct sunlight; a cupboard shelf in a Kansas City home meets those conditions without any special equipment. Keeping the bottle sealed also matters if a return might become necessary at a later date.",
+    p: "The label carries the facts worth keeping: the total content, the bottle size, the batch number and the price paid at checkout. Store it at room temperature, upright with the cap closed, and away from direct sunlight; a cupboard shelf in a Kansas City home meets those conditions without any special equipment or preparation. Keeping the bottle sealed also matters if a return might become necessary at a later date.",
   },
   {
     h2: "Returns and store credit, without fine print",
@@ -44,7 +44,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What this category contains",
-      p: "The full spectrum category holds two products, and both are 9,000mg bottles. One uses an MCT carrier in a 30ml bottle at 300mg per ml; the other uses a liposomal carrier in a 60ml bottle at 150mg per ml. Full spectrum in this catalog means the whole-plant profile stays in the extract, including trace THC within the federal limit, and each card prints its price to the cent. The two cards sit side by side below.",
+      p: "The full spectrum category holds two products, and both are 9,000mg bottles. One uses an MCT carrier in a 30ml bottle at 300mg per ml; the other uses a liposomal carrier in a 60ml bottle at 150mg per ml. Full spectrum in this catalog means the whole-plant profile stays in the extract, including trace THC within the federal limit, and each card prints its price to the cent. The two cards sit side by side in the catalog.",
     },
     {
       h2: "The potency panel for a full spectrum batch",
@@ -86,7 +86,7 @@ export const cat = {
     },
     {
       h2: "Safety screens on every broad spectrum batch",
-      p: "Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents alongside the potency work, and the results are collected on the same Certificate of Analysis. The report is available on request, keyed to the batch number on the bottle. A customer in Olathe or \"Lee's Summit\" who asks for the document receives the full panel set, not an extract or a summary. The request can be made before or after ordering.",
+      p: "Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents alongside the potency work, and the results are collected on the same Certificate of Analysis. The report is available on request, keyed to the batch number on the bottle. A customer in Olathe or Lee's Summit who asks for the document receives the full panel set, not an extract or a summary. The request can be made before or after ordering.",
     },
     {
       h2: "Prices in the broad spectrum category",
@@ -111,8 +111,8 @@ export const cat = {
   ],
   "cbg-oil": [
     {
-      h2: "The CBG products on this page",
-      p: "This category lists two CBG oils, each with 9,000mg per bottle. CBG is sometimes called the mother cannabinoid, and the oils here are made from CBG-rich hemp cultivars grown for that compound. One bottle uses an MCT carrier at 30ml and 300mg per ml; the other uses a liposomal carrier at 60ml and 150mg per ml, and both cards print their prices to the cent. Both are full spectrum extracts, with the measured values on the batch report.",
+      h2: "The CBG products in the catalog",
+      p: "The CBG category holds two oils, each with 9,000mg per bottle. CBG is sometimes called the mother cannabinoid, and the oils here are made from CBG-rich hemp cultivars grown for that compound. One bottle uses an MCT carrier at 30ml and 300mg per ml; the other uses a liposomal carrier at 60ml and 150mg per ml, and both cards print their prices to the cent. Both are full spectrum extracts, with the measured values on the batch report.",
     },
     {
       h2: "The CBG line on a potency panel",
@@ -132,7 +132,7 @@ export const cat = {
     },
     {
       h2: "Following a CBG bottle back to its batch",
-      p: "The label of a CBG bottle prints the batch number of the production run it belongs to, and that number is all it takes to pull the paperwork. Send the number by email and the Certificate of Analysis for the batch arrives on request. The trace runs from a specific bottle on a shelf in Kansas City to a specific lab report, with no middle step. The request is open before a purchase and after it.",
+      p: "The label of a CBG bottle prints the batch number of the production run it belongs to, and that number is all it takes to pull the paperwork. Send the number by email and the Certificate of Analysis for the batch arrives on request. The trail runs from a specific bottle on a shelf in Kansas City to a specific lab report, with no middle step. The request is open before a purchase and after it.",
     },
     {
       h2: "Returning a CBG order",
@@ -146,7 +146,7 @@ export const cat = {
   "cbn-oil": [
     {
       h2: "The CBN isolate pair",
-      p: "The CBN category contains two isolate products, both with 9,000mg per bottle and both CO2-extracted. In an isolate, the cannabinol is purified from the rest of the extract, and the batch report reads non-detect for THC. The formats follow the catalog pattern: a 30ml MCT bottle at 300mg per ml and a 60ml liposomal bottle at 150mg per ml, each with its price printed to the cent. The two cards below list both.",
+      p: "The CBN category contains two isolate products, both with 9,000mg per bottle and both CO2-extracted. In an isolate, the cannabinol is purified from the rest of the extract, and the batch report reads non-detect for THC. The formats follow the catalog pattern: a 30ml MCT bottle at 300mg per ml and a 60ml liposomal bottle at 150mg per ml, each with its price printed to the cent. The two cards round out the isolate side of the catalog.",
     },
     {
       h2: "Reading a CBN potency panel",

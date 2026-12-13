@@ -1,5 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeH1 } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 import { scrub } from '../../lib/ct-phrases.js';
 
@@ -20,7 +21,7 @@ const cardName = (p) => productName(p)
 <div class="vhero">
 <div class="deco-line"><span>◆ ◆ ◆</span></div>
 <div class="kicker">{home.kicker}</div>
-<h1 class="goldtxt">{site.brand}</h1>
+<h1 class="goldtxt">{homeH1(site)}</h1>
 <p class="lede">{home.decoP}</p>
 <a class="cta" href="/products/">VIEW THE COLLECTION</a>
 <div class="vstats"><span>Strength <b>9,000 MG</b></span><span>Δ9-THC <b>≤0.3% DW</b></span><span>Reports <b>ON REQUEST</b></span><span>Returns <b>14 DAYS</b></span></div>

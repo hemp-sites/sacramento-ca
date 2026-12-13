@@ -44,7 +44,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What full spectrum means on this site",
-      p: "Full spectrum describes an extract that keeps the hemp plant whole profile intact: CBD alongside the minor cannabinoids and terpenes, including trace THC within the 0.3% delta-9 limit in the 2018 Farm Bill definition of hemp. Nothing is stripped out at the refining stage. The measured values for the batch are printed on its Certificate of Analysis, so the profile described on the label can be checked against the report line by line.",
+      p: "Full spectrum describes an extract that keeps the hemp plant's whole profile intact: CBD alongside the minor cannabinoids and terpenes, including trace THC within the 0.3% delta-9 limit in the 2018 Farm Bill definition of hemp. Nothing is stripped out at the refining stage. The measured values for the batch are printed on its Certificate of Analysis, so the profile described on the label can be checked against the report line by line.",
     },
     {
       h2: "The two bottles in this category",
@@ -68,7 +68,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum orders",
-      p: "The return window is 14 days from the delivery date. To send a bottle back, it must be sealed and unused — the same condition it arrived in. The refund is issued as store credit, and the return postage is paid by the customer. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
+      p: "The return window is 14 days from the delivery date. To be sent back, a bottle must be sealed and unused — the same condition it arrived in. The refund is issued as store credit, and the return postage is paid by the customer. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
     },
     {
       h2: "The label on a full spectrum bottle",
@@ -112,7 +112,7 @@ export const cat = {
   "cbg-oil": [
     {
       h2: "CBG, the mother cannabinoid",
-      p: "CBG is sometimes called the mother cannabinoid because the hemp plant produces its acidic form first and converts it into the other cannabinoids as it grows. Oils led by CBG therefore come from CBG-rich hemp cultivars bred and harvested for that compound. Both bottles in this category hold 9,000mg, and the batch Certificate of Analysis measures the actual CBG content of the run the bottle came from. The two product cards below list both formats.",
+      p: "CBG is sometimes called the mother cannabinoid because the hemp plant produces its acidic form first and converts it into the other cannabinoids as it grows. Oils led by CBG therefore come from CBG-rich hemp cultivars bred and harvested for that compound. Both bottles in this category hold 9,000mg, and the batch Certificate of Analysis measures the actual CBG content of the run the bottle came from. The two product cards list both carrier formats.",
     },
     {
       h2: "The two CBG products",
@@ -124,7 +124,7 @@ export const cat = {
     },
     {
       h2: "The full spectrum character of these oils",
-      p: "The CBG oils on this page are full spectrum products, which means the extract keeps the whole plant profile, trace THC included within the federal 0.3% limit. The measured THC value appears on the same potency panel as the CBG line. Anyone comparing this category against the isolate CBN bottles can check the difference directly on the two batch reports, both available on request. The federal limit is the same one applied across the catalog.",
+      p: "The CBG oils in this category are full spectrum products, which means the extract keeps the whole plant profile, trace THC included within the federal 0.3% limit. The measured THC value appears on the same potency panel as the CBG line. Anyone comparing this category against the isolate CBN bottles can check the difference directly on the two batch reports, both available on request. The federal limit is the same one applied across the catalog.",
     },
     {
       h2: "What the CBG bottles cost",
@@ -146,7 +146,7 @@ export const cat = {
   "cbn-oil": [
     {
       h2: "CBN as a CO2-extracted isolate",
-      p: "The CBN products in this category are isolates: a single purified cannabinoid, extracted with CO2, with THC removed to non-detect on the batch Certificate of Analysis. No plant profile rides along, unlike the spectrum categories elsewhere on the shelf. Both bottles hold 9,000mg of CBN, and the measured values for the batch are printed on the report keyed to the bottle. The two cards below list both formats with their exact prices.",
+      p: "The CBN products in this category are isolates: a single purified cannabinoid, extracted with CO2, with THC removed to non-detect on the batch Certificate of Analysis. No plant profile rides along, unlike the spectrum categories elsewhere on the shelf. Both bottles hold 9,000mg of CBN, and the measured values for the batch are printed on the report keyed to the bottle. The two product cards list both formats with their exact prices.",
     },
     {
       h2: "The two CBN formats",

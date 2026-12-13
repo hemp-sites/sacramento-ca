@@ -1,5 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeH1 } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 import { scrub } from '../../lib/ct-phrases.js';
 
@@ -28,7 +29,7 @@ const slots = products.map((p, i) => ({
 <div class="wrap">
 <div class="vhero">
   <div><div class="kicker">{home.kicker}</div>
-  <h1>{site.brand}</h1>
+  <h1>{homeH1(site)}</h1>
   <p class="lede">{home.ctaP}</p>
   <p class="mono" style="margin-top:24px;font-size:12px;color:var(--a-accent,#d8a548);letter-spacing:.1em">▶ SELECT A PRODUCT — THE PANEL SHOWS PRICE AND PRICE PER MG</p></div>
   <div class="machine" data-slots={JSON.stringify(slots)}>
@@ -52,9 +53,9 @@ const slots = products.map((p, i) => ({
   </div>
 </div>
 <div class="strip">
-  <div><h2>■ One strength, four compounds</h2><p>All bottles at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
-  <div><h2>■ Paperwork before the listing</h2><p>Batch COA on request by batch number.</p></div>
-  <div><h2>■ No subscription traps</h2><p>{scrub("Postage at checkout; dispatch within 2 business days; 14-day returns.")}</p></div>
+  <div><h2>One strength, four compounds</h2><p>All bottles at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
+  <div><h2>Paperwork before the listing</h2><p>Batch COA on request by batch number.</p></div>
+  <div><h2>No subscription traps</h2><p>{scrub("Postage at checkout; dispatch within 2 business days; 14-day returns.")}</p></div>
 </div>
 </div>
 </div>

@@ -12,7 +12,7 @@ export const home = [
   },
   {
     h2: "How the shelf of eight oils is organized",
-    p: "The shelf counts eight cannabinoid oils, all of them 9,000mg per bottle. The shelf splits along two lines. The first is the compound: full spectrum CBD, broad spectrum CBD, CBG and CBN. The second is the carrier: four oils use an MCT base in 30ml bottles at 300mg per ml, and four use a liposomal base in 60ml bottles at 150mg per ml. Each product card prints its price to the cent, from $79.95 to $145.90 across the whole range.",
+    p: "The shelf counts eight cannabinoid oils, all of them 9,000mg per bottle. The shelf splits along two lines. The first is the category: full spectrum CBD, broad spectrum CBD, CBG and CBN. The second is the carrier: four oils use an MCT base in 30ml bottles at 300mg per ml, and four use a liposomal base in 60ml bottles at 150mg per ml. Each product card prints its price to the cent, from $79.95 to $145.90 across the whole range.",
   },
   {
     h2: "Reading a batch Certificate of Analysis",
@@ -24,11 +24,11 @@ export const home = [
   },
   {
     h2: "The MCT bottle and the liposomal bottle side by side",
-    p: "Every compound in the catalog comes in two carriers, and both carry the same 9,000mg total. The MCT format holds 30ml at 300mg per ml. The liposomal format holds 60ml at 150mg per ml. Half the volume, twice the concentration per ml: the arithmetic works out to the same total either way. The practical difference is bottle size and carrier liquid, plus the printed price on each card, so the comparison between formats is a comparison of volumes, concentrations and prices.",
+    p: "Every category in the catalog comes in two carriers, and both carry the same 9,000mg total. The MCT format holds 30ml at 300mg per ml. The liposomal format holds 60ml at 150mg per ml. Half the volume, twice the concentration per ml: the arithmetic works out to the same total either way. The practical difference is bottle size and carrier liquid, plus the printed price on each card, so the comparison between formats is a comparison of volumes, concentrations and prices.",
   },
   {
     h2: "Price per milliliter, worked out on paper",
-    p: "The catalog runs from $79.95 to $145.90, and prices print to the cent on each card. Because every bottle holds 9,000mg, comparing cards is simple arithmetic. Divide the printed price by the bottle volume to get the price per milliliter: a $79.95 MCT bottle of 30ml works out to about $2.67 per ml, while a $145.90 liposomal bottle of 60ml works out to about $2.43 per ml. The per-mg figure is the price divided by 9,000 in both cases.",
+    p: "The catalog runs from $79.95 to $145.90, and prices are printed to the cent on each card. Because every bottle holds 9,000mg, comparing cards is simple arithmetic. Divide the printed price by the bottle volume to get the price per milliliter: a $79.95 MCT bottle of 30ml works out to about $2.67 per ml, while a $145.90 liposomal bottle of 60ml works out to about $2.43 per ml. The per-mg figure is the price divided by 9,000 in both cases.",
   },
   {
     h2: "Storing a bottle and reading its label",
@@ -56,19 +56,19 @@ export const cat = {
     },
     {
       h2: "Where the trace THC figure comes from",
-      p: "The federal hemp line sits at 0.3% delta-9 THC under the 2018 Farm Bill, and everything in this catalog sits inside it by dry weight, and full spectrum oils stay inside that definition. The trace THC is part of the whole-plant profile that the category name describes, and its measured value appears on the batch report. No guesswork is involved: the HPLC panel prints the number, the report is keyed to the batch on the bottle, and the document is available on request.",
+      p: "The federal hemp line sits at 0.3% delta-9 THC under the 2018 Farm Bill, and everything in this catalog sits inside it by dry weight. Full spectrum oils stay inside that definition. The trace THC is part of the whole-plant profile that the category name describes, and its measured value appears on the batch report. No guesswork is involved: the HPLC panel prints the number, the report is keyed to the batch on the bottle, and the document is available on request.",
     },
     {
       h2: "Ordering full spectrum oil to a Sacramento address",
-      p: "Both full spectrum bottles ship to Sacramento and the surrounding communities, including Land Park, East Sacramento and Carmichael. Checkout works out the postage from the weight, the dimensions and the address, so an order from Midtown sees its exact shipping figure before payment. Dispatch usually lands within 2 business days, and tracking then covers 2 to 7 days of transit. The two cards can be mixed in one order with any other oil on the shelf.",
+      p: "Both full spectrum bottles ship to Sacramento and the surrounding communities, including Land Park, East Sacramento and Carmichael. Checkout works out the postage from the weight, the dimensions and the address, so an order from Midtown sees its exact shipping figure before payment. Dispatch usually lands within 2 business days, and tracking then covers 2 to 7 days of transit. The two bottles can be combined in one order with any other oil on the shelf.",
     },
     {
       h2: "Full spectrum pricing, printed to the cent",
-      p: "The full spectrum category spans $79.95 for the 30ml MCT bottle and $129.95 for the 60ml liposomal bottle. Those prices print on the product cards to the cent, and the same figures apply at checkout for every address in the delivery area. There is no separate Sacramento price list and no discount tier hidden in the postage: the card price and the calculated shipping figure are the whole cost picture at checkout.",
+      p: "The full spectrum category spans $79.95 for the 30ml MCT bottle and $129.95 for the 60ml liposomal bottle. Those prices are printed on the product cards to the cent, and the same figures apply at checkout for every address in the delivery area. There is no separate Sacramento price list and no discount tier hidden in the postage: the card price and the calculated shipping figure are the whole cost picture at checkout.",
     },
     {
       h2: "Sending a full spectrum bottle back",
-      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be sealed and unused when it goes back, the refund arrives as store credit, and return postage is on the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
+      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be sealed and unused when it goes back. The refund arrives as store credit, and return postage is on the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
     },
     {
       h2: "Checking the batch before the bottle ships",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "The paperwork behind a broad spectrum bottle",
-      p: "Each broad spectrum production batch is tied to one report, and the report travels with the batch number rather than the product name alone. The Certificate of Analysis covers the HPLC potency panel with its non-detect THC line, plus the heavy metals, mycotoxins, pesticides and residual solvents screens. Quoting the batch number from the label by email brings the document back on request, whichever of the two bottles sits on the order.",
+      p: "Each broad spectrum production batch is tied to one report, and the report travels with the batch number rather than the product name alone. The Certificate of Analysis covers the HPLC potency panel with its non-detect THC line, plus the heavy metals, mycotoxins, pesticides and residual solvents screens. Quoting the batch number from the label by email brings the document back on request, whichever bottle is on the order.",
     },
   ],
   "cbg-oil": [
@@ -116,7 +116,7 @@ export const cat = {
     },
     {
       h2: "How the two CBG products differ on paper",
-      p: "On the cards, the difference between the two CBG oils reduces to three printed facts. One bottle holds 30ml in an MCT base, which works out to 300mg per ml. The other holds 60ml in a liposomal base, which works out to 150mg per ml. Both totals equal 9,000mg, and both prices print to the cent: $89.90 for the MCT version and $139.90 for the liposomal version. The compound is the same in both.",
+      p: "On the cards, the difference between the two CBG oils reduces to three printed facts. One bottle holds 30ml in an MCT base, which works out to 300mg per ml. The other holds 60ml in a liposomal base, which works out to 150mg per ml. Both totals equal 9,000mg, and both prices are printed to the cent: $89.90 for the MCT version and $139.90 for the liposomal version. The compound is the same in both.",
     },
     {
       h2: "The CBG line on the potency panel",
@@ -136,7 +136,7 @@ export const cat = {
     },
     {
       h2: "Bringing a CBG bottle back",
-      p: "If a CBG bottle needs to go back, the clock starts on the delivery date and runs 14 days. The bottle must still be sealed and unused when the return ships, the refund is issued as store credit, and the return postage is the responsibility of the customer. The procedure is identical for an address in Land Park or Carmichael and for every other address on the delivery list; no community has its own version.",
+      p: "If a CBG bottle needs to go back, the clock starts on the delivery date and runs 14 days. The bottle must still be sealed and unused when the return ships. The refund is issued as store credit, and the return postage is the responsibility of the customer. The procedure is identical for an address in Land Park or Carmichael and for every other address on the delivery list; no community has its own version.",
     },
     {
       h2: "Traceability for the CBG line",
@@ -146,11 +146,11 @@ export const cat = {
   "cbn-oil": [
     {
       h2: "What the CBN category contains",
-      p: "This category lists two CBN oils at 9,000mg per bottle, and both are isolates: purified cannabinol as the single cannabinoid, CO2-extracted, with the THC reading non-detect on the batch report. The formats follow the catalog pattern. One bottle uses an MCT carrier, 30ml at 300mg per ml. The other uses a liposomal carrier, 60ml at 150mg per ml. Every price prints to the cent on its card. An isolate contains one cannabinoid rather than a full plant profile.",
+      p: "This category lists two CBN oils at 9,000mg per bottle, and both are isolates: purified cannabinol as the single cannabinoid, CO2-extracted, with the THC reading non-detect on the batch report. The formats follow the catalog pattern. One bottle uses an MCT carrier, 30ml at 300mg per ml. The other uses a liposomal carrier, 60ml at 150mg per ml. Every price is printed to the cent on its card. An isolate contains one cannabinoid rather than a full plant profile.",
     },
     {
       h2: "The two CBN formats, in numbers",
-      p: "Both CBN products are built on the same total of 9,000mg per bottle. The MCT version concentrates it at 300mg per ml across 30ml. The liposomal version spreads it at 150mg per ml across 60ml. The printed prices sit at $95.90 and $145.90 respectively, and dividing each price by its volume gives a per-milliliter figure for a direct comparison between the two cards. Whichever card wins the arithmetic, the isolate content is identical.",
+      p: "Both CBN products are built on the same total of 9,000mg per bottle. The MCT version concentrates it at 300mg per ml across 30ml. The liposomal version spreads it at 150mg per ml across 60ml. The printed prices sit at $95.90 and $145.90 respectively, and dividing each price by its volume gives a per-milliliter figure for a direct comparison between the two cards. Whichever option is cheaper per ml, the isolate content is identical.",
     },
     {
       h2: "Reading a CBN Certificate of Analysis",
@@ -162,7 +162,7 @@ export const cat = {
     },
     {
       h2: "CBN delivery to Sacramento and nearby",
-      p: "Either CBN bottle can be ordered for delivery across the Sacramento service area, including Downtown Sacramento, East Sacramento and Arden-Arcade. Checkout figures the postage from the weight, dimensions and address of the parcel, then dispatch usually happens within 2 business days and tracking covers the 2 to 7 day transit. The two CBN cards ship under the same conditions as the spectrum oils, in one order or in separate ones.",
+      p: "Either CBN bottle can be ordered for delivery across the Sacramento service area, including Downtown Sacramento, East Sacramento and Arden-Arcade. Checkout figures the postage from the weight, dimensions and address of the parcel, then dispatch usually happens within 2 business days and tracking covers the 2 to 7 day transit. The two CBN oils ship under the same conditions as the spectrum oils, in one order or in separate ones.",
     },
     {
       h2: "Prices across the CBN pair",

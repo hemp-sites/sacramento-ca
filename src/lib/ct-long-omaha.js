@@ -28,7 +28,7 @@ export const home = [
   },
   {
     h2: "Price per Milliliter, in Plain Arithmetic",
-    p: "Every price in this catalog is printed to the cent, which makes comparison a matter of division. Take the figure on a product card and divide it by 9,000 to get the cost per milligram, or by 30 or 60 to get the cost per milliliter of the MCT and liposomal bottles respectively. The same arithmetic applies across the shelf, which runs from $79.95 at the low end to $145.90 at the top. No price on this site hides a rounding step.",
+    p: "Every price in this catalog is printed to the cent, which makes comparison a matter of division. Take the figure on a product card and divide it by 9,000 to get the cost per milligram, or by 30 or 60 to get the cost per milliliter of the MCT and liposomal bottles respectively. The same arithmetic applies across the shelf, which runs from $79.95 at the low end to $145.90 at the top. No price in the catalog hides a rounding step.",
   },
   {
     h2: "Storing and Handling a Bottle",
@@ -44,7 +44,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What the Full Spectrum Category Contains",
-      p: "This category holds full spectrum CBD oil, which keeps the whole-plant profile of the hemp extract, including trace THC within the federal limit of no more than 0.3% delta-9 THC set by the 2018 Farm Bill. Two products fill the category, and both carry 9,000mg per bottle. Each product card below prints its price to the cent and states its format, so the two can be compared directly. No other compound appears in this section of the catalog.",
+      p: "This category holds full spectrum CBD oil, which keeps the whole-plant profile of the hemp extract, including trace THC within the federal limit of no more than 0.3% delta-9 THC set by the 2018 Farm Bill. Two products fill the category, and both carry 9,000mg per bottle. Each product card in the category prints its price to the cent and states its format, so the two can be compared directly. No other compound appears in the full spectrum category.",
     },
     {
       h2: "How the Two Full Spectrum Bottles Differ",
@@ -60,7 +60,7 @@ export const cat = {
     },
     {
       h2: "Prices in the Full Spectrum Category",
-      p: "Each of the two full spectrum cards prints its price to the cent, with no rounded figures anywhere in the catalog. Across all eight oils the printed range runs from $79.95 to $145.90, and the two products below sit inside that span. Because both bottles hold 9,000mg, the printed prices can also be divided by the content to reach a per-milligram figure for comparison. The same division works for either format, MCT or liposomal.",
+      p: "Each of the two full spectrum cards prints its price to the cent, with no rounded figures anywhere in the catalog. Across all eight oils the printed range runs from $79.95 to $145.90, and the two products in the category sit inside that span. Because both bottles hold 9,000mg, the printed prices can also be divided by the content to reach a per-milligram figure for comparison. The same division works for either format, MCT or liposomal.",
     },
     {
       h2: "Ordering Full Spectrum Oil to Omaha",
@@ -78,7 +78,7 @@ export const cat = {
   "broad-spectrum-cbd-oil": [
     {
       h2: "The Broad Spectrum Definition, in Practice",
-      p: "On this site, broad spectrum describes an extract that keeps the hemp profile but has its THC removed, so the batch report reads non-detect for THC on the Certificate of Analysis. The category contains exactly two products, and both of them carry 9,000mg per bottle. Their product cards print prices to the cent and name the carrier, which is the practical difference between the pair, since the total content is the same in both bottles.",
+      p: "In this catalog, broad spectrum describes an extract that keeps the hemp profile but has its THC removed, so the batch Certificate of Analysis reads non-detect for THC. The category contains exactly two products, and both of them carry 9,000mg per bottle. Their product cards print prices to the cent and name the carrier, which is the practical difference between the pair, since the total content is the same in both bottles.",
     },
     {
       h2: "How the Broad Spectrum Pair Is Built",
@@ -86,7 +86,7 @@ export const cat = {
     },
     {
       h2: "The Non-Detect Line on a Broad Spectrum Report",
-      p: "The distinguishing line on a broad spectrum Certificate of Analysis is the THC entry, which reads non-detect for these products. The HPLC potency panel carries that result alongside the measured values for the rest of the profile, and the report is available on request keyed to the batch number on the bottle. Buyers who want the line in writing before paying can have it before checkout. The document comes by email from customer service.",
+      p: "The distinguishing line on a broad spectrum Certificate of Analysis is the THC entry, which reads non-detect for these products. The HPLC potency panel carries that result alongside the measured values for the rest of the profile, and the report is available on request keyed to the batch number on the bottle. Buyers who want the line in writing ahead of payment can have it before checkout. The document comes by email from customer service.",
     },
     {
       h2: "Four Screens on Every Broad Spectrum Report",
@@ -112,7 +112,7 @@ export const cat = {
   "cbg-oil": [
     {
       h2: "Where CBG Fits on the Shelf",
-      p: "CBG is sometimes called the mother cannabinoid because the hemp plant builds it early in its growth, and the CBG oils in this category come from CBG-rich hemp cultivars grown for that purpose. The category holds two products, both at 9,000mg per bottle, and their cards print prices to the cent. The compound, the carrier and the batch number are the facts that distinguish each card. No other product on the site carries the CBG label.",
+      p: "CBG is sometimes called the mother cannabinoid because the hemp plant builds it early in its growth, and the CBG oils in this category come from CBG-rich hemp cultivars grown for that purpose. The category holds two products, both at 9,000mg per bottle, and their cards print prices to the cent. The compound, the carrier and the batch number are the facts that distinguish each card. No other product in the catalog carries the CBG label.",
     },
     {
       h2: "The Two CBG Bottles Compared",
@@ -146,7 +146,7 @@ export const cat = {
   "cbn-oil": [
     {
       h2: "The CBN Isolate, Extracted with CO2",
-      p: "The CBN oils in this category are isolates: single-compound products with non-detect THC on the batch Certificate of Analysis, extracted with CO2. Isolate production strips the extract down to one cannabinoid, and the report for each batch confirms the result. Two bottles fill the category, both at 9,000mg per bottle, with their prices printed to the cent on the cards below. The format choice, MCT or liposomal, is the only remaining decision for a buyer here.",
+      p: "The CBN oils in this category are isolates: single-compound products with non-detect THC on the batch Certificate of Analysis, extracted with CO2. Isolate production strips the extract down to one cannabinoid, and the report for each batch confirms the result. Two bottles fill the category, both at 9,000mg per bottle, with their prices printed to the cent on the product cards. The format choice, MCT or liposomal, is the only remaining decision for a buyer here.",
     },
     {
       h2: "The Two CBN Bottles, Format by Format",
@@ -166,11 +166,11 @@ export const cat = {
     },
     {
       h2: "CBN Orders to Omaha and Nearby",
-      p: "Ordering a CBN bottle from Omaha takes the same steps as ordering anything else from this site. Add the product to the cart, let checkout calculate the postage from the weight, dimensions and address, and confirm; dispatch usually happens within 2 business days, and the parcel spends 2 to 7 days in tracked transit to Omaha, Bellevue, La Vista or any nearby address on the delivery list. A tracking link follows the shipment by email.",
+      p: "Ordering a CBN bottle from Omaha takes the same steps as ordering anything else from the catalog. Add the product to the cart, let checkout calculate the postage from the weight, dimensions and address, and confirm; dispatch usually happens within 2 business days, and the parcel spends 2 to 7 days in tracked transit to Omaha, Bellevue, La Vista or any nearby address on the delivery list. A tracking link follows the shipment by email.",
     },
     {
       h2: "The CBN Return Window",
-      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product sealed and unused. The refund is issued as store credit rather than to the original payment method, and the return postage is paid by the customer. The credit applies to any product on the site, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
+      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product sealed and unused. The refund is issued as store credit rather than to the original payment method, and the return postage is paid by the customer. The credit applies to any product in the catalog, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
     },
     {
       h2: "Traceability for a Single-Compound Product",

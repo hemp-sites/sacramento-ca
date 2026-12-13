@@ -12,7 +12,7 @@ export const home = [
   },
   {
     h2: "How the eight-oil shelf is built",
-    p: "Eight cannabinoid oils make up the whole catalog, and the arithmetic behind the count is simple. Four products define the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each one comes in two carriers, which turns four compounds into eight bottles. The MCT carrier holds 30ml at 300mg per ml, the liposomal carrier holds 60ml at 150mg per ml, and every bottle in the catalog totals 9,000mg. The carrier decides the concentration, never the total.",
+    p: "Eight cannabinoid oils make up the whole catalog, and the arithmetic behind the count is simple. Four categories define the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each one comes in two carriers, which turns four categories into eight bottles. The MCT carrier holds 30ml at 300mg per ml, the liposomal carrier holds 60ml at 150mg per ml, and every bottle in the catalog totals 9,000mg. The carrier decides the concentration, never the total.",
   },
   {
     h2: "Reading a batch Certificate of Analysis",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "The return window and store credit",
-    p: "Returns run on a 14-day clock that starts on the delivery date. The bottle must come back sealed and unused, store credit is how the refund arrives, with the customer paying return postage. Those are the complete conditions, printed on the Shipping and Returns page and applied without local variations: an order delivered in Fresno, Clovis or Sanger follows the same three rules, and the credit applies to any product in the catalog. No restocking fee appears in the policy.",
+    p: "Returns run on a 14-day clock that starts on the delivery date. The bottle must come back sealed and unused. The refund arrives as store credit, with the customer paying the return postage. Those are the complete conditions, printed on the Shipping and Returns page and applied without local variations: an order delivered in Fresno, Clovis or Sanger follows the same three rules, and the credit applies to any product in the catalog. No restocking fee appears in the policy.",
   },
 ];
 
@@ -56,7 +56,7 @@ export const cat = {
     },
     {
       h2: "Placing a full spectrum order from Fresno",
-      p: "Ordering from Fresno changes nothing in the sequence. The postage is calculated at checkout from the weight, the dimensions and the address, the order is usually dispatched within 2 business days, and the parcel then spends 2 to 7 days in tracked transit. A tracking number follows the dispatch. Customers in Clovis, Sanger and Fig Garden use the same cards and the same checkout for their full spectrum orders. The terms print on the Shipping and Returns page.",
+      p: "Ordering from Fresno changes nothing in the sequence. The postage is calculated at checkout from the weight, the dimensions and the address, the order is usually dispatched within 2 business days, and the parcel then spends 2 to 7 days in tracked transit. A tracking number follows the dispatch. Customers in Clovis, Sanger and Fig Garden use the same cards and the same checkout for their full spectrum orders. The terms are printed on the Shipping and Returns page.",
     },
     {
       h2: "Sending a full spectrum bottle back",
@@ -68,7 +68,7 @@ export const cat = {
     },
     {
       h2: "The two carriers, compared side by side",
-      p: "Within this category the comparison comes down to carrier and volume. The MCT bottle packs 30ml at 300mg per ml, while the liposomal bottle spreads 60ml at 150mg per ml. Both arrive at the same 9,000mg total, so the choice is between a smaller bottle at double the concentration and a larger bottle at half of it. The two cards below print the prices, and each order can include one of each.",
+      p: "Within this category the comparison comes down to carrier and volume. The MCT bottle packs the 9,000mg total into 30ml at 300mg per ml, while the liposomal bottle spreads the same total across 60ml at 150mg per ml. The choice is therefore between a smaller bottle at double the concentration and a larger bottle at half of it. The two cards below print the prices, and each order can include one of each.",
     },
     {
       h2: "The batch number on a full spectrum label",
@@ -77,7 +77,7 @@ export const cat = {
   ],
   "broad-spectrum-cbd-oil": [
     {
-      h2: "Broad spectrum, as this page uses the term",
+      h2: "Broad spectrum, as this catalog uses the term",
       p: "Broad spectrum starts from the same hemp extract and removes the THC, which shows as non-detect on the batch Certificate of Analysis. Two products fill the category, both at 9,000mg per bottle: a 30ml MCT version at 300mg per ml and a 60ml liposomal version at 150mg per ml. The rest of the plant profile remains, and the cards below print the two prices to the cent. Both bottles ship to Fresno under the standard terms.",
     },
     {
@@ -86,15 +86,15 @@ export const cat = {
     },
     {
       h2: "The price figures in this category",
-      p: "Two prices appear in this category, each printed to the cent and each inside the catalog span of $79.95 to $145.90. Since both bottles hold 9,000mg, the direct comparison is arithmetic: the price of the 30ml bottle divided by 30, the price of the 60ml bottle divided by 60. The resulting per-milliliter figures, plus the volume difference, are the whole basis for choosing between the two cards. Both cards apply their figures at checkout for Fresno addresses.",
+      p: "Two prices appear in this category, each printed to the cent and each inside the catalog span of $79.95 to $145.90. Since both bottles hold 9,000mg, the direct comparison is arithmetic: the price of the 30ml bottle divided by 30, the price of the 60ml bottle divided by 60. The resulting per-milliliter figures, plus the volume difference, are the whole basis for choosing between the two cards. The prices on both cards apply at checkout for Fresno addresses.",
     },
     {
       h2: "Broad spectrum orders delivered in Fresno",
-      p: "A broad spectrum bottle ordered to Fresno travels the same route as every other product. Checkout computes the postage from weight, dimensions and address; the order usually leaves within 2 business days; the tracked leg runs 2 to 7 days. The route also carries orders to Clovis, Sanger and the other communities on the Delivery Areas page, and the conditions on those pages match this one exactly. A tracking link is sent when the parcel ships.",
+      p: "A broad spectrum bottle ordered to Fresno travels the same route as every other product. Checkout computes the postage from weight, dimensions and address; the order usually leaves within 2 business days; the tracked leg runs 2 to 7 days. The route also carries orders to Clovis, Sanger and the other communities on the Delivery Areas page, and the conditions there are the same. A tracking link is sent when the parcel ships.",
     },
     {
       h2: "Returns for broad spectrum bottles",
-      p: "Fourteen days from the delivery date is the window for sending a broad spectrum bottle back, and the same conditions apply as elsewhere: the bottle comes back sealed and unused, the refund is issued as store credit, and the return postage falls to the customer. The policy has no category-specific edition, so a bottle delivered in Fresno or Fig Garden is returned under the identical terms as one delivered anywhere else in the area. The credit applies to the whole catalog.",
+      p: "Fourteen days from the delivery date is the window for sending a broad spectrum bottle back, and the same conditions apply as elsewhere: the bottle comes back sealed and unused, the refund is issued as store credit, and the return postage falls to the customer. The policy has no category-specific version, so a bottle delivered in Fresno or Fig Garden is returned under the identical terms as one delivered anywhere else in the area. The credit applies to the whole catalog.",
     },
     {
       h2: "One refinement step away from full spectrum",
@@ -136,11 +136,11 @@ export const cat = {
     },
     {
       h2: "Two formats for the same CBG total",
-      p: "Both CBG products carry 9,000mg per bottle, delivered at two densities. The MCT bottle reaches that total through 30ml at 300mg per ml; the liposomal bottle reaches it through 60ml at 150mg per ml. A shopper can therefore pick the volume that suits and accept the concentration that comes with it, since the total is fixed across the pair. Both cards print prices to the cent for the comparison. One of each format can go into a single order.",
+      p: "Both CBG products carry 9,000mg per bottle, delivered at two concentrations. The MCT bottle reaches that total through 30ml at 300mg per ml; the liposomal bottle reaches it through 60ml at 150mg per ml. A shopper can therefore pick the volume that suits and accept the concentration that comes with it, since the total is fixed across the pair. Both cards print prices to the cent for the comparison. One of each format can go into a single order.",
     },
     {
       h2: "From the CBG label to the lab report",
-      p: "The label on a CBG bottle states the compound, the carrier, the volume, the total and the batch number, in that order of usefulness. The batch number is the one that opens the documentation: quoted to customer service, it returns the Certificate of Analysis for the exact batch, potency panel and safety screens included. A bottle delivered in Fresno carries the same number-lookup as one delivered in Clovis. Requests are answered before or after purchase.",
+      p: "The label on a CBG bottle states the compound, the carrier, the volume, the total and the batch number, in that order of usefulness. The batch number is the one that opens the documentation: quoted to customer service, it returns the Certificate of Analysis for the exact batch, potency panel and safety screens included. A bottle delivered in Fresno carries the same number lookup as one delivered in Clovis. Requests are answered before or after purchase.",
     },
   ],
   "cbn-oil": [
@@ -158,11 +158,11 @@ export const cat = {
     },
     {
       h2: "CBN delivery to Fresno and the Valley",
-      p: "An order for CBN oil placed from a Fresno address moves under the standard terms. Checkout calculates the postage from weight, dimensions and address, the parcel usually leaves within 2 business days, and the tracked transit runs 2 to 7 days to the door. Clovis, Sanger and Fig Garden sit on the same delivery map, and the Delivery Areas page lists each community with its terms matching this one. A tracking link follows dispatch by email.",
+      p: "An order for CBN oil placed from a Fresno address moves under the standard terms. Checkout calculates the postage from weight, dimensions and address, the parcel usually leaves within 2 business days, and the tracked transit runs 2 to 7 days to the door. Clovis, Sanger and Fig Garden sit on the same delivery map, and the Delivery Areas page lists each community with the same terms. A tracking link follows dispatch by email.",
     },
     {
       h2: "Returning a CBN isolate bottle",
-      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. Fourteen days from the delivery date, the bottle sealed and unused, the refund issued as store credit, the return postage paid by the customer. Those sentences cover the entire procedure, and they read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
+      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. The window is 14 days from the delivery date, the bottle must come back sealed and unused, the refund is issued as store credit, and the customer pays the return postage. Those conditions cover the entire procedure, and they read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
     },
     {
       h2: "Isolate means the rest is removed",
@@ -170,7 +170,7 @@ export const cat = {
     },
     {
       h2: "Volume against concentration for CBN",
-      p: "The two CBN bottles present the same tradeoff as the rest of the catalog, with the isolate as the payload. Thirty milliliters at 300mg per ml is the MCT bottle; sixty milliliters at 150mg per ml is the liposomal bottle; the total is 9,000mg in both cases. Choosing between the cards is choosing a volume and its matching concentration, since the isolate amount does not vary between them. Each card prints its price next to the format.",
+      p: "The two CBN bottles present the same tradeoff as the rest of the catalog, with the isolate as the active ingredient. Thirty milliliters at 300mg per ml is the MCT bottle; sixty milliliters at 150mg per ml is the liposomal bottle; the total is 9,000mg in both cases. Choosing between the cards is choosing a volume and its matching concentration, since the isolate amount does not vary between them. Each card prints its price next to the format.",
     },
     {
       h2: "The batch number on a CBN label",

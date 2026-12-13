@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "The batch number printed on the label",
-    p: "Each bottle leaves the operation with a batch number printed on its label. That number is the traceability key: quote it to support and the matching Certificate of Analysis comes back on request, before checkout or after delivery. The report and the bottle carry the same number, so the values on the page describe the liquid in the specific bottle ordered to Tulsa — not the product line in general. Traceability runs from label to lab report and back again.",
+    p: "Each bottle leaves our facility with a batch number printed on its label. That number is the traceability key: quote it to support and the matching Certificate of Analysis comes back on request, before checkout or after delivery. The report and the bottle carry the same number, so the values on the report describe the liquid in the specific bottle ordered to Tulsa — not the product line in general. Traceability runs from label to lab report and back again.",
   },
   {
     h2: "MCT carrier or liposomal carrier",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit, in plain terms",
-    p: "Returns run on a 14-day window counted from the delivery date. A bottle that comes back must be sealed and unused; money comes back as store credit rather than to the original payment method, with the customer covering return postage. Those three conditions are the complete policy. The store credit applies to anything in the catalog, so a return from Tulsa or Bixby converts into a different bottle under the same terms as a fresh order.",
+    p: "Returns run on a 14-day window counted from the delivery date. A bottle that comes back must be sealed and unused; money comes back as store credit rather than to the original payment method, with the customer covering return postage. Those three conditions are the complete policy. The store credit applies to anything in the catalog, so a return from Tulsa or Bixby can go toward a different bottle under the same terms as a fresh order.",
   },
 ];
 
@@ -60,7 +60,7 @@ export const cat = {
     },
     {
       h2: "Prices for the full spectrum pair",
-      p: "Both full spectrum bottles carry their prices printed to the cent on the product cards, in line with the rest of the catalog, where prices run from $79.95 to $145.90 across all eight oils. Because the two bottles in this category hold the same 9,000mg, the printed price is the whole comparison between them: divide either price by the bottle volume and the per-ml arithmetic is done. No price on this page is an estimate; checkout applies the printed figure.",
+      p: "Both full spectrum bottles carry their prices printed to the cent on the product cards, in line with the rest of the catalog, where prices run from $79.95 to $145.90 across all eight oils. Because the two bottles in this category hold the same 9,000mg, the printed price is the whole comparison between them: divide either price by the bottle volume and the per-ml arithmetic is done. No price in this catalog is an estimate; checkout applies the printed figure.",
     },
     {
       h2: "Ordering full spectrum oil to a Tulsa address",
@@ -83,7 +83,7 @@ export const cat = {
     },
     {
       h2: "Same total, two carriers",
-      p: "The pairing inside this category is straightforward: an MCT bottle of 30ml at 300mg per ml and a liposomal bottle of 60ml at 150mg per ml, both holding 9,000mg of broad spectrum content. A customer comparing the two cards is comparing volume and carrier, because the cannabinoid total is identical. Prices print to the cent on each card, and either bottle carries the same batch documentation structure as the other once the batch number is quoted.",
+      p: "The pairing inside this category is straightforward: an MCT bottle of 30ml at 300mg per ml and a liposomal bottle of 60ml at 150mg per ml, both holding 9,000mg of broad spectrum content. A customer comparing the two cards is comparing volume and carrier, because the cannabinoid total is identical. Prices are printed to the cent on each card, and either bottle carries the same batch documentation structure as the other once the batch number is quoted.",
     },
     {
       h2: "The non-detect line on the report",
@@ -103,7 +103,7 @@ export const cat = {
     },
     {
       h2: "Where broad spectrum sits on the shelf",
-      p: "The eight-oil catalog divides by compound and by THC handling. Full spectrum bottles keep trace THC within the federal limit; broad spectrum bottles remove it to non-detect on the report; the CBG and CBN categories work with their own compounds. Broad spectrum is therefore a defined position on the shelf, not a marketing label: the position is verifiable on the batch Certificate of Analysis, one report per batch number, on request.",
+      p: "The eight-oil catalog divides by compound and by THC handling. Full spectrum bottles keep trace THC within the federal limit; broad spectrum bottles have it removed to non-detect on the report; the CBG and CBN categories work with their own compounds. Broad spectrum is therefore a defined position on the shelf, not a marketing label: the position is verifiable on the batch Certificate of Analysis, one report per batch number, on request.",
     },
     {
       h2: "Bringing a broad spectrum bottle back",
@@ -118,7 +118,7 @@ export const cat = {
     },
     {
       h2: "The two CBG formats compared",
-      p: "Both CBG bottles hold the same 9,000mg total, packaged in the two standard formats. The MCT version measures 300mg per ml in a 30ml bottle; the liposomal version measures 150mg per ml in a 60ml bottle. What separates the cards is therefore packaging arithmetic, not strength: the carrier, the volume, and the printed price. Either bottle can be checked through its batch report, quoted by the batch number printed on the label.",
+      p: "Both CBG bottles hold the same 9,000mg total, packaged in the two standard formats. The MCT version measures 300mg per ml in a 30ml bottle; the liposomal version measures 150mg per ml in a 60ml bottle. What separates the cards is therefore packaging arithmetic, not strength: the carrier, the volume, and the printed price. Either bottle can be checked through its batch report, requested by quoting the batch number printed on the label.",
     },
     {
       h2: "Reading the CBG value on a COA",
@@ -173,7 +173,7 @@ export const cat = {
     },
     {
       h2: "Isolate and the rest of the shelf",
-      p: "On this shelf, the CBN category is the only one built on a single purified compound. The full spectrum and broad spectrum categories keep a plant profile — with and without THC respectively — and the CBG category works with its own cultivar-led oil. Each position is documented the same way: a batch number on the label and a Certificate of Analysis behind it, available on request. The catalog stays at eight bottles, all 9,000mg.",
+      p: "On this shelf, the CBN category is the only one built on a single purified compound. The full spectrum and broad spectrum categories keep a plant profile — with and without THC respectively — and the CBG category works with its own cultivar-led oil. Each product is documented the same way: a batch number on the label and a Certificate of Analysis behind it, available on request. The catalog stays at eight bottles, all 9,000mg.",
     },
     {
       h2: "Sending a CBN bottle back",

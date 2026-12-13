@@ -1,5 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName, SITE_KEY } from '../../lib/data.js';
+import { homeH1 } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
 const home = homeFor(SITE_KEY);
@@ -22,7 +23,7 @@ const cardName = (p) => productName(p)
 </div>
 <div class="wrap">
 <div class="vhero"><div class="kicker">{home.kicker}</div>
-<h1>{site.brand}</h1>
+<h1>{homeH1(site)}</h1>
 <p class="lede">{home.marketP}</p></div>
 <div class="tbl"><div class="tr head"><span>SKU</span><span>Listing</span><span>Status</span><span style="text-align:right">Price</span><span style="text-align:right">$/mg measured</span><span></span></div>
 {products.map((p, i) => (

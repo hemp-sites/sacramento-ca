@@ -3,6 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { productExtra } from '../../lib/sitecontent.js';
+import { prodTitle, prodDesc, displayCity } from '../../lib/seo.js';
+import { prodFaq, faqSchema } from '../../lib/faqbank.js';
+import FaqBlock from '../../components/FaqBlock.astro';
 import { customProductShell } from '../../lib/customtext.js';
 import { phraseFor, scrubText } from '../../lib/ct-phrases.js';
 import { marked } from 'marked';
@@ -64,6 +67,7 @@ const pinfo = {
   citySuffix: site.city ? `${site.city}, ${site.state_abbr || ''}` : null,
 };
 const extraSections = productExtra(pinfo, site).map((s) => ({ ...s, h2: scrubText(s.h2, SITE_KEY), p: scrubText(s.p, SITE_KEY) }));
+const prodFaqItems = prodFaq(catKey, catName, site.city, `${SITE_KEY}|${product.id}`);
 // Нові сайти мережі ще не мають власного голосу — беремо нейтральний default
 const pick = (o) => o[SITE_KEY] ?? o.default;
 // Галочки під ціною — варіанти per сайт
@@ -156,7 +160,7 @@ const jsonLd = siteUrl
   : [];
 ---
 
-<BaseLayout title={productName(product).length <= 60 ? `${productName(product)} — ${site.brand}`.slice(0, 60) : productName(product)} description={metaOf(product)} ogImage={prodImg} ogType="product" jsonLd={jsonLd}>
+<BaseLayout title={prodTitle(productName(product), site)} description={prodDesc(pinfo, site)} ogImage={prodImg} ogType="product" jsonLd={[...jsonLd, faqSchema(prodFaqItems)]}>
   <section class="max-w-6xl mx-auto px-4 py-10">
     <div class="breadcrumbs text-sm opacity-60">
       <ul>
@@ -175,7 +179,7 @@ const jsonLd = siteUrl
       </div>
 
       <div>
-        <h1 class="text-3xl md:text-4xl font-bold tracking-tight leading-tight">{productName(product)} — {site.brand}</h1>
+        <h1 class="text-3xl md:text-4xl font-bold tracking-tight leading-tight">{productName(product)} in {displayCity(site)}</h1>
         <p class="mt-4 text-lg opacity-70">{shortOf(product)}</p>
         <p class="mt-6 text-3xl font-bold">{fmt(priceOf(product))}</p>
         <div class="mt-6 flex gap-3 flex-wrap">
@@ -208,5 +212,11 @@ const jsonLd = siteUrl
         ))}
       </div>
     )}
+
+    <div class="mt-10 max-w-3xl">
+      <h2 class="text-2xl font-bold tracking-tight">{catName} delivery in {displayCity(site)}</h2>
+      <p class="mt-4 leading-relaxed opacity-80">Orders from this page ship to {site.city} addresses on the published terms: postage computed at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days, and the 14-day return window from the delivery date.</p>
+    </div>
   </section>
+  <FaqBlock items={prodFaqItems} heading={`Questions about this ${catName}`} />
 </BaseLayout>

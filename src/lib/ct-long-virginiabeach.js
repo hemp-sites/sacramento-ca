@@ -60,7 +60,7 @@ export const cat = {
     },
     {
       h2: "Prices across the two bottles",
-      p: "Within this category the printed prices span $79.95 to $129.95, printed to the cent. Both bottles carry the same 9,000mg total, so the price gap comes down to carrier and volume rather than content. Dividing each printed price by its volume gives a per-ml figure for the MCT bottle and the liposomal bottle, and dividing by 9,000 gives a figure per unit of content; either way the two cards can be compared without leaving this page.",
+      p: "Within this category the printed prices span $79.95 to $129.95, printed to the cent. Both bottles carry the same 9,000mg total, so the price gap comes down to carrier and volume rather than content. Dividing each printed price by its volume gives a per-ml figure for the MCT bottle and the liposomal bottle, and dividing by 9,000 gives a figure per unit of content; either way the two cards can be compared side by side before checkout.",
     },
     {
       h2: "Ordering full spectrum from Virginia Beach",
@@ -68,7 +68,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum bottles",
-      p: "Returns for this category work inside 14 days of the delivery date, on the same terms as the whole catalog: the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. A bottle delivered anywhere in the Hampton Roads region around Virginia Beach follows those three rules identically, whether it was ordered from this page or from any other.",
+      p: "Returns for this category work inside 14 days of the delivery date, on the same terms as the whole catalog: the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. A bottle delivered anywhere in the Hampton Roads region around Virginia Beach follows those three rules identically, whether it was ordered from this category or from any other in the catalog.",
     },
     {
       h2: "Label facts and home storage",
@@ -86,7 +86,7 @@ export const cat = {
     },
     {
       h2: "The printed prices in this category",
-      p: "Across the two broad spectrum bottles the printed prices run from $85.90 for the 30ml MCT bottle to $135.90 for the 60ml liposomal bottle. Both totals sit at 9,000mg, so the extra dollars buy the larger volume and the liposomal carrier rather than additional content. Anyone weighing this page against the full spectrum page can run the same division on all four prices. Each figure is the checkout figure, not an estimate.",
+      p: "Across the two broad spectrum bottles the printed prices run from $85.90 for the 30ml MCT bottle to $135.90 for the 60ml liposomal bottle. Both totals sit at 9,000mg, so the extra dollars buy the larger volume and the liposomal carrier rather than additional content. Anyone weighing the broad spectrum pair against the full spectrum pair can run the same division on all four prices. Each figure is the checkout figure, not an estimate.",
     },
     {
       h2: "Screening beyond potency",
@@ -94,7 +94,7 @@ export const cat = {
     },
     {
       h2: "Placing a broad spectrum order",
-      p: "An order for a broad spectrum bottle placed from Virginia Beach is processed like any other order on the site. Postage is calculated at checkout from weight, dimensions and address; a parcel addressed to Chesapeake is quoted on its own address, not a flat fee. Dispatch usually happens within 2 business days, tracked transit takes 2 to 7 days, and the choice of MCT or liposomal does not change any of it.",
+      p: "An order for a broad spectrum bottle placed from Virginia Beach is processed like any other order on the site. Postage is calculated at checkout from weight, dimensions and address; a parcel addressed to Chesapeake is quoted for its own address, not a flat fee. Dispatch usually happens within 2 business days, tracked transit takes 2 to 7 days, and the choice of MCT or liposomal does not change any of it.",
     },
     {
       h2: "The return procedure",
@@ -112,7 +112,7 @@ export const cat = {
   "cbg-oil": [
     {
       h2: "CBG-rich cultivars, two formats",
-      p: "Two CBG oils fill this category. Both are full spectrum with 9,000mg per bottle, and both come from CBG-rich hemp cultivars, since CBG is the compound the plant builds first and is often called the mother cannabinoid. The difference between the products is the carrier: MCT oil at 300mg per ml in a 30ml bottle, and a liposomal base at 150mg per ml in a 60ml bottle. Prices print to the cent.",
+      p: "Two CBG oils fill this category. Both are full spectrum with 9,000mg per bottle, and both come from CBG-rich hemp cultivars, since CBG is the compound the plant builds first and is often called the mother cannabinoid. The difference between the products is the carrier: MCT oil at 300mg per ml in a 30ml bottle, and a liposomal base at 150mg per ml in a 60ml bottle. Prices are printed to the cent.",
     },
     {
       h2: "The CBG line on the potency panel",
@@ -120,7 +120,7 @@ export const cat = {
     },
     {
       h2: "Pricing the CBG pair",
-      p: "The CBG pair is priced at $89.90 for the MCT bottle and $139.90 for the liposomal bottle. Both totals are 9,000mg, so the $50.00 gap reflects the carrier, the volume and the production cost of the CBG-rich cultivars rather than a difference in content. Dividing either price by 9,000 gives a per-mg figure for comparing the two cards on this page. The same arithmetic works on every category page in the catalog.",
+      p: "The CBG pair is priced at $89.90 for the MCT bottle and $139.90 for the liposomal bottle. Both totals are 9,000mg, so the $50.00 gap reflects the carrier, the volume and the production cost of the CBG-rich cultivars rather than a difference in content. Dividing either price by 9,000 gives a per-mg figure for comparing the two CBG cards side by side. The same arithmetic works on every category page in the catalog.",
     },
     {
       h2: "Trace THC on the CBG report",
@@ -154,11 +154,11 @@ export const cat = {
     },
     {
       h2: "Where the CBN prices sit",
-      p: "The CBN category spans $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle. Both carry 9,000mg, so the printed prices differ by carrier and volume, not by strength. As a share of the whole catalog, these two cards sit at the top of the price range that runs from $79.95 to $145.90 across all eight oils. The same per-ml division used elsewhere on this site applies to both figures here.",
+      p: "The CBN category spans $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle. Both carry 9,000mg, so the printed prices differ by carrier and volume, not by strength. In the whole catalog, these two oils are at the top of the price range that runs from $79.95 to $145.90 across all eight oils. The same per-ml division used elsewhere on this site applies to both figures here.",
     },
     {
       h2: "What purification looks like on paper",
-      p: "Where the CBG page describes cultivars and the full spectrum pages describe whole-plant profiles, this page describes a purified single compound. The non-detect THC line on the batch report is the measurable statement of that purification. Any customer, in Virginia Beach or in Portsmouth, can request the report by batch number and read the isolate result for the exact bottle. The request goes to support, and the report follows by email in either case.",
+      p: "Where the CBG category describes cultivars and the full spectrum categories describe whole-plant profiles, the CBN category holds a purified single compound. The non-detect THC line on the batch report is the measurable statement of that purification. Any customer, in Virginia Beach or in Portsmouth, can request the report by batch number and read the isolate result for the exact bottle. The request goes to support, and the report follows by email in either case.",
     },
     {
       h2: "Shipping a CBN order",

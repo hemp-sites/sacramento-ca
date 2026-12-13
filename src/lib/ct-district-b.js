@@ -248,7 +248,7 @@ export const districtFacts = {
     ],
     "rolesville-nc": [
       { h2: "Rolesville, North Carolina: northeastern Wake County, ZIP 27571", p: "Rolesville is a town in northeastern Wake County, North Carolina, just northeast of Raleigh near the Franklin County line, served by ZIP code 27571. The 2020 census counted 9,475 residents, up sharply from 5,587 in 2010." },
-      { h2: "Shipping terms for Rolesville", p: "Rolesville orders (27571) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Wake Forest to the south." },
+      { h2: "Shipping terms for Rolesville", p: "Rolesville orders (27571) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Wake Forest to the northwest." },
       { h2: "What ships to Rolesville", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Rolesville, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Rolesville orders", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],

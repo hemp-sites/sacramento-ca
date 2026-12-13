@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back sealed and unused, money comes back as store credit rather than to the original payment method, with the customer covering return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
+    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back sealed and unused, the refund is issued as store credit rather than to the original payment method, and the customer covers the return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
   },
 ];
 
@@ -44,7 +44,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What this category contains",
-      p: "The full spectrum category lists two bottles, and both hold 9,000mg of cannabinoids. Full spectrum means the extract keeps the whole-plant profile from the hemp the oil was pressed from, including trace THC at a level within the federal limit of 0.3% delta-9 THC, the federal hemp ceiling since the 2018 Farm Bill. One bottle uses an MCT carrier in 30ml at 300mg per ml; the other uses a liposomal carrier in 60ml at 150mg per ml.",
+      p: "The full spectrum category lists two bottles, and both hold 9,000mg of cannabinoids. Full spectrum means the extract keeps the whole-plant profile from the hemp the oil was extracted from, including trace THC at a level within the federal limit of 0.3% delta-9 THC, the federal hemp ceiling since the 2018 Farm Bill. One bottle uses an MCT carrier in 30ml at 300mg per ml; the other uses a liposomal carrier in 60ml at 150mg per ml.",
     },
     {
       h2: "The two full spectrum bottles compared",
@@ -52,7 +52,7 @@ export const cat = {
     },
     {
       h2: "Trace THC and the 0.3% federal line",
-      p: "Hemp counts as cannabis at or below 0.3% delta-9 THC under the 2018 Farm Bill by dry weight, and full spectrum oils are made from hemp that fits that definition. The trace THC in the profile is not an extra added at a later stage; it travels with the plant extract. The batch Certificate of Analysis prints the measured delta-9 THC value, so the federal line is a checkable number rather than a promise.",
+      p: "Cannabis counts as hemp at or below 0.3% delta-9 THC by dry weight under the 2018 Farm Bill, and full spectrum oils are made from cannabis that fits that definition. The trace THC in the profile is not an extra added at a later stage; it travels with the plant extract. The batch Certificate of Analysis prints the measured delta-9 THC value, so the federal line is a checkable number rather than a promise.",
     },
     {
       h2: "The potency panel for a full spectrum batch",
@@ -98,7 +98,7 @@ export const cat = {
     },
     {
       h2: "Having broad spectrum oil delivered in Albuquerque",
-      p: "Broad spectrum orders are packed and dispatched the same way as every other order on this site. Once the checkout calculates the postage from the weight, dimensions and address, dispatch usually happens within 2 business days, and the parcel spends 2 to 7 days in tracked transit before it reaches an address in Albuquerque, Los Lunas or anywhere else in the covered area. A tracking link is sent when the parcel leaves the warehouse, so the delivery leg is visible end to end.",
+      p: "Broad spectrum orders are packed and dispatched the same way as every other order in this catalog. Once the checkout calculates the postage from the weight, dimensions and address, dispatch usually happens within 2 business days, and the parcel spends 2 to 7 days in tracked transit before it reaches an address in Albuquerque, Los Lunas or anywhere else in the covered area. A tracking link is sent when the parcel leaves the warehouse, so the delivery leg is visible end to end.",
     },
     {
       h2: "Sending a broad spectrum bottle back",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "Broad spectrum next to full spectrum",
-      p: "The two CBD categories on this site differ by one documented step. Full spectrum keeps the whole-plant profile including trace THC within the federal 0.3% limit; broad spectrum removes the THC, and the batch report shows the non-detect result. Everything else (the 9,000mg total, the two carriers, the printed prices and the delivery terms) matches across the two categories, so the lab report is the document that separates them before checkout.",
+      p: "The two CBD categories in this catalog differ by one documented step. Full spectrum keeps the whole-plant profile including trace THC within the federal 0.3% limit; broad spectrum removes the THC, and the batch report shows the non-detect result. Everything else (the 9,000mg total, the two carriers, the printed prices and the delivery terms) matches across the two categories, so the lab report is the document that separates them before checkout.",
     },
   ],
   "cbg-oil": [
@@ -132,7 +132,7 @@ export const cat = {
     },
     {
       h2: "Getting CBG oil delivered in New Mexico",
-      p: "A CBG order placed from Albuquerque is handled like any other order on this site. Checkout works out the postage from the weight, dimensions and delivery address, dispatch usually follows within 2 business days, and the parcel travels 2 to 7 days under tracking. The route covers Rio Rancho, Bernalillo, Los Lunas and the other communities on the Delivery Areas page, each under the same published terms, with no exceptions.",
+      p: "A CBG order placed from Albuquerque is handled like any other order in this catalog. Checkout works out the postage from the weight, dimensions and delivery address, dispatch usually follows within 2 business days, and the parcel travels 2 to 7 days under tracking. The route covers Rio Rancho, Bernalillo, Los Lunas and the other communities on the Delivery Areas list, each under the same published terms, with no exceptions.",
     },
     {
       h2: "CBG returns, in plain terms",

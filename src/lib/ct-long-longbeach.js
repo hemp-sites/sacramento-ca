@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit, briefly",
-    p: "If a bottle needs to go back, the window is 14 days counted from the delivery date. The product needs to reach the shop sealed and untouched, the refund goes out as store credit, and return postage stays with the customer. Those are the whole conditions. An order delivered in Long Beach follows the same steps as one delivered in Bellflower or Lakewood: request the return, send the parcel back, and the credit lands in the account for a future order.",
+    p: "If a bottle needs to go back, the window is 14 days counted from the delivery date. The product needs to reach the shop sealed and untouched, the refund goes out as store credit, and return postage stays with the customer. Those are all the conditions. An order delivered in Long Beach follows the same steps as one delivered in Bellflower or Lakewood: request the return, send the parcel back, and the credit lands in the account for a future order.",
   },
 ];
 
@@ -78,7 +78,7 @@ export const cat = {
   "broad-spectrum-cbd-oil": [
     {
       h2: "Inside the broad spectrum selection",
-      p: "Broad spectrum starts from the same hemp extract as the full spectrum line and adds one refinement: THC is removed until the lab panel reads non-detect. The category lists two 9,000mg bottles. The MCT version holds 30ml at 300mg per ml and costs $85.90; the liposomal version holds 60ml at 150mg per ml and costs $135.90. The difference between them is the carrier and the concentration, nothing else. Prices print to the cent on each card as shown here.",
+      p: "Broad spectrum starts from the same hemp extract as the full spectrum line and adds one refinement: THC is removed until the lab panel reads non-detect. The category lists two 9,000mg bottles. The MCT version holds 30ml at 300mg per ml and costs $85.90; the liposomal version holds 60ml at 150mg per ml and costs $135.90. The difference between them is the carrier and the concentration, nothing else. Prices are printed to the cent on each product card.",
     },
     {
       h2: "What non-detect means on a broad spectrum report",
@@ -116,7 +116,7 @@ export const cat = {
     },
     {
       h2: "The two CBG products and their prices",
-      p: "The CBG category pairs an MCT bottle at $89.90 with a liposomal bottle at $139.90, and both carry 9,000mg of cannabinoid content. Because the totals match, the honest comparison is the per-milliliter figure: the 30ml bottle works out higher per ml than the 60ml one. The prices print to the cent on the product cards and apply at checkout without adjustment for any address in the delivery area, including every covered community around Long Beach.",
+      p: "The CBG category pairs an MCT bottle at $89.90 with a liposomal bottle at $139.90, and both carry 9,000mg of cannabinoid content. Because the totals match, the honest comparison is the per-milliliter figure: the 30ml bottle works out higher per ml than the 60ml one. The prices are printed to the cent on the product cards and apply at checkout without adjustment for any address in the delivery area, including every covered community around Long Beach.",
     },
     {
       h2: "Reading the CBG line on a batch report",
@@ -140,7 +140,7 @@ export const cat = {
     },
     {
       h2: "Where CBG sits in the price range",
-      p: "The CBG pair prices at $89.90 and $139.90, which places it above the two CBD categories and below the CBN line at the top of the shelf. Across all eight oils the catalog spans $79.95 to $145.90, so CBG occupies the upper middle of that span. Each card prints its price to the cent, and the two CBG cards state their formats — MCT 30ml and liposomal 60ml — alongside those figures.",
+      p: "The CBG pair is priced at $89.90 and $139.90, which places the pair above the two CBD categories and below the CBN line at the top of the shelf. Across all eight oils the catalog spans $79.95 to $145.90, so CBG occupies the upper middle of that span. Each card prints its price to the cent, and the two CBG cards state their formats — MCT 30ml and liposomal 60ml — alongside those figures.",
     },
   ],
   "cbn-oil": [

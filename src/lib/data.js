@@ -307,10 +307,10 @@ const PRODUCT_SHORTS = {
     default: 'Our 9,000mg Liposomal Full Spectrum CBD Oil delivers 150mg of CBD per ml — 7.5mg per drop. Whole-plant profile, batch COA on request.',
   }),
   '9000mg-broad-spectrum-liposomal-cbd-oil': V({
-    tucson: "The liposomal bottle with the THC gone — non-detect on the batch report full plant profile otherwise. 9,000mg in 60ml, 150mg per ml, 7.5mg a drop. Mixes into drinks; keep it cold once opened.",
+    tucson: "The liposomal bottle with the THC gone — non-detect on the batch report, full plant profile otherwise. 9,000mg in 60ml, 150mg per ml, 7.5mg a drop. Mixes into drinks; keep it cold once opened.",
     fresno: 'Broad-spectrum CBD, liposomal carrier, THC non-detect on the batch COA — the refinement and the formulation both documented. 150mg per ml, 7.5mg per drop, 9,000mg per 60ml.',
     sacramento: 'Two documented properties, one bottle: THC reduced to non-detect on the certificate, and a liposomal carrier instead of plain oil. 9,000mg broad-spectrum CBD at 150mg per ml — priced per measured mg.',
-    clovis: 'The liposomal bottle with the THC gone — non-detect on the lab report full plant profile otherwise. 9,000mg in a 60ml bottle, 150mg per ml, 7.5mg a drop.',
+    clovis: 'The liposomal bottle with the THC gone — non-detect on the lab report, full plant profile otherwise. 9,000mg in a 60ml bottle, 150mg per ml, 7.5mg a drop.',
     default: 'Our 9,000mg Liposomal Broad Spectrum CBD Oil delivers 150mg of CBD per ml — 7.5mg per drop. Non-detect THC, batch COA on request.',
   }),
   '9000mg-liposomal-cbg-oil': V({

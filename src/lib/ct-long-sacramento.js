@@ -12,7 +12,7 @@ export const home = [
   },
   {
     h2: "How the eight-oil shelf is organized",
-    p: "The catalog holds eight oils, and every one of them carries 9,000mg per bottle. Four compounds define the shelf: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two carriers, so a shopper compares an MCT bottle of 30ml at 300mg per ml against a liposomal bottle of 60ml at 150mg per ml. Prices are printed to the cent on every card in this range, and the range across the shelf runs from $79.95 to $145.90.",
+    p: "The catalog holds eight oils, and every one of them carries 9,000mg per bottle. Four categories define the shelf: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each category comes in two carriers, so a shopper compares an MCT bottle of 30ml at 300mg per ml against a liposomal bottle of 60ml at 150mg per ml. Prices are printed to the cent on every card in this range, and the range across the shelf runs from $79.95 to $145.90.",
   },
   {
     h2: "What a batch Certificate of Analysis contains",
@@ -47,7 +47,7 @@ export const cat = {
       p: "Two bottles make up this category, and both are full spectrum CBD oils at 9,000mg per bottle. The first uses an MCT carrier in a 30ml bottle, which puts the concentration at 300mg per ml and 15mg per drop. The second uses a liposomal carrier in a 60ml bottle, halving the concentration to 150mg per ml and 7.5mg per drop while keeping the total unchanged. The product cards print each price to the cent.",
     },
     {
-      h2: "Full spectrum, defined on this site",
+      h2: "Full spectrum, defined in this catalog",
       p: "Full spectrum describes an extract that keeps the whole-plant profile: CBD alongside the minor cannabinoids and terpenes that occur in the hemp plant, including trace THC. The trace stays within the federal definition of hemp in the 2018 Farm Bill, which sets the ceiling at 0.3% delta-9 THC. The definition is a matter of chemistry and law rather than preference, and the measured values for each batch appear on its Certificate of Analysis.",
     },
     {
@@ -72,7 +72,7 @@ export const cat = {
     },
     {
       h2: "Returning a full spectrum order",
-      p: "The return window is 14 days from the delivery date, and it covers both bottles in this category. The product must come back sealed and unused, store credit is how the refund arrives, with the customer paying return postage. There is no separate policy for full spectrum orders or for Sacramento addresses: one set of conditions governs every return from every community in the delivery area. Store credit can be spent on any product in the catalog.",
+      p: "The return window is 14 days from the delivery date, and it covers both bottles in this category. The product must come back sealed and unused. The refund arrives as store credit, with the customer paying return postage. There is no separate policy for full spectrum orders or for Sacramento addresses: one set of conditions governs every return from every community in the delivery area. Store credit can be spent on any product in the catalog.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "Returns for broad spectrum orders",
-      p: "Broad spectrum bottles follow the catalog-wide return rules. The window is 14 days from the delivery date, the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is the customer's. Whether the parcel landed in Sacramento or in a neighboring community, the conditions do not bend by product or by address, and the store credit applies to anything on the shelf. The product pages carry the same terms.",
+      p: "Broad spectrum bottles follow the catalog-wide return rules. The window is 14 days from the delivery date, the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is the customer's. Whether the parcel landed in Sacramento or in a neighboring community, the conditions do not bend by product or by address, and the store credit applies to anything on the shelf. The same terms apply to every product.",
     },
   ],
   "cbg-oil": [
@@ -128,7 +128,7 @@ export const cat = {
     },
     {
       h2: "Getting CBG oil delivered around Sacramento",
-      p: "Either CBG bottle ships to Sacramento and the surrounding communities on the standard terms. Checkout calculates the postage from the weight, the dimensions and the address, so the figure is specific to each order. Dispatch usually happens within 2 business days of payment, and the tracked transit that follows runs 2 to 7 days. Parcels bound for Citrus Heights, Elk Grove and Roseville take the same route conditions as city addresses.",
+      p: "Either CBG bottle ships to Sacramento and the surrounding communities on the standard terms. Checkout calculates the postage from the weight, the dimensions and the address, so the figure is specific to each order. Dispatch usually happens within 2 business days of payment, and the tracked transit that follows runs 2 to 7 days. Parcels bound for Citrus Heights, Elk Grove and Roseville ship under the same conditions as city addresses.",
     },
     {
       h2: "Checking a CBG batch before or after buying",
@@ -140,7 +140,7 @@ export const cat = {
     },
     {
       h2: "CBG orders and the return window",
-      p: "A CBG order carries the same 14-day return window as everything else in the catalog. The count starts at delivery, the bottle must return sealed and unused, and the refund arrives as store credit rather than a payment reversal. Return postage sits with the customer. Those four conditions apply whether the order went to a Sacramento address or to one of the neighboring communities on the delivery list. Store credit spends on any of the eight oils.",
+      p: "A CBG order carries the same 14-day return window as everything else in the catalog. The count starts at delivery, the bottle must return sealed and unused, and the refund arrives as store credit rather than a payment reversal. Return postage sits with the customer. Those four conditions apply whether the order went to a Sacramento address or to one of the neighboring communities on the delivery list. Store credit can be spent on any of the eight oils.",
     },
   ],
   "cbn-oil": [
@@ -162,7 +162,7 @@ export const cat = {
     },
     {
       h2: "CBN delivery to Sacramento and nearby",
-      p: "Both CBN bottles ship to Sacramento under the published delivery terms. Postage is worked out at checkout from the weight, the dimensions and the address; dispatch usually happens within 2 business days; the tracked transit takes 2 to 7 days. The delivery area also includes Elk Grove, Roseville, Citrus Heights and the other communities listed on the local pages, and the terms hold at every address on that list. A tracking link follows by email.",
+      p: "Both CBN bottles ship to Sacramento under the published delivery terms. Postage is worked out at checkout from the weight, the dimensions and the address; dispatch usually happens within 2 business days; the tracked transit takes 2 to 7 days. The delivery area also includes Elk Grove, Roseville, Citrus Heights and the other communities on the local delivery list, and the terms hold at every address on it. A tracking link follows by email.",
     },
     {
       h2: "Batch numbers on CBN isolate bottles",
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN order",
-      p: "CBN orders return under the same window as the rest of the catalog: 14 days from the delivery date. The bottle goes back sealed and unused, the refund is issued as store credit, and the customer pays the return postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
+      p: "CBN orders can be returned within the same window as the rest of the catalog: 14 days from the delivery date. The bottle goes back sealed and unused, the refund is issued as store credit, and the customer pays the return postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
     },
   ],
 };

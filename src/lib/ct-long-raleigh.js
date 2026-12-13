@@ -24,7 +24,7 @@ export const home = [
   },
   {
     h2: "MCT carrier or liposomal carrier",
-    p: "Both formats hold the same 9,000mg per bottle, and the difference between them is the carrier and the bottle size. The MCT format packs 300mg per ml into a 30ml bottle, which makes it the smaller container. The liposomal format spreads the same total across a 60ml bottle at 150mg per ml. The carrier decides the concentration, not the total content, and each product card states which format, bottle size and price applies. Both formats appear in all four categories.",
+    p: "Both formats hold the same 9,000mg per bottle, and the difference between them is the carrier and the bottle size. The MCT format packs 300mg per ml into a 30ml bottle, which makes it the smaller of the two containers. The liposomal format spreads the same total across a 60ml bottle at 150mg per ml. The carrier decides the concentration, not the total content, and each product card states which format, bottle size and price applies. Both formats appear in all four categories.",
   },
   {
     h2: "Working out the price per milliliter",
@@ -64,7 +64,7 @@ export const cat = {
     },
     {
       h2: "Label facts on a full spectrum bottle",
-      p: "Before the bottle is opened, the label tells most of what a buyer needs: the product name, the 9,000mg total content, the bottle size, the carrier, and the batch number that links this bottle to its Certificate of Analysis. The two full spectrum cards on this page differ in bottle size and carrier, and the label carries those same distinctions, so the paperwork always matches the physical bottle in hand.",
+      p: "Before the bottle is opened, the label tells most of what a buyer needs: the product name, the 9,000mg total content, the bottle size, the carrier, and the batch number that links this bottle to its Certificate of Analysis. The two full spectrum cards in this catalog differ in bottle size and carrier, and the label carries those same distinctions, so the paperwork always matches the physical bottle in hand.",
     },
     {
       h2: "When a full spectrum order comes back",
@@ -78,7 +78,7 @@ export const cat = {
   "broad-spectrum-cbd-oil": [
     {
       h2: "What the broad spectrum pair has in common",
-      p: "Both bottles in this category hold 9,000mg of a broad spectrum hemp extract, which means the delta-9 THC has been removed to non-detect on the lab report while the rest of the profile stays measured. One bottle is a 30ml MCT format at 300mg per ml; the other is a 60ml liposomal format at 150mg per ml. The total content is the same, so carrier and bottle size are the whole decision between the two.",
+      p: "Both bottles in this category hold 9,000mg of a broad spectrum hemp extract, which means the delta-9 THC has been removed to non-detect on the lab report while the rest of the profile remains in the extract. One bottle is a 30ml MCT format at 300mg per ml; the other is a 60ml liposomal format at 150mg per ml. The total content is the same, so carrier and bottle size are the whole decision between the two.",
     },
     {
       h2: "The THC line on a broad spectrum COA",
@@ -154,7 +154,7 @@ export const cat = {
     },
     {
       h2: "The price range for CBN oil",
-      p: "The CBN pair runs from $95.90 to $145.90, which is the top of the catalog range. The 30ml MCT bottle at 300mg per ml is priced at $95.90, and the 60ml liposomal bottle at 150mg per ml at $145.90. Both prices print to the cent on the product cards and apply at checkout to an order from Raleigh exactly as printed, or from any of the surrounding communities on the delivery list.",
+      p: "The CBN pair runs from $95.90 to $145.90, which is the top of the catalog range. The 30ml MCT bottle at 300mg per ml is priced at $95.90, and the 60ml liposomal bottle at 150mg per ml at $145.90. Both prices are printed to the cent on the product cards and apply at checkout to an order from Raleigh exactly as printed, or from any of the surrounding communities on the delivery list.",
     },
     {
       h2: "CBN orders bound for Raleigh",

@@ -31,6 +31,7 @@ const baseLd = siteUrl
         name: site.brand,
         url: siteUrl,
         description,
+        areaServed: [site.city, ...((site.nearby_cities || []).slice(0, 10).map((n) => n.name))].map((nm) => ({ '@type': 'City', name: nm })),
       },
       {
         '@context': 'https://schema.org',

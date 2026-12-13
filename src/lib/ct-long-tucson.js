@@ -12,7 +12,7 @@ export const home = [
   },
   {
     h2: "How the eight-bottle shelf is built",
-    p: "The catalog holds eight oils, and every one of them carries 9,000mg of cannabinoids per bottle. Four compounds define the rows: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two carriers, an MCT base and a liposomal base, which is how the count reaches eight. Prices are printed to the cent on each product card and run from $79.95 to $145.90 across the whole shelf, whichever row you read first.",
+    p: "The catalog holds eight oils, and every one of them carries 9,000mg of cannabinoids per bottle. Four categories define the rows: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each category comes in two carriers, an MCT base and a liposomal base, which is how the count reaches eight. Prices are printed to the cent on each product card and run from $79.95 to $145.90 across the whole shelf, whichever row you read first.",
   },
   {
     h2: "Reading a Certificate of Analysis",
@@ -24,7 +24,7 @@ export const home = [
   },
   {
     h2: "Two carriers, side by side",
-    p: "Both formats deliver the same 9,000mg total per bottle, so the comparison comes down to concentration and volume. The MCT bottle holds 30ml at 300mg per ml; the liposomal bottle holds 60ml at 150mg per ml. Twice the volume, half the concentration per milliliter, the same total content. The product pages print both formats with their exact prices, so a Tucson shopper can line the two cards up and decide on the numbers alone. Both cards are identical in strength.",
+    p: "Both formats deliver the same 9,000mg total per bottle, so the comparison comes down to concentration and volume. The MCT bottle holds 30ml at 300mg per ml; the liposomal bottle holds 60ml at 150mg per ml. Twice the volume, half the concentration per milliliter, the same total content. The catalog prints both formats with their exact prices, so a Tucson shopper can line the two cards up and decide on the numbers alone. Both bottles contain the same total.",
   },
   {
     h2: "Price per milliliter, worked out",
@@ -44,7 +44,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "Inside the full spectrum row",
-      p: "Two bottles make up this category, and both hold 9,000mg of full spectrum extract per bottle. The first is built on an MCT carrier: 30ml at 300mg per ml, priced at $79.95. The second uses a liposomal carrier: 60ml at 150mg per ml, priced at $129.95. Full spectrum means the whole-plant profile stays in the extract, including trace THC within the federal limit of 0.3% delta-9. The two cards below print both prices to the cent.",
+      p: "Two bottles make up this category, and both hold 9,000mg of full spectrum extract per bottle. The first is built on an MCT carrier: 30ml at 300mg per ml, priced at $79.95. The second uses a liposomal carrier: 60ml at 150mg per ml, priced at $129.95. Full spectrum means the whole-plant profile stays in the extract, including trace THC within the federal limit of 0.3% delta-9. The two cards in the catalog print both prices to the cent.",
     },
     {
       h2: "The two formats, compared on numbers",
@@ -60,7 +60,7 @@ export const cat = {
     },
     {
       h2: "What the two full spectrum cards cost",
-      p: "The price range in this category runs from $79.95 to $129.95, with both figures printed to the cent. The lower price belongs to the 30ml MCT bottle, the higher one to the 60ml liposomal bottle. Neither card hides a fee: the postage is calculated separately at checkout, from the parcel weight, its dimensions and the delivery address, and it appears before payment for any Tucson-area order. Oro Valley addresses are calculated the same way.",
+      p: "The price range in this category runs from $79.95 to $129.95, with both figures printed to the cent. The lower price belongs to the 30ml MCT bottle, the higher one to the 60ml liposomal bottle. Neither card hides a fee: the postage is calculated separately at checkout, from the parcel weight, its dimensions and the delivery address, and it appears before payment for any Tucson-area order. Postage to Oro Valley addresses is calculated the same way.",
     },
     {
       h2: "Ordering full spectrum to a Tucson address",
@@ -90,7 +90,7 @@ export const cat = {
     },
     {
       h2: "What broad spectrum costs here",
-      p: "The category spans $85.90 to $135.90 between its two cards. Reading the range as arithmetic: the MCT bottle works out to a per-milliliter figure of its price divided by 30, the liposomal bottle of its price divided by 60. Postage sits outside both numbers, because checkout computes it from the parcel's weight, dimensions and the delivery address, including every address in the Tucson delivery area. Marana and Vail addresses are computed the same way.",
+      p: "The category spans $85.90 to $135.90 between its two cards. Reading the range as arithmetic: the MCT bottle works out to a per-milliliter figure of its price divided by 30, the liposomal bottle of its price divided by 60. Postage sits outside both numbers, because checkout computes it from the parcel's weight, dimensions and the delivery address, including every address in the Tucson delivery area. Postage to Marana and Vail addresses is computed the same way.",
     },
     {
       h2: "Getting broad spectrum delivered in Tucson",
@@ -98,7 +98,7 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "Returns in this category follow the catalog-wide rules. The window lasts 14 days from the delivery date. A qualifying bottle is sealed and unused. The refund is issued as store credit, and return postage is on the customer. A Tucson customer returning a broad spectrum bottle therefore receives credit usable toward any of the eight oils, including either format of this category or any of the other three. No restocking fee applies.",
+      p: "Returns in this category follow the catalog-wide rules. The window lasts 14 days from the delivery date. A qualifying bottle is sealed and unused. The refund is issued as store credit, and return postage is on the customer. A Tucson customer returning a broad spectrum bottle therefore receives credit usable toward any of the eight oils, including either format of this category or any of the other three categories. No restocking fee applies.",
     },
     {
       h2: "The label on a broad spectrum bottle",
@@ -116,7 +116,7 @@ export const cat = {
     },
     {
       h2: "The same total in both bottles",
-      p: "Whatever the carrier, a CBG bottle here contains 9,000mg of cannabinoids. The MCT format concentrates that at 300mg per ml inside 30ml; the liposomal format distributes it at 150mg per ml inside 60ml. A shopper comparing the two cards is therefore comparing volume and carrier, not strength. The prices, $89.90 and $139.90 to the cent, are the remaining variables worth lining up. Both product cards appear below with their full specifications.",
+      p: "Whatever the carrier, a CBG bottle here contains 9,000mg of cannabinoids. The MCT format concentrates that at 300mg per ml inside 30ml; the liposomal format distributes it at 150mg per ml inside 60ml. A shopper comparing the two cards is therefore comparing volume and carrier, not strength. The prices, $89.90 and $139.90 to the cent, are the remaining variables worth lining up. Both product cards appear in the catalog with their full specifications.",
     },
     {
       h2: "The CBG line on the potency panel",
@@ -146,7 +146,7 @@ export const cat = {
   "cbn-oil": [
     {
       h2: "Cannabinol as a single compound",
-      p: "The CBN category holds two isolate products: purified cannabinol with the other plant compounds removed, and THC at non-detect on the batch report. Extraction uses CO2. The two bottles split along the catalog's standard line: an MCT carrier at 30ml and 300mg per ml, and a liposomal carrier at 60ml and 150mg per ml, both totaling 9,000mg per bottle. The cards below list each price to the cent, $95.90 and $145.90.",
+      p: "The CBN category holds two isolate products: purified cannabinol with the other plant compounds removed, and THC at non-detect on the batch report. Extraction uses CO2. The two bottles split along the catalog's standard line: an MCT carrier at 30ml and 300mg per ml, and a liposomal carrier at 60ml and 150mg per ml, both totaling 9,000mg per bottle. The cards in the catalog list each price to the cent, $95.90 and $145.90.",
     },
     {
       h2: "Isolate, spelled out on paper",
@@ -162,7 +162,7 @@ export const cat = {
     },
     {
       h2: "CBN orders on the road to Arizona",
-      p: "A CBN order placed from Tucson follows the published timeline. The postage is worked out at checkout, dispatch usually happens within 2 business days, and the parcel then spends 2 to 7 days in tracked transit. Catalina Foothills and Marana customers wait through the identical sequence. The isolate in the bottle does not alter the shipping terms; the same rules move every product in the catalog. A tracking number accompanies each dispatched parcel.",
+      p: "A CBN order placed from Tucson follows the published timeline. The postage is worked out at checkout, dispatch usually happens within 2 business days, and the parcel then spends 2 to 7 days in tracked transit. Catalina Foothills and Marana customers go through the same steps. The isolate in the bottle does not alter the shipping terms; the same rules apply to every product in the catalog. A tracking number accompanies each dispatched parcel.",
     },
     {
       h2: "Returning a CBN isolate bottle",
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "Where CBN fits in the catalog",
-      p: "CBN is one of the four compounds this shop carries, and its category sits alongside the full spectrum, broad spectrum and CBG rows. The isolate format and the CO2 extraction distinguish it from the extract-based products. Every bottle, CBN included, carries a batch number on the label and a matching Certificate of Analysis available on request, which is the standard applied to all eight products on this site. No category is treated differently.",
+      p: "CBN is one of the four categories this shop carries, and its category sits alongside the full spectrum, broad spectrum and CBG rows. The isolate format and the CO2 extraction distinguish it from the extract-based products. Every bottle, CBN included, carries a batch number on the label and a matching Certificate of Analysis available on request, which is the standard applied to all eight products in the catalog. No category is treated differently.",
     },
   ],
 };

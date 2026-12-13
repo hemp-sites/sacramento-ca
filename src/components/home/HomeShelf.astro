@@ -1,5 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { homeH1 } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
 const home = homeFor(SITE_KEY);
@@ -18,7 +19,7 @@ const cardName = (p) => productName(p)
 <div class="wrap">
 <div class="vhero">
   <div><span class="vbadge">✓ Tracked delivery across {site.city}, {site.state_abbr}</span>
-  <h1>{site.brand}</h1>
+  <h1>{homeH1(site)}</h1>
   <p class="lede">{home.shelfP}</p></div>
   <div class="dropper">
     <svg viewBox="0 0 190 360" width="185" role="img" aria-label="Marked dropper">
