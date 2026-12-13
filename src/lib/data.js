@@ -190,7 +190,7 @@ const defaultFaqRaw = [
   {
     q: 'What do GMP-certified and FDA-registered facility actually mean?',
     a: VA({
-      fresno: 'These two labels sit at the top of our six documentation checks, so we read them literally. GMP means the manufacturer runs a documented quality system: procedures, batch records, sanitation, training. FDA-registered means the facility itself is on file with the U.S. Food and Drug Administration and open to inspection. Neither is an endorsement — the pair, combined with third-party batch testing, is what passes our list.',
+      fresno: 'These two labels sit at the top of our six documentation checks, so we read them literally. GMP means the manufacturer runs a documented quality system: procedures, batch records, sanitation, training. FDA-registered means the facility itself is on file with the U.S. Food and Drug Administration and open to inspection. Neither is an endorsement — the pair, combined with third-party batch testing, is what gets a product onto our list.',
       sacramento: 'For a buyer comparing prices, these two labels are a proxy for consistency cost. GMP certification means documented procedures, batch records and training — overhead that a cut-rate bottler skips. FDA registration puts the facility on the FDA\'s inspection list. Neither label proves content by itself; the third-party batch COA does, and that is the document our pricing keys to.',
       clovis: 'Plain talk: GMP means the factory follows written procedures and keeps batch records — same recipe, same checks, every run. FDA-registered means the facility is on the FDA\'s books and can be inspected. Neither one is a gold star on its own. It\'s the combination — decent manufacturing plus an independent lab report for your actual batch — that earns a spot on our shelf.',
       default: 'GMP (Good Manufacturing Practice) is a quality system covering documented procedures, batch records, equipment sanitation and personnel training. An FDA-registered facility is one that has registered its premises with the U.S. Food and Drug Administration, which allows FDA inspection. Registration itself is not an endorsement — the combination with third-party batch testing is what you rely on.',
@@ -249,7 +249,7 @@ const defaultFaqRaw = [
   {
     q: 'Why does your catalog only have 8 products?',
     a: VA({
-      fresno: 'Because verification is the product. Eight cannabinoid oils at 9,000mg — full spectrum, broad spectrum, CBG, CBN, plain and liposomal — is the set whose batch documentation we can check and stand behind in full. A catalog of 80 would mean 80 documentation chains to maintain; we chose the number we can defend.',
+      fresno: 'Because verification is the product. Eight cannabinoid oils at 9,000mg — full spectrum, broad spectrum, CBG, CBN, plain and liposomal — make up the set whose batch documentation we can check and stand behind in full. A catalog of 80 would mean 80 documentation chains to maintain; we chose the number we can defend.',
       sacramento: 'Eight oils at 9,000mg is the full spread of the category — full spectrum, broad spectrum, CBG, CBN, plain and liposomal. A larger catalog would add listings without adding any measured value; what differentiates a bottle is its documented content and its computed per-mg price, and eight is the size at which we keep both honest.',
       clovis: 'Simple: 8 oils at 9,000mg covers the whole range we believe in — full spectrum, broad spectrum, CBG, CBN, regular and liposomal. We\'d rather have 8 bottles we can vouch for than 80 we\'d have to take someone\'s word on.',
       default: 'Eight cannabinoid oils at 9,000mg cover the full range — full spectrum, broad spectrum, CBG, CBN, plain and liposomal. A small catalog is deliberate: every product\'s batch documentation is checked in full, and that is only possible with a shelf we can defend.',
@@ -322,7 +322,7 @@ const PRODUCT_SHORTS = {
   }),
   '9000mg-liposomal-cbn-oil': V({
     tucson: "The mildest bottle on the shelf: CBN isolate at 150mg per ml in a liposomal carrier, non-detect THC on the report. 9,000mg per 60ml — shake, sip, fridge. The batch COA lists the measured values for this bottle.",
-    fresno: 'Pure CBN isolate in a liposomal carrier — 150mg per ml measured on the batch COA, THC non-detect, documented on the batch COA. 9,000mg per 60ml bottle, 7.5mg per drop.',
+    fresno: 'Pure CBN isolate in a liposomal carrier — 150mg per ml measured on the batch COA, THC non-detect. 9,000mg per 60ml bottle, 7.5mg per drop.',
     sacramento: 'The gentlest-concentration bottle in the catalog: 150mg of CBN isolate per ml, non-detect THC on the certificate, liposomal carrier.',
     clovis: 'CBN isolate in a liposomal wrap — 150mg per ml, 7.5mg a drop, in the big 60ml bottle. Zero THC on the lab report, documented on the batch COA.',
     default: 'Our 9,000mg Liposomal CBN Isolate delivers 150mg of cannabinol per ml — 7.5mg per drop. Non-detect THC, third-party tested.',

@@ -24,7 +24,7 @@ export const categoryFacts = {
   albuquerque: {
     'full-spectrum-cbd-oil': catEntry(
       'Full Spectrum CBD Oil in Albuquerque, NM',
-      'Albuquerque CBD Oil lists two full spectrum bottles, both 9,000mg: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). Full spectrum keeps the plant native profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, prints the measured values for your bottle.',
+      'Albuquerque CBD Oil lists two full spectrum bottles, both 9,000mg: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). Full spectrum keeps the native plant profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, prints the measured values for your bottle.',
       [
         'Postage for an Albuquerque address is calculated at checkout from the weight, dimensions and address of the order.',
         'Orders are usually dispatched within 2 business days after payment.',
@@ -582,7 +582,7 @@ export const categoryFacts = {
   sacto: {
     'full-spectrum-cbd-oil': catEntry(
       'Full Spectrum CBD Oil from Sacto CBD',
-      'Sacto CBD, the second Sacramento shop on this network, lists two full spectrum 9,000mg bottles: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). The extract keeps the plant native profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, documents the measured values.',
+      'Sacto CBD, the second Sacramento shop on this network, lists two full spectrum 9,000mg bottles: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). The extract keeps the native plant profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, documents the measured values.',
       [
         'The postage for a Sacramento address is calculated at checkout from weight, dimensions and address.',
         'Orders are usually dispatched within 2 business days.',
@@ -955,7 +955,7 @@ export const aboutFacts = {
     },
     {
       h2: 'The 14-day return window in Louisville',
-      p: 'Returns are counted from the delivery date: 14 days, product sealed and unused, refund issued as store credit, return postage paid by the customer. No form differs between Louisville addresses.',
+      p: 'Returns are counted from the delivery date: 14 days, product sealed and unused, refund issued as store credit, return postage paid by the customer. The terms do not differ between Louisville addresses.',
     },
     {
       h2: 'Certificate of Analysis per batch',

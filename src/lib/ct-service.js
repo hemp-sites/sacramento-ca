@@ -398,7 +398,7 @@ export const serviceFacts = {
       "Privacy questions about this site go through the contact information on the Shipping & Returns page."
     ],
     terms: [
-      "Use of this website constitutes acceptance of these terms. If not, please do not use the site.",
+      "Use of this website constitutes acceptance of these terms. If you do not agree, please do not use the site.",
       "This site provides information about hemp-derived products. The FDA has not evaluated any statements on this site. Products are not intended to diagnose, treat, cure or prevent any illness. Consult a physician before use, particularly if pregnant, nursing or on medication.",
       "You must be 18 years of age or older to use this site.",
       "Purchases are completed on third-party storefronts linked from this site, governed by the storefront's own terms, pricing and policies.",

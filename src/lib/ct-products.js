@@ -588,7 +588,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Full Spectrum CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Full Spectrum CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-broad-spectrum-cbd-oil": [
@@ -602,7 +602,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Broad Spectrum CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Broad Spectrum CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-cbg-oil": [
@@ -616,7 +616,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg CBG-Rich Extract Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg CBG-Rich Extract Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-cbn-oil": [
@@ -630,7 +630,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg CBN Oil Isolate is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg CBN Oil Isolate is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-liposomal-cbd-oil": [
@@ -644,7 +644,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Full Spectrum Liposomal CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Full Spectrum Liposomal CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
@@ -658,7 +658,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Broad Spectrum Liposomal CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Broad Spectrum Liposomal CBD Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-liposomal-cbg-oil": [
@@ -672,7 +672,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Liposomal CBG-Rich Extract Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Liposomal CBG-Rich Extract Oil is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ],
     "9000mg-liposomal-cbn-oil": [
@@ -686,7 +686,7 @@ export const productFacts = {
       },
       {
         "h2": "Postage, dispatch and returns",
-        "p": "Postage for the 9,000mg Liposomal CBN Oil Isolate is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
+        "p": "Postage for the 9,000mg Liposomal CBN Oil Isolate is computed at checkout per address. Dispatch is within 2 business days; transit is 2 to 7 days with tracking. If you return it within 14 days of delivery, the bottle must be sealed and unused, the refund goes out as store credit, and you cover the return postage."
       }
     ]
   },
@@ -1272,7 +1272,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Full Spectrum CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Full Spectrum CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-broad-spectrum-cbd-oil": [
@@ -1286,7 +1286,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Broad Spectrum CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Broad Spectrum CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-cbg-oil": [
@@ -1300,7 +1300,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg CBG-Rich Extract Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg CBG-Rich Extract Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-cbn-oil": [
@@ -1314,7 +1314,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg CBN Oil Isolate, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg CBN Oil Isolate, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbd-oil": [
@@ -1328,7 +1328,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Full Spectrum Liposomal CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Full Spectrum Liposomal CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
@@ -1342,7 +1342,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Broad Spectrum Liposomal CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Broad Spectrum Liposomal CBD Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbg-oil": [
@@ -1356,7 +1356,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Liposomal CBG-Rich Extract Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Liposomal CBG-Rich Extract Oil, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbn-oil": [
@@ -1370,7 +1370,7 @@ export const productFacts = {
       },
       {
         "h2": "Shipping and the way back",
-        "p": "For the 9,000mg Liposomal CBN Oil Isolate, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "For the 9,000mg Liposomal CBN Oil Isolate, checkout computes the postage, the order is dispatched within 2 business days, and transit is tracked for 2 to 7 days. If it does not suit you, request a return within 14 days of delivery — sealed and unused, store-credit refund, customer-paid return postage."
       }
     ]
   },

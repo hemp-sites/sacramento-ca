@@ -22,7 +22,7 @@ export const homeShell = {
     nightH: "One strength across the day.",
     nightP: "The same 9,000mg strength runs through all four compounds, so the numbers on the label stay constant from morning to night. Batch reports are one request away.",
     ctaH: "Nine thousand milligrams, plainly.",
-    ctaP: "One strength across eight compounds: every bottle carries a batch number, and the third-party lab report for that batch is available on request. Return window: 14 days from delivery.",
+    ctaP: "One strength across eight oils: every bottle carries a batch number, and the third-party lab report for that batch is available on request. Return window: 14 days from delivery.",
   },
   omaha: {
     kicker: "Catalog of 8 oils — 9,000mg each, COA on request.",

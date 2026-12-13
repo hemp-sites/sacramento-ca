@@ -150,7 +150,7 @@ export const districtFacts = {
     ],
     "claremore-ok": [
       { h2: "Claremore, Oklahoma: Rogers County seat, ZIP 74017-74019", p: "Claremore is the county seat of Rogers County, Oklahoma, northeast of Tulsa, served by ZIP codes 74017 and 74019. The 2020 census counted 19,580 residents in the city, and it is home to the Will Rogers Memorial Museum." },
-      { h2: "Shipping terms for Claremore", p: "Claremore orders (74017 or 74019) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment, as does Verdigris nearby." },
+      { h2: "Shipping terms for Claremore", p: "Claremore orders (74017 or 74019) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Verdigris nearby." },
       { h2: "What ships to Claremore", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Claremore in Rogers County, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Claremore orders", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],
@@ -248,7 +248,7 @@ export const districtFacts = {
     ],
     "rolesville-nc": [
       { h2: "Rolesville, North Carolina: northeastern Wake County, ZIP 27571", p: "Rolesville is a town in northeastern Wake County, North Carolina, just northeast of Raleigh near the Franklin County line, served by ZIP code 27571. The 2020 census counted 9,475 residents, up sharply from 5,587 in 2010." },
-      { h2: "Shipping terms for Rolesville", p: "Rolesville orders (27571) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment, as does Wake Forest to the south." },
+      { h2: "Shipping terms for Rolesville", p: "Rolesville orders (27571) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Wake Forest to the south." },
       { h2: "What ships to Rolesville", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Rolesville, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Rolesville orders", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],
@@ -278,7 +278,7 @@ export const districtFacts = {
     ],
     "zebulon-nc": [
       { h2: "Zebulon, North Carolina: easternmost town in Wake County, ZIP 27597", p: "Zebulon is a town split between Wake and Johnston counties, North Carolina, east of Raleigh and known as the easternmost town in Wake County and by the nickname Cotton Town, served by ZIP code 27597. The 2020 census counted 6,903 residents." },
-      { h2: "Shipping terms for Zebulon", p: "Zebulon orders (27597) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment, as does Wendell to the west." },
+      { h2: "Shipping terms for Zebulon", p: "Zebulon orders (27597) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Wendell to the west." },
       { h2: "What ships to Zebulon", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Zebulon, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Zebulon orders", p: "Returns are accepted within 14 days of the delivery date for sealed, unused bottles, refunded as store credit, with return postage on the customer." },
     ],
@@ -340,7 +340,7 @@ export const districtFacts = {
     ],
     "bellflower-ca": [
       { h2: "Bellflower, California: along the I-605, ZIP 90706-90815", p: "Bellflower is a city in southeast Los Angeles County, California, bordered by Lakewood, Downey, Norwalk and Whittier along the I-605 San Gabriel River Freeway, served by ZIP codes 90706 and 90815. The 2020 census counted 79,190 residents." },
-      { h2: "Shipping terms for Bellflower", p: "Bellflower orders (90706 or 90815) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment, as does Downey nearby." },
+      { h2: "Shipping terms for Bellflower", p: "Bellflower orders (90706 or 90815) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Downey nearby." },
       { h2: "What ships to Bellflower", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Bellflower, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Bellflower orders", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],
@@ -370,7 +370,7 @@ export const districtFacts = {
     ],
     "artesia-ca": [
       { h2: "Artesia, California: small Gateway Cities city, ZIP 90701-90706", p: "Artesia is a small city in southeast Los Angeles County, California, in the Gateway Cities region, bordered by Cerritos, Norwalk, Lakewood and Hawaiian Gardens, served by ZIP codes 90701 and 90706. The 2020 census counted 16,395 residents." },
-      { h2: "Shipping terms for Artesia", p: "Artesia orders (90701 or 90706) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment, as does Cerritos next door." },
+      { h2: "Shipping terms for Artesia", p: "Artesia orders (90701 or 90706) travel on the standard terms: postage worked out at checkout. Dispatch is within 2 business days, with 2 to 7 days of tracked transit after shipment — the same applies to Cerritos next door." },
       { h2: "What ships to Artesia", p: "Every bottle in the eight-oil, 9,000mg range is deliverable to Artesia, covering full spectrum and broad spectrum CBD, CBG and CBN in MCT 30ml (300mg/ml) and liposomal 60ml (150mg/ml) versions, priced $79.95 to $145.90. Request the batch COA by batch number." },
       { h2: "Return policy for Artesia orders", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],
