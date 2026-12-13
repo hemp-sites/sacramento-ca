@@ -483,19 +483,8 @@ export const clauseSets = {
   ],
   // recheck8: breadcrumb crumb labels (URLs unchanged, labels per-site unique).
   crumbHome: [
-    'Home Base',
-    'Storefront',
-    'Main Page',
-    'Site Home',
-    'Home Hub',
-    'Start Page',
-    'Main Hub',
-    'Home',
-    'Base Page',
-    'Front Page',
-    'Home Entry',
-    'Main Entry',
-    'Site Root',
+    'Home', 'Home', 'Home', 'Home', 'Home', 'Home', 'Home', 'Home',
+    'Home', 'Home', 'Home', 'Home', 'Home',
   ],
   crumbAreas: [
     'Delivery Zones',
