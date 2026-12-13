@@ -522,7 +522,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Format, content and price",
-        "p": "Colorado Springs CBD Oil stocks the 9,000mg Full Spectrum Liposomal CBD Oil as liposomal with a full-spectrum CBD extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $129.95."
+        "p": "Colorado Springs CBD Oil stocks the 9,000mg Full Spectrum Liposomal CBD Oil as a liposomal oil with a full-spectrum CBD extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $129.95."
       },
       {
         "h2": "COA available by batch number",
@@ -536,7 +536,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Format, content and price",
-        "p": "Colorado Springs CBD Oil stocks the 9,000mg Broad Spectrum Liposomal CBD Oil as liposomal with a broad-spectrum CBD extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $135.90."
+        "p": "Colorado Springs CBD Oil stocks the 9,000mg Broad Spectrum Liposomal CBD Oil as a liposomal oil with a broad-spectrum CBD extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $135.90."
       },
       {
         "h2": "COA available by batch number",
@@ -550,7 +550,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Format, content and price",
-        "p": "Colorado Springs CBD Oil stocks the 9,000mg Liposomal CBG-Rich Extract Oil as liposomal with a CBG-rich full-spectrum extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $139.90."
+        "p": "Colorado Springs CBD Oil stocks the 9,000mg Liposomal CBG-Rich Extract Oil as a liposomal oil with a CBG-rich full-spectrum extract profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $139.90."
       },
       {
         "h2": "COA available by batch number",
@@ -564,7 +564,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Format, content and price",
-        "p": "Colorado Springs CBD Oil stocks the 9,000mg Liposomal CBN Oil Isolate as liposomal with a CBN isolate profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $145.90."
+        "p": "Colorado Springs CBD Oil stocks the 9,000mg Liposomal CBN Oil Isolate as a liposomal oil with a CBN isolate profile, 60ml (2oz) per bottle. Content: 9,000mg total, 150mg per ml, 7.5mg per drop. The price on the label is $145.90."
       },
       {
         "h2": "COA available by batch number",
@@ -1320,7 +1320,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "This product in detail",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil is bottled by Fresno CBD Oil as liposomal with a full-spectrum CBD extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $129.95."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil is bottled by Fresno CBD Oil as a liposomal oil with a full-spectrum CBD extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $129.95."
       },
       {
         "h2": "COA by batch number",
@@ -1334,7 +1334,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "This product in detail",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil is bottled by Fresno CBD Oil as liposomal with a broad-spectrum CBD extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $135.90."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil is bottled by Fresno CBD Oil as a liposomal oil with a broad-spectrum CBD extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $135.90."
       },
       {
         "h2": "COA by batch number",
@@ -1348,7 +1348,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "This product in detail",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil is bottled by Fresno CBD Oil as liposomal with a CBG-rich full-spectrum extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $139.90."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil is bottled by Fresno CBD Oil as a liposomal oil with a CBG-rich full-spectrum extract, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $139.90."
       },
       {
         "h2": "COA by batch number",
@@ -1362,7 +1362,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "This product in detail",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate is bottled by Fresno CBD Oil as liposomal with a CBN isolate, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $145.90."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate is bottled by Fresno CBD Oil as a liposomal oil with a CBN isolate, 60ml (2oz) per bottle and a 9,000mg total — 150mg per ml, 7.5mg per drop. The listed price is $145.90."
       },
       {
         "h2": "COA by batch number",

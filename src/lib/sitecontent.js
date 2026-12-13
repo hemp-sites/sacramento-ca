@@ -446,7 +446,7 @@ const CATALOG = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `The catalog in ${c.name}, ${c.st}`,
-        p: `Eight oils at 9,000mg per bottle make up the whole shelf, and the same shelf is delivered to ${c.towns(k)} along with ${c.name}: full spectrum and broad spectrum CBD, CBG and CBN, each in an MCT base at 300mg per ml (30ml) or a liposomal base at 150mg per ml (60ml). Prices with cents are printed on each product card and apply at checkout for any address in the area.`,
+        p: `Eight oils at 9,000mg per bottle make up the whole shelf, and the same shelf is delivered to ${c.towns(k)} along with ${c.name}: full spectrum and broad spectrum CBD, CBG and CBN, each in an MCT base at 300mg per ml (30ml) or a liposomal base at 150mg per ml (60ml). Prices to the cent are printed on each product card and apply at checkout for any address in the area.`,
       }),
     },
     {
@@ -618,7 +618,7 @@ export function homeExtra(site) {
           needs: ['priceMin'],
           render: () => ({
             h2: `What ${c.brand} stocks for ${c.city || 'this area'}`,
-            p: `The shelf for ${c.citySuffix} holds eight oils, 9,000mg each, in two formats: MCT-based 30ml bottles at 300mg per ml and liposomal 60ml bottles at 150mg per ml. Prices with cents are printed on every product card — ${c.priceMin} to ${c.priceMax} — and the batch COA for any of them is available on request by batch number.`,
+            p: `The shelf for ${c.citySuffix} holds eight oils, 9,000mg each, in two formats: MCT-based 30ml bottles at 300mg per ml and liposomal 60ml bottles at 150mg per ml. Prices to the cent are printed on every product card — ${c.priceMin} to ${c.priceMax} — and the batch COA for any of them is available on request by batch number.`,
           }),
         },
       ],
@@ -656,7 +656,7 @@ export function homeExtra(site) {
           needs: [],
           render: () => ({
             h2: 'One strength, two carriers',
-            p: `All eight oils from ${c.brand} hold 9,000mg of cannabinoids per bottle. The MCT format concentrates that at 300mg per ml in a 30ml bottle; the liposomal format spreads it at 150mg per ml in a 60ml bottle. Prices with cents sit on each product card, and each batch's Certificate of Analysis is available on request keyed to the batch number on the label.`,
+            p: `All eight oils from ${c.brand} hold 9,000mg of cannabinoids per bottle. The MCT format concentrates that at 300mg per ml in a 30ml bottle; the liposomal format spreads it at 150mg per ml in a 60ml bottle. Prices to the cent sit on each product card, and each batch's Certificate of Analysis is available on request keyed to the batch number on the label.`,
           }),
         },
       ],
@@ -867,7 +867,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'What is in a CBN oil',
-        p: `The CBN oils listed here are single-compound isolates, 9,000mg per bottle, with THC non-detect on the batch Certificate of Analysis. The MCT format is 30ml at 300mg per ml; the liposomal format is 60ml at 150mg per ml. Prices with cents are on the product cards.`,
+        p: `The CBN oils listed here are single-compound isolates, 9,000mg per bottle, with THC non-detect on the batch Certificate of Analysis. The MCT format is 30ml at 300mg per ml; the liposomal format is 60ml at 150mg per ml. Prices to the cent are on the product cards.`,
       }),
     },
     {

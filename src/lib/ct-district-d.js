@@ -22,7 +22,7 @@ export const districtFacts = {
       },
       {
         h2: "The catalog shipped to Clovis",
-        p: "The shelf holds eight cannabinoid oils, each 9,000mg per bottle: full spectrum, broad spectrum, CBG and CBN in 30ml bottles, plus liposomal versions in 60ml bottles. Prices with cents run from $79.95 to $145.90 across the eight products.",
+        p: "The shelf holds eight cannabinoid oils, each 9,000mg per bottle: full spectrum, broad spectrum, CBG and CBN in 30ml bottles, plus liposomal versions in 60ml bottles. Prices to the cent run from $79.95 to $145.90 across the eight products.",
       },
       {
         h2: "Batch COA on request",
@@ -62,7 +62,7 @@ export const districtFacts = {
       },
       {
         h2: "Eight oils, one potency",
-        p: "The catalog for Reedley holds eight cannabinoid oils at 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN, and liposomal versions. Prices with cents are printed on every product card, ranging from $79.95 to $145.90.",
+        p: "The catalog for Reedley holds eight cannabinoid oils at 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN, and liposomal versions. Prices to the cent are printed on every product card, ranging from $79.95 to $145.90.",
       },
       {
         h2: "Return window and batch reports",
@@ -80,7 +80,7 @@ export const districtFacts = {
       },
       {
         h2: "What ships to Selma",
-        p: "The eight-oil catalog — every bottle 9,000mg, covering full spectrum, broad spectrum, CBG, CBN and liposomal formats — ships to Selma addresses. Prices with cents span $79.95 to $145.90 across the range.",
+        p: "The eight-oil catalog — every bottle 9,000mg, covering full spectrum, broad spectrum, CBG, CBN and liposomal formats — ships to Selma addresses. Prices to the cent span $79.95 to $145.90 across the range.",
       },
       {
         h2: "Returns and COA by batch",
@@ -102,7 +102,7 @@ export const districtFacts = {
       },
       {
         h2: "Catalog and pricing",
-        p: "Eight cannabinoid oils, 9,000mg each — full spectrum, broad spectrum, CBG, CBN in 30ml bottles and liposomal versions in 60ml bottles. Prices with cents run from $79.95 to $145.90.",
+        p: "Eight cannabinoid oils, 9,000mg each — full spectrum, broad spectrum, CBG, CBN in 30ml bottles and liposomal versions in 60ml bottles. Prices to the cent run from $79.95 to $145.90.",
       },
       {
         h2: "Returns and batch COA",
@@ -124,7 +124,7 @@ export const districtFacts = {
       },
       {
         h2: "The eight-oil 9,000mg shelf",
-        p: "Orders to Hanford ship from a catalog of eight oils, each 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Prices with cents range from $79.95 to $145.90.",
+        p: "Orders to Hanford ship from a catalog of eight oils, each 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Prices to the cent range from $79.95 to $145.90.",
       },
       {
         h2: "Returns and COA",

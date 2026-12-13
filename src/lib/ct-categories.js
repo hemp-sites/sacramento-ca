@@ -853,7 +853,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from this shop',
-      p: 'Because the paperwork is the product: a fixed catalog of eight 9,000mg oils, prices printed with cents, batch-keyed lab reports, and one published set of delivery and return terms that applies to every order in the Albuquerque delivery area without local exceptions.',
+      p: 'Because the paperwork is the product: a fixed catalog of eight 9,000mg oils, prices printed to the cent, batch-keyed lab reports, and one published set of delivery and return terms that applies to every order in the Albuquerque delivery area without local exceptions.',
     },
   ],
   coloradosprings: [
@@ -881,7 +881,7 @@ export const aboutFacts = {
   fresno: [
     {
       h2: 'The Fresno CBD Oil catalog',
-      p: 'The catalog is deliberately eight products: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN oil, each in an MCT 30ml bottle at 300mg per ml or a liposomal 60ml bottle at 150mg per ml. Prices with cents are printed on each product page, and the batch number on any bottle keys its Certificate of Analysis, available on request.',
+      p: 'The catalog is deliberately eight products: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN oil, each in an MCT 30ml bottle at 300mg per ml or a liposomal 60ml bottle at 150mg per ml. Prices to the cent are printed on each product page, and the batch number on any bottle keys its Certificate of Analysis, available on request.',
     },
     {
       h2: 'Shipping to Fresno, CA',
@@ -903,7 +903,7 @@ export const aboutFacts = {
   kansascity: [
     {
       h2: 'The Kansas City CBD Oil shelf',
-      p: 'Eight oils, 9,000mg each: full spectrum and broad spectrum CBD, CBG and CBN. The MCT versions are 30ml bottles at 300mg per ml (15mg per drop); the liposomal versions are 60ml at 150mg per ml (7.5mg per drop). Prices with cents appear on the product cards, and each batch COA is available on request by the batch number on the label.',
+      p: 'Eight oils, 9,000mg each: full spectrum and broad spectrum CBD, CBG and CBN. The MCT versions are 30ml bottles at 300mg per ml (15mg per drop); the liposomal versions are 60ml at 150mg per ml (7.5mg per drop). Prices to the cent appear on the product cards, and each batch COA is available on request by the batch number on the label.',
     },
     {
       h2: 'How orders ship to Kansas City',
@@ -941,7 +941,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Long Beach CBD Oil',
-      p: 'Eight documented oils, not eighty undocumented ones: every bottle is 9,000mg, every price is printed with cents, every batch has a COA on request, and every order follows the same published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'Eight documented oils, not eighty undocumented ones: every bottle is 9,000mg, every price is printed to the cent, every batch has a COA on request, and every order follows the same published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   louisville: [
@@ -963,7 +963,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from this shop',
-      p: 'Documentation first: a fixed shelf of eight 9,000mg oils whose batch reports can be requested by batch number, prices printed with cents on each card, and one set of terms — postage at checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns — for every order in the Louisville area.',
+      p: 'Documentation first: a fixed shelf of eight 9,000mg oils whose batch reports can be requested by batch number, prices printed to the cent on each card, and one set of terms — postage at checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns — for every order in the Louisville area.',
     },
   ],
   omaha: [
@@ -991,7 +991,7 @@ export const aboutFacts = {
   raleigh: [
     {
       h2: 'The Raleigh CBD Oil catalog',
-      p: 'Eight oils, 9,000mg apiece: full spectrum and broad spectrum CBD, CBG and CBN. The MCT line is 30ml at 300mg per ml (15mg per drop); the liposomal line is 60ml at 150mg per ml (7.5mg per drop). Prices with cents are printed on every product page, and each batch COA is available on request by the batch number on the bottle.',
+      p: 'Eight oils, 9,000mg apiece: full spectrum and broad spectrum CBD, CBG and CBN. The MCT line is 30ml at 300mg per ml (15mg per drop); the liposomal line is 60ml at 150mg per ml (7.5mg per drop). Prices to the cent are printed on every product page, and each batch COA is available on request by the batch number on the bottle.',
     },
     {
       h2: 'How orders reach Raleigh, NC',
@@ -1035,7 +1035,7 @@ export const aboutFacts = {
   sacto: [
     {
       h2: 'What Sacto CBD carries',
-      p: 'Sacto CBD keeps the same eight-oil format as a deliberate standard: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml. Prices with cents are printed per product, and the batch number on every bottle keys its Certificate of Analysis, available on request.',
+      p: 'Sacto CBD keeps the same eight-oil format as a deliberate standard: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml. Prices to the cent are printed per product, and the batch number on every bottle keys its Certificate of Analysis, available on request.',
     },
     {
       h2: 'Shipping terms at Sacto CBD',
@@ -1057,7 +1057,7 @@ export const aboutFacts = {
   tucson: [
     {
       h2: 'The Tucson CBD Oil shelf',
-      p: 'Eight oils, all 9,000mg per bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT bottles hold 30ml at 300mg per ml (15mg per drop); liposomal bottles hold 60ml at 150mg per ml (7.5mg per drop). Prices with cents are printed on each product page, and the batch COA is available on request by the batch number on the bottle.',
+      p: 'Eight oils, all 9,000mg per bottle: full spectrum and broad spectrum CBD, CBG and CBN. MCT bottles hold 30ml at 300mg per ml (15mg per drop); liposomal bottles hold 60ml at 150mg per ml (7.5mg per drop). Prices to the cent are printed on each product page, and the batch COA is available on request by the batch number on the bottle.',
     },
     {
       h2: 'Delivery to Tucson, AZ',
@@ -1117,7 +1117,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Virginia Beach CBD Oil',
-      p: 'A small, fully documented shelf: eight 9,000mg oils with batch COAs on request, prices printed with cents, and one published set of logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
+      p: 'A small, fully documented shelf: eight 9,000mg oils with batch COAs on request, prices printed to the cent, and one published set of logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
     },
   ],
 };

@@ -74,7 +74,7 @@ export const serviceFacts = {
       "Changed your mind? Request a return within 14 days of the delivery date. The product must be sealed and unused, refunds are paid as store credit, and you cover the return postage. A Certificate of Analysis for any batch is sent on request when you provide the batch number from the label."
     ],
     faqIntro: "Plain, factual answers to the questions customers ask most often about testing, hemp regulations and shipping — {count} of them. None of it is medical advice; health questions belong with your physician.",
-    productsIndex: "Eight oils, all 9,000mg per bottle, make up the catalog, and every price is listed with cents. Batch COAs are available on request by batch number. Shipping cost appears at checkout, dispatch is within 2 business days, and returns are accepted within 14 days if the product is sealed and unused.",
+    productsIndex: "Eight oils, all 9,000mg per bottle, make up the catalog, and every price is listed to the cent. Batch COAs are available on request by batch number. Shipping cost appears at checkout, dispatch is within 2 business days, and returns are accepted within 14 days if the product is sealed and unused.",
     locationsIndex: "Delivery covers Omaha, its surrounding communities and the rest of the United States. Checkout shows the exact postage, orders usually leave within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
@@ -353,7 +353,7 @@ export const serviceFacts = {
       "Returns must be requested within 14 days of delivery: sealed and unused product, refund issued as store credit, return postage paid by the customer. Each batch's Certificate of Analysis is provided on request by the batch number on the bottle."
     ],
     faqIntro: "{count} questions, answered the way we price — from documents and measured numbers, not slogans. Nothing here is medical advice; health questions belong with your physician.",
-    productsIndex: "Eight oils at 9,000mg per bottle, prices listed with cents. Every batch has a third-party COA available on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and sealed, unused products can be returned within 14 days.",
+    productsIndex: "Eight oils at 9,000mg per bottle, prices listed to the cent. Every batch has a third-party COA available on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and sealed, unused products can be returned within 14 days.",
     locationsIndex: "Sacramento and the surrounding region, plus delivery across the United States. Postage is calculated at checkout, orders are usually dispatched within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
@@ -415,7 +415,7 @@ export const serviceFacts = {
       "Returns: request within 14 days of delivery with the product sealed and unused; refund as store credit; return postage paid by the customer. Certificates of Analysis are available on request by batch number."
     ],
     faqIntro: "{count} questions, answered factually — COAs, hemp regulations, shipping and returns. This is not medical advice; for health decisions, consult your physician.",
-    productsIndex: "Eight oils at 9,000mg per bottle, all prices shown with cents. COAs for any batch are sent on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and the 14-day return window applies to sealed, unused products.",
+    productsIndex: "Eight oils at 9,000mg per bottle, all prices shown to the cent. COAs for any batch are sent on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and the 14-day return window applies to sealed, unused products.",
     locationsIndex: "The Sacto area and surrounding communities, plus delivery across the United States. Postage is calculated at checkout, orders usually dispatch within 2 business days, and tracked delivery takes 2 to 7 days."
   }
 };

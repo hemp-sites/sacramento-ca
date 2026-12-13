@@ -217,7 +217,7 @@ export const locShell = {
 
   sacramento: {
     h1: (l, c) => (c.isCity ? `CBD Oil Delivery to ${l.name}, ${c.abbr}` : `CBD Oil in ${l.name}`),
-    h1extra: (l) => `Every price on the ${l.name} shelf is printed with cents, and every batch report is on file.`,
+    h1extra: (l) => `Every price on the ${l.name} shelf is printed to the cent, and every batch report is on file.`,
     intro: (l, c) => (c.isCity
       ? `Deliveries to ${l.name}, ${c.abbr} include the full ${c.brand} catalog: eight oils at 9,000mg per bottle, with prices shown to the cent. The lab report for any oil is available on request by batch number.`
       : `The ${l.name} catalog lists the same eight 9,000mg oils with cent-level prices.`),
