@@ -8,7 +8,7 @@
 export const home = [
   {
     h2: "From checkout to a Tucson mailbox",
-    p: "An order placed from Tucson follows a fixed sequence. Checkout works out the postage from the parcel's weight, its dimensions and the delivery address, so the figure shown at payment time is the final one. Dispatch usually happens within 2 business days, and the tracked transit leg runs 2 to 7 days after that. A tracking number arrives once the parcel is moving. The same sequence covers Oro Valley, Marana, Catalina Foothills and every other community on the delivery area list.",
+    p: "An order placed from Tucson follows a fixed sequence. Checkout works out the postage from the parcel's weight, its dimensions and the delivery address, so the figure shown at payment time is the final one. Dispatch normally lands within 2 business days, and the tracked leg covers 2 to 7 days after that. A tracking number arrives once the parcel is moving. The same sequence covers Oro Valley, Marana, Catalina Foothills and every other community on the delivery area list.",
   },
   {
     h2: "How the eight-bottle shelf is built",
@@ -24,7 +24,7 @@ export const home = [
   },
   {
     h2: "Two carriers, side by side",
-    p: "Both formats deliver the same 9,000mg total per bottle, so the comparison comes down to concentration and volume. The MCT bottle holds 30ml at 300mg per ml; the liposomal bottle holds 60ml at 150mg per ml. Twice the volume, half the concentration per milliliter, the same total content. The catalog prints both formats with their exact prices, so a Tucson shopper can line the two cards up and decide on the numbers alone. Both bottles contain the same total.",
+    p: "Both formats deliver the same 9,000mg total per bottle, so the comparison comes down to concentration and volume. The MCT bottle carries 30ml at 300mg per ml, while the liposomal bottle carries 60ml at 150mg per ml. Twice the volume, half the concentration per milliliter, the same total content. The catalog prints both formats with their exact prices, so a Tucson shopper can line the two cards up and decide on the numbers alone. Both bottles contain the same total.",
   },
   {
     h2: "Price per milliliter, worked out",
@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "How store credit works after a return",
-    p: "A return starts within 14 days of the delivery date, and only sealed, unused bottles qualify. When the bottle comes back under those conditions, the refund is issued as store credit rather than to the original payment method. Return postage is paid by the customer. The credit then applies to any product in the eight-bottle catalog, in either carrier, for a future order from Tucson or any nearby address on the delivery list. The same three conditions apply everywhere in the delivery area.",
+    p: "The 14-day return clock starts on the delivery date, and only sealed, unused bottles qualify. When the bottle comes back under those conditions, store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. The credit then applies to any product in the eight-bottle catalog, in either carrier, for a future order from Tucson or any nearby address on the delivery list. The same three conditions apply everywhere in the delivery area.",
+  },
+  {
+    h2: "Full spectrum and broad spectrum, drawn apart",
+    p: "Full spectrum and broad spectrum describe how much of the hemp plant stays in the extract. A full spectrum oil keeps the complete profile, which includes a trace of delta-9 THC inside the federal ceiling of 0.3% by dry weight. A broad spectrum oil goes through a further step that removes THC to non-detect on the batch report. Both categories appear in MCT and liposomal formats, each carrying 9,000mg per bottle, and the report for either one can be requested by batch number.",
+  },
+  {
+    h2: "Where the CBG comes from",
+    p: "The two CBG oils start from CBG-rich hemp cultivars, plant varieties grown to produce more cannabigerol than a standard crop. The farms raise the compound in the field rather than deriving it afterward, and a CO2 extraction step carries it into the finished oil. Every batch is measured by HPLC, and the potency panel on the Certificate of Analysis lists the CBG content alongside the other cannabinoids. The same sourcing stands behind the MCT bottle and the liposomal bottle.",
+  },
+  {
+    h2: "CBN as a single purified compound",
+    p: "CBN occupies the isolate end of the shelf. Each of the two CBN bottles contains one purified compound with no broader plant profile, and the batch report reads non-detect for THC. Extraction uses CO2, and the carrier is either MCT oil or a liposomal base at the standard 9,000mg total per bottle. A Tucson customer ordering CBN receives the same batch-keyed paperwork as the buyer of any other product, on request and keyed to the label.",
+  },
+  {
+    h2: "How checkout prices the postage",
+    p: "Postage is not a flat fee. At checkout, the shipping charge is calculated from three inputs: the weight of the order, the dimensions of the parcel and the delivery address. A bottle bound for a Tucson address and one bound for a Phoenix address can carry different figures for that reason. The total appears before payment, so the full cost of the order is visible before the order is placed. Dispatch usually follows within 2 business days.",
+  },
+  {
+    h2: "What a tracking number tells you",
+    p: "A tracking number is assigned when the parcel is dispatched, usually within 2 business days of the order being placed. From there it reports the journey: acceptance at the origin facility, movement between sorting centers, arrival at the destination facility and final delivery. Transit runs 2 to 7 days tracked. A Tucson customer can follow the number from the checkout email to the mailbox and watch the status update at each step as the parcel moves.",
+  },
+  {
+    h2: "Why the catalog stops at eight",
+    p: "Eight is where the shelf settles: four categories of oil, each in two carriers, with nothing added on top. Full spectrum CBD, broad spectrum CBD, CBG and CBN cover the cannabinoid range, and the MCT and liposomal formats cover the carrier range. Keeping the list fixed at eight lets every product carry a current batch number and a matching Certificate of Analysis on request, rather than a long list of rarely reordered bottles with older paperwork behind them.",
   },
 ];
 
@@ -64,11 +88,11 @@ export const cat = {
     },
     {
       h2: "Ordering full spectrum to a Tucson address",
-      p: "Placing an order from Tucson, Oro Valley or Catalina Foothills follows the same steps as anywhere else in the delivery area. Choose the format, complete checkout, and the postage is computed there from weight, dimensions and address. Dispatch usually happens within 2 business days, and the tracked transit leg runs 2 to 7 days. A tracking number follows the parcel, so the delivery date is visible once it ships. The sequence is the same for both formats.",
+      p: "Placing an order from Tucson, Oro Valley or Catalina Foothills follows the same steps as anywhere else in the delivery area. Choose the format, complete checkout, and the postage is computed there from weight, dimensions and address. Orders usually leave within 2 business days and run 2 to 7 days under tracking. A tracking number follows the parcel, so the delivery date is visible once it ships. The sequence is the same for both formats.",
     },
     {
       h2: "Returns for full spectrum bottles",
-      p: "If a full spectrum bottle needs to go back, the window is 14 days counted from the delivery date. The bottle must be sealed and unused, the refund is issued as store credit, and the customer pays the return postage. Those are the complete conditions for this category, and they match the terms printed for the rest of the catalog, whether the order went to Tucson or beyond. The credit works toward any of the eight oils.",
+      p: "If a full spectrum bottle needs to go back, the window is 14 days counted from the delivery date. The bottle must be sealed and unused, the refund comes through as store credit, with the customer covering return postage. Those are the complete conditions for this category, and they match the terms printed for the rest of the catalog, whether the order went to Tucson or beyond. The credit works toward any of the eight oils.",
     },
     {
       h2: "Storing the bottle you keep",
@@ -132,7 +156,7 @@ export const cat = {
     },
     {
       h2: "CBG orders shipped to Tucson",
-      p: "Orders for either CBG format leave the shelf the same way: checkout prices the postage, dispatch usually happens within 2 business days, and the tracked transit leg runs 2 to 7 days. A parcel addressed to Tucson travels under those terms, and so does one addressed to Marana or Sahuarita. The compound inside the box changes nothing about the route, the timeline or the paperwork attached to the batch. Both formats ship in one order if wanted.",
+      p: "Orders for either CBG format leave the shelf the same way: checkout prices the postage, dispatch normally lands within 2 business days, and the tracked leg covers 2 to 7 days. A parcel addressed to Tucson travels under those terms, and so does one addressed to Marana or Sahuarita. The compound inside the box changes nothing about the route, the timeline or the paperwork attached to the batch. Both formats ship in one order if wanted.",
     },
     {
       h2: "Bringing a CBG bottle back",

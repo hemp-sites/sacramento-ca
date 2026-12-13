@@ -38,6 +38,30 @@ export const home = [
     h2: "Returns, store credit, and the 14-day clock",
     p: "A return begins inside 14 days of the delivery date, and the product must come back sealed and unused. The refund settles as store credit rather than reversing the original payment, with the customer covering the return postage. Those three conditions are the whole policy, whether the order went to Virginia Beach, Norfolk or Chesapeake. No local edition of the policy exists. Store credit then applies to any product on the site, including a different format of the same oil.",
   },
+  {
+    h2: "Full spectrum and broad spectrum, told apart",
+    p: "The difference between full spectrum and broad spectrum sits on one line of the batch report. Full spectrum keeps the trace delta-9 THC that hemp carries, measured inside the 0.3% federal limit that defines hemp. Broad spectrum keeps the rest of the plant profile and takes the THC down to non-detect on the lab panel. Both categories hold 9,000mg per bottle in both carriers, so the extract style is the only variable between the pairs.",
+  },
+  {
+    h2: "Where the CBG comes from",
+    p: "CBG starts in the field rather than in the lab. The CBG oils come from CBG-rich hemp cultivars, plant varieties bred to hold more cannabigerol, the compound the hemp plant builds first. The cultivar choice shows up on the potency panel, where the measured CBG value appears with its own line. Buyers in Virginia Beach and beyond can read that figure on the Certificate of Analysis before ordering, the same as for any other batch.",
+  },
+  {
+    h2: "CBN as a purified single compound",
+    p: "The CBN category in the catalog is built on an isolate. One purified compound, cannabinol, is separated from the rest of the extract, and the THC line on the batch report reads non-detect as a result. That line is the whole distinction between the CBN bottles and the full spectrum bottles on the same shelf. Each CBN oil still carries 9,000mg per bottle, in the same two carriers and the same two volumes as every other category.",
+  },
+  {
+    h2: "How the checkout figure is built",
+    p: "Checkout builds the postage from three inputs and nothing else: the weight of the order, the dimensions of the packed box, and the delivery address itself. That is why two orders of the same bottles can show different figures, one bound for a Virginia Beach oceanfront address and one bound for a mainland address farther out. The number appears before payment, and it covers the whole parcel, whichever bottles are packed inside it, one or several.",
+  },
+  {
+    h2: "What a tracking number reports",
+    p: "A tracking number reports movement, nothing more and nothing less. It shows when the parcel was scanned at dispatch, where it was scanned along the route, and when it was scanned as delivered. It does not report the contents, the batch number or the storage conditions; those live on the label and the Certificate of Analysis. The link arrives by email after dispatch and stays useful until the parcel reaches the door, whether that door stands in Virginia Beach or a county nearby.",
+  },
+  {
+    h2: "Why the shelf stays at eight",
+    p: "The count follows the structure: four compounds, two carriers each, and nothing else. Keeping the catalog at that size means every product page carries full specifications, a price to the cent between $79.95 and $145.90, and a batch report that can be requested and read. Adding more products would add more pages without adding more information for a buyer to weigh. Eight oils, fully documented, cover the whole range the catalog sets out to cover.",
+  },
 ];
 
 export const cat = {

@@ -38,6 +38,30 @@ export const home = [
     h2: "Returns and store credit, in plain terms",
     p: "Returns run on a 14-day window counted from the delivery date. A bottle that comes back must be sealed and unused; money comes back as store credit rather than to the original payment method, with the customer covering return postage. Those three conditions are the complete policy. The store credit applies to anything in the catalog, so a return from Tulsa or Bixby can go toward a different bottle under the same terms as a fresh order.",
   },
+  {
+    h2: "Full spectrum and broad spectrum, drawn apart",
+    p: "Full spectrum and broad spectrum describe one difference, and the lab report prints it. Full spectrum CBD retains the plant profile as extracted, including trace THC that stays within the 0.3% delta-9 federal limit for hemp. Broad spectrum CBD goes through an extra step: the THC is removed, and the potency panel for every broad spectrum batch reads non-detect where that line sits. Both categories carry 9,000mg per bottle, in either the MCT or the liposomal format.",
+  },
+  {
+    h2: "Where CBG oil starts: the cultivar",
+    p: "CBG oil begins at the farm, not at the bottle. The hemp plant produces CBG early in its growth and converts most of it into other cannabinoids as it matures, so a CBG-led oil depends on cultivars bred and grown for that single compound. Sourcing from CBG-rich hemp cultivars is what makes the category possible; the measured CBG value then appears on the potency panel of the batch Certificate of Analysis, available on request by batch number.",
+  },
+  {
+    h2: "CBN as a single purified compound",
+    p: "CBN sits on the shelf as an isolate: a single purified compound, extracted with CO2, with the THC removed to non-detect on the batch report. No plant profile surrounds it, which keeps the potency panel short — the measured CBN value and the non-detect THC line, with the four standard screens printed behind them. Like every other bottle in the catalog, the CBN pair holds 9,000mg per bottle, one MCT format and one liposomal format.",
+  },
+  {
+    h2: "The arithmetic behind the shipping figure",
+    p: "Postage is not a flat rate; it is calculated at checkout from three inputs. The weight of the order, the dimensions of the package and the delivery address — a parcel bound for a Tulsa address is priced the same way as one bound for Broken Arrow or Sapulpa, by the same three figures. The amount appears before payment, so nothing about the shipping cost is revealed only after the order has been confirmed and paid for.",
+  },
+  {
+    h2: "What a tracking number reports",
+    p: "A tracking number reports the journey of a parcel, not its contents. It records when the parcel leaves the facility, each scan along the route, and the final delivery scan that closes the shipment. For an order shipped to Tulsa, that delivery scan is also the marker that starts the 14-day return window counting. The number is issued at dispatch, which usually happens within 2 business days, with the tracked transit itself lasting 2 to 7 days.",
+  },
+  {
+    h2: "Why eight bottles is the whole catalog",
+    p: "Eight is the deliberate size of the catalog: four compounds — full spectrum CBD, broad spectrum CBD, CBG and CBN — each sold in two carrier formats, one MCT and one liposomal. Nothing is added to the shelf and nothing is removed from it, which keeps every product documented to the same standard: a batch number on the label and a Certificate of Analysis behind it, on request. Prices across the eight run from $79.95 to $145.90.",
+  },
 ];
 
 export const cat = {

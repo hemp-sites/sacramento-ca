@@ -12,7 +12,7 @@ export const home = [
   },
   {
     h2: "How the eight-oil shelf is organized",
-    p: "The catalog is built as four pairs of bottles rather than a long list. Four categories — full spectrum CBD, broad spectrum CBD, CBG and CBN — each hold two products, one with an MCT carrier and one with a liposomal carrier. Every bottle in the lineup carries 9,000mg of cannabinoids. The MCT bottles measure 30ml at 300mg per ml; the liposomal bottles measure 60ml at 150mg per ml. Printed prices across the shelf run from $79.95 to $145.90.",
+    p: "The catalog is built as four pairs of bottles rather than a long list. Four categories — full spectrum CBD, broad spectrum CBD, CBG and CBN — each hold two products, one with an MCT carrier and one with a liposomal carrier. Every bottle in the lineup carries 9,000mg of cannabinoids. The MCT bottles come in at 30ml and 300mg per ml, the liposomal bottles at 60ml and 150mg per ml. Printed prices across the shelf run from $79.95 to $145.90.",
   },
   {
     h2: "Reading a batch Certificate of Analysis",
@@ -37,6 +37,30 @@ export const home = [
   {
     h2: "How returns and store credit work",
     p: "An order that needs to go back follows one published procedure. The return window is 14 days, counted from the delivery date shown by the carrier. The product must be sealed and unused. The refund lands as store credit instead of returning to the original payment method, and return postage is on the customer. Those four rules apply the same way in Louisville, Fern Creek, Middletown and every other covered community — there is no local variation to check first.",
+  },
+  {
+    h2: "Full spectrum versus broad spectrum",
+    p: "Full spectrum and broad spectrum differ at one refining step. A full spectrum extract keeps the hemp profile as it came from the plant, including a trace of THC inside the 0.3% federal limit that defines hemp. A broad spectrum extract puts that same material through a refinement that removes the THC, and the batch report shows the line as non-detect. The difference sits on the potency panel of each Certificate of Analysis, measured per batch and printed for reading.",
+  },
+  {
+    h2: "Where the CBG in the bottles comes from",
+    p: "CBG starts in the field rather than the bottle. The hemp plant produces the acidic form of CBG first and converts it into other cannabinoids as it grows, so oils led by CBG come from cultivars bred and harvested for that compound. The catalog's CBG oils are full spectrum extracts of those CBG-rich plants, and the batch report measures the actual CBG content of each run. The cultivar names the source; the lab panel names the content.",
+  },
+  {
+    h2: "CBN in isolate form",
+    p: "The CBN listings take a different route: an isolate, meaning a single purified cannabinoid with nothing else riding along. Extraction runs on CO2, and the THC is removed until the batch report prints it as non-detect. Where the CBD categories keep a plant profile, the CBN bottles reduce the content to one measured compound. Both bottles hold 9,000mg, and the potency panel of the report names it line by line. Louisville orders for this pair ship on the standard schedule.",
+  },
+  {
+    h2: "How checkout works out the postage",
+    p: "Postage is an arithmetic problem solved at checkout. The weight of the parcel, its packed dimensions and the delivery address go into the figure, which appears before payment and does not change afterward. An order bound for a Louisville address is priced by the same formula as one bound for Shively or Sellersburg, because the destination enters as data rather than as a zone label. Dispatch usually follows within 2 business days. The figure printed there is the figure charged.",
+  },
+  {
+    h2: "What a tracking number tells you",
+    p: "A tracking number is a chain of carrier scans, timestamped as the parcel moves. The first scan confirms the box entered the network; the middle scans show it passing through sortation; the last scan records the handover at the address. The link arrives by email when the parcel ships, and every scan after that lands under it. Transit runs 2 to 7 days on tracked service, so the number fills in the wait between order and doorstep.",
+  },
+  {
+    h2: "Why the catalog stays at eight oils",
+    p: "The catalog holds eight oils and keeps holding eight, by design rather than neglect. Four categories (full spectrum CBD, broad spectrum CBD, CBG and CBN) times two carriers makes eight cards, and every card prints the same 9,000mg total. A short shelf keeps the comparisons honest: each format pair differs only in carrier and volume, and the prices, $79.95 to $145.90, stay easy to compare at a glance. Louisville shoppers can read the whole shelf in one sitting, which is the point.",
   },
 ];
 
@@ -68,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum orders",
-      p: "The return window is 14 days from the delivery date. To be sent back, a bottle must be sealed and unused — the same condition it arrived in. The refund is issued as store credit, and the return postage is paid by the customer. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
+      p: "The return window is 14 days from the delivery date. To be sent back, a bottle must be sealed and unused — the same condition it arrived in. The refund arrives as store credit, and the customer pays the return postage. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
     },
     {
       h2: "The label on a full spectrum bottle",
@@ -136,7 +160,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBG order",
-      p: "If a CBG bottle needs to go back, the window is 14 days counted from the delivery date. The bottle has to come back sealed and unused, the refund arrives as store credit, and return postage is on the customer. The policy is one policy for the whole delivery area — an order delivered to Anchorage is returned under the same conditions as one delivered to downtown Louisville. The four conditions are stated once and applied everywhere.",
+      p: "If a CBG bottle needs to go back, the window is 14 days counted from the delivery date. The bottle has to come back sealed and unused, store credit closes the refund, and return postage stays with the customer. The policy is one policy for the whole delivery area — an order delivered to Anchorage is returned under the same conditions as one delivered to downtown Louisville. The four conditions are stated once and applied everywhere.",
     },
     {
       h2: "From cultivar to batch report",

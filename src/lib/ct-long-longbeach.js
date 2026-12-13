@@ -38,6 +38,30 @@ export const home = [
     h2: "Returns and store credit, briefly",
     p: "If a bottle needs to go back, the window is 14 days counted from the delivery date. The product needs to reach the shop sealed and untouched, the refund goes out as store credit, and return postage stays with the customer. Those are all the conditions. An order delivered in Long Beach follows the same steps as one delivered in Bellflower or Lakewood: request the return, send the parcel back, and the credit lands in the account for a future order.",
   },
+  {
+    h2: "Full spectrum and broad spectrum, distinguished",
+    p: "Full spectrum and broad spectrum describe two different answers to the same question: what happens to the THC. Full spectrum oil keeps the hemp extract whole, including trace delta-9 THC within the 0.3% federal limit set by the 2018 Farm Bill, and the batch report prints the measured value. Broad spectrum oil starts from the same extract and takes the THC out until the lab panel reads non-detect. The choice between them is printed, measured and documented on both sides.",
+  },
+  {
+    h2: "Where the CBG in the bottles comes from",
+    p: "CBG is short for cannabigerol, a compound the hemp plant produces early in its growth before converting most of it into other cannabinoids. Because of that conversion, a CBG oil needs hemp cultivars bred to hold onto more of their cannabigerol at harvest, and the CBG category is sourced from those CBG-rich plants. The batch Certificate of Analysis carries the measured cannabigerol figure for each run, so the sourcing shows up as a number on the report.",
+  },
+  {
+    h2: "CBN as a single-compound isolate",
+    p: "CBN, or cannabinol, rounds out the shelf as a purified isolate: one compound, extracted with CO2, with the rest of the plant profile removed. On the batch report for a CBN oil, the delta-9 THC line reads non-detect, and the potency panel centers on the measured CBN content itself, printed per milliliter. Two bottles carry the compound, the 30ml MCT format and the 60ml liposomal format, and both hold 9,000mg of the isolated cannabinoid per bottle.",
+  },
+  {
+    h2: "The arithmetic behind the postage figure",
+    p: "Shipping is not a flat rate here. Checkout weighs the parcel, measures its dimensions and reads the delivery address, then sets the postage from those three inputs — so a small order to a house in Long Beach and a larger order to an address further inland each pay a figure matched to their own parcel. The number appears before payment, along with the order total, and the same calculation runs for every address in the delivery area.",
+  },
+  {
+    h2: "A tracking number, decoded",
+    p: "Once a parcel leaves the warehouse, its tracking number follows it through the carrier network, and the link arrives by email. The number records the movement of the shipment: when the parcel was scanned in, which regional facility it passed through, and when it went out for the final delivery run to the Long Beach address on the label. Each new scan updates the record, so the progress from dispatch to doorstep can be followed day by day.",
+  },
+  {
+    h2: "Why the shelf holds exactly eight oils",
+    p: "The catalog stays at eight bottles on purpose. Four compounds — full spectrum CBD, broad spectrum CBD, CBG and CBN — cover the cannabinoid range, and two carriers, MCT and liposomal, cover the format question, which makes eight products and not a ninth. A shopper in Long Beach can read the whole shelf in one sitting and compare every price to the cent. Prices run from $79.95 to $145.90 across the shelf, and the count stays fixed at eight.",
+  },
 ];
 
 export const cat = {
@@ -68,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Full spectrum returns, step by step",
-      p: "Returns for this category use the same policy as the rest of the catalog. The window is 14 days from the delivery date, the bottle must come back sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. A full spectrum order delivered anywhere in Long Beach or the nearby communities follows those four rules — no category-specific exceptions exist on this site.",
+      p: "Returns for this category use the same policy as the rest of the catalog. The return window spans 14 days from delivery, applies to sealed and unused bottles, and settles as store credit credit, and the return postage is paid by the customer. A full spectrum order delivered anywhere in Long Beach or the nearby communities follows those four rules — no category-specific exceptions exist on this site.",
     },
     {
       h2: "What the full spectrum price range covers",
@@ -136,7 +160,7 @@ export const cat = {
     },
     {
       h2: "CBG returns and store credit",
-      p: "If a CBG bottle needs to go back, the process matches the catalog-wide policy. The request must be made within 14 days of the delivery date, the product must be sealed and unused, the refund is issued as store credit rather than to the original payment method, and the return postage is paid by the customer. The same terms hold from Long Beach out to every nearby community the delivery area serves.",
+      p: "If a CBG bottle needs to go back, the process matches the catalog-wide policy. The request must be made within 14 days of the delivery date, the product must be sealed and unused, the money returns as store credit instead of going back to the original payment method, with return postage on the customerustomer. The same terms hold from Long Beach out to every nearby community the delivery area serves.",
     },
     {
       h2: "Where CBG sits in the price range",

@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "How Returns and Store Credit Work",
-    p: "A return begins inside 14 days of the delivery date, and the window is counted from delivery rather than from the order date. The product goes back sealed and unused, the refund is issued as store credit rather than to the original payment method, and the customer pays the return postage. Store credit can be applied to any product in the catalog, including the other seven oils. A customer in Bellevue or La Vista follows exactly the same steps as one in Omaha itself.",
+    p: "A return begins inside 14 days of the delivery date, and the window is counted from delivery rather than from the order date. The product goes back sealed and unused, store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Store credit can be applied to any product in the catalog, including the other seven oils. A customer in Bellevue or La Vista follows exactly the same steps as one in Omaha itself.",
+  },
+  {
+    h2: "Full Spectrum and Broad Spectrum, Distinguished",
+    p: "Full spectrum keeps the whole hemp profile, including trace THC within the federal limit of no more than 0.3% delta-9 THC on a dry-weight basis; broad spectrum keeps the profile too, but its batches read non-detect for THC on the Certificate of Analysis. The difference is one line on a lab report, and it is the first thing to check when choosing between the two categories. Both carry the same 9,000mg per bottle. Every batch report prints the measured value, so the difference is documented.",
+  },
+  {
+    h2: "Where the CBG Oils Start",
+    p: "The CBG oils in the catalog come from CBG-rich hemp cultivars, plant varieties bred and grown to yield CBG rather than leaving the compound in trace amounts. Sourcing is the reason CBG stands as its own category with its own two bottles, MCT and liposomal, both at 9,000mg. The batch Certificate of Analysis carries the measured CBG value for each production run, which documents what the cultivar delivered. The same sourcing note appears in every CBG product card in the catalog.",
+  },
+  {
+    h2: "CBN as an Isolate",
+    p: "The CBN category is built on an isolate: single-compound material with the rest of the hemp profile removed and THC reading non-detect on the batch report. Like the other categories, it offers the 30ml MCT bottle at 300mg per ml and the 60ml liposomal bottle at 150mg per ml, each holding 9,000mg. The potency panel on each Certificate of Analysis lists what the isolate contains, batch by batch. That is the whole definition of the category, stated in one paragraph.",
+  },
+  {
+    h2: "How Checkout Works Out the Postage",
+    p: "Postage is not a flat rate and not a guess. Checkout weighs the parcel, measures the carton and reads the delivery address, then returns a shipping cost that is final at the moment it is displayed. The same formula applies to an order bound for Omaha or for any of the surrounding communities in the delivery area. Payment is taken only after the figure is shown, so the cost is never a surprise at the door.",
+  },
+  {
+    h2: "What a Tracking Number Tells You",
+    p: "After dispatch, each order ships with a tracking number, sent by email once the parcel is moving. The number shows where the parcel is, which facility has handled it last, and when it is out for delivery. Transit takes 2 to 7 days on the tracked leg, and the record fills in as the parcel moves. A customer in Omaha watching the number sees the same data the carrier sees. The link works on a phone as well as a computer.",
+  },
+  {
+    h2: "Why the Shelf Holds Exactly Eight Oils",
+    p: "The catalog stops at eight products by design: four compounds, full spectrum CBD, broad spectrum CBD, CBG and CBN, in two formats each. Nothing else is carried, and nothing is hidden behind the eight cards. Prices run from $79.95 to $145.90, printed to the cent, and every card states its format beside its price. The short list keeps comparison simple for shoppers across Omaha and the nearby towns. Four compounds and two formats multiply out to eight, and the shelf stops there.",
   },
 ];
 
@@ -68,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Sending a Full Spectrum Bottle Back",
-      p: "A full spectrum bottle that needs to go back follows the standard policy: the request starts within 14 days of the delivery date, the product must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. The window applies from the delivery date, not the order date, which leaves the full two weeks after the parcel arrives. This holds for every address in the delivery area.",
+      p: "A full spectrum bottle that needs to go back follows the standard policy: the request starts within 14 days of the delivery date, the product must be sealed and unused, store credit settles the refund, and return postage falls to the customer. The window applies from the delivery date, not the order date, which leaves the full two weeks after the parcel arrives. This holds for every address in the delivery area.",
     },
     {
       h2: "Batch Traceability for Full Spectrum Buyers",
@@ -102,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Returning a Broad Spectrum Bottle",
-      p: "The return policy for this category is the catalog policy. A request must start within 14 days of the delivery date, the bottle goes back sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. Store credit from a returned broad spectrum bottle can be spent on any of the eight oils, in either format. The same terms apply from every delivery address in the area.",
+      p: "The return policy for this category is the catalog policy. A request must start within 14 days of the delivery date, the bottle goes back sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Store credit from a returned broad spectrum bottle can be spent on any of the eight oils, in either format. The same terms apply from every delivery address in the area.",
     },
     {
       h2: "The Broad Spectrum Category, Summarized",
@@ -136,7 +160,7 @@ export const cat = {
     },
     {
       h2: "CBG Returns and Store Credit",
-      p: "If a CBG bottle needs to come back, the window is 14 days counted from the delivery date. The product must be sealed and unused, the refund arrives as store credit, and return postage is on the customer. The credit can go toward any bottle in the catalog, including the other CBG format or a different compound entirely. Requests are handled through customer service with the order details and the batch number.",
+      p: "If a CBG bottle needs to come back, the window is 14 days counted from the delivery date. The product must be sealed and unused, the refund shows up as store credit, and the customer handles return postage. The credit can go toward any bottle in the catalog, including the other CBG format or a different compound entirely. Requests are handled through customer service with the order details and the batch number.",
     },
     {
       h2: "Keeping Track of a CBG Batch",
@@ -170,7 +194,7 @@ export const cat = {
     },
     {
       h2: "The CBN Return Window",
-      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product sealed and unused. The refund is issued as store credit rather than to the original payment method, and the return postage is paid by the customer. The credit applies to any product in the catalog, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
+      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product sealed and unused. Store credit, not a refund to the original payment method, closes the return, and the customer pays the postageustomer. The credit applies to any product in the catalog, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
     },
     {
       h2: "Traceability for a Single-Compound Product",

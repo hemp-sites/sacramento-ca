@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back sealed and unused, the refund is issued as store credit rather than to the original payment method, and the customer covers the return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
+    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back sealed and unused, store credit, rather than the original payment method, is how the refund arrives, and the customer covers the return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
+  },
+  {
+    h2: "Full spectrum and broad spectrum, separated by one step",
+    p: "The two CBD categories differ by one documented step in processing. Full spectrum keeps the whole-plant extract as it comes, including trace THC within the federal limit of 0.3% delta-9 THC by dry weight. Broad spectrum removes the THC, and the batch report shows the result as non-detect. Every other specification, from the 9,000mg total to the two carriers, matches across the pair. A shopper comparing the two reads the THC line on each report first, not the price.",
+  },
+  {
+    h2: "Where the CBG in the bottles comes from",
+    p: "CBG oil starts in the field rather than the lab. Ordinary hemp converts most of its CBG into other compounds as the plant matures, so the CBG bottles here begin with cultivars bred and grown to be CBG-rich. The extracted oil carries 9,000mg per bottle in the same two formats as the rest of the shelf. The measured CBG value for each batch prints on its Certificate of Analysis, and an Albuquerque shopper can request it with the batch number before ordering.",
+  },
+  {
+    h2: "CBN as an isolate, plainly stated",
+    p: "The CBN category is different in kind from the other three. Each CBN bottle holds purified cannabinol as a single cannabinoid, processed as an isolate, with the rest of the plant material removed. The batch report reads non-detect for THC. The oils still come in the same two formats, MCT and liposomal, with the 9,000mg total printed on both labels. An Albuquerque customer can verify any of it on the report before ordering. The report goes out by email on request.",
+  },
+  {
+    h2: "How the checkout figures the shipping charge",
+    p: "The shipping line at checkout is not a flat rate. The charge is calculated from three inputs: the weight of the packed parcel, its dimensions, and the delivery address. That is why the figure for a small order to an Albuquerque address can differ from the figure for the same bottles going further out in the delivery area. The quoted amount shows before payment, and nothing is added after it. Dispatch then usually follows within 2 business days.",
+  },
+  {
+    h2: "What a tracking number covers",
+    p: "Every shipment leaves with a tracking number attached, and the number documents the parcel rather than the product. It records when the carrier accepts the parcel, each scan along the route, and the final delivery confirmation. Transit under tracking runs 2 to 7 days after the usual dispatch within 2 business days. A customer in Rio Rancho or Los Lunas follows the link and sees the same scan history for their own order. The link goes out by email after shipment.",
+  },
+  {
+    h2: "Why the shelf stays at eight oils",
+    p: "The catalog stays at eight oils, and the structure explains the count. Four categories cover the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each category carries exactly two bottles, one on the MCT carrier and one on the liposomal carrier, so four times two makes eight. The fixed list keeps the shelf legible and keeps the batch documentation uniform, and every price prints to the cent from $79.95 to $145.90. The count is the same for every category page.",
   },
 ];
 
@@ -102,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "The return rules for this category are the published ones for the whole catalog. The window is 14 days from the delivery date, the bottle must arrive sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. An order delivered anywhere from Albuquerque to Rio Rancho follows those four conditions, and there is no different procedure for a broad spectrum return.",
+      p: "The return rules for this category are the published ones for the whole catalog. The window is 14 days from the delivery date, the bottle must arrive sealed and unused, the refund arrives as store credit, and the customer pays the return postage. An order delivered anywhere from Albuquerque to Rio Rancho follows those four conditions, and there is no different procedure for a broad spectrum return.",
     },
     {
       h2: "Broad spectrum next to full spectrum",
@@ -136,7 +160,7 @@ export const cat = {
     },
     {
       h2: "CBG returns, in plain terms",
-      p: "A CBG bottle that needs to be returned goes back within 14 days of the delivery date, sealed and unused. The refund arrives as store credit, and return postage is on the customer. Those three rules cover the whole procedure for CBG orders delivered in Albuquerque or anywhere in the surrounding delivery area; no restocking fee and no category-specific fine print exists. The window starts on the date the parcel is delivered, not the date of the order.",
+      p: "A CBG bottle that needs to be returned goes back within 14 days of the delivery date, sealed and unused. The refund shows up as store credit, and the customer handles return postage. Those three rules cover the whole procedure for CBG orders delivered in Albuquerque or anywhere in the surrounding delivery area; no restocking fee and no category-specific fine print exists. The window starts on the date the parcel is delivered, not the date of the order.",
     },
     {
       h2: "CBG alongside the rest of the shelf",

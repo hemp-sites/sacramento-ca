@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "Returns and store credit in plain terms",
-    p: "A return begins inside 14 days of the delivery date. The product goes back sealed and unused, and the refund is issued as store credit rather than to the original payment method. Return postage is paid by the customer. Those three rules apply to every order delivered anywhere in the Sacramento delivery area, from Downtown to Arden-Arcade, and the credit from a returned bottle can be spent on any of the eight oils at its printed price.",
+    p: "A return begins inside 14 days of the delivery date. The product goes back sealed and unused, and store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. Those three rules apply to every order delivered anywhere in the Sacramento delivery area, from Downtown to Arden-Arcade, and the credit from a returned bottle can be spent on any of the eight oils at its printed price.",
+  },
+  {
+    h2: "Full spectrum and broad spectrum, stated plainly",
+    p: "Full spectrum oil keeps the whole-plant profile, including trace delta-9 THC within the 0.3% federal limit set by the 2018 Farm Bill. Broad spectrum oil starts from the same extract and removes the THC, and its batch report reads non-detect for delta-9 as the measured proof. Both versions carry CBD and both print their potency on the Certificate of Analysis, so the difference between them is a lab figure, not a label claim. The batch number on the bottle retrieves either report on request.",
+  },
+  {
+    h2: "Where the CBG comes from",
+    p: "CBG is the cannabinoid the hemp plant builds first, converting most of it into other compounds as the plant matures. A CBG oil therefore depends on cultivars bred to hold their cannabigerol, and the extract in these bottles comes from CBG-rich hemp grown for that purpose. The measured CBG value appears on the HPLC potency panel of each batch report, keyed to the batch number printed on the label. Ask for the document by email at any time.",
+  },
+  {
+    h2: "CBN as an isolate, on paper",
+    p: "The CBN bottles are isolates: purified cannabinol as the single cannabinoid, CO2-extracted, with delta-9 THC reading non-detect on the batch report. An isolate contains one cannabinoid rather than a plant profile, which keeps the potency panel short to read: one measured value, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. The two CBN formats, MCT and liposomal, hold the same 9,000mg total. The report is available on request by quoting the batch number from the bottle.",
+  },
+  {
+    h2: "How the postage figure is built",
+    p: "The checkout screen calculates postage from three inputs: the weight of the parcel, its dimensions and the delivery address. Nothing about the product changes the calculation; a bottle bound for Midtown Sacramento and one bound for Fair Oaks are priced by the same rule at checkout. The figure shown is the final shipping cost, with no flat rate and no separate local schedule. It appears before payment, so the total is never a surprise. Once placed, an order usually dispatches within 2 business days.",
+  },
+  {
+    h2: "What a tracking number tells you",
+    p: "Every order ships with a tracking number, emailed as soon as the parcel leaves the shelf. The number tells a Sacramento customer where the parcel sits along the route: accepted, moving through the network, out for delivery or delivered. Transit runs 2 to 7 days from dispatch, and the tracking history updates along the way. If a parcel is delayed in the network, the tracking page is the first place the delay shows up. The link works from dispatch until the parcel arrives.",
+  },
+  {
+    h2: "Eight oils, on purpose",
+    p: "The catalog holds eight oils and stops there: full spectrum CBD, broad spectrum CBD, CBG and CBN, each in an MCT bottle of 30ml at 300mg per ml and a liposomal bottle of 60ml at 150mg per ml. Eight cards cover every category and every carrier without overlap, and every price prints to the cent, from $79.95 to $145.90. A short list keeps each batch traceable and each report readable. The selection covers Midtown Sacramento as fully as it covers the outer communities.",
   },
 ];
 
@@ -68,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Sending a full spectrum bottle back",
-      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be sealed and unused when it goes back. The refund arrives as store credit, and return postage is on the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
+      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be sealed and unused when it goes back. Store credit closes the refund, and return postage stays with the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
     },
     {
       h2: "Checking the batch before the bottle ships",

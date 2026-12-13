@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { locTitle, locDesc } from '../../lib/seo.js';
 import { locFaq, faqSchema } from '../../lib/faqbank.js';
+import { distLongAll } from '../../lib/ct-dist-long-all.js';
 import FaqBlock from '../../components/FaqBlock.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf, SITE_KEY } from '../../lib/data.js';
@@ -21,6 +22,7 @@ const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== 
 const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
 const sections = scrubSections(locationSections(loc), SITE_KEY);
+const distSections = scrubSections(distLongAll[SITE_KEY]?.[loc.slug] || [], SITE_KEY);
 
 // audit5 item 4: прибрати повтори тем доставки/повернення на районній сторінці.
 // Тема секції визначається за h2+p; секція-дублікат теми (та сама сигнатура) відкидається.
@@ -97,6 +99,17 @@ const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '
   </section>
 
   <section class="max-w-6xl mx-auto px-4 pb-12">
+    {distSections.length > 0 && (
+      <div class="mt-14">
+        {distSections.map((s) => (
+          <div class="mt-10 w-full">
+            <h2 class="text-2xl font-bold tracking-tight">{s.h2}</h2>
+            {s.p && <p class="mt-4 leading-relaxed opacity-80">{s.p}</p>}
+          </div>
+        ))}
+      </div>
+    )}
+
     {sectionsDedup.length > 0 && (
       <div class="mt-14">
         {sectionsDedup.map((s) => (

@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "If a bottle needs to go back, the return window runs 14 days from the delivery date. The product must be sealed and unused, and the refund is issued as store credit rather than to the original payment method; the customer pays the return postage. Those four conditions are the complete policy, and they apply identically to every order delivered in Colorado Springs and to the neighboring communities on the Delivery Areas list, such as Security-Widefield or Woodland Park.",
+    p: "If a bottle needs to go back, the return window runs 14 days from the delivery date. The product must be sealed and unused, and the refund lands as store credit instead of reversing the original payment; the customer pays the return postage. Those four conditions are the complete policy, and they apply identically to every order delivered in Colorado Springs and to the neighboring communities on the Delivery Areas list, such as Security-Widefield or Woodland Park.",
+  },
+  {
+    h2: "Full spectrum and broad spectrum, side by side",
+    p: "The two CBD categories differ at one measured point. Full spectrum oil keeps the whole-plant profile, including trace delta-9 THC inside the federal ceiling of 0.3% by dry weight, so the THC appears as a small value on the batch report. Broad spectrum oil starts from the same extract with the THC removed, and its Certificate of Analysis reads non-detect on that line. Both categories carry 9,000mg per bottle in both carrier formats, and the report is the place to check the difference.",
+  },
+  {
+    h2: "Where the CBG in the catalog comes from",
+    p: "CBG is scarce in mature hemp, so the CBG oils here start from CBG-rich cultivars — hemp varieties bred and grown to hold more cannabigerol than an ordinary field crop. The sourcing shows up on the paperwork: the potency panel of a CBG batch report gives cannabigerol its own measured line, alongside the other cannabinoids present. The category holds the usual pair of bottles, an MCT 30ml and a liposomal 60ml, each carrying 9,000mg from those cultivars.",
+  },
+  {
+    h2: "CBN as an isolate, and what that means",
+    p: "The CBN line is built on an isolate: a single cannabinoid, cannabinol, separated from the plant extract and carried in the bottle without the surrounding profile. On the batch Certificate of Analysis the THC line reads non-detect, and the potency panel centers on CBN alone. Isolate does not change the shopping mechanics — the two CBN bottles follow the same pricing band of $79.95 to $145.90, the same 9,000mg total, and the same delivery terms to Colorado Springs.",
+  },
+  {
+    h2: "How the checkout computes postage",
+    p: "Postage is not a flat rate. At checkout the store weighs the order — the number of bottles, their format, the packing material — and computes the postage from the weight, the dimensions, and the delivery address. An order of two 60ml liposomal bottles to a Colorado Springs address and a single 30ml MCT bottle to a Monument address produce two different figures by design. The number appears before payment, so nothing about shipping is a surprise at the end.",
+  },
+  {
+    h2: "What a tracking number actually reports",
+    p: "The tracking number sent with each shipment reports the parcel, not the product. It shows when the order left dispatch, which facilities handled it along the way, and where it sits between the 2-to-7-day transit window's endpoints. For an address anywhere from downtown to Woodland Park, the number is the same tool: a lookup that places the box on its route until the carrier records the delivery. The batch number on the label is the separate reference for the bottle inside.",
+  },
+  {
+    h2: "Why the catalog holds eight oils, no more",
+    p: "Eight is the whole list, and the count is structural: four categories — full spectrum CBD, broad spectrum CBD, CBG, and CBN — times two carrier formats each. There is no third strength tier and no extra flavor line to browse past. Every bottle carries 9,000mg, so the differences between cards are category and carrier, nothing else. A short shelf keeps the comparison readable from any address in the delivery area, and keeps every batch fully documented.",
   },
 ];
 
@@ -64,7 +88,7 @@ export const cat = {
     },
     {
       h2: "Returns on full spectrum orders",
-      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is sealed and unused. The refund is issued as store credit, and the customer covers the return postage. Those are all the conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
+      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is sealed and unused. The refund settles as store credit, and return postage is the customer's to cover. Those are all the conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
     },
     {
       h2: "The 0.3% line and the 2018 Farm Bill",
@@ -132,7 +156,7 @@ export const cat = {
     },
     {
       h2: "Returns on CBG orders",
-      p: "If a CBG bottle needs to come back, start the return within 14 days of the delivery date. The bottle must remain sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. The policy is the same one printed on the Shipping and Returns page, and it covers CBG orders in Colorado Springs exactly as it covers every other category and every other address.",
+      p: "If a CBG bottle needs to come back, start the return within 14 days of the delivery date. The bottle must remain sealed and unused, store credit settles the refund, and return postage falls to the customer. The policy is the same one printed on the Shipping and Returns page, and it covers CBG orders in Colorado Springs exactly as it covers every other category and every other address.",
     },
     {
       h2: "Why cultivars matter for CBG",

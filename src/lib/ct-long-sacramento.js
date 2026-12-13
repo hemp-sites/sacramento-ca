@@ -38,6 +38,30 @@ export const home = [
     h2: "Returns and store credit, step by step",
     p: "The 14-day return clock starts on the delivery date. The product must go back sealed and unused, which is why the seal on a new bottle is worth leaving intact until a decision is made. The refund returns as store credit instead of going back to the original payment method, and return postage is the customer's to pay. These conditions apply to every product in the catalog and to every address in the delivery area, from Sacramento out to Roseville and beyond.",
   },
+  {
+    h2: "Full spectrum and broad spectrum, side by side",
+    p: "Full spectrum and broad spectrum describe one difference: the THC line on the lab report. Full spectrum keeps the trace THC that hemp naturally contains, measured on the Certificate of Analysis and held within the 0.3% federal limit that defines hemp. Broad spectrum removes the THC, and the report for those batches reads non-detect on that line. Every other part of the profile stays. Shoppers in Sacramento can compare the two categories bottle by bottle, using the batch reports as the reference.",
+  },
+  {
+    h2: "Where CBG oil starts: the cultivar",
+    p: "CBG oil starts in the field, not the lab. The hemp plant produces cannabigerol early in its growth and converts most of it into other cannabinoids as it matures, which leaves little CBG in a standard harvest. CBG-rich oils therefore come from cultivars bred and picked for their cannabigerol content. The measured CBG value for each batch appears on its Certificate of Analysis, so the farming claim behind the bottle is checkable in lab numbers rather than taken on trust.",
+  },
+  {
+    h2: "CBN isolate, stated plainly",
+    p: "The CBN category is an isolate, which means one purified cannabinoid in the bottle and nothing else in the potency panel. The extraction runs on CO2, and the THC line on the batch report reads non-detect because the compound was removed during processing. Customers who want a cannabinol product without measured THC can compare the two CBN bottles on carrier and volume: 30ml of MCT at 300mg per ml, or 60ml of liposomal at 150mg per ml.",
+  },
+  {
+    h2: "How the postage figure is built",
+    p: "Postage is computed at checkout from three inputs: the weight of the parcel, its dimensions and the delivery address. The figure appears before payment and is the figure charged. Two orders of the same bottle can carry different postage when they ship to different addresses — a Sacramento address and a Davis address sit at different distances along different routes. Nothing about the product price changes; postage is a separate line, and it is calculated rather than estimated.",
+  },
+  {
+    h2: "What the tracking number tells you",
+    p: "The tracking number emailed after shipment identifies the parcel in the carrier system. It tells a customer where the package is, which checkpoints it has passed and when the carrier scanned it last, and it typically shows a delivery estimate once the parcel moves. It does not change the transit time: dispatch usually happens within 2 business days and tracked transit runs 2 to 7 days. For a Sacramento customer, the number is the same tool it is anywhere in the delivery area.",
+  },
+  {
+    h2: "Why eight oils and not more",
+    p: "The catalog holds eight oils and stops there on purpose. Four categories — full spectrum CBD, broad spectrum CBD, CBG and CBN — each come in two carriers, which is eight bottles and a complete set: every category in every format, with no gaps and no duplicates. Keeping the shelf fixed makes the comparison honest, since a shopper sees the whole range at once, from $79.95 to $145.90, and the product cards stay stable instead of rotating with the season.",
+  },
 ];
 
 export const cat = {
@@ -174,7 +198,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN order",
-      p: "CBN orders can be returned within the same window as the rest of the catalog: 14 days from the delivery date. The bottle goes back sealed and unused, the refund is issued as store credit, and the customer pays the return postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
+      p: "CBN orders can be returned within the same window as the rest of the catalog: 14 days from the delivery date. A sealed, unused bottle qualifies, the refund lands as store credit, and the customer covers the postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
     },
   ],
 };

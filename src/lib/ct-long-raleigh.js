@@ -36,7 +36,31 @@ export const home = [
   },
   {
     h2: "Returns, store credit and the 14-day window",
-    p: "A return can be requested within 14 days of the delivery date, and the window is counted from delivery, not from the order date. The product must be sealed and unused to qualify. The refund is issued as store credit rather than to the original payment method, and return postage is paid by the customer. Those four conditions apply equally to orders delivered in Raleigh, in Cary, in Durham, in Wake Forest and everywhere else this site ships.",
+    p: "A return can be requested within 14 days of the delivery date, and the window is counted from delivery, not from the order date. The product must be sealed and unused to qualify. The refund lands as store credit instead of reversing the original payment, and return postage is paid by the customer. Those four conditions apply equally to orders delivered in Raleigh, in Cary, in Durham, in Wake Forest and everywhere else this site ships.",
+  },
+  {
+    h2: "Full spectrum and broad spectrum, side by side",
+    p: "Full spectrum means the hemp profile stays whole, including the trace delta-9 THC the federal definition permits at or below 0.3% by dry weight. Broad spectrum means an extra refinement step takes the THC down to non-detect on the lab report while the rest of the profile remains. Both versions carry 9,000mg per bottle in both carrier formats, and the measured THC line on each Certificate of Analysis states which is which. The choice is printed, not implied.",
+  },
+  {
+    h2: "Sourcing CBG from purpose-grown cultivars",
+    p: "The CBG oils start at the farm, with hemp cultivars bred and grown for their cannabigerol content rather than CBD alone. That origin sets what ends up in the bottle, and the batch Certificate of Analysis records the measured CBG value per ml and per container. The category holds the same two formats as the rest of the catalog: 30ml MCT and 60ml liposomal, both at 9,000mg per bottle, priced to the cent. A Raleigh order reaches the same CBG stock as any other address.",
+  },
+  {
+    h2: "CBN as a single-cannabinoid isolate",
+    p: "CBN sits in the catalog as an isolate: one purified cannabinoid in the bottle, with the delta-9 THC removed to non-detect on the batch report. The extract is CO2-derived, and the HPLC panel on the Certificate of Analysis lists the cannabinol content per ml and per container alongside that non-detect THC line. As with the other categories, the 9,000mg total comes in a 30ml MCT bottle or a 60ml liposomal bottle. Both formats print their price to the cent.",
+  },
+  {
+    h2: "Postage math at checkout",
+    p: "Checkout does the postage math out loud: it takes the weight of the parcel, its dimensions and the destination address, and returns a figure before payment. The same arithmetic covers a Raleigh address and an outlying one, so the postage follows the parcel rather than the buyer. Once paid, orders usually leave the warehouse within 2 business days, and the parcel then spends 2 to 7 days in tracked transit on its way. The figure shown is the figure charged.",
+  },
+  {
+    h2: "What the tracking number tells you",
+    p: "The tracking number emailed at shipment tells a plain story: when the parcel left the warehouse, which carrier facility holds it, how far along the 2-to-7-day transit window it has moved, and when it reached the delivery address. For a Triangle order, that means a short regional hop. The number is tied to the parcel itself, so the delivery record matches the shipment, and no separate proof of dispatch is needed. The same link stays live from dispatch to doorstep.",
+  },
+  {
+    h2: "Why eight oils and not more",
+    p: "Eight is the whole catalog: four categories, two carrier formats, no line extensions. Every bottle carries 9,000mg, every price prints to the cent between $79.95 and $145.90, and every batch gets its own Certificate of Analysis. Keeping the list at eight means each product keeps a full lab file and a clear card, and a Raleigh shopper can compare the entire range in one sitting rather than sorting through dozens of near-duplicates first. Nothing in the range exists without its paperwork.",
   },
 ];
 

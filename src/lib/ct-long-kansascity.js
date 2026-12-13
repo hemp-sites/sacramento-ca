@@ -38,6 +38,30 @@ export const home = [
     h2: "Returns and store credit, without fine print",
     p: "The 14-day return clock starts on the delivery date, and the window is counted from delivery, not from the order date. The product must come back sealed and unused, the refund is issued as store credit rather than to a payment card, and the return postage is paid by the customer. Those conditions apply to every address in the delivery area, from Kansas City out to Independence and Grandview. The store credit can be put toward any of the eight oils on the shelf.",
   },
+  {
+    h2: "Full spectrum and broad spectrum: one measured line apart",
+    p: "The CBD shelf splits into two extracts, and the split comes down to a single line on the lab report. Full spectrum keeps the whole profile of the plant, including trace delta-9 THC within the federal 0.3% limit; broad spectrum is refined until THC reads non-detect. Both categories hold 9,000mg per bottle in the MCT and liposomal carriers. The measured THC value for the batch is printed on the batch Certificate of Analysis either way.",
+  },
+  {
+    h2: "Where the CBG in the bottles comes from",
+    p: "CBG is not pulled from ordinary hemp; it comes from cultivars bred and grown to be rich in cannabigerol, the compound the industry calls the mother cannabinoid because other cannabinoids develop from it. The two CBG oils here are full spectrum extracts pressed from those plants, each holding 9,000mg per bottle in the MCT or liposomal carrier. The batch report for either oil shows the measured CBG content for that production run. The request path is the same email as every other oil.",
+  },
+  {
+    h2: "CBN isolate: purified down to one cannabinoid",
+    p: "The CBN pair takes the opposite route from the full spectrum shelf: the cannabinol is purified into an isolate, with the rest of the plant profile removed and THC reading non-detect on the batch report. Both CBN oils are CO2-extracted and hold 9,000mg per bottle. A Kansas City customer who wants the isolate approach reads the same batch paperwork as every other product, requested against the number on the label. That makes CBN the single-compound corner of the catalog.",
+  },
+  {
+    h2: "How checkout prices the postage",
+    p: "The postage line at checkout is a calculation, not a flat fee. Checkout takes the parcel weight, the box dimensions and the delivery address and works out the cost from those three inputs, so an order bound for a Kansas City ZIP can show a different figure from one bound for Belton. The number appears before payment and the amount charged is the same number, with nothing added to it afterward. The same rule holds for every product in the catalog.",
+  },
+  {
+    h2: "What the tracking number tells a customer",
+    p: "Every shipment leaves with a tracking number attached, and the number is a running record rather than a receipt. Each scan along the route posts an update: when the parcel leaves the warehouse, when it passes a regional hub, and when it goes out for the final delivery run in a place like Lee's Summit or Gladstone. Transit runs 2 to 7 days, and the number lets a customer follow the whole trip in between.",
+  },
+  {
+    h2: "Eight oils, and why the count stays put",
+    p: "The catalog has held at eight oils by design: four CBD bottles, two CBG bottles and two CBN bottles, each at 9,000mg and each available in the MCT or the liposomal carrier. A short list keeps the paperwork honest, because every batch of every product can carry its own report and the report can be checked on request. Kansas City customers see the same eight cards as every other address in the delivery area. Nothing sits behind the eight cards.",
+  },
 ];
 
 export const cat = {

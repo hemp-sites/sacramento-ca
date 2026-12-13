@@ -38,6 +38,30 @@ export const home = [
     h2: "The return window and store credit",
     p: "Returns run on a 14-day clock that starts on the delivery date. The bottle must come back sealed and unused. The refund arrives as store credit, with the customer paying the return postage. Those are the complete conditions, printed on the Shipping and Returns page and applied without local variations: an order delivered in Fresno, Clovis or Sanger follows the same three rules, and the credit applies to any product in the catalog. No restocking fee appears in the policy.",
   },
+  {
+    h2: "Full spectrum against broad spectrum",
+    p: "The two CBD lines in the catalog differ by one documented step. Full spectrum keeps the whole-plant profile, trace THC included, inside the 0.3% delta-9 THC federal ceiling, and the measured value prints on the batch report. Broad spectrum refines the same extract until the THC line reads non-detect. Everything else runs parallel between the two: the same 9,000mg totals, the same two carriers, the same per-batch Certificate of Analysis for a Fresno customer to request.",
+  },
+  {
+    h2: "Where CBG oil starts",
+    p: "CBG oil starts in the field rather than the lab. A hemp plant converts most of its early CBG into other cannabinoids as it matures, so CBG-rich oil has to come from cultivars bred and harvested for that compound. The extract in these bottles does, and the evidence appears on the potency panel of the batch report: a measured CBG figure, printed beside CBD and the rest of the panel, available on request by batch number.",
+  },
+  {
+    h2: "CBN isolate and the non-detect line",
+    p: "The CBN line is the isolate corner of the catalog: purified cannabinol, extracted with CO2, with the delta-9 THC reading showing non-detect on the batch report. Isolate means one compound and nothing else from the plant, which separates these two bottles from the full spectrum and broad spectrum pairs. Both CBN formats hold 9,000mg, and the Certificate of Analysis for either one is a batch-number request away. The isolate process is the listed method behind the product.",
+  },
+  {
+    h2: "How the checkout postage figure is built",
+    p: "The postage figure at checkout is built from three inputs: the weight of the parcel, its dimensions and the destination address. No flat guess and no surprise surcharge appear; the number shows before payment, and it is the number charged. An order bound for any covered community calculates the same way, and the printed Shipping and Returns page describes the same formula for every ZIP code in the delivery area. The address is the only input that varies between two orders of the same bottle.",
+  },
+  {
+    h2: "What the tracking number tells you",
+    p: "The tracking number emailed at dispatch describes the parcel in scans: when it left the warehouse, each carrier handoff along the route, and the final delivery scan at the address. Between dispatch and that last scan sit the 2 to 7 days of tracked transit. A customer watching the number knows where the parcel stands without a phone call, and the same number works from Fresno to every community on the delivery map. Each scan carries a date and a location.",
+  },
+  {
+    h2: "Why the shelf stops at eight oils",
+    p: "The shelf stops at eight oils on purpose. Four compounds, full spectrum CBD, broad spectrum CBD, CBG and CBN, cover the range the catalog commits to, and two carriers, MCT and liposomal, put each compound into two volumes. Anything beyond that would blur the comparison rather than sharpen it. The printed prices from $79.95 to $145.90 already span the shelf, and eight cards, each at 9,000mg, keep the comparison plain for a Fresno shopper. The count matches the four-compound, two-carrier arithmetic exactly.",
+  },
 ];
 
 export const cat = {
@@ -162,7 +186,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN isolate bottle",
-      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. The window is 14 days from the delivery date, the bottle must come back sealed and unused, the refund is issued as store credit, and the customer pays the return postage. Those conditions cover the entire procedure, and they read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
+      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. The return window spans 14 days from delivery, applies to sealed and unused bottles, and settles as store credit credit, and the customer pays the return postage. Those conditions cover the entire procedure, and they read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
     },
     {
       h2: "Isolate means the rest is removed",
