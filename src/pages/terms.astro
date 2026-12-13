@@ -5,7 +5,7 @@ import { serviceFor } from '../lib/ct-service.js';
 import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
-const metaDesc = scrubText("Terms of use: orders completed on third-party storefronts, shipping calculated at checkout, 14-day return window, limitation of liability.", SITE_KEY);
+const metaDesc = scrubText(`Terms of service for the ${site.brand} store: orders completed on third-party storefronts, shipping calculated at checkout per address, the 14-day return window, and the limitation of liability.`, SITE_KEY);
 // recheck7: scrub every terms paragraph so no canonical clause is shared across sites
 const terms = svc.terms.map((p) => scrubText(p, SITE_KEY));
 ---

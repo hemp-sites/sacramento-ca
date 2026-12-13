@@ -5,7 +5,7 @@ import { serviceFor } from '../lib/ct-service.js';
 import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
-const metaDesc = scrubText("How orders ship and how returns work: shipping calculated at checkout, dispatch within 2 business days, 2 to 7 days in transit, 14-day return window with store-credit refund.", SITE_KEY);
+const metaDesc = scrubText(`How CBD oil orders ship to ${site.city} and how returns work: postage calculated at checkout, dispatch usually within 2 business days, 2 to 7 days of tracked transit, and a 14-day return window with a store-credit refund.`, SITE_KEY);
 // recheck7: scrub every shipping paragraph so no canonical clause is shared across sites
 const shipping = svc.shipping.map((p) => scrubText(p, SITE_KEY));
 ---

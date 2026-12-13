@@ -14,8 +14,8 @@ interface Props {
 }
 
 const { title, description = 'Premium CBD products', ogImage = null, ogType = 'website', jsonLd = [] } = Astro.props;
-// S16: description 90-155 символів
-const desc = description.length > 155 ? description.slice(0, 152).replace(/\s+\S*$/, '') + '…' : description;
+// audit9: description 150-250, complete phrases, no truncation
+const desc = description;
 
 // Канонічний URL: /.../index.html -> /.../
 const path = Astro.url.pathname.replace(/index\.html$/, '');

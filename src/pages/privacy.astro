@@ -9,7 +9,7 @@ const svc = serviceFor(SITE_KEY);
 const privacy = svc.privacy.map((p) => scrubText(p, SITE_KEY));
 ---
 
-<BaseLayout title={`Privacy policy — ${site.brand} online store`} description="How we collect, use and protect your personal information: order data, analytics, cookies and your rights under US privacy law.">
+<BaseLayout title={`Privacy policy — ${site.brand} online store`} description={`How ${site.brand} collects, uses and protects personal information: order data for CBD oil delivery, analytics, cookies and your rights under US privacy law.`}>
   <article class="max-w-3xl mx-auto px-4 py-14 leading-relaxed opacity-80">
     <h1 class="text-4xl font-bold tracking-tight text-base-content">Privacy policy</h1>
     <p class="mt-2 text-sm">Last updated: {new Date().getFullYear()}</p>
