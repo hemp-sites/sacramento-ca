@@ -5,7 +5,7 @@
 // claims, no dosing advice, no legal/drug-test claims, no metaphors; shipping facts only
 // (postage at checkout, dispatch within 2 business days, tracked transit 2 to 7 days, 14-day
 // return window from delivery: sealed/unused, store-credit refund, customer-paid return
-// postage); COA on request by batch number; prices with cents; US spelling.
+// postage); COA on request by batch number; prices to the cent; US spelling.
 export const districtFacts = {
   "coloradosprings": {
     "fountain-co": [

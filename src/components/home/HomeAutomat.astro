@@ -14,7 +14,7 @@ const cardName = (p) => productName(p)
   .replace(/\s*[—-]\s*\doz.*$/i, '')
   .trim();
 
-const codes = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'B4'];
+const codes = ['01', '02', '03', '04', '05', '06', '07', '08'];
 const slots = products.map((p, i) => ({
   code: codes[i],
   name: `9,000mg ${cardName(p)}`,
@@ -30,18 +30,18 @@ const slots = products.map((p, i) => ({
   <div><div class="kicker">{home.kicker}</div>
   <h1>{home.ctaH}</h1>
   <p class="lede">{home.ctaP}</p>
-  <p class="mono" style="margin-top:24px;font-size:12px;color:var(--a-accent,#d8a548);letter-spacing:.1em">▶ CLICK A SLOT — THE DISPLAY LOADS IT</p></div>
+  <p class="mono" style="margin-top:24px;font-size:12px;color:var(--a-accent,#d8a548);letter-spacing:.1em">▶ SELECT A PRODUCT — THE PANEL SHOWS PRICE AND PRICE PER MG</p></div>
   <div class="machine" data-slots={JSON.stringify(slots)}>
-    <div class="head"><b>{site.city.toUpperCase()} Catalog · 9,000MG SERIES</b><i>Batch COA-8</i></div>
+    <div class="head"><b>{site.city.toUpperCase()} Catalog · 9,000MG SERIES</b><i>COA on request</i></div>
     <div class="display">
-      <span class="dcode">A1</span>
+      <span class="dcode">01</span>
       <span class="dname">{slots[0]?.name}</span>
       <span class="dnum"><span class="dprice">{slots[0]?.price}</span><span class="dpmg">{slots[0]?.pmg}</span></span>
       <a class="big-knob" href={slots[0]?.href}>View →</a>
     </div>
     <div class="lockers">
     {products.map((p, i) => (
-      <div class="cell" data-idx={i} tabindex="0" role="button" aria-label={`Select slot ${codes[i]}: ${slots[i].name}`}><div class="code">{codes[i]}</div>
+      <div class="cell" data-idx={i} tabindex="0" role="button" aria-label={`Select product: ${slots[i].name}`}><div class="code">{codes[i]}</div>
       {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="20vw" alt={productAlt(p)} width="200" height="140" loading="lazy" />}
       <h2>9,000mg {cardName(p)}</h2>
       <div class="row"><span class="price">{fmt(priceOf(p))}</span><a class="knob" href={`/products/${p.id}/`}>View →</a></div>
@@ -52,7 +52,7 @@ const slots = products.map((p, i) => ({
   </div>
 </div>
 <div class="strip">
-  <div><h2>■ One strength, four compounds</h2><p>All slots at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
+  <div><h2>■ One strength, four compounds</h2><p>All bottles at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
   <div><h2>■ Paperwork before the listing</h2><p>Batch COA on request by batch number.</p></div>
   <div><h2>■ No subscription traps</h2><p>{scrub("Postage at checkout; dispatch within 2 business days; 14-day returns.")}</p></div>
 </div>

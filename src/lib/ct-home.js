@@ -3,7 +3,7 @@
 // different phrasing bank, so no 8-word shingle is shared between two sites'
 // variants of the same field (verified programmatically at build time).
 // Allowed facts only: 8 oils at 9,000mg; MCT 300mg/ml vs liposomal 150mg/ml;
-// prices with cents; batch COA available on request by batch number; postage at
+// prices to the cent; batch COA available on request by batch number; postage at
 // checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns.
 // No health claims, no dosing advice, no legal claims, no metaphors, US spelling.
 
@@ -42,7 +42,7 @@ export const homeShell = {
   },
   kansascity: {
     kicker: "9,000mg series: eight listings, all documented.",
-    lede: "All told, 8 oils at 9,000mg apiece: the MCT format carries 300mg per ml in 30ml bottles, the liposomal format 150mg per ml in 60ml. Certificates of analysis are available on request, keyed to the batch number on the bottle. Postage is computed at checkout; orders go out within 2 business days on business days, tracked 2 to 7 days in transit.",
+    lede: "All told, 8 oils at 9,000mg apiece: the MCT format carries 300mg per ml in 30ml bottles, the liposomal format 150mg per ml in 60ml. Certificates of analysis are available on request, keyed to the batch number on the bottle. Postage is computed at checkout; orders go out within 2 business days, tracked 2 to 7 days in transit.",
     shelfH: "One strength, four compounds, two formats.",
     shelfP: "Everything on the shelf is 9,000mg; only the compound and the carrier differ. The dropper has marks, the label has a batch number, and the batch has its report on request.",
     marketH: "The market, priced per real mg.",
@@ -128,7 +128,7 @@ export const homeShell = {
     marketH: "Per-milligram math on every row.",
     marketP: "Every row divides the printed price by the content measured on the batch COA to four decimals — comparisons run on the measured number, never on the front-label claim.",
     decoH: "Eight bottles, certificates on file.",
-    decoP: "One strength, 9,000mg, across the eight listings; every bottle's batch number is joined to a third-party Certificate of Analysis; all eight cards show prices with cents.",
+    decoP: "One strength, 9,000mg, across the eight listings; every bottle's batch number is joined to a third-party Certificate of Analysis; all eight cards show prices to the cent.",
     labsheetH: "Paperwork first: eight listings.",
     labsheetP: "A listing goes live only after its batch Certificate of Analysis equals the number printed on the bottle, so all eight reports are on file and available on request by batch number.",
     nightH: "Same strength, sunrise to lights-out.",
@@ -153,14 +153,14 @@ export const homeShell = {
     ctaP: "Each bottle's batch number opens its lab report on request. Postage gets priced at checkout, dispatch within 2 business days, and returns are accepted within 14 days of delivery.",
   },
   albuquerque: {
-    kicker: "Desert shelf: 8 oils, one 9,000mg standard.",
+    kicker: "Eight oils, one 9,000mg standard.",
     lede: "Eight oils form the catalog, each 9,000mg per bottle — 30ml MCT bottles holding 300mg per ml and 60ml liposomal bottles holding 150mg per ml. Certificates of analysis can be requested by batch number and are sent to you. The shipping cost is calculated at checkout; dispatch within 2 business days usually, tracked 2 to 7 days.",
     shelfH: "Fixed strength, free compound choice.",
     shelfP: "All eight bottles read 9,000mg; the format and the compound are the only choices. Marked dropper, a printed batch number, report on request.",
     marketH: "Priced against measured content.",
     marketP: "Each row computes price divided by the measured cannabinoids on the batch COA to four decimals; the label claim never serves as the denominator.",
     decoH: "Eight documented listings at 9,000mg.",
-    decoP: "One strength across eight oils, each bottle carries a number matched to a third-party Certificate of Analysis; exact prices with cents are printed on the cards.",
+    decoP: "One strength across eight oils, each bottle carries a number matched to a third-party Certificate of Analysis; exact prices to the cent are printed on the cards.",
     labsheetH: "Batch reports behind every listing.",
     labsheetP: "The catalog admits a bottle only after its batch Certificate of Analysis is checked against the printed bottle number; all eight reports remain available on request by batch number.",
     nightH: "One strength around the clock.",
@@ -208,7 +208,7 @@ export const homeShell = {
     marketH: "Rows priced by measured milligram.",
     marketP: "Price divided by the batch content stated on the COA, shown to four decimals per row — the lab figure, not any front-label claim, is the denominator used.",
     decoH: "A short, documented collection.",
-    decoP: "Eight 9,000mg listings; each bottle's batch number is matched against a third-party Certificate of Analysis; the cards carry prices with cents.",
+    decoP: "Eight 9,000mg listings; each bottle's batch number is matched against a third-party Certificate of Analysis; the cards carry prices to the cent.",
     labsheetH: "Verified batches behind eight listings.",
     labsheetP: "A bottle enters the catalog only after its batch certificate is verified and the batch number lines up with the bottle; the report can be requested by batch number at any time.",
     nightH: "The same 9,000mg at every hour.",

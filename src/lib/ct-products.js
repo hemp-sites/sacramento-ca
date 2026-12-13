@@ -4,7 +4,7 @@
 // only the spec table stays shared. English, neutral business tone; shipping
 // facts limited to postage-at-checkout / dispatch 2 business days / tracked
 // 2 to 7 days / 14-day returns (sealed+unused, store credit, customer-paid
-// return postage); COA on request by batch number; prices with cents; US spelling.
+// return postage); COA on request by batch number; prices to the cent; US spelling.
 export const productFacts = {
   "tucson": {
     "9000mg-full-spectrum-cbd-oil": [
@@ -66,7 +66,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Format and strength of this oil",
-        "p": "Tucson CBD Oil carries the 9,000mg Full Spectrum Liposomal CBD Oil in a 60ml (2oz) bottle of liposomal. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a full-spectrum CBD extract. Price: $129.95."
+        "p": "Tucson CBD Oil carries the 9,000mg Full Spectrum Liposomal CBD Oil in a 60ml (2oz) bottle of liposomal oil. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a full-spectrum CBD extract. Price: $129.95."
       },
       {
         "h2": "Batch COA on request",
@@ -80,7 +80,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Format and strength of this oil",
-        "p": "Tucson CBD Oil carries the 9,000mg Broad Spectrum Liposomal CBD Oil in a 60ml (2oz) bottle of liposomal. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a broad-spectrum CBD extract. Price: $135.90."
+        "p": "Tucson CBD Oil carries the 9,000mg Broad Spectrum Liposomal CBD Oil in a 60ml (2oz) bottle of liposomal oil. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a broad-spectrum CBD extract. Price: $135.90."
       },
       {
         "h2": "Batch COA on request",
@@ -94,7 +94,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Format and strength of this oil",
-        "p": "Tucson CBD Oil carries the 9,000mg Liposomal CBG-Rich Extract Oil in a 60ml (2oz) bottle of liposomal. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a CBG-rich full-spectrum extract. Price: $139.90."
+        "p": "Tucson CBD Oil carries the 9,000mg Liposomal CBG-Rich Extract Oil in a 60ml (2oz) bottle of liposomal oil. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a CBG-rich full-spectrum extract. Price: $139.90."
       },
       {
         "h2": "Batch COA on request",
@@ -108,7 +108,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Format and strength of this oil",
-        "p": "Tucson CBD Oil carries the 9,000mg Liposomal CBN Oil Isolate in a 60ml (2oz) bottle of liposomal. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a CBN isolate. Price: $145.90."
+        "p": "Tucson CBD Oil carries the 9,000mg Liposomal CBN Oil Isolate in a 60ml (2oz) bottle of liposomal oil. The printed content is 9,000mg total — 150mg per ml, 7.5mg per drop — and the spectrum type is a CBN isolate. Price: $145.90."
       },
       {
         "h2": "Batch COA on request",
@@ -242,7 +242,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a full-spectrum CBD extract in MCT oil (30ml (1oz), $79.95)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this full-spectrum CBD extract in MCT oil (30ml (1oz), $79.95)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -256,7 +256,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a broad-spectrum CBD extract in MCT oil (30ml (1oz), $85.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this broad-spectrum CBD extract in MCT oil (30ml (1oz), $85.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -270,7 +270,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a CBG-rich full-spectrum extract in MCT oil (30ml (1oz), $89.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBG-rich full-spectrum extract in MCT oil (30ml (1oz), $89.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -284,7 +284,7 @@ export const productFacts = {
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a CBN isolate in MCT oil (30ml (1oz), $95.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBN isolate in MCT oil (30ml (1oz), $95.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -294,11 +294,11 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Specifications at a glance",
-        "p": "On this page the 9,000mg Full Spectrum Liposomal CBD Oil is the 60ml (2oz) size in liposomal — a full-spectrum CBD extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $129.95."
+        "p": "On this page the 9,000mg Full Spectrum Liposomal CBD Oil is the 60ml (2oz) size in liposomal oil — a full-spectrum CBD extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $129.95."
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a full-spectrum CBD extract in liposomal (60ml (2oz), $129.95)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Full Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this full-spectrum CBD extract in liposomal (60ml (2oz), $129.95)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -308,11 +308,11 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Specifications at a glance",
-        "p": "On this page the 9,000mg Broad Spectrum Liposomal CBD Oil is the 60ml (2oz) size in liposomal — a broad-spectrum CBD extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $135.90."
+        "p": "On this page the 9,000mg Broad Spectrum Liposomal CBD Oil is the 60ml (2oz) size in liposomal oil — a broad-spectrum CBD extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $135.90."
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a broad-spectrum CBD extract in liposomal (60ml (2oz), $135.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Broad Spectrum Liposomal CBD Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this broad-spectrum CBD extract in liposomal (60ml (2oz), $135.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -322,11 +322,11 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Specifications at a glance",
-        "p": "On this page the 9,000mg Liposomal CBG-Rich Extract Oil is the 60ml (2oz) size in liposomal — a CBG-rich full-spectrum extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $139.90."
+        "p": "On this page the 9,000mg Liposomal CBG-Rich Extract Oil is the 60ml (2oz) size in liposomal oil — a CBG-rich full-spectrum extract. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $139.90."
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a CBG-rich full-spectrum extract in liposomal (60ml (2oz), $139.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBG-Rich Extract Oil by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBG-rich full-spectrum extract in liposomal (60ml (2oz), $139.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -336,11 +336,11 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Specifications at a glance",
-        "p": "On this page the 9,000mg Liposomal CBN Oil Isolate is the 60ml (2oz) size in liposomal — a CBN isolate. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $145.90."
+        "p": "On this page the 9,000mg Liposomal CBN Oil Isolate is the 60ml (2oz) size in liposomal oil — a CBN isolate. The label total is 9,000mg, which is 150mg per ml or 7.5mg per drop. Kansas City CBD Oil prices it at $145.90."
       },
       {
         "h2": "Certificate of Analysis by batch",
-        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this a CBN isolate in liposomal (60ml (2oz), $145.90)."
+        "p": "Ask Kansas City CBD Oil for the COA of your 9,000mg Liposomal CBN Oil Isolate by quoting the batch number from the bottle label; it is provided on request. The report covers the measured content of this CBN isolate in liposomal (60ml (2oz), $145.90)."
       },
       {
         "h2": "Delivery terms on this product",
@@ -584,7 +584,7 @@ export const productFacts = {
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Full Spectrum CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a full-spectrum CBD extract product — 30ml (1oz), 9,000mg total, $79.95."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Full Spectrum CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this full-spectrum CBD extract product — 30ml (1oz), 9,000mg total, $79.95."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -598,7 +598,7 @@ export const productFacts = {
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Broad Spectrum CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a broad-spectrum CBD extract product — 30ml (1oz), 9,000mg total, $85.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Broad Spectrum CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this broad-spectrum CBD extract product — 30ml (1oz), 9,000mg total, $85.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -612,7 +612,7 @@ export const productFacts = {
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg CBG-Rich Extract Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a CBG-rich full-spectrum extract product — 30ml (1oz), 9,000mg total, $89.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg CBG-Rich Extract Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this CBG-rich full-spectrum extract product — 30ml (1oz), 9,000mg total, $89.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -626,7 +626,7 @@ export const productFacts = {
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg CBN Oil Isolate, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a CBN isolate product — 30ml (1oz), 9,000mg total, $95.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg CBN Oil Isolate, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this CBN isolate product — 30ml (1oz), 9,000mg total, $95.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -636,11 +636,11 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "The numbers behind this oil",
-        "p": "For the 9,000mg Full Spectrum Liposomal CBD Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal — a full-spectrum CBD extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $129.95."
+        "p": "For the 9,000mg Full Spectrum Liposomal CBD Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal oil — a full-spectrum CBD extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $129.95."
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Full Spectrum Liposomal CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a full-spectrum CBD extract product — 60ml (2oz), 9,000mg total, $129.95."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Full Spectrum Liposomal CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this full-spectrum CBD extract product — 60ml (2oz), 9,000mg total, $129.95."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -650,11 +650,11 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "The numbers behind this oil",
-        "p": "For the 9,000mg Broad Spectrum Liposomal CBD Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal — a broad-spectrum CBD extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $135.90."
+        "p": "For the 9,000mg Broad Spectrum Liposomal CBD Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal oil — a broad-spectrum CBD extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $135.90."
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Broad Spectrum Liposomal CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a broad-spectrum CBD extract product — 60ml (2oz), 9,000mg total, $135.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Broad Spectrum Liposomal CBD Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this broad-spectrum CBD extract product — 60ml (2oz), 9,000mg total, $135.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -664,11 +664,11 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "The numbers behind this oil",
-        "p": "For the 9,000mg Liposomal CBG-Rich Extract Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal — a CBG-rich full-spectrum extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $139.90."
+        "p": "For the 9,000mg Liposomal CBG-Rich Extract Oil, Tulsa CBD Oil lists 60ml (2oz) of liposomal oil — a CBG-rich full-spectrum extract. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $139.90."
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Liposomal CBG-Rich Extract Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a CBG-rich full-spectrum extract product — 60ml (2oz), 9,000mg total, $139.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Liposomal CBG-Rich Extract Oil, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this CBG-rich full-spectrum extract product — 60ml (2oz), 9,000mg total, $139.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -678,11 +678,11 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "The numbers behind this oil",
-        "p": "For the 9,000mg Liposomal CBN Oil Isolate, Tulsa CBD Oil lists 60ml (2oz) of liposomal — a CBN isolate. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $145.90."
+        "p": "For the 9,000mg Liposomal CBN Oil Isolate, Tulsa CBD Oil lists 60ml (2oz) of liposomal oil — a CBN isolate. That is 9,000mg in the bottle, 150mg per ml and 7.5mg per drop, sold at $145.90."
       },
       {
         "h2": "Verifying your batch",
-        "p": "To receive the Certificate of Analysis for the 9,000mg Liposomal CBN Oil Isolate, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this a CBN isolate product — 60ml (2oz), 9,000mg total, $145.90."
+        "p": "To receive the Certificate of Analysis for the 9,000mg Liposomal CBN Oil Isolate, contact Tulsa CBD Oil with the batch number shown on the bottle. The COA documents the measured content of this CBN isolate product — 60ml (2oz), 9,000mg total, $145.90."
       },
       {
         "h2": "Postage, dispatch and returns",
@@ -978,7 +978,7 @@ export const productFacts = {
     "9000mg-liposomal-cbd-oil": [
       {
         "h2": "Bottle format and concentration",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil from Virginia Beach CBD Oil is filled as liposomal — a full-spectrum CBD extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $129.95."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil from Virginia Beach CBD Oil is filled as liposomal oil — a full-spectrum CBD extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $129.95."
       },
       {
         "h2": "Documentation by batch number",
@@ -992,7 +992,7 @@ export const productFacts = {
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
       {
         "h2": "Bottle format and concentration",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil from Virginia Beach CBD Oil is filled as liposomal — a broad-spectrum CBD extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $135.90."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil from Virginia Beach CBD Oil is filled as liposomal oil — a broad-spectrum CBD extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $135.90."
       },
       {
         "h2": "Documentation by batch number",
@@ -1006,7 +1006,7 @@ export const productFacts = {
     "9000mg-liposomal-cbg-oil": [
       {
         "h2": "Bottle format and concentration",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil from Virginia Beach CBD Oil is filled as liposomal — a CBG-rich full-spectrum extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $139.90."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil from Virginia Beach CBD Oil is filled as liposomal oil — a CBG-rich full-spectrum extract — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $139.90."
       },
       {
         "h2": "Documentation by batch number",
@@ -1020,7 +1020,7 @@ export const productFacts = {
     "9000mg-liposomal-cbn-oil": [
       {
         "h2": "Bottle format and concentration",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate from Virginia Beach CBD Oil is filled as liposomal — a CBN isolate — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $145.90."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate from Virginia Beach CBD Oil is filled as liposomal oil — a CBN isolate — at 60ml (2oz) per bottle, 9,000mg total. Per ml that is 150mg per ml; per drop, 7.5mg per drop. Listed at $145.90."
       },
       {
         "h2": "Documentation by batch number",
@@ -1040,11 +1040,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Full Spectrum CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a full-spectrum CBD extract in MCT oil — 30ml (1oz), 9,000mg, $79.95."
+        "p": "The COA for the 9,000mg Full Spectrum CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this full-spectrum CBD extract in MCT oil — 30ml (1oz), 9,000mg, $79.95."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Full Spectrum CBD Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Full Spectrum CBD Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-broad-spectrum-cbd-oil": [
@@ -1054,11 +1054,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Broad Spectrum CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a broad-spectrum CBD extract in MCT oil — 30ml (1oz), 9,000mg, $85.90."
+        "p": "The COA for the 9,000mg Broad Spectrum CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this broad-spectrum CBD extract in MCT oil — 30ml (1oz), 9,000mg, $85.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Broad Spectrum CBD Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Broad Spectrum CBD Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-cbg-oil": [
@@ -1068,11 +1068,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg CBG-Rich Extract Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a CBG-rich full-spectrum extract in MCT oil — 30ml (1oz), 9,000mg, $89.90."
+        "p": "The COA for the 9,000mg CBG-Rich Extract Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this CBG-rich full-spectrum extract in MCT oil — 30ml (1oz), 9,000mg, $89.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg CBG-Rich Extract Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg CBG-Rich Extract Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-cbn-oil": [
@@ -1082,11 +1082,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg CBN Oil Isolate is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a CBN isolate in MCT oil — 30ml (1oz), 9,000mg, $95.90."
+        "p": "The COA for the 9,000mg CBN Oil Isolate is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this CBN isolate in MCT oil — 30ml (1oz), 9,000mg, $95.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg CBN Oil Isolate order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg CBN Oil Isolate order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbd-oil": [
@@ -1096,11 +1096,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Full Spectrum Liposomal CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a full-spectrum CBD extract in liposomal — 60ml (2oz), 9,000mg, $129.95."
+        "p": "The COA for the 9,000mg Full Spectrum Liposomal CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this full-spectrum CBD extract in liposomal oil — 60ml (2oz), 9,000mg, $129.95."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Full Spectrum Liposomal CBD Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-broad-spectrum-liposomal-cbd-oil": [
@@ -1110,11 +1110,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Broad Spectrum Liposomal CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a broad-spectrum CBD extract in liposomal — 60ml (2oz), 9,000mg, $135.90."
+        "p": "The COA for the 9,000mg Broad Spectrum Liposomal CBD Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this broad-spectrum CBD extract in liposomal oil — 60ml (2oz), 9,000mg, $135.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Broad Spectrum Liposomal CBD Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbg-oil": [
@@ -1124,11 +1124,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Liposomal CBG-Rich Extract Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a CBG-rich full-spectrum extract in liposomal — 60ml (2oz), 9,000mg, $139.90."
+        "p": "The COA for the 9,000mg Liposomal CBG-Rich Extract Oil is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this CBG-rich full-spectrum extract in liposomal oil — 60ml (2oz), 9,000mg, $139.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Liposomal CBG-Rich Extract Oil order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ],
     "9000mg-liposomal-cbn-oil": [
@@ -1138,11 +1138,11 @@ export const productFacts = {
       },
       {
         "h2": "Requesting the COA",
-        "p": "The COA for the 9,000mg Liposomal CBN Oil Isolate is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this a CBN isolate in liposomal — 60ml (2oz), 9,000mg, $145.90."
+        "p": "The COA for the 9,000mg Liposomal CBN Oil Isolate is available on request from Albuquerque CBD Oil: give the batch number printed on the bottle. The certificate documents the measured content of this CBN isolate in liposomal oil — 60ml (2oz), 9,000mg, $145.90."
       },
       {
         "h2": "Shipping terms for this bottle",
-        "p": "The 9,000mg Liposomal CBN Oil Isolate order ships with postage calculated at checkout, dispatch within 2 business days, and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
+        "p": "The 9,000mg Liposomal CBN Oil Isolate order ships with the postage calculated at checkout — dispatch within 2 business days and tracked transit of 2 to 7 days. The return window is 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage."
       }
     ]
   },

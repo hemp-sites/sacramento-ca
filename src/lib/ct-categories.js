@@ -6,7 +6,7 @@
 // aboutFacts[siteKey] = [ {h2, p}, ... ] — rendered by about.astro.
 // Allowed facts only: postage at checkout, dispatch within 2 business days, tracked transit
 // 2 to 7 days, 14-day return window from delivery (sealed/unused, store-credit refund,
-// customer-paid return postage), COA on request by batch number. US spelling, prices with cents.
+// customer-paid return postage), COA on request by batch number. US spelling, prices to the cent.
 
 const catEntry = (h2, p, shipping, returns) => {
   const intro = { h2, p };
@@ -897,7 +897,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Fresno CBD Oil',
-      p: 'A fixed, small shelf means every bottle can be documented before listing: eight 9,000mg oils, batch-matched COAs on request, exact prices with cents, and one set of published shipping and return terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'A fixed, small shelf means every bottle can be documented before listing: eight 9,000mg oils, batch-matched COAs on request, exact prices to the cent, and one set of published shipping and return terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   kansascity: [
@@ -969,7 +969,7 @@ export const aboutFacts = {
   omaha: [
     {
       h2: 'What Omaha CBD Oil sells',
-      p: 'The whole catalog is eight cannabinoid oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD plus CBG and CBN, in a 30ml MCT format at 300mg per ml or a 60ml liposomal format at 150mg per ml. Product cards print exact prices with cents, and the batch number on each bottle keys its Certificate of Analysis, available on request.',
+      p: 'The whole catalog is eight cannabinoid oils, each a 9,000mg bottle: full spectrum and broad spectrum CBD plus CBG and CBN, in a 30ml MCT format at 300mg per ml or a 60ml liposomal format at 150mg per ml. Product cards print exact prices to the cent, and the batch number on each bottle keys its Certificate of Analysis, available on request.',
     },
     {
       h2: 'Delivery to Omaha, NE',
@@ -1007,7 +1007,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Raleigh CBD Oil',
-      p: 'A small shelf kept honest by paperwork: eight 9,000mg oils, batch-keyed lab reports on request, exact prices with cents, and fixed logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked in transit, 14-day return window with store-credit refund.',
+      p: 'A small shelf kept honest by paperwork: eight 9,000mg oils, batch-keyed lab reports on request, exact prices to the cent, and fixed logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked in transit, 14-day return window with store-credit refund.',
     },
   ],
   sacramento: [
@@ -1029,7 +1029,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Sacramento CBD Oil',
-      p: 'Eight documented 9,000mg oils rather than a large undocumented range: batch-matched COAs on request, exact prices with cents on every card, and one published set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
+      p: 'Eight documented 9,000mg oils rather than a large undocumented range: batch-matched COAs on request, exact prices to the cent on every card, and one published set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
     },
   ],
   sacto: [
@@ -1051,7 +1051,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Sacto CBD',
-      p: 'The shop runs on verifiable facts rather than a big catalog: eight 9,000mg oils with batch COAs on request, prices with cents printed on each card, and fixed terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, and a 14-day return window.',
+      p: 'The shop runs on verifiable facts rather than a big catalog: eight 9,000mg oils with batch COAs on request, prices to the cent printed on each card, and fixed terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, and a 14-day return window.',
     },
   ],
   tucson: [
@@ -1073,7 +1073,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Tucson CBD Oil',
-      p: 'A compact catalog with complete paperwork: eight 9,000mg oils whose batch reports are on request by batch number, exact prices with cents, and fixed published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'A compact catalog with complete paperwork: eight 9,000mg oils whose batch reports are on request by batch number, exact prices to the cent, and fixed published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   tulsa: [
@@ -1095,7 +1095,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Tulsa CBD Oil',
-      p: 'Eight fully documented 9,000mg oils instead of an undocumented long list: batch COAs on request, prices with cents on every product card, and one set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
+      p: 'Eight fully documented 9,000mg oils instead of an undocumented long list: batch COAs on request, prices to the cent on every product card, and one set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
     },
   ],
   virginiabeach: [

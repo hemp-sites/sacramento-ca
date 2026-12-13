@@ -8,7 +8,7 @@
 //
 // Same legal/compliance MEANING on every site, different wording and structure —
 // no sentence is reused verbatim between sites. English, neutral business tone,
-// US spelling, prices with cents. No health claims beyond the standard FDA
+// US spelling, prices to the cent. No health claims beyond the standard FDA
 // disclaimer wording (legal meaning kept, phrasing varied), no dosing, no legal
 // advice, no metaphors. Shipping facts ONLY: postage at checkout, dispatch 2
 // business days, tracked 2 to 7 days, 14-day returns sealed/unused store-credit

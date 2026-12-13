@@ -221,7 +221,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `Deliveries to ${l.name}, ${c.abbr} include the full ${c.brand} catalog: eight oils at 9,000mg per bottle, with prices shown to the cent. The lab report for any oil is available on request by batch number.`
       : `The ${l.name} catalog lists the same eight 9,000mg oils with cent-level prices.`),
-    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg, prices with cents) delivered to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; 2-business-day dispatch; tracked 2-7 day delivery.`,
+    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg, prices to the cent) delivered to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; 2-business-day dispatch; tracked 2-7 day delivery.`,
     shipH: (l) => `Shipping costs to ${l.name}`,
     ship: (l) => `Postage for ${l.name} is worked out at checkout using the address and parcel size. Orders go out inside 2 business days of payment and are tracked across 2 to 7 days in transit.`,
     retH: (l) => `Returns from ${l.name}`,
@@ -267,7 +267,7 @@ export const locShell = {
     retH: (l) => `Sending back an order from ${l.name}`,
     returns: () => `A store-credit refund is available for sealed, unused returns received within 14 days of delivery; return postage is charged to the customer.`,
     ctaH: (l) => `Order for ${l.name}`,
-    cta: (l) => `Add oils to the cart and checkout shows the exact postage to ${l.name} pre-payment. Lab reports for any batch are furnished on request by batch number.`,
+    cta: (l) => `Add oils to the cart and checkout shows the exact postage to ${l.name} before payment. Lab reports for any batch are furnished on request by batch number.`,
     ctaBtn: 'Shop now',
     listH: (area) => `Delivery districts near ${area}`,
     listIntro: (area, brand) => `The list below shows ${area} and surrounding districts where ${brand} delivers; dispatch happens inside 2 business days of payment.`,

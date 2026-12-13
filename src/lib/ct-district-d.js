@@ -4,7 +4,7 @@
 // Text rules: English, neutral business tone; no health/dosing/legal/metaphor content; US spelling;
 // shipping facts only (postage at checkout, dispatch within 2 business days, tracked transit 2 to 7 days,
 // 14-day return window from delivery, sealed/unused, store-credit refund, customer-paid return postage);
-// COA on request by batch number; prices with cents.
+// COA on request by batch number; prices to the cent.
 export const districtFacts = {
   "fresno": {
     "clovis": [
@@ -44,7 +44,7 @@ export const districtFacts = {
       },
       {
         h2: "The 9,000mg oil range",
-        p: "Eight oils, each 9,000mg per bottle, are available to Sanger addresses — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Product cards print prices with cents, from $79.95 for a 30ml bottle to $145.90 for a 60ml liposomal bottle.",
+        p: "Eight oils, each 9,000mg per bottle, are available to Sanger addresses — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Product cards print prices to the cent, from $79.95 for a 30ml bottle to $145.90 for a 60ml liposomal bottle.",
       },
       {
         h2: "Returns and COA",
