@@ -30,7 +30,7 @@ export function catTitle(cat, site) {
 export function catDesc(cat, site) {
   const c = `${site.city}, ${site.state}`;
   const base = `two 9,000mg bottles — MCT 30ml at 300mg per ml and liposomal 60ml at 150mg per ml`;
-  const tail = `Batch lab report on request, tracked 2 to 7 day shipping, 14-day returns.`;
+  const tail = `Batch lab report on request, tracked shipping, 14-day returns.`;
   const byKey = {
     'full-spectrum-cbd-oil': `Full spectrum CBD oil delivered in ${c}: ${base}. ${tail}`,
     'broad-spectrum-cbd-oil': `Broad spectrum CBD oil delivered in ${c}: ${base}, with THC removed to non-detect. ${tail}`,
@@ -50,11 +50,17 @@ export function prodDesc(p, site) {
   const c = `${site.city}, ${site.state}`;
   const carrier = p.volume.startsWith('60') ? 'a liposomal base' : 'an MCT base';
   const vol = p.volume.startsWith('60') ? '60ml' : '30ml';
-  return `9,000mg in a ${vol} bottle, delivered in ${c}: ${p.perMl} per ml, ${carrier}, ${p.thc}. Lab report by batch number, tracked shipping, returns within 14 days.`;
+  const cn0 = (p.catName || '').replace(/\b(cbd|cbg|cbn)\b/g, (m) => m.toUpperCase());
+  const cn = cn0.charAt(0).toUpperCase() + cn0.slice(1);
+  return `${cn} — 9,000mg in a ${vol} bottle, delivered in ${c}: ${p.perMl} per ml, ${carrier}, ${p.thc}. Lab report by batch number, tracked shipping, returns within 14 days.`;
 }
 
 export function locTitle(h1base) {
-  return `${h1base} — 9,000mg CBD Oils, Tracked Shipping`;
+  const full = `${h1base} — 9,000mg CBD Oils, Tracked Shipping`;
+  if (full.length <= 90) return full;
+  const mid = `${h1base} — 9,000mg CBD Oils`;
+  if (mid.length <= 90) return mid;
+  return h1base;
 }
 
 export function locDesc(locName, site) {

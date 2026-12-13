@@ -1,6 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
-import { homeH1 } from '../../lib/seo.js';
+import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
 const home = homeFor(SITE_KEY);
@@ -20,6 +20,7 @@ const cardName = (p) => productName(p)
 <div class="wrap">
 <div class="vhero">
   <div><div class="kicker">{home.kicker}</div><h1>{homeH1(site)}</h1>
+  <p style="margin-top:12px;font-size:14px;opacity:.75">Shipped to {cityFull(site)} — the full 9,000mg catalog with batch reports on request.</p>
   <p class="lede">{home.nightP}</p></div>
   <div class="vtimeline">
   <div class="tl-item"><div class="t">7:00 AM · ☀</div><h2>Full-spectrum CBD</h2><p>9,000mg, 300mg/ml MCT format, batch COA on request.</p><a href="/full-spectrum-cbd-oil/">Shop CBD →</a></div>
@@ -32,7 +33,7 @@ const cardName = (p) => productName(p)
 {products.map((p, i) => (
   <div class="pcard"><div class="glyph">{['☀', '◐', '◑', '☾'][i % 4]}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:900px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
-  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p)}</div>
+  <h2>{cardName(p)} at 9,000mg</h2><div class="sz">{sizeOf(p)}</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>Details →</a></div>
   </div>
 ))}

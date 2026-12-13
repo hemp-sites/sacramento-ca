@@ -170,7 +170,7 @@ export const dist = {
       p: "A Certificate of Analysis covers each production batch, and the report is supplied on request rather than posted publicly. The batch number on the label of a bottle delivered to Security-Widefield identifies which report applies, and an email naming the product and that number brings the document back. It contains the potency panel and the screens for heavy metals, pesticides, and residual solvents, all tied to the batch that filled the bottle in question. Requests are answered before purchase and after delivery alike.",
     },
     {
-      h2: "Returns from Security-Widefield",
+      h2: "The Security-Widefield return window",
       p: "The return procedure is fixed across the delivery area. A request made within 14 days of the delivery date qualifies, provided the bottle is still sealed and unused. The refund is issued as store credit, and the customer covers the cost of shipping the product back. Security-Widefield addresses follow those conditions exactly as Colorado Springs and Fountain addresses do, and the credit applies to any product on the eight-oil list once it is issued on the next order.",
     },
   ],

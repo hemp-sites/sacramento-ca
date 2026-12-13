@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site, supportEmail, SITE_KEY } from '../lib/data.js';
+import { displayCity } from '../lib/seo.js';
 import { serviceFor } from '../lib/ct-service.js';
 import { scrubText } from '../lib/ct-phrases.js';
 
@@ -12,7 +13,7 @@ const shipping = svc.shipping.map((p) => scrubText(p, SITE_KEY));
 
 <BaseLayout title={`Shipping and returns — CBD oil delivery in ${site.city}, ${site.state}`} description={metaDesc}>
   <section class="max-w-6xl mx-auto px-4 py-14">
-    <h1 class="text-4xl font-bold tracking-tight">Shipping and returns for CBD oil orders</h1>
+    <h1 class="text-4xl font-bold tracking-tight">Shipping and returns for CBD oil orders in {displayCity(site)}</h1>
     <div class="mt-3 space-y-3 opacity-70 leading-relaxed">
       {shipping.map((p) => <p>{p}</p>)}
     </div>

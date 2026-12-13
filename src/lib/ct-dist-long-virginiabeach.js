@@ -245,7 +245,7 @@ export const dist = {
   ],
   "smithfield-va": [
     {
-      h2: "Smithfield in Isle of Wight County",
+      h2: "Smithfield: a town inside the county",
       p: "Smithfield sits inside Isle of Wight County, one of the genuine counties on the map of Virginia, and carries ZIP code 23430, with 23431 reserved for post office boxes. The Pagan River runs through the town area on its way toward the bigger water nearby. Parcel routes reach the riverfront streets and the inland blocks alike. Deliveries to 23430 follow the standard published terms, the same sequence of checkout, dispatch and tracking that covers the rest of the delivery region.",
     },
     {

@@ -186,7 +186,7 @@ export const cat = {
     },
     {
       h2: "CBN delivery to Sacramento and nearby",
-      p: "Either CBN bottle can be ordered for delivery across the Sacramento service area, including Downtown Sacramento, East Sacramento and Arden-Arcade. Checkout figures the postage from the weight, dimensions and address of the parcel, then dispatch usually happens within 2 business days and tracking covers the 2 to 7 day transit. The two CBN oils ship under the same conditions as the spectrum oils, in one order or in separate ones.",
+      p: "Either CBN bottle can be ordered for delivery across the local service area, including Downtown Sacramento, East Sacramento and Arden-Arcade. Checkout figures the postage from the weight, dimensions and address of the parcel, then dispatch usually happens within 2 business days and tracking covers the 2 to 7 day transit. The two CBN oils ship under the same conditions as the spectrum oils, in one order or in separate ones.",
     },
     {
       h2: "Prices across the CBN pair",

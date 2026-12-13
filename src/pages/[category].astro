@@ -10,6 +10,10 @@ import { nearbyCities } from '../lib/data.js';
 import { scrubSections } from '../lib/ct-phrases.js';
 import { SITE_KEY } from '../lib/data.js';
 
+// audit10: лінки на райони не повинні дублювати назву міста в абзаці
+const cityTok = (site.city || '').split(' ')[0].toLowerCase();
+const nearbyListed = (nearbyCities || []).filter((n) => !((n.name || '').toLowerCase().includes(cityTok))).slice(0, 3);
+
 // Динамічний маршрут верхнього рівня: /full-spectrum-cbd-oil/, /cbg-oil/ тощо.
 // Статичні сторінки (about, faq...) мають пріоритет над [category], конфліктів немає.
 export function getStaticPaths() {
@@ -135,7 +139,7 @@ const faqItems = catFaq(catKey, cat.title, site.city, catPriceRange, `${SITE_KEY
     )}
 
     <p class="mt-12 leading-relaxed opacity-80">Delivery covers {site.city} and the nearby communities on the
-      {(nearbyCities || []).slice(0, 3).map((n, i) => (
+      {nearbyListed.map((n, i) => (
         <>
           {i > 0 && ', '}
           <a class="text-primary underline" href={`/locations/${n.slug}/`}>{n.name}</a>

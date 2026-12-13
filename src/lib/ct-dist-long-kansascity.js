@@ -483,7 +483,7 @@ export const dist = {
   ],
   "parkville-mo": [
     {
-      h2: "Parkville: Platte County on the Missouri River",
+      h2: "Parkville on the Missouri River",
       p: "Parkville is a city in Platte County, Missouri, on the northwestern side of the Kansas City metropolitan area. Its primary ZIP code is 64152, serving the city and the surrounding river towns. The Missouri River runs along the city's southern edge, and the downtown streets sit close to the water, which fixes the town's position on the map between the river and the Platte County hills. Platte County occupies the northwestern corner of the metro on the Missouri side of the state line.",
     },
     {

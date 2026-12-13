@@ -13,7 +13,7 @@ export const districtFacts = {
         p: "Clovis is a city in Fresno County, California, about 6.5 miles northeast of downtown Fresno at an elevation of 361 feet, with a 2020 census population of 120,124. It is part of the Fresno metropolitan area and borders the city of Fresno, with Sanger, Fowler and Friant among the nearby communities. State Route 168 runs through Clovis and links it to State Routes 99, 41 and 180.",
       },
       {
-        h2: "Delivery to Clovis addresses",
+        h2: "Delivery addresses in Clovis",
         p: "Orders shipped to Clovis have postage calculated at checkout by weight, dimensions and address. Dispatch happens within 2 business days, and tracked transit takes 2 to 7 days, with the tracking link emailed after shipment.",
       },
       {

@@ -1,6 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
-import { homeH1 } from '../../lib/seo.js';
+import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
 const home = homeFor(SITE_KEY);
@@ -20,6 +20,7 @@ const cardName = (p) => productName(p)
 <div class="vhero">
   <div><span class="vbadge">✓ Tracked delivery across {site.city}, {site.state_abbr}</span>
   <h1>{homeH1(site)}</h1>
+  <p style="margin-top:12px;font-size:14px;opacity:.75">The {cityFull(site)} shelf: eight oils at 9,000mg per bottle with batch COAs on file.</p>
   <p class="lede">{home.shelfP}</p></div>
   <div class="dropper">
     <svg viewBox="0 0 190 360" width="185" role="img" aria-label="Marked dropper">
@@ -39,7 +40,7 @@ const cardName = (p) => productName(p)
 {products.map((p) => (
   <div class="bottle"><span class="tag">{fmt(priceOf(p))}</span>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="150px" alt={productAlt(p)} width="150" height="210" loading="lazy" />}
-  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p)}</div><a href={`/products/${p.id}/`}>View →</a></div>
+  <h2>{cardName(p)} at 9,000mg</h2><div class="sz">{sizeOf(p)}</div><a href={`/products/${p.id}/`}>View →</a></div>
 ))}
 </div><div class="plank"></div></div></div>
 <div class="wrap"><div class="threes">

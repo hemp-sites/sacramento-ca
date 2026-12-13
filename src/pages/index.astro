@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
 import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName, brandedName } from '../lib/data.js';
 import { homeExtra } from '../lib/sitecontent.js';
-import { homeTitle, homeDesc, homeH1 } from '../lib/seo.js';
+import { homeTitle, homeDesc, homeH1, cityFull } from '../lib/seo.js';
 import { homeFaq, faqSchema } from '../lib/faqbank.js';
 import FaqBlock from '../components/FaqBlock.astro';
 import { scrub } from '../lib/ct-phrases.js';
@@ -54,6 +54,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
         <h1 class="rise rise-2 text-4xl md:text-6xl font-bold leading-[1.05]">
           {homeH1(site)}
         </h1>
+        <p class="rise rise-3 mt-3 text-base opacity-70">Lab-tested CBD, CBG and CBN oils delivered in {cityFull(site)}.</p>
         <p class="rise rise-3 mt-6 text-lg opacity-70">{site.hero?.subtitle}</p>
         {site.intro && <p class="rise rise-3 mt-4 opacity-55 text-base">{site.intro}</p>}
         <div class="rise rise-4 mt-8 flex gap-4 flex-wrap">
@@ -407,7 +408,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
   <section class="shell py-10">
     <h2 class="text-2xl font-bold tracking-tight">Where we deliver around {site.city}</h2>
     <p class="mt-4 leading-relaxed opacity-80">Delivery covers {site.city} on the published terms and reaches nearby communities such as
-      {(site.nearby_cities || []).slice(0, 3).map((n, i) => (
+      {(site.nearby_cities || []).filter((n) => !((n.name || '').toLowerCase().includes((site.city || '').split(' ')[0].toLowerCase()))).slice(0, 3).map((n, i) => (
         <>
           {i > 0 && ', '}
           <a class="text-primary underline" href={`/locations/${n.slug}/`}>{n.name}</a>

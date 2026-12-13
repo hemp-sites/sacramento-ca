@@ -1,6 +1,6 @@
 ---
 import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
-import { homeH1 } from '../../lib/seo.js';
+import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 import { scrub } from '../../lib/ct-phrases.js';
 
@@ -23,6 +23,7 @@ const cardName = (p) => productName(p)
 <div class="orn">—— ◆ ——</div>
 <div class="kicker">{home.kicker}</div>
 <h1>{homeH1(site)}</h1>
+<p style="margin-top:14px;font-size:14px;opacity:.75">Reserved for {cityFull(site)}: the complete eight-oil catalog at 9,000mg per bottle.</p>
 <p class="lede">{home.ctaP}</p>
 <a class="cta" href="/products/">Shop the catalog</a>
 <div class="limits"><span>Strength <b>9,000 MG</b></span><span>Δ9-THC <b>≤0.3% DW</b></span><span>COA <b>ON REQUEST</b></span></div>
@@ -31,7 +32,7 @@ const cardName = (p) => productName(p)
 {products.map((p, i) => (
   <div class="gcard"><div class="in"><div class="suit">{['◆', '♠', '♣', '♦'][i % 4]}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
-  <h2>9,000mg {cardName(p)}</h2><div class="sz">{sizeOf(p).toUpperCase()} · BATCH ON FILE</div>
+  <h2>{cardName(p)} at 9,000mg</h2><div class="sz">{sizeOf(p).toUpperCase()} · BATCH ON FILE</div>
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div></div></div>
 ))}
 </div>

@@ -27,7 +27,7 @@ export const districtFacts = {
       { h2: "Returns from Woodland Park", p: "Sealed and unused product may be returned within 14 days of delivery for a store-credit refund; return shipping is paid by the customer." },
     ],
     "pueblo-co": [
-      { h2: "Pueblo, Colorado: its own metro, ZIP 81001-81008", p: "Pueblo is the county seat of Pueblo County, Colorado, about 100 miles south of Colorado Springs on I-25, and the anchor of the Pueblo metropolitan statistical area, which had about 159,063 residents at the 2020 census. The city is served by ZIP codes 81001 through 81008." },
+      { h2: "Pueblo, Colorado: its own metro, ZIP 81001-81008", p: "Pueblo is the county seat of Pueblo County, Colorado, about 100 miles south of Colorado Springs on I-25, and the anchor of the surrounding metropolitan statistical area, which had about 159,063 residents at the 2020 census. The city is served by ZIP codes 81001 through 81008." },
       { h2: "Getting an order to Pueblo", p: "For any Pueblo address (81001-81008), the postage is shown at checkout before payment. Dispatch happens within 2 business days and the parcel is tracked for 2 to 7 days in transit." },
       { h2: "The eight-oil shelf for Pueblo", p: "The shelf for Pueblo holds eight oils at 9,000mg each: full spectrum and broad spectrum CBD, CBG and CBN, in 30ml MCT (300mg/ml) and 60ml liposomal (150mg/ml) formats, with prices from $79.95 to $145.90. Batch COAs are available on request by batch number." },
       { h2: "Return policy for Pueblo orders", p: "Returns are accepted within 14 days of the delivery date for sealed, unused bottles, refunded as store credit, with return postage on the customer." },
@@ -211,7 +211,7 @@ export const districtFacts = {
       { h2: "Returning an order from Cary", p: "Within 14 days of the delivery date, a Cary customer may return sealed, unused product. The refund is issued as store credit and the return postage is paid by the customer." },
     ],
     "durham-nc": [
-      { h2: "Durham, North Carolina: city and county seat, ZIP 27701-27707", p: "Durham is the county seat of Durham County, North Carolina, and the anchor of the Durham-Chapel Hill metropolitan area, served by ZIP codes including 27701, 27703 and 27707. It sits northwest of Raleigh in the Piedmont, part of the combined Raleigh-Durham-Cary statistical area." },
+      { h2: "Durham, North Carolina: city and county seat, ZIP 27701-27707", p: "Durham is the county seat of Durham County, North Carolina, and the anchor of the local metropolitan area, served by ZIP codes including 27701, 27703 and 27707. It sits northwest of Raleigh in the Piedmont, part of the combined Research Triangle statistical area." },
       { h2: "How parcels reach Durham", p: "For the 27701-27707 area around Durham, postage is calculated at checkout from weight, dimensions and address. Dispatch is within 2 business days, followed by 2 to 7 days of tracked transit; Morrisville to the southeast uses the same terms." },
       { h2: "Oils available to Durham addresses", p: "Durham customers can order the full shelf of eight 9,000mg oils — full spectrum and broad spectrum CBD, CBG and CBN in 1oz/30ml MCT and 2oz/60ml liposomal formats — with prices from $79.95 to $145.90. A batch COA is available on request by batch number." },
       { h2: "The 14-day return window for Durham", p: "The return window for Durham orders is 14 days from the delivery date, limited to sealed, unused items, refunded as store credit, with return postage paid by the customer." },
