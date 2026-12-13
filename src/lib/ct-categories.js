@@ -5,7 +5,7 @@
 //   [ {h2,p}, {h2, list: shipping}, {h2, list: returns} ]
 // aboutFacts[siteKey] = [ {h2, p}, ... ] — rendered by about.astro.
 // Allowed facts only: postage at checkout, dispatch within 2 business days, tracked transit
-// 2-7 days, 14-day return window from delivery (sealed/unused, store-credit refund,
+// 2 to 7 days, 14-day return window from delivery (sealed/unused, store-credit refund,
 // customer-paid return postage), COA on request by batch number. US spelling, prices with cents.
 
 const catEntry = (h2, p, shipping, returns) => {

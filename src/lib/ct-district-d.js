@@ -2,7 +2,7 @@
 // Format: { '<sitekey>': { '<district-slug>': [ {h2, p}, ... ] } }
 // Filled by agent fix-uniq-districts-d. Do not edit manually.
 // Text rules: English, neutral business tone; no health/dosing/legal/metaphor content; US spelling;
-// shipping facts only (postage at checkout, dispatch within 2 business days, tracked transit 2-7 days,
+// shipping facts only (postage at checkout, dispatch within 2 business days, tracked transit 2 to 7 days,
 // 14-day return window from delivery, sealed/unused, store-credit refund, customer-paid return postage);
 // COA on request by batch number; prices with cents.
 export const districtFacts = {

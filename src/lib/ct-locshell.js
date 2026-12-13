@@ -41,7 +41,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `From ${l.name}, ${c.abbr} you can order all eight oils in the ${c.brand} catalog — 9,000mg per bottle, MCT and liposomal formats — and request the lab report for any batch by quoting its number.`
       : `The catalog open to ${l.name} customers is the full eight-oil range at 9,000mg per bottle.`),
-    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg) shipped to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage computed at checkout, dispatch in 2 business days, 2-7 days tracked.`,
+    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg) shipped to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage computed at checkout, dispatch in 2 business days, 2 to 7 days tracked.`,
     shipH: (l) => `How orders to ${l.name} ship`,
     ship: (l) => `The shipping cost to ${l.name} appears at checkout once the address is entered. Parcels ship out within 2 business days of payment and arrive after 2 to 7 tracked days.`,
     retH: (l) => `Sending an order back from ${l.name}`,
@@ -101,7 +101,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `${l.name}, ${c.abbr} customers get the full ${c.brand} range: eight cannabinoid oils, 9,000mg per bottle, MCT and liposomal. The certificate for any batch can be requested when you quote its batch number.`
       : `The ${l.name} storefront mirrors the full eight-oil catalog.`),
-    desc: (l, c) => `Online CBD, CBG and CBN oils (9,000mg) with delivery to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout-calculated postage; dispatch in 2 business days; tracked 2-7 days.`,
+    desc: (l, c) => `Online CBD, CBG and CBN oils (9,000mg) with delivery to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout-calculated postage; dispatch in 2 business days; tracked 2 to 7 days.`,
     shipH: (l) => `Getting a parcel to ${l.name}`,
     ship: (l) => `Postage to ${l.name} is figured at checkout from the address and parcel details. Dispatch happens within 2 business days of payment; tracked transit runs 2 to 7 days.`,
     retH: () => `Returns policy in brief`,
@@ -181,7 +181,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `Customers ordering to ${l.name}, ${c.abbr} can choose from all eight oils in the ${c.brand} line, each 9,000mg per bottle. Any batch's lab certificate can be requested using the batch number on the label.`
       : `The catalog for ${l.name} is the standard eight-oil range.`),
-    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg bottles) with delivery to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; dispatch in 2 business days; 2-7 days tracked transit.`,
+    desc: (l, c) => `CBD, CBG and CBN oils (9,000mg bottles) with delivery to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; dispatch in 2 business days; 2 to 7 days tracked transit.`,
     shipH: (l) => `Shipping to ${l.name}`,
     ship: (l) => `At checkout the postage for ${l.name} is calculated from the delivery address. Orders dispatch within 2 business days after payment and transit is tracked over 2 to 7 days.`,
     retH: (l) => `Returns from ${l.name}`,
@@ -201,7 +201,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `A shipment to ${l.name}, ${c.abbr} may contain any of the eight oils in the ${c.brand} catalog, 9,000mg per bottle. The lab report for a specific batch is provided on request by batch number.`
       : `Customers in ${l.name} order the same eight-oil catalog.`),
-    desc: (l, c) => `9,000mg CBD, CBG and CBN oils shipped to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout-computed postage, 2-business-day dispatch, tracked 2-7 days.`,
+    desc: (l, c) => `9,000mg CBD, CBG and CBN oils shipped to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout-computed postage, 2-business-day dispatch, tracked 2 to 7 days.`,
     shipH: (l) => `Parcel terms for ${l.name}`,
     ship: (l) => `Postage to ${l.name} is worked out at checkout from address and parcel size. Dispatch occurs inside 2 business days of payment; tracked transit takes 2 to 7 days.`,
     retH: () => `The return window`,
@@ -241,7 +241,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `Shipments to ${l.name}, ${c.abbr} carry any of the eight ${c.brand} oils, 9,000mg per bottle, and the lab report matched to each batch is supplied on request by batch number.`
       : `Customers in ${l.name} get the same eight verified oils as the rest of the area.`),
-    desc: (l, c) => `Batch-verified 9,000mg CBD, CBG and CBN oils for ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout postage; dispatch in 2 business days; 2-7 days tracked.`,
+    desc: (l, c) => `Batch-verified 9,000mg CBD, CBG and CBN oils for ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Checkout postage; dispatch in 2 business days; 2 to 7 days tracked.`,
     shipH: (l) => `Verified shipping to ${l.name}`,
     ship: (l) => `The postage for a ${l.name} order is calculated at checkout. Dispatch happens within 2 business days of payment, with tracking across 2 to 7 days of transit.`,
     retH: (l) => `Returns from ${l.name}`,
@@ -283,7 +283,7 @@ export const locShell = {
     intro: (l, c) => (c.isCity
       ? `Orders to ${l.name} receive the complete ${c.brand} catalog of cannabinoid oils, with each batch Certificate of Analysis available on request by batch number.`
       : `Customers in ${l.name} can order the full ${c.brand} catalog.`),
-    desc: (l, c) => `Cannabinoid oils delivered to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; dispatch within 2 business days; tracked 2-7 days.`,
+    desc: (l, c) => `Cannabinoid oils delivered to ${l.name}${c.abbr ? `, ${c.abbr}` : ''}. Postage at checkout; dispatch within 2 business days; tracked 2 to 7 days.`,
     shipH: (l) => `Shipping to ${l.name}`,
     ship: () => `Shipping cost is calculated at checkout. Orders are dispatched within 2 business days of payment and tracked transit takes 2 to 7 days.`,
     retH: () => `Returns`,

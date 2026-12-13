@@ -11,7 +11,7 @@
 // US spelling, prices with cents. No health claims beyond the standard FDA
 // disclaimer wording (legal meaning kept, phrasing varied), no dosing, no legal
 // advice, no metaphors. Shipping facts ONLY: postage at checkout, dispatch 2
-// business days, tracked 2-7 days, 14-day returns sealed/unused store-credit
+// business days, tracked 2 to 7 days, 14-day returns sealed/unused store-credit
 // customer-paid; COA on request by batch number.
 
 export const serviceFacts = {

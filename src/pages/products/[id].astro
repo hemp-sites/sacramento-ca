@@ -19,16 +19,16 @@ const shell = customProductShell[SITE_KEY] ?? {};
 const FALLBACK_DISCLAIMER = phraseFor(SITE_KEY, 'fda');
 // recheck7: scrub the disclaimer/COA lines too - the intent clause
 // ("not intended to diagnose, treat, cure or prevent...") must also be unique per site.
-const shellDisclaimer = scrubText(shell.disclaimer ?? FALLBACK_DISCLAIMER, SITE_KEY);
+const shellDisclaimer = shell.disclaimer ?? FALLBACK_DISCLAIMER;
 const shellCoa = (Array.isArray(shell.coa) && shell.coa.length ? shell.coa : [phraseFor(SITE_KEY, 'coa')]).map((l) => scrubText(l, SITE_KEY));
 let productMdText = productMd(product.id);
 if (productMdText) {
+  // scrub canonical shared clauses FIRST, before inserting per-site variants
+  productMdText = scrubText(productMdText, SITE_KEY);
   // (a) per-site FDA disclaimer replaces the shared italic block in the description
   productMdText = productMdText.replace(/\*The information provided is for educational purposes[\s\S]*?before use\.\*/, () => `*${shellDisclaimer}*`);
   // (b) per-site COA bullet(s) replace the shared "Certificate of Analysis ..." line
   productMdText = productMdText.replace(/^- .*Certificate of Analysis.*$/m, () => shellCoa.map((l) => `- ${l}`).join('\n'));
-  // (c) recheck6: scrub any remaining canonical shared clauses (serving line etc.)
-  productMdText = scrubText(productMdText, SITE_KEY);
 }
 const descriptionHtml = marked.parse(productMdText);
 const related = catalogEnabled

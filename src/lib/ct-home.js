@@ -4,7 +4,7 @@
 // variants of the same field (verified programmatically at build time).
 // Allowed facts only: 8 oils at 9,000mg; MCT 300mg/ml vs liposomal 150mg/ml;
 // prices with cents; batch COA available on request by batch number; postage at
-// checkout, dispatch within 2 business days, tracked 2-7 days, 14-day returns.
+// checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns.
 // No health claims, no dosing advice, no legal claims, no metaphors, US spelling.
 
 export const homeShell = {
@@ -90,7 +90,7 @@ export const homeShell = {
   },
   tulsa: {
     kicker: "Eight bottles, 9,000mg apiece — paperwork on file.",
-    lede: "The line is eight oils at 9,000mg per bottle: 30ml MCT at 300mg per ml, 60ml liposomal at 150mg per ml. Email the batch number and the COA comes back to you. The postage is worked out at checkout by the exact address; parcels ship within 2 business days, then tracked 2-7 days.",
+    lede: "The line is eight oils at 9,000mg per bottle: 30ml MCT at 300mg per ml, 60ml liposomal at 150mg per ml. Email the batch number and the COA comes back to you. The postage is worked out at checkout by the exact address; parcels ship within 2 business days, then tracked 2 to 7 days.",
     shelfH: "Four compounds, one fixed strength.",
     shelfP: "MCT or liposomal, the strength on every bottle reads 9,000mg. The dropper is marked, the label shows a batch number, and the lab report comes on request.",
     marketH: "Sticker price divided by lab content.",
@@ -134,7 +134,7 @@ export const homeShell = {
     nightH: "Same strength, sunrise to lights-out.",
     nightP: "All four compounds carry the 9,000mg strength, keeping the label numbers constant across the day; batch reports can be requested at any time.",
     ctaH: "Eight listings, one 9,000mg standard.",
-    ctaP: "Every bottle carries a batch number, and its batch report is sent on request. Carriage at checkout, dispatch within 2 business days, tracked 2-7 days, 14-day returns.",
+    ctaP: "Every bottle carries a batch number, and its batch report is sent on request. Carriage at checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns.",
   },
   virginiabeach: {
     kicker: "Eight 9,000mg oils, documented per batch.",
@@ -154,7 +154,7 @@ export const homeShell = {
   },
   albuquerque: {
     kicker: "Desert shelf: 8 oils, one 9,000mg standard.",
-    lede: "Eight oils form the catalog, each 9,000mg per bottle — 30ml MCT bottles holding 300mg per ml and 60ml liposomal bottles holding 150mg per ml. Certificates of analysis can be requested by batch number and are sent to you. The shipping cost is calculated at checkout; dispatch within 2 business days usually, tracked 2-7 days.",
+    lede: "Eight oils form the catalog, each 9,000mg per bottle — 30ml MCT bottles holding 300mg per ml and 60ml liposomal bottles holding 150mg per ml. Certificates of analysis can be requested by batch number and are sent to you. The shipping cost is calculated at checkout; dispatch within 2 business days usually, tracked 2 to 7 days.",
     shelfH: "Fixed strength, free compound choice.",
     shelfP: "All eight bottles read 9,000mg; the format and the compound are the only choices. Marked dropper, a printed batch number, report on request.",
     marketH: "Priced against measured content.",

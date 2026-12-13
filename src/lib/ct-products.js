@@ -3,7 +3,7 @@
 // 13 sites x 8 products x 3 sections = 312 unique sections. Prose is per-site;
 // only the spec table stays shared. English, neutral business tone; shipping
 // facts limited to postage-at-checkout / dispatch 2 business days / tracked
-// 2-7 days / 14-day returns (sealed+unused, store credit, customer-paid
+// 2 to 7 days / 14-day returns (sealed+unused, store credit, customer-paid
 // return postage); COA on request by batch number; prices with cents; US spelling.
 export const productFacts = {
   "tucson": {

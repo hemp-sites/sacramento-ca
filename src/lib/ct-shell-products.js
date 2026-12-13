@@ -5,7 +5,7 @@
 // diagnose, treat, cure or prevent any disease) with varied phrasing.
 // English, neutral business tone, US spelling. No health claims, no dosing, no
 // legal advice, no metaphors. Shipping facts only: postage at checkout, dispatch
-// within 2 business days, tracked 2-7 days, 14-day returns (sealed/unused,
+// within 2 business days, tracked 2 to 7 days, 14-day returns (sealed/unused,
 // store credit, customer-paid return postage). COA on request by batch number.
 //
 // recheck6: the disclaimer of every site is replaced below by the UNIQUE per-site

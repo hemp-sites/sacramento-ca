@@ -16,7 +16,7 @@
 //              customer-paid return postage
 //   coa      = Certificate of Analysis available on request by batch number
 //   serving  = follow the serving printed on the label (label info, no dosing advice)
-//   ship     = postage at checkout, dispatch within 2 business days, tracked 2-7 days
+//   ship     = postage at checkout, dispatch within 2 business days, tracked 2 to 7 days
 //
 // English, US spelling, neutral tone, no health claims beyond the mandated FDA
 // wording, no dosing advice, no metaphors. Every variant is a genuinely different
@@ -142,7 +142,7 @@ const SRV = [
   'Adhere to the serving size marked on the product label.',
 ];
 
-// --- ship: postage at checkout, dispatch 2 business days, tracked 2-7 days ----
+// --- ship: postage at checkout, dispatch 2 business days, tracked 2 to 7 days ----
 const SHP = [
   'Postage is calculated at checkout, orders are dispatched within 2 business days, and tracked delivery takes 2 to 7 days.',
   'Shipping cost is computed at checkout from weight, dimensions and address; dispatch usually happens within two business days, and the tracked leg runs two to seven days.',
@@ -434,7 +434,7 @@ export const clauseSets = {
   transit: [
     '2 to 7 days',
     'two to seven days',
-    '2-7 days',
+    '2 to 7 days',
     '2 to 7 calendar days',
     'a 2 to 7 day span',
     'from 2 up to 7 days',
@@ -647,7 +647,7 @@ const COMBINED_RE = new RegExp(SCRUB_RULES.map(([re]) => `(${re.source})`).join(
 export const scrubText = (text, siteKey) => {
   if (!text || typeof text !== 'string') return text;
   const key = siteKey || SITE_KEY;
-  return text.replace(COMBINED_RE, (...args) => {
+  const result = text.replace(COMBINED_RE, (...args) => {
     const groups = args.slice(1, 1 + SCRUB_RULES.length);
     const idx = groups.findIndex((g) => g !== undefined);
     if (idx < 0) return args[0];
@@ -659,6 +659,21 @@ export const scrubText = (text, siteKey) => {
     }
     return rep;
   });
+  return collapseRepeats(result);
+};
+
+// Post-pass: collapse immediate repeated word sequences left when a source
+// string already contained the words of the replacement variant
+// ("a span of 2 to 7 days" -> variant "a span of 2 to 7 days" => doubled),
+// and normalize ".." -> ".". Idempotent: collapses until stable.
+const collapseRepeats = (s) => {
+  let prev;
+  do {
+    prev = s;
+    s = s.replace(/(\b[\w][\w'’-]{0,}(?:\s+[\w][\w'’-]{0,}){0,7}?)\s+\1\b/gi, '$1');
+    s = s.replace(/(\b[^.!?]{15,}?[.!?])\s+\1/gi, '$1');
+  } while (s !== prev);
+  return s.replace(/\.{2,}/g, '.').replace(/\s+\./g, '.').replace(/\s{2,}/g, ' ');
 };
 
 // Convenience for the current build's SITE_ID.
