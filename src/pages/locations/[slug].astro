@@ -5,7 +5,7 @@ import { locFaq, faqSchema } from '../../lib/faqbank.js';
 import { distLongAll } from '../../lib/ct-dist-long-all.js';
 import FaqBlock from '../../components/FaqBlock.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import { site, products, categories, locations, nearbyCities, isCitySite, citySuffix, stateAbbr, catalogEnabled, locationSections, locStateAbbrOf, SITE_KEY } from '../../lib/data.js';
+import { site, products, locations, nearbyCities, isCitySite, catalogEnabled, locationSections, locStateAbbrOf, siteUrl, SITE_KEY } from '../../lib/data.js';
 import { locShell } from '../../lib/customtext.js';
 import { scrubText, scrubSections, crumbLabel, parasOf } from '../../lib/ct-phrases.js';
 
@@ -16,7 +16,6 @@ export function getStaticPaths() {
 }
 
 const { loc } = Astro.props;
-const cats = catalogEnabled ? categories() : [];
 const featured = catalogEnabled ? products : [];
 const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug).slice(0, 12);
 const locAbbr = locStateAbbrOf(loc);
@@ -72,13 +71,25 @@ const faqItems = locFaq(loc.name, `${SITE_KEY}|${loc.slug}`);
 const h1extra = scrubText(shell.h1extra(loc, shellCtx), SITE_KEY);
 const intro = scrubText(shell.intro(loc, shellCtx), SITE_KEY);
 const metaDesc = locDesc(loc.name, site);
-const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
+const jsonLd = siteUrl
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+          { '@type': 'ListItem', position: 2, name: 'Delivery Areas', item: `${siteUrl}/locations/` },
+          { '@type': 'ListItem', position: 3, name: loc.name, item: `${siteUrl}/locations/${loc.slug}/` },
+        ],
+      },
+    ]
+  : [];
 ---
 
 <BaseLayout
   title={locTitle(h1)}
   description={metaDesc}
-  jsonLd={[faqSchema(faqItems)]}
+  jsonLd={[...jsonLd, faqSchema(faqItems)]}
 >
   <section class="bg-gradient-to-b from-primary/10 to-base-100">
     <div class="max-w-6xl mx-auto px-4 py-16">

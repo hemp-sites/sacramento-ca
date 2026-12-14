@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { site, categories, catalogEnabled, citySuffix, siteUrl, productName, categorySections, fmt } from '../lib/data.js';
+import { site, categories, catalogEnabled, siteUrl, productName, categorySections, fmt, priceOf } from '../lib/data.js';
 import { categoryExtra } from '../lib/sitecontent.js';
-import { catH1, catTitle, catDesc } from '../lib/seo.js';
+import { catH1, catTitle, catDesc, displayCity } from '../lib/seo.js';
 import { catFaq, faqSchema } from '../lib/faqbank.js';
 import FaqBlock from '../components/FaqBlock.astro';
 import { nearbyCities } from '../lib/data.js';
@@ -25,7 +25,6 @@ const { cat } = Astro.props;
 // H1: "CBG Oil in Omaha" — категорія + місто, без дублювання з брендом (у бренді вже є місто).
 const h1 = catH1(cat, site);
 const metaTitle = catTitle(cat, site);
-const titleCap = (t) => t.length <= 60 ? t : t.slice(0, 57).replace(/\s+\S*$/, '') + '…';
 const jsonLd = siteUrl
   ? [
       {
@@ -53,9 +52,15 @@ const jsonLd = siteUrl
 const sections = scrubSections(categorySections(cat.slug), SITE_KEY);
 const extraSections = scrubSections(categoryExtra(cat, site), SITE_KEY);
 const catKey = { 'full-spectrum-cbd-oil': 'full', 'broad-spectrum-cbd-oil': 'broad', 'cbg-oil': 'cbg', 'cbn-oil': 'cbn' }[cat.slug] || 'full';
-const catPrices = (cat.products || []).map((pr) => Number(pr.price_us)).filter((n) => !isNaN(n)).sort((a, b) => a - b);
+const catPrices = (cat.products || [])
+  .map((pr) => {
+    const v = priceOf(pr);
+    return v === null || v === undefined ? NaN : Number(v);
+  })
+  .filter((n) => !isNaN(n))
+  .sort((a, b) => a - b);
 const catPriceRange = catPrices.length ? `$${catPrices[0].toFixed(2)} to $${catPrices[catPrices.length - 1].toFixed(2)}` : '';
-const faqItems = catFaq(catKey, cat.title, site.city, catPriceRange, `${SITE_KEY}|${cat.slug}`);
+const faqItems = catFaq(catKey, cat.title, site.city || 'the United States', catPriceRange, `${SITE_KEY}|${cat.slug}`);
 ---
 
 <BaseLayout title={metaTitle} description={catDesc(cat, site)} jsonLd={[...jsonLd, faqSchema(faqItems)]}>
@@ -71,7 +76,7 @@ const faqItems = catFaq(catKey, cat.title, site.city, catPriceRange, `${SITE_KEY
     
     <p class="mt-2 text-sm opacity-50">{cat.products.length} products</p>
 
-    <h2 class="mt-10 text-2xl font-bold tracking-tight">The {cat.title} bottles for {site.city}</h2>
+    <h2 class="mt-10 text-2xl font-bold tracking-tight">The {cat.title} bottles for {displayCity(site) ?? 'the United States'}</h2>
 
     <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
       {cat.products.map((p) => <ProductCard product={p} />)}
@@ -92,7 +97,7 @@ const faqItems = catFaq(catKey, cat.title, site.city, catPriceRange, `${SITE_KEY
             <tr class="border-b border-base-300 last:border-b-0 align-top">
               <td class="px-3 py-2 opacity-80">{productName(p)}</td>
               <td class="px-3 py-2 opacity-80">{/liposomal/i.test(`${p.name} ${p.id}`) ? 'Liposomal 60ml · 150mg/ml' : 'MCT 30ml · 300mg/ml'}</td>
-              <td class="px-3 py-2 opacity-80 text-right font-semibold">{fmt(Number(p.price_us))}</td>
+              <td class="px-3 py-2 opacity-80 text-right font-semibold">{fmt(priceOf(p)) ?? 'see product page'}</td>
             </tr>
           ))}
         </tbody>
@@ -160,7 +165,7 @@ const faqItems = catFaq(catKey, cat.title, site.city, catPriceRange, `${SITE_KEY
       </div>
     )}
 
-    <p class="mt-12 leading-relaxed opacity-80">Delivery covers {site.city} and the nearby communities on the
+    <p class="mt-12 leading-relaxed opacity-80">Delivery covers {displayCity(site) ?? 'the United States'} and the nearby communities on the
       {nearbyListed.map((n, i) => (
         <>
           {i > 0 && ', '}

@@ -19,11 +19,6 @@
   --color-primary-content: oklch(98% 0.01 120);
   --color-secondary: oklch(76% 0.11 85);         /* золото */
   --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
-  --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
-  --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
-  --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
-  --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
-  --color-secondary-ink: oklch(54.5% 0.11 85);   /* для тексту на світлому тлі */
   --color-secondary-content: oklch(25% 0.03 85);
   --color-accent: oklch(52% 0.1 150);
   --color-accent-content: oklch(98% 0.01 150);
@@ -72,7 +67,9 @@ main {
 }
 
 /* ============================================================
-   BUTTONS — єдина система. Усе прямокутне, радіус 0 завжди.
+   BUTTONS — єдина система. Радіус береться з токена теми
+   --radius-field (у темі hemp він 0, у м'яких темах themes.css > 0),
+   тож «прямокутне» — це дефолт hemp, а не жорстко зашитий нуль.
    .btn-hard          — основна (залита зеленим, зсунута тінь)
    .btn-hard--ghost   — контурна на прозорому
    .btn-hard--gold    — золота (акцентна дія)
@@ -90,6 +87,7 @@ main {
   align-items: center;
   justify-content: center;
   gap: 0.6rem;
+  min-height: 2.75rem; /* тач-таргет 44px */
   padding: 0.8rem 1.6rem;
   font-size: 0.8rem;
   font-weight: 700;
@@ -130,6 +128,7 @@ main {
 .chip {
   display: inline-flex;
   align-items: center;
+  min-height: 2.75rem; /* тач-таргет 44px */
   padding: 0.45rem 0.9rem;
   font-size: 0.75rem;
   font-weight: 700;
@@ -199,6 +198,11 @@ main {
   transition-delay: var(--reveal-delay, 0ms);
 }
 .reveal.is-visible { opacity: 1; transform: none; }
+/* Без JS reveal-елементи лишаються видимими: <noscript>-фолбек у BaseLayout
+   плюс ця гілка для браузерів з підтримкою media (scripting) */
+@media (scripting: none) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(28px); }
@@ -219,6 +223,8 @@ main {
   width: max-content;
   animation: marquee 28s linear infinite;
 }
+/* Кнопка паузи стрічки (WCAG 2.2.2) */
+.marquee-track.is-paused { animation-play-state: paused; }
 
 /* Підкреслення-вилка під заголовками */
 .title-underline {
@@ -252,6 +258,13 @@ details.cool-faq[open] .faq-chevron { transform: rotate(180deg); }
   .rise { opacity: 1; animation: none; }
   .marquee-track { animation: none; }
   html { scroll-behavior: auto; }
+  /* shine-анімація градієнтного h1 (HomeReserve) та будь-який рух:
+     лишаємо тільки кінцевий кадр */
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* ============================================================
@@ -260,10 +273,10 @@ details.cool-faq[open] .faq-chevron { transform: rotate(180deg); }
 /* Контраст >= 4.5:1 на світлому (крем) і темному (футер) тлі */
 .opacity-40, .opacity-50, .opacity-60, .opacity-70 { opacity: 0.78; }
 
-/* Тап-зони >= 24px: ланцюжок навігації, питання FAQ */
+/* Тап-зони: ланцюжок навігації >= 24px, питання FAQ >= 44px */
 .breadcrumbs a { display: inline-block; padding: 3px 2px; }
 .breadcrumbs ul { flex-wrap: wrap; }
-details.cool-faq summary { padding-block: 3px; min-height: 24px; }
+details.cool-faq summary { padding-block: 10px; min-height: 44px; }
 
 /* --- Layout-пресети головної (design-lab v1..v7): адаптація Navbar/Footer --- */
 .lv-page-night, .lv-page-market {
@@ -377,3 +390,7 @@ html.lv-page-night, html.lv-page-market, html.lv-page-reserve, html.lv-page-auto
 body:not(.lv-page-night):not(.lv-page-market):not(.lv-page-reserve):not(.lv-page-automat):not(.lv-page-deco) main .text-secondary {
   color: var(--color-secondary-ink, var(--color-secondary));
 }
+
+/* section-tag на primary-фоні: чисте золото дає лише 4.08:1, тому текст
+   бере primary-content (8.3:1), а золото лишається смужкою ::before */
+.bg-primary .section-tag { color: var(--color-primary-content); }

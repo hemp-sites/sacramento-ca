@@ -1,11 +1,10 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, citySuffix } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 import { scrub } from '../../lib/ct-phrases.js';
 
 const home = homeFor(SITE_KEY);
-const pmg = (p) => (priceOf(p) / 9000).toFixed(4);
 const sizeOf = (p) => (p.name && p.name.includes('2oz') ? '2oz / 60ml' : '1oz / 30ml');
 const img = (p) => imgOf(p);
 const cardName = (p) => productName(p)
@@ -33,11 +32,11 @@ const cardName = (p) => productName(p)
   <div class="no">№ {i + 1 < 10 ? '0' + (i + 1) : i + 1}</div>
   {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:960px) 50vw, 24vw" alt={productAlt(p)} width="288" height="210" loading="lazy" />}
   <h2>{cardName(p)} at 9,000mg</h2><div class="sz">{sizeOf(p)}</div>
-  <div class="row"><span class="price goldtxt">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}>View →</a></div>
+  <div class="row"><span class="price goldtxt">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}><span class="sr-only">{cardName(p)} at 9,000mg: </span>View →</a></div>
   </div>
 ))}
 </div>
-<div class="foot"><span>Tracked delivery to {site.city}, {site.state_abbr}</span><span>{scrub("dispatch usually within 2 business days")}</span></div>
+<div class="foot"><span>Tracked delivery to {citySuffix ?? 'the United States'}</span><span>{scrub("dispatch usually within 2 business days")}</span></div>
 </div>
 </div>
 
@@ -45,6 +44,7 @@ const cardName = (p) => productName(p)
 .lv{background:var(--d-bg,#0a0a0b);color:var(--d-ink,#e6dfc8);font-family:'Jost',sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .goldtxt{background:linear-gradient(100deg,var(--d-accent-hi,#f5e3a8),var(--d-accent,#caa02f) 40%,var(--d-accent-pale,#fff0bd) 55%,var(--d-accent-deep,#b8860b) 75%,var(--d-accent-hi,#f5e3a8));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (forced-colors: active){.goldtxt{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText}}
 .topbar{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--d-tone4,#33301f)}
 .brand{font-family:'Cinzel',serif;font-size:18px;font-weight:700;letter-spacing:.32em}
 .topbar nav a{color:var(--d-muted2,#b9b294);text-decoration:none;font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin-left:26px}
@@ -61,7 +61,7 @@ const cardName = (p) => productName(p)
 .deco-line::after{background:linear-gradient(90deg,var(--d-accent,#caa02f),transparent)}
 .deco-line span{color:var(--d-accent,#caa02f);font-size:13px;letter-spacing:.5em}
 .kicker{font-size:12px;letter-spacing:.44em;text-transform:uppercase;color:var(--d-muted2,#b9b294);margin-bottom:20px}
-h1{font-family:'Cinzel',serif;font-size:60px;font-weight:700;line-height:1.1;letter-spacing:.06em}
+h1{font-family:'Cinzel',serif;font-size:clamp(2rem, 8vw, 60px);font-weight:700;line-height:1.1;letter-spacing:.06em}
 .lede{font-size:17.5px;color:var(--d-muted3,#a8a189);margin:24px 0 36px;line-height:1.7;font-weight:300}
 .cta{display:inline-block;font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--d-bg,#0a0a0b);text-decoration:none;padding:16px 46px;font-weight:600;background:linear-gradient(100deg,var(--d-accent-hi,#f5e3a8),var(--d-accent,#caa02f) 50%,var(--d-accent-hi,#f5e3a8));background-size:200% auto}
 .cta:hover{background-position:100% center}
@@ -79,13 +79,13 @@ h1{font-family:'Cinzel',serif;font-size:60px;font-weight:700;line-height:1.1;let
 .dcard .corners i:nth-child(4){bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px}
 .dcard .no{font-size:12px;letter-spacing:.3em;color:var(--d-muted,#8f8767);text-align:center}
 .dcard img{width:100%;height:150px;object-fit:contain;margin:14px 0}
-.dcard h4{font-family:'Cinzel',serif;font-size:16px;font-weight:600;text-align:center;line-height:1.4;color:var(--d-ink2,#efe7cd)}
+.dcard h2{font-family:'Cinzel',serif;font-size:16px;font-weight:600;text-align:center;line-height:1.4;color:var(--d-ink2,#efe7cd)}
 .dcard .sz{font-size:12px;letter-spacing:.2em;color:var(--d-muted,#8f8767);text-align:center;margin:6px 0 16px;text-transform:uppercase}
 .dcard .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:14px;border-top:1px solid var(--d-tone3,#2c2917)}
 .dcard .price{font-family:'Cinzel',serif;font-size:20px;font-weight:700}
 .dcard a{font-size:12px;letter-spacing:.22em;color:var(--d-accent,#caa02f);text-decoration:none;text-transform:uppercase}
 .dcard a:hover{color:var(--d-accent-mid,#f0dc9a)}
 .foot{border-top:1px solid var(--d-tone4,#33301f);margin-top:34px;padding:26px 0 54px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--d-muted,#8f8767)}
-@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:38px}.vstats{flex-wrap:wrap}}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vstats{flex-wrap:wrap}}
 
 </style>
