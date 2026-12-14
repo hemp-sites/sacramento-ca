@@ -23,6 +23,8 @@
 // sentence structure (verified: no 8-word shingle is shared between two sites'
 // variants of the same phrase — see scripts/check-ct-phrases.mjs).
 
+import { hideProducts, hideText, hideSections } from './hide.js';
+
 const SITE_KEY = (process.env.SITE_ID || 'us').split('-')[0];
 
 export const CT_KEYS = [
@@ -665,7 +667,8 @@ const collapseRepeats = (s) => {
 // audit10b: секція — заголовок + ДЕКІЛЬКА різних абзаців, не один. parasOf(s):
 //бере s.ps, якщо задано, інакше ділить s.p на 2–3 абзаци по межах речень
 //(захищаючи абревіатури U.S. / St. / vs. тощо від помилкового поділу).
-export const parasOf = (s) => {
+export const parasOf = (s) => (hideProducts ? parasOfRaw(s).map(hideText).filter(Boolean) : parasOfRaw(s));
+const parasOfRaw = (s) => {
   if (Array.isArray(s.ps) && s.ps.length) return s.ps.filter(Boolean);
   const p = (s.p || '').trim();
   if (!p) return [];
@@ -697,7 +700,8 @@ export const crumbLabel = (siteKey, kind) => pick(clauseSets[kind], siteKey || S
 // no canonical clause lands on /locations/<slug>/ pages unvaried.
 // ---------------------------------------------------------------------------
 
-export const scrubSections = (sections, siteKey) => (sections || []).map((s) => ({
+// hide_products: секції про товари прибирає hideSections (див. hide.js).
+export const scrubSections = (sections, siteKey) => (hideProducts ? hideSections(sections) : sections || []).map((s) => ({
   ...s,
   h2: scrubText(s.h2, siteKey),
   p: scrubText(s.p, siteKey),

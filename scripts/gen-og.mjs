@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import sharp from 'sharp';
-import { site, products, imgOf, themeName, layoutName, SITE_KEY } from '../src/lib/data.js';
+import { site, products, imgOf, themeName, layoutName, SITE_KEY, hideProducts } from '../src/lib/data.js';
 
 // [змінна макета, запасне значення] — ті самі, що у src/components/home/*.astro
 const LAYOUTS = {
@@ -88,13 +88,14 @@ const text = async (value, color, width, height) => {
 };
 
 const hash = [...SITE_KEY].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 0) >>> 0;
-const photos = products.map(imgOf).filter(Boolean).map((p) => `public${p}`).filter((p) => fs.existsSync(p));
-if (!photos.length) throw new Error('[gen-og] немає фото товарів у public/products');
-const photo = await sharp(photos[hash % photos.length]).flatten({ background: '#ffffff' })
+// hide_products: товари сховані — картинка без фото товару й без рамки під нього.
+const photos = hideProducts ? [] : products.map(imgOf).filter(Boolean).map((p) => `public${p}`).filter((p) => fs.existsSync(p));
+if (!photos.length && !hideProducts) throw new Error('[gen-og] немає фото товарів у public/products');
+const photo = hideProducts ? null : await sharp(photos[hash % photos.length]).flatten({ background: '#ffffff' })
   .resize(420, 500, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
 
 const flip = hash % 2 === 1;
-const textX = flip ? 560 : 80;
+const textX = flip && !hideProducts ? 560 : 80;
 const cardX = flip ? 60 : 680;
 const title = await text(site.brand, ink, 560, 210);
 const place = site.city ? `${site.city}, ${site.state_abbr || site.state}` : '';
@@ -105,13 +106,12 @@ const subTop = top + title.height + 34;
 
 const frame = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
 <rect x="0" y="${flip ? 610 : 0}" width="1200" height="20" fill="${accent}"/>
-<rect x="${cardX}" y="45" width="460" height="540" rx="16" fill="#ffffff" stroke="${accent}" stroke-width="4"/>
-</svg>`;
+${hideProducts ? '' : `<rect x="${cardX}" y="45" width="460" height="540" rx="16" fill="#ffffff" stroke="${accent}" stroke-width="4"/>\n`}</svg>`;
 
 await sharp({ create: { width: 1200, height: 630, channels: 4, background: bg } })
   .composite([
     { input: Buffer.from(frame), left: 0, top: 0 },
-    { input: photo, left: cardX + 20, top: 65 },
+    ...(photo ? [{ input: photo, left: cardX + 20, top: 65 }] : []),
     { input: title.input, left: textX, top },
     ...(sub ? [{ input: sub.input, left: textX, top: subTop }] : []),
     { input: line.input, left: textX, top: sub ? subTop + sub.height + 28 : subTop },

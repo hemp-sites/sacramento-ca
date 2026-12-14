@@ -1,5 +1,5 @@
 ---
-import { site, catalogEnabled, citySuffix } from '../lib/data.js';
+import { site, catalogEnabled, citySuffix, hideProducts } from '../lib/data.js';
 import { siteNav } from '../lib/sitecontent.js';
 const { brand } = site;
 const nav = siteNav();
@@ -16,7 +16,7 @@ const nav = siteNav();
     </nav>
 
     <div class="flex items-center gap-3">
-      {catalogEnabled && (
+      {catalogEnabled && !hideProducts && (
         <a href="/products/" class="max-sm:!hidden btn-hard !py-2 !px-4 !text-[0.75rem]">{nav.shopLabel === 'Shop All' ? 'Shop Now' : nav.shopLabel === 'All Products' ? 'View Products' : 'Browse'}</a>
       )}
       <details class="relative lg:hidden">

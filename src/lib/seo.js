@@ -1,6 +1,7 @@
 // SEO builders — audit9: title ~70 chars (40–90), description ~200 (150–250),
 // keyword near the start, location outside the brand, complete phrases (never truncated).
 import { SITE_KEY } from './data.js';
+import { hideProducts } from './hide.js';
 
 export const stAbbr = (site) => site.state_abbr || '';
 // Display city for H1s: the two Sacramento shops must not share H1s.
@@ -23,9 +24,15 @@ export function homeDesc(site) {
     `CBD oil delivered in ${c}: eight cannabinoid oils at 9,000mg per bottle across the CBD, CBG and CBN categories. Postage computed at checkout, tracked 2 to 7 day transit, batch report on request.`,
     `Buy CBD, CBG and CBN oils in ${c}: every bottle holds 9,000mg and prints its price to the cent, from $79.95 to $145.90. Dispatch usually within 2 business days, tracked transit, returns within 14 days.`,
   ];
+  // hide_products: опис без «Shop/Buy» і без цін, той самий вибір варіанта за сайтом.
+  const hidden = [
+    `CBD oil in ${c}: eight CBD, CBG and CBN oils at 9,000mg per bottle, full spectrum and broad spectrum, MCT and liposomal. Batch lab report by number, tracked delivery, 14-day returns.`,
+    variants[1],
+    `CBD, CBG and CBN oils in ${c}: every bottle holds 9,000mg, in full spectrum, broad spectrum and isolate formats. Dispatch usually within 2 business days, tracked transit, returns within 14 days.`,
+  ];
   let h = 0;
   for (const ch of SITE_KEY) h = (h * 31 + ch.charCodeAt(0)) | 0;
-  return variants[Math.abs(h) % variants.length];
+  return (hideProducts ? hidden : variants)[Math.abs(h) % variants.length];
 }
 
 export function catTitle(cat, site) {

@@ -1,9 +1,10 @@
-import { products, categories, locations, nearbyCities, isCitySite, siteUrl, catalogEnabled } from '../lib/data.js';
+import { products, categories, locations, nearbyCities, isCitySite, siteUrl, catalogEnabled, hideProducts } from '../lib/data.js';
 
-const staticPaths = ['/', '/products/', '/about/', '/faq/', '/shipping-returns/', '/privacy/', '/terms/', '/locations/'];
+// hide_products: /products/ і сторінки товарів не публікуються, тож їх немає й у sitemap.
+const staticPaths = ['/', '/products/', '/about/', '/faq/', '/shipping-returns/', '/privacy/', '/terms/', '/locations/'].filter((p) => !(hideProducts && p === '/products/'));
 // Категорії та товари існують лише коли каталог увімкнений (catalog: false у site.yaml).
 const categoryPaths = catalogEnabled ? categories().map((c) => `/${c.slug}/`) : [];
-const productPaths = catalogEnabled ? products.map((p) => `/products/${p.id}/`) : [];
+const productPaths = catalogEnabled && !hideProducts ? products.map((p) => `/products/${p.id}/`) : [];
 const locationPaths = (isCitySite ? nearbyCities : locations).map((l) => `/locations/${l.slug}/`);
 
 // lastmod: дата збірки (можна перевизначити BUILD_DATE=YYYY-MM-DD).

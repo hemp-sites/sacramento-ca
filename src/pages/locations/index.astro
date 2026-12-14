@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { site, locations, nearbyCities, isCitySite, citySuffix, SITE_KEY } from '../../lib/data.js';
+import { site, locations, nearbyCities, isCitySite, citySuffix, SITE_KEY, hideText } from '../../lib/data.js';
 import { locShell } from '../../lib/customtext.js';
 import { scrubText } from '../../lib/ct-phrases.js';
 
@@ -15,7 +15,7 @@ const area = isCitySite ? citySuffix : 'the United States';
 // recheck8: scrub the heading/intro so no shared label (e.g. "Delivery Areas") lands verbatim
 const listHTitle = scrubText(shell.listH(area), SITE_KEY) + ` — ${site.brand}`;
 const listH = scrubText(shell.listH(area), SITE_KEY);
-const listIntro = scrubText(shell.listIntro(area, site.brand), SITE_KEY);
+const listIntro = hideText(scrubText(shell.listIntro(area, site.brand), SITE_KEY));
 ---
 
 <BaseLayout title={listHTitle} description={listIntro}>

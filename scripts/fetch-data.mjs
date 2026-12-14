@@ -68,6 +68,18 @@ fs.mkdirSync(PUBLIC_PRODUCTS, { recursive: true });
 fs.writeFileSync(path.join(DEST, 'site.yaml'), await ghFile(`sites/${SITE}.yaml`));
 console.log(`[fetch-data] sites/${SITE}.yaml`);
 
+// 1b. Перемикачі мережі (settings.yaml: hide_products тощо). Файлу ще немає в базі
+// (404) — товари показуються як раніше; будь-яка інша помилка зупиняє збірку,
+// щоб приховані товари не з'явились через збій мережі.
+try {
+  fs.writeFileSync(path.join(DEST, 'settings.yaml'), await ghFile('settings.yaml'));
+  console.log('[fetch-data] settings.yaml');
+} catch (e) {
+  if (!String(e.message).startsWith('404 ')) throw e;
+  fs.rmSync(path.join(DEST, 'settings.yaml'), { force: true });
+  console.log('[fetch-data] settings.yaml немає в базі — товари показуються');
+}
+
 // 2. Каталог продуктів
 const productsYaml = (await ghFile('products.yaml')).toString();
 fs.writeFileSync(path.join(DEST, 'products.yaml'), productsYaml);

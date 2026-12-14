@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site, products, SITE_KEY } from '../lib/data.js';
+import { site, products, SITE_KEY, hideSections, hideText, hideProducts, isProductSentence } from '../lib/data.js';
 import { displayCity, cityLabel } from '../lib/seo.js';
 import { aboutFacts } from '../lib/customtext.js';
 import { phraseFor, scrubText } from '../lib/ct-phrases.js';
@@ -8,7 +8,8 @@ import { phraseFor, scrubText } from '../lib/ct-phrases.js';
 // Per-site hand-written About sections (audit4 item 1): each of the 13 city sites
 // has its own unique {h2, p} sections in ct-categories.js -> customtext.js.
 // recheck6: scrub canonical shared clauses so no two sites share these sentences.
-const facts = (aboutFacts[SITE_KEY] || []).map((s) => ({ h2: scrubText(s.h2, SITE_KEY), p: scrubText(s.p, SITE_KEY) }));
+// hide_products: hideSections прибирає речення й розділи про ціни та картки товарів.
+const facts = hideSections((aboutFacts[SITE_KEY] || []).map((s) => ({ h2: scrubText(s.h2, SITE_KEY), p: scrubText(s.p, SITE_KEY) })));
 const fdaLine = phraseFor(SITE_KEY, 'fdaShort');
 
 // Audit4 fixes on the benefits grid rendered below:
@@ -17,7 +18,8 @@ const fdaLine = phraseFor(SITE_KEY, 'fdaShort');
 const capAfterQuestion = (t) => (t || '').replace(/\?(\s+)([a-z])/g, (_m, sp, c) => `?${sp}${c.toUpperCase()}`);
 const benefits = (site.benefits || [])
   .filter((b) => !/^free\b[^.]*\bdelivery\b/i.test(b.title || ''))
-  .map((b) => ({ ...b, text: scrubText(capAfterQuestion(b.text), SITE_KEY) }));
+  .map((b) => ({ ...b, text: hideText(scrubText(capAfterQuestion(b.text), SITE_KEY)) }))
+  .filter((b) => !hideProducts || (b.text && !isProductSentence(b.title)));
 ---
 
 <BaseLayout title={`About the shop — CBD oils, lab reports and delivery in ${cityLabel(site)}`} description={scrubText(`How ${site.brand} runs its shop: a catalog of ${products.length} cannabinoid oils at 9,000mg per bottle, batch COAs available on request by batch number, and one published set of delivery and return terms.`, SITE_KEY)}>

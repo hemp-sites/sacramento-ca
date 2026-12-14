@@ -16,6 +16,7 @@ import { customDistricts, customProducts, customCategories } from './customtext.
 import { scrubText, scrubSections } from './ct-phrases.js';
 import { homeLongAll, catLongAll } from './ct-long-all.js';
 import { withTerms } from './ct-terms.js';
+import { hideProducts } from './hide.js';
 
 // recheck6/recheck7: replace the canonical shared clauses (FDA/returns/COA/
 // serving/shipping) embedded in the prose above with this site's unique
@@ -1173,5 +1174,10 @@ export function siteNav() {
     { href: '/terms/', label: 'Terms of Service' },
   ];
   // audit10b: порядок меню фіксований — спочатку продукти, далі категорії, далі about/faq
+  if (hideProducts) {
+    // hide_products: без посилань на /products/; колонка категорій без слова «Shop».
+    const noShop = (arr) => arr.filter((l) => !l.href.startsWith('/products/'));
+    return { nav: noShop(nav), mobile: noShop(mobile), shopLinks: noShop(shopLinks), compLinks, shopHead: 'Oil types', compHead, locHead, shopLabel };
+  }
   return { nav, mobile, shopLinks, compLinks, shopHead, compHead, locHead, shopLabel };
 }

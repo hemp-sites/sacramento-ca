@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductCard from '../../components/ProductCard.astro';
+import { hideProducts } from '../../lib/hide.js';
 import { site, products, priceOf, fmt, imgOf, slugOf, productMd, catalogEnabled, siteUrl, productName, shortOf, metaOf, srcsetOf, sourceUrlOf, SITE_KEY , productAlt } from '../../lib/data.js';
 import { productExtra } from '../../lib/sitecontent.js';
 import { prodTitle, prodDesc, displayCity } from '../../lib/seo.js';
@@ -11,6 +12,8 @@ import { phraseFor, scrubText, parasOf } from '../../lib/ct-phrases.js';
 import { marked } from 'marked';
 
 export function getStaticPaths() {
+  // hide_products: сторінки товарів не публікуються (302 на головну — scripts/hide-products.mjs).
+  if (hideProducts) return [];
   return products.map((p) => ({ params: { id: p.id }, props: { product: p } }));
 }
 

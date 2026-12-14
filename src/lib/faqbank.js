@@ -8,6 +8,8 @@ const strHash = (s) => {
 };
 
 const pick = (key, bank) => bank[strHash(key) % bank.length];
+// hide_products: FAQ без питань і речень про ціни та купівлю (hide.js).
+import { hideFaq } from './hide.js';
 
 // ---- HOME (4 slots) ----
 export function homeFaq(city, state, pageKey) {
@@ -46,7 +48,7 @@ export function homeFaq(city, state, pageKey) {
       ],
     },
   ];
-  return slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) }));
+  return hideFaq(slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) })));
 }
 
 // ---- CATEGORY (4 slots, per category key) ----
@@ -87,7 +89,7 @@ export function catFaq(catKey, catTitle, city, priceRange, pageKey) {
       ],
     },
   ];
-  return slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) }));
+  return hideFaq(slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) })));
 }
 
 // ---- PRODUCT (3 slots, per category key) ----
@@ -119,7 +121,7 @@ export function prodFaq(catKey, catName, city, pageKey) {
       ],
     },
   ];
-  return slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) }));
+  return hideFaq(slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) })));
 }
 
 // ---- DISTRICT (3 slots) ----
@@ -151,7 +153,7 @@ export function locFaq(locName, pageKey) {
       ],
     },
   ];
-  return slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) }));
+  return hideFaq(slots.map((s, i) => ({ q: pick(k(i) + 'q', s.q), a: pick(k(i) + 'a', s.a) })));
 }
 
 export const faqSchema = (items) => ({

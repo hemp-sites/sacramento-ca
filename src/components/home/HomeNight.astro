@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, citySuffix } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, citySuffix, hideProducts, HIDDEN_NOTICE } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
@@ -19,15 +19,16 @@ const cardName = (p) => productName(p)
 <div class="wrap">
 <div class="vhero">
   <div><div class="kicker">{home.kicker}</div><h1>{homeH1(site)}</h1>
-  <p style="margin-top:12px;font-size:14px;opacity:.75">Shipped to {cityFull(site)} — the full 9,000mg catalog with batch reports on request.</p>
-  <p class="lede">{home.nightP}</p></div>
+  <p style="margin-top:12px;font-size:14px;opacity:.75">{hideProducts ? `CBD, CBG and CBN oils for ${cityFull(site)} — one 9,000mg strength with batch reports on request.` : `Shipped to ${cityFull(site)} — the full 9,000mg catalog with batch reports on request.`}</p>
+  <p class="lede">{home.nightP || (hideProducts ? home.ctaP || home.lede : home.nightP)}</p></div>
   <div class="vtimeline">
-  <div class="tl-item"><div class="t">Series 01</div><h2>Full-spectrum CBD</h2><p>9,000mg, 300mg/ml MCT format, batch COA on request.</p><a href="/full-spectrum-cbd-oil/">Shop CBD →</a></div>
-  <div class="tl-item"><div class="t">Series 02</div><h2>Broad-spectrum CBD</h2><p>9,000mg liposomal at 150mg/ml, ND THC on the COA.</p><a href="/broad-spectrum-cbd-oil/">Shop broad spectrum →</a></div>
-  <div class="tl-item"><div class="t">Series 03</div><h2>CBG oil</h2><p>9,000mg full-spectrum CBG, same paperwork standard.</p><a href="/cbg-oil/">Shop CBG →</a></div>
-  <div class="tl-item"><div class="t">Series 04</div><h2>CBN isolate</h2><p>9,000mg, non-detect THC, plain or liposomal.</p><a href="/cbn-oil/">Shop CBN →</a></div>
+  <div class="tl-item"><div class="t">Series 01</div><h2>Full-spectrum CBD</h2><p>9,000mg, 300mg/ml MCT format, batch COA on request.</p><a href="/full-spectrum-cbd-oil/">{hideProducts ? 'About full spectrum →' : 'Shop CBD →'}</a></div>
+  <div class="tl-item"><div class="t">Series 02</div><h2>Broad-spectrum CBD</h2><p>9,000mg liposomal at 150mg/ml, ND THC on the COA.</p><a href="/broad-spectrum-cbd-oil/">{hideProducts ? 'About broad spectrum →' : 'Shop broad spectrum →'}</a></div>
+  <div class="tl-item"><div class="t">Series 03</div><h2>CBG oil</h2><p>9,000mg full-spectrum CBG, same paperwork standard.</p><a href="/cbg-oil/">{hideProducts ? 'About CBG →' : 'Shop CBG →'}</a></div>
+  <div class="tl-item"><div class="t">Series 04</div><h2>CBN isolate</h2><p>9,000mg, non-detect THC, plain or liposomal.</p><a href="/cbn-oil/">{hideProducts ? 'About CBN →' : 'Shop CBN →'}</a></div>
   </div>
 </div>
+{hideProducts ? (<p style="margin:34px 0 20px;padding:16px 18px;border:1px solid currentColor;font-weight:700">{HIDDEN_NOTICE}</p>) : (
 <div class="shelfgrid">
 {products.map((p, i) => (
   <div class="pcard"><div class="glyph">{['☀', '◐', '◑', '☾'][i % 4]}</div>
@@ -37,6 +38,7 @@ const cardName = (p) => productName(p)
   </div>
 ))}
 </div>
+)}
 <div class="foot"><span>Tracked delivery to {citySuffix ?? 'the United States'} · 2–7 days</span><span>Batch reports on request</span></div>
 </div>
 </div>
