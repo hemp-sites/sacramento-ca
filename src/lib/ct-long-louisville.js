@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "An order that needs to go back follows one published procedure. The return window is 14 days, counted from the delivery date shown by the carrier. The product must be sealed and unused. The refund lands as store credit instead of returning to the original payment method, and return postage is on the customer. Those four rules apply the same way in Louisville, Fern Creek, Middletown and every other covered community — there is no local variation to check first.",
+    p: "An order that needs to go back follows one published procedure. The return window is 14 days, counted from the delivery date shown by the carrier. The product must be unused, in its original packaging and resalable. The refund lands as store credit instead of returning to the original payment method, and return postage is on the customer. Those four rules apply the same way in Louisville, Fern Creek, Middletown and every other covered community — there is no local variation to check first.",
   },
   {
     h2: "Full spectrum versus broad spectrum",
@@ -52,7 +52,7 @@ export const home = [
   },
   {
     h2: "How checkout works out the postage",
-    p: "Postage is an arithmetic problem solved at checkout. The weight of the parcel, its packed dimensions and the delivery address go into the figure, which appears before payment and does not change afterward. An order bound for a Louisville address is priced by the same formula as one bound for Shively or Sellersburg, because the destination enters as data rather than as a zone label. Dispatch usually follows within 2 business days. The figure printed there is the figure charged.",
+    p: "Postage is an arithmetic problem solved at checkout. The weight of the parcel, its packed dimensions and the delivery address go into the figure, which appears before payment and does not change afterward. An order bound for a Louisville address is priced by the same formula as one bound for Shively or Sellersburg, because the same calculation applies to each. Dispatch usually follows within 2 business days. The figure printed there is the figure charged.",
   },
   {
     h2: "What a tracking number tells you",
@@ -76,11 +76,11 @@ export const cat = {
     },
     {
       h2: "The THC line on a full spectrum report",
-      p: "On the HPLC potency panel of a full spectrum batch, the delta-9 THC line shows a measured trace value within the federal limit. That line is what separates this category from the THC-free listings elsewhere on the shelf. The number is specific to the batch, which is why the report is keyed to the batch number on the bottle rather than to the product name alone. The value is printed, not promised.",
+      p: "On the HPLC potency panel of a full spectrum batch, the delta-9 THC line shows a measured trace value within the federal limit. That line is what separates this category from the non-detect THC listings elsewhere in the catalog. The number is specific to the batch, which is why the report is keyed to the batch number on the bottle rather than to the product name alone. The value is printed, not promised.",
     },
     {
       h2: "The safety screens on the COA",
-      p: "Potency is only the first panel on a batch Certificate of Analysis. The same document reports the screens for heavy metals, mycotoxins, pesticides and residual solvents, run on the same batch. The report is available on request — email the batch number printed on the bottle and the matching document comes back. Reading all of the panels, not just the cannabinoid table, is the point of requesting it. The request can be made before or after ordering.",
+      p: "Potency is only the first panel on a batch Certificate of Analysis. The same document reports the screens for heavy metals, mycotoxins, pesticides and residual solvents, run on the same batch. The report is available on request — email the batch number printed on the bottle and the matching document comes back. Reading all of the panels, not just the cannabinoid table, is the point of requesting it. The request takes one email.",
     },
     {
       h2: "Prices printed for this category",
@@ -92,11 +92,11 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum orders",
-      p: "The return window is 14 days from the delivery date. To be sent back, a bottle must be sealed and unused — the same condition it arrived in. The refund arrives as store credit, and the customer pays the return postage. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
+      p: "The return window is 14 days from the delivery date. To be sent back, a bottle must be unused, resalable and in its original packaging — the same condition it arrived in. The refund arrives as store credit, and the customer pays the return postage. The procedure is identical whether the delivery address was in Louisville, Prospect or anywhere else in the covered area, and it is printed on the Shipping and Returns page.",
     },
     {
       h2: "The label on a full spectrum bottle",
-      p: "The label of a full spectrum bottle states the total content, the volume, the carrier and the batch number. That number is the link between the physical bottle and its paperwork: the Certificate of Analysis for the batch is filed under it. Before ordering, the report can be requested by quoting the number; after delivery, the number on the bottle confirms the report matches the liquid inside. The label also names the carrier, so the format is identifiable at a glance.",
+      p: "The label of a full spectrum bottle states the total content, the volume, the carrier and the batch number. That number is the link between the physical bottle and its paperwork: the Certificate of Analysis for the batch is filed under it. The report can be requested by quoting the number, and the number on the bottle confirms the report matches the liquid inside. The label also names the carrier, so the format is identifiable at a glance.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -114,7 +114,7 @@ export const cat = {
     },
     {
       h2: "The screens behind the potency panel",
-      p: "A broad spectrum batch report carries more than the cannabinoid table. The same document includes screens for heavy metals, mycotoxins, pesticides and residual solvents, each run on the batch identified by the number on the bottle. Those panels are part of what earns a listing on this shelf. The full report is available on request, keyed to that batch number, before or after purchase. No bottle ships without a completed report on file.",
+      p: "A broad spectrum batch report carries more than the cannabinoid table. The same document includes screens for heavy metals, mycotoxins, pesticides and residual solvents, each run on the batch identified by the number on the bottle. Those panels are part of what earns a listing on this shelf. The full report is available on request, keyed to that batch number. No bottle ships without a completed report on file.",
     },
     {
       h2: "Pricing in this category",
@@ -126,11 +126,11 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "Returns follow the published policy: 14 days from the delivery date, the bottle sealed and unused, the refund issued as store credit, and the return postage paid by the customer. There is no separate procedure for this category and no local exception for a Louisville address. The same four conditions apply to a return from the city itself as from New Albany on the Indiana side of the area. That page is the reference for the whole procedure.",
+      p: "Returns follow the published policy: 14 days from the delivery date, the bottle unused, in its original packaging and resalable, the refund issued as store credit, and the return postage paid by the customer. There is no separate procedure for this category and no local exception for a Louisville address. The same four conditions apply to a return from the city itself as from New Albany on the Indiana side of the area. The Shipping and Returns page explains the full procedure.",
     },
     {
       h2: "Where this category sits in the catalog",
-      p: "The eight-bottle shelf divides into four categories of two, and broad spectrum is the THC-free CBD pair among them. It sits between the full spectrum CBD bottles, which keep trace THC within the federal limit, and the CBG and CBN listings, which cover different cannabinoids. The category pages use the same structure for every pair, so comparisons between them stay on printed figures rather than descriptions. The batch number on each bottle links to its own report.",
+      p: "The eight-bottle shelf divides into four categories of two, and broad spectrum is the non-detect THC CBD pair among them. It sits between the full spectrum CBD bottles, which keep trace THC within the federal limit, and the CBG and CBN listings, which cover different cannabinoids. The category pages use the same structure for every pair, so comparisons between them stay on printed figures rather than descriptions. The batch number on each bottle links to its own report.",
     },
   ],
   "cbg-oil": [
@@ -140,7 +140,7 @@ export const cat = {
     },
     {
       h2: "The two CBG products",
-      p: "The CBG category lists a 30ml MCT bottle at 300mg per ml and a 60ml liposomal bottle at 150mg per ml. Both carry 9,000mg per bottle, so the carrier is the deciding difference between the cards. Prices are printed to the cent: $89.90 for the MCT version and $139.90 for the liposomal version. The product cards are the authoritative source for both figures. Both products carry the same 9,000mg total content.",
+      p: "The CBG category lists a 30ml MCT bottle at 300mg per ml and a 60ml liposomal bottle at 150mg per ml. Both carry 9,000mg per bottle, so the carrier is the deciding difference between the cards. Prices are printed to the cent: $89.90 for the MCT version and $139.90 for the liposomal version.  Both products carry the same 9,000mg total content.",
     },
     {
       h2: "Finding CBG on the potency panel",
@@ -160,7 +160,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBG order",
-      p: "If a CBG bottle needs to go back, the window is 14 days counted from the delivery date. The bottle has to come back sealed and unused, store credit closes the refund, and return postage stays with the customer. The policy is one policy for the whole delivery area — an order delivered to Anchorage is returned under the same conditions as one delivered to downtown Louisville. The four conditions are stated once and applied everywhere.",
+      p: "If a CBG bottle needs to go back, the window is 14 days counted from the delivery date. The bottle has to come back in its original packaging, unused and resalable, store credit closes the refund, and return postage stays with the customer. The policy is one policy for the whole delivery area — an order delivered to Anchorage is returned under the same conditions as one delivered to downtown Louisville. The four conditions are stated once and applied everywhere.",
     },
     {
       h2: "From cultivar to batch report",
@@ -178,7 +178,7 @@ export const cat = {
     },
     {
       h2: "Reading the COA for an isolate",
-      p: "An isolate report is the shortest to read: the HPLC potency panel shows the CBN content for the batch, and the delta-9 THC line reads non-detect. The remaining panels carry the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request by quoting the batch number printed on the bottle, and it describes that bottle, not the product line in general. The request can be made before ordering or after delivery.",
+      p: "An isolate report is the shortest to read: the HPLC potency panel shows the CBN content for the batch, and the delta-9 THC line reads non-detect. The remaining panels carry the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request by quoting the batch number printed on the bottle, and it describes that bottle, not the product line in general. The request takes one email.",
     },
     {
       h2: "Isolate versus the spectrum categories",
@@ -194,11 +194,11 @@ export const cat = {
     },
     {
       h2: "The return window for CBN orders",
-      p: "A CBN bottle can be returned within 14 days of the delivery date, provided it is sealed and unused. Store credit is how the refund arrives, with the customer paying return postage. The conditions do not vary by category or by address: a return from St. Matthews is handled exactly like one from Louisville itself, and the Shipping and Returns page states the procedure in full. No fee is deducted beyond the return postage.",
+      p: "A CBN bottle can be returned within 14 days of the delivery date, provided it is unused, resalable and in its original packaging. Store credit is how the refund arrives, with the customer paying return postage. The conditions do not vary by category or by address: a return from St. Matthews is handled exactly like one from Louisville itself, and the Shipping and Returns page states the procedure in full. The original delivery charge is not refunded.",
     },
     {
       h2: "What the label on a CBN bottle states",
-      p: "The label of a CBN isolate bottle states the content, the volume, the carrier and the batch number. Because the product is an isolate, the cannabinoid named on the label is the one the potency panel reports, with THC shown as non-detect. The batch number connects the bottle to its Certificate of Analysis, available on request before ordering or after the parcel arrives at a Louisville address. The report matches the batch, not just the product name.",
+      p: "The label of a CBN isolate bottle states the content, the volume, the carrier and the batch number. Because the product is an isolate, the cannabinoid named on the label is the one the potency panel reports, with THC shown as non-detect. The batch number connects the bottle to its Certificate of Analysis, available on request once the parcel arrives at a Louisville address. The report matches the batch, not just the product name.",
     },
   ],
 };

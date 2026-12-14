@@ -7,7 +7,7 @@ export const dist = {
   "clovis": [
     {
       h2: "Clovis in Fresno County",
-      p: "Clovis sits in Fresno County, California, about five miles northeast of downtown Fresno, and its mail runs through ZIP codes 93611, 93612, 93613 and 93619. State Route 168 passes through the city on its way toward the Sierra Nevada, linking Clovis directly with its larger neighbor. A parcel addressed there covers the same corridor a Fresno parcel uses, and the ZIP code on the label tells the carrier exactly which side of the pair the drop belongs to.",
+      p: "Clovis sits in Fresno County, California, about five miles northeast of downtown Fresno, and its mail runs through ZIP codes 93611, 93612 and 93619. State Route 168 passes through the city on its way toward the Sierra Nevada, linking Clovis directly with its larger neighbor. A parcel addressed there covers the same corridor a Fresno parcel uses, and the ZIP code on the label tells the carrier exactly which side of the pair the drop belongs to.",
     },
     {
       h2: "The five-mile link between two downtowns",
@@ -19,7 +19,7 @@ export const dist = {
     },
     {
       h2: "Eight oils on a Clovis order",
-      p: "The catalog behind a Clovis order holds eight oils, and every bottle totals 9,000mg. Four compounds define the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two carriers, which multiplies four into eight. Prices across the shelf run from $79.95 to $145.90, printed to the cent on each card, and a Clovis shopper pays the printed figure at checkout, with postage added from the address. The label on the bottle repeats those figures.",
+      p: "The catalog behind a Clovis order holds eight oils, and every bottle totals 9,000mg. There are four categories: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two carriers, which multiplies four into eight. Prices across the shelf run from $79.95 to $145.90, printed to the cent on each card, and a Clovis shopper pays the printed figure at checkout, with postage added from the address. The label on the bottle repeats those figures.",
     },
     {
       h2: "Two carriers, one fixed total",
@@ -31,11 +31,11 @@ export const dist = {
     },
     {
       h2: "Batch numbers on Clovis bottles",
-      p: "Every bottle shipped to Clovis carries a printed batch number, and that number opens the documentation for the exact production run. Send the number to customer service, before ordering or after delivery, and the matching Certificate of Analysis arrives by email: a potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report describes the batch on the label, not a typical batch for the product line. The number works the same way for every product in the catalog.",
+      p: "Every bottle shipped to Clovis carries a printed batch number, and that number opens the documentation for the exact production run. Send the number to customer service, and the matching Certificate of Analysis arrives by email: a potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report describes the batch on the label, not a typical batch for the product line. The number works the same way for every product in the catalog.",
     },
     {
       h2: "Returning an order from Clovis",
-      p: "Returns from Clovis follow one short policy. The window is 14 days, counted from the delivery date; the bottle must come back sealed and unused; the refund is issued as store credit; and the customer pays the return postage. Those four conditions are the complete list. The credit applies to any of the eight oils, so a second order can swap compounds or carriers, and no restocking fee appears anywhere in the procedure. The Shipping and Returns page prints the full wording.",
+      p: "Returns from Clovis follow one short policy. The window is 14 days, counted from the delivery date; the bottle must come back in its original packaging, unused and resalable; the refund is issued as store credit; and the customer pays the return postage. Those four conditions are the complete list. The credit applies to any of the eight oils, so a second order can swap compounds or carriers. The Shipping and Returns page prints the full wording.",
     },
   ],
   "sanger": [
@@ -49,7 +49,7 @@ export const dist = {
     },
     {
       h2: "How a Sanger delivery runs",
-      p: "Delivery to a Sanger address runs on the standard sequence. Checkout works out the postage from the weight, the dimensions and the address, and shows the figure before payment. The order normally ships within 2 business days. The parcel then travels 2 to 7 days under a tracking number that is emailed at shipment. A doorstep on 93657 territory receives the same handling as one in Fresno, on identical printed terms. The scans along the way are visible to the customer.",
+      p: "Delivery to a Sanger address runs on the standard sequence. Checkout works out the postage from the weight, the dimensions and the address, and shows the figure before payment. The order normally ships within 2 business days. The parcel then travels 2 to 7 days under a tracking number that is emailed at shipment. Sanger orders follow the same terms as Fresno orders. The scans along the way are visible to the customer.",
     },
     {
       h2: "Choosing among the eight oils from Sanger",
@@ -65,11 +65,11 @@ export const dist = {
     },
     {
       h2: "Requesting a Certificate of Analysis in Sanger",
-      p: "The Certificate of Analysis for any bottle delivered in Sanger is available on request, and the request needs one element: the batch number printed on the label. Customer service answers with the matching report, which covers the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Asking before checkout works the same as asking after delivery, and the report always describes the batch named on the bottle. The report is sent by email, never as a public link.",
+      p: "The Certificate of Analysis for any bottle delivered in Sanger is available on request, and the request needs one element: the batch number printed on the label. Customer service answers with the matching report, which covers the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report always describes the batch named on the bottle. The report is sent by email, never as a public link.",
     },
     {
       h2: "The Sanger return procedure",
-      p: "A Sanger customer with a bottle to send back starts a 14-day clock on the delivery date. The bottle must arrive back sealed and unused, the refund lands as store credit, and the return postage is paid by the customer. Those are all of the conditions, and they are printed on the Shipping and Returns page rather than applied case by case. Store credit spends on any of the eight oils, in either carrier. The conditions apply to every compound in the catalog.",
+      p: "A Sanger customer with a bottle to send back starts a 14-day clock on the delivery date. The bottle must arrive back unused, resalable and in its original packaging, the refund lands as store credit, and the return postage is paid by the customer. Those are all of the conditions, and they are printed on the Shipping and Returns page rather than applied case by case. Store credit spends on any of the eight oils, in either carrier. The conditions apply to every compound in the catalog.",
     },
   ],
   "reedley": [
@@ -99,11 +99,11 @@ export const dist = {
     },
     {
       h2: "Lab reports for Reedley batches",
-      p: "Every batch in the catalog has its own third-party lab report, and a Reedley customer requests it with the batch number from the bottle. The returned Certificate of Analysis shows the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents, all tied to that batch. Requests are welcome before checkout or after delivery; the report is sent rather than posted as a public link, so each customer receives the document for the exact batch.",
+      p: "Every batch in the catalog has its own third-party lab report, and a Reedley customer requests it with the batch number from the bottle. The returned Certificate of Analysis shows the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents, all tied to that batch. Requests are welcome; the report is sent rather than posted as a public link, so each customer receives the document for the exact batch.",
     },
     {
       h2: "Sending a Reedley order back",
-      p: "Reedley returns work on the catalog-wide policy. The window lasts 14 days from the delivery date, the bottle must come back sealed and unused, store credit settles the refund, and return postage falls to the customer. No step in the procedure treats a Reedley address differently from a Fresno one. The credit then applies to any of the eight oils, which makes a carrier or compound swap a single transaction. The same wording covers every compound and both carriers.",
+      p: "Reedley returns work on the catalog-wide policy. The window lasts 14 days from the delivery date, the bottle must come back unused, in its original packaging and resalable, store credit settles the refund, and return postage falls to the customer. No step in the procedure treats a Reedley address differently from a Fresno one. The credit then applies to any of the eight oils, which makes a carrier or compound swap a single transaction. The same wording covers every compound and both carriers.",
     },
   ],
   "selma": [
@@ -133,17 +133,17 @@ export const dist = {
     },
     {
       h2: "COA requests from Selma",
-      p: "A Certificate of Analysis for any Selma delivery is one email away. The customer sends the batch number printed on the bottle, and customer service replies with the report for that exact production batch: a potency panel followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. The request can go in before the order or after the parcel lands, and the answer is always the batch document itself. The batch number on either bottle keys the same documentation process.",
+      p: "A Certificate of Analysis for any Selma delivery is one email away. The customer sends the batch number printed on the bottle, and customer service replies with the report for that exact production batch: a potency panel followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. The request can go in once the parcel lands, and the answer is always the batch document itself. The batch number on either bottle keys the same documentation process.",
     },
     {
       h2: "Selma returns and store credit",
-      p: "Returns from Selma run on a 14-day window that opens on the delivery date. The bottle comes back sealed and unused, the refund comes through as store credit, with the customer covering return postage. Those conditions fill the policy; nothing in them mentions Selma or any other city. The credit then spends on any bottle in the catalog, in either carrier, at the printed price to the cent. Original postage is not refunded. The wording covers both carriers and all four compounds.",
+      p: "Returns from Selma run on a 14-day window that opens on the delivery date. The bottle comes back in its original packaging, unused and resalable, the refund comes through as store credit, with the customer covering return postage. Those conditions fill the policy; nothing in them mentions Selma or any other city. The credit then spends on any bottle in the catalog, in either carrier, at the printed price to the cent. Original postage is not refunded. The wording covers both carriers and all four compounds.",
     },
   ],
   "madera": [
     {
       h2: "Madera, a county seat north of Fresno",
-      p: "Madera is the county seat of Madera County, a county carved from parts of Fresno County in 1893, and it sits about 22 miles north of Fresno. Its addresses carry ZIP codes 93637, 93638 and 93639, and the Fresno River passes just north of downtown. State Routes 99, 41 and 145 all serve the city, which gives a parcel heading there more than one way down the valley. The city grew from a lumber settlement founded in 1876 at a log flume.",
+      p: "Madera is the county seat of Madera County, a county carved from parts of Fresno County in 1893, and it sits about 22 miles north of Fresno. Its addresses carry ZIP codes 93637 and 93638, and the Fresno River passes just north of downtown. State Routes 99, 41 and 145 all serve the city, which gives a parcel heading there more than one way down the valley. The city grew from a lumber settlement founded in 1876 at a log flume.",
     },
     {
       h2: "Connecting Madera with Fresno",
@@ -167,17 +167,17 @@ export const dist = {
     },
     {
       h2: "Batch paperwork for Madera buyers",
-      p: "Each bottle shipped to Madera carries a batch number, and that number is the whole of the paperwork request. Sent to customer service, it returns the Certificate of Analysis for the matching production batch, covering the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Madera buyers can ask before ordering or after the delivery; either way, the report describes the batch named on the bottle and no other. The number sits on the label beside the compound and the carrier.",
+      p: "Each bottle shipped to Madera carries a batch number, and that number is the whole of the paperwork request. Sent to customer service, it returns the Certificate of Analysis for the matching production batch, covering the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Madera buyers can ask; either way, the report describes the batch named on the bottle and no other. The number sits on the label beside the compound and the carrier.",
     },
     {
-      h2: "Madera returns without exceptions",
-      p: "Returns from Madera follow the catalog policy exactly. The window is 14 days from the delivery date, the bottle must come back sealed and unused, the refund arrives as store credit, and the return postage is paid by the customer. Madera County residency changes none of it. The credit applies to any of the eight oils at their printed prices, and the procedure reads identically for an order that shipped to Fresno. No restocking fee applies.",
+      h2: "Returns from Madera",
+      p: "Returns from Madera follow the catalog policy exactly. The window is 14 days from the delivery date, the bottle must come back unused, resalable and in its original packaging, the refund arrives as store credit, and the return postage is paid by the customer. Madera County residency changes none of it. The credit applies to any of the eight oils at their printed prices, and the procedure reads identically for an order that shipped to Fresno.",
     },
   ],
   "hanford": [
     {
       h2: "Hanford in Kings County",
-      p: "Hanford is the county seat of Kings County, in the San Joaquin Valley 28 miles south-southeast of Fresno, and its addresses use ZIP codes 93230 and 93232. The Kings River flows about 6.5 miles north of the city, and the remnant channel of Mussel Slough still runs along the western edge. For shipping purposes, the ZIP code on the label does the sorting, and both ZIP codes sit inside the same standard delivery terms. The 559 area code also covers the city.",
+      p: "Hanford is the county seat of Kings County, in the San Joaquin Valley 28 miles south-southeast of Fresno, and its addresses use ZIP code 93230. The Kings River flows about 6.5 miles north of the city, and the remnant channel of Mussel Slough still runs along the western edge. For shipping purposes, the ZIP code on the label does the sorting, and both ZIP codes sit inside the same standard delivery terms. The 559 area code also covers the city.",
     },
     {
       h2: "The route between Fresno and Hanford",
@@ -201,11 +201,11 @@ export const dist = {
     },
     {
       h2: "Certificates of Analysis for Hanford",
-      p: "Every bottle that reaches Hanford belongs to a numbered batch, and the number doubles as the request key. Sent to customer service, it brings back the Certificate of Analysis for that batch: the potency panel, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. The request can be made before checkout or after the parcel arrives, and the report always answers to the batch number on the label. The four screens are the same as for every other category.",
+      p: "Every bottle that reaches Hanford belongs to a numbered batch, and the number doubles as the request key. Sent to customer service, it brings back the Certificate of Analysis for that batch: the potency panel, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. The request can be made once the parcel arrives, and the report always answers to the batch number on the label. The four screens are the same as for every other category.",
     },
     {
       h2: "Returning from Hanford within fourteen days",
-      p: "A Hanford return starts within 14 days of delivery and follows the catalog rules. The bottle must be sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Kings County addresses get no special version of the policy, and none is needed. The credit then applies to any of the eight oils, so a return can end with a different compound in either carrier. The four return conditions print on the Shipping and Returns page.",
+      p: "A Hanford return starts within 14 days of delivery and follows the catalog rules. The bottle must be unused, in its original packaging and resalable, the refund arrives as store credit, and the customer pays the return postage. Kings County addresses get no special version of the policy, and none is needed. The credit then applies to any of the eight oils, so a return can end with a different compound in either carrier. The four return conditions print on the Shipping and Returns page.",
     },
   ],
 };

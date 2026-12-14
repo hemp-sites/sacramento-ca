@@ -4,6 +4,7 @@ import '../styles/global.css';
 import '../styles/themes.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import { byDistance, citySlug } from '../lib/nearest.js';
 import { site, siteUrl, themeName, themeVars, layoutName, LAYOUT_DARK, fontFamilies, SITE_KEY } from '../lib/data.js';
 
 interface Props {
@@ -20,14 +21,14 @@ const { title, description = 'Premium CBD products', ogImage = null, ogImageAlt,
 // audit9: description 150-250, complete phrases, no truncation
 const desc = description;
 
-// favicon: пер-сайтова іконка, якщо її немає в public/ — загальний /favicon.svg
-const favicon = fs.existsSync(`public/favicon-${SITE_KEY}.svg`) ? `/favicon-${SITE_KEY}.svg` : '/favicon.svg';
+// favicon: scripts/gen-icons.mjs кладе в public/ значок лише поточного сайту.
+const favicon = '/favicon.svg';
 
 // Канонічний URL: /.../index.html -> /.../
 // noindex-сторінки (404) не отримують canonical взагалі.
 const path = Astro.url.pathname.replace(/index\.html$/, '');
 const canonical = !noindex && siteUrl ? `${siteUrl}${path.endsWith('/') ? path : path + '/'}` : null;
-const ogImg = ogImage ?? (siteUrl ? `${siteUrl}/og-default.png` : null);
+const ogImg = ogImage ?? (siteUrl ? `${siteUrl}/og-image.png` : null);
 const ogAlt = ogImageAlt ?? title;
 // og:type=product не входить у базову OGP-схему — продукт описує JSON-LD Product,
 // а для OG лишається website (виправлено на сторінці товару).
@@ -64,7 +65,7 @@ const imageSize = (url) => {
 const ogSize = imageSize(ogImg);
 
 // JSON-LD за замовчуванням: Organization (+ Store для міського сайту) + WebSite
-const areaNames = [site.city, ...((site.nearby_cities || []).slice(0, 10).map((n) => n.name))].filter(Boolean);
+const areaNames = [site.city, ...(byDistance(site.nearby_cities || [], { slug: citySlug(site.city, site.state_abbr) }).slice(0, 10).map((n) => n.name))].filter(Boolean);
 const baseLd = siteUrl
   ? [
       {
@@ -126,7 +127,9 @@ const allLd = [...baseLd, ...jsonLd];
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={desc} />
     {ogImg && <meta name="twitter:image" content={ogImg} />}
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href={favicon} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href={`https://fonts.googleapis.com/css2?family=${fontFamilies()}&display=swap`} rel="stylesheet" />

@@ -7,3 +7,8 @@ public/products/
 .env.*
 .DS_Store
 functions/_middleware.js
+# генеруються під час збірки (scripts/gen-icons.mjs, scripts/gen-og.mjs)
+public/favicon.svg
+public/favicon.ico
+public/apple-touch-icon.png
+public/og-image.png

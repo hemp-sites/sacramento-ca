@@ -30,20 +30,20 @@ export const serviceFacts = {
       "This website publishes information about hemp-derived products. Statements on this site have not been evaluated by the FDA. Products are not intended to diagnose, treat, cure or prevent any disease. Consult a physician before use, especially if you are pregnant, nursing, or taking medication.",
       "You must be at least 18 years old to use this website or place an order.",
       "All purchases are finalized on third-party storefronts linked from these pages; the storefront's own terms, prices and policies govern each transaction.",
-      "If an order does not work out, request a return within 14 days of the delivery date. Items must come back sealed and unused, refunds are given as store credit, and you cover the return postage.",
+      "If an order does not work out, request a return within 14 days of the delivery date. Items must come back unused, resalable and in their original packaging, refunds are given as store credit, and you cover the return postage.",
       "The wording, layout, logos and images on this site belong to the operator and cannot be copied without written permission.",
       "To the extent permitted by law, the operator is not liable for indirect, incidental or consequential damages connected with the use of this site or its information.",
       "These terms may be revised from time to time. Continuing to use the site after a revision means you accept the updated terms."
     ],
     shipping: [
-      "Every order placed with this shop follows one published shipping and returns policy — the rules below are the whole of it, and they apply identically to every product in the catalog.",
+      "Every order placed with this shop follows one published shipping and returns policy — the rules below apply identically to every product in the catalog.",
       "Postage is calculated at checkout from the weight, dimensions and delivery address of the order; the amount shown before payment is the final amount.",
       "After payment, the order is usually dispatched within 2 business days.",
       "Tracked transit usually takes 2 to 7 days depending on the destination, and the tracking link is emailed once the parcel ships.",
-      "If something is not right, a return can be requested within 14 days of delivery. The bottle must be sealed and unused, the refund is issued as store credit, and the customer pays the return shipping. Each batch's Certificate of Analysis is available on request by the batch number printed on the label."
+      "If something is not right, a return can be requested within 14 days of delivery. The bottle must be unused, in its original packaging and resalable, the refund is issued as store credit, and the customer pays the return shipping. Each batch's Certificate of Analysis is available on request by the batch number printed on the label."
     ],
-    faqIntro: "Straight answers to the questions we hear most — about lab reports, the law and delivery. {count} questions in total. Nothing here is medical advice; for health decisions, consult your physician.",
-    productsIndex: "The catalog lists eight hemp-derived oils, each at 9,000mg per bottle, with prices shown to the cent. Every batch has a Certificate of Analysis available on request by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and a 14-day return window applies to sealed, unused products.",
+    faqIntro: "Straight answers to the questions we hear most — about lab reports, the law and delivery. {count} questions in total.",
+    productsIndex: "The catalog lists eight hemp-derived oils, each at 9,000mg per bottle, with prices shown to the cent. Every batch has a Certificate of Analysis available on request by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and a 14-day return window applies to unused, resalable products in the original packaging.",
     locationsIndex: "This shop delivers across the Tucson area and the wider United States. Postage is calculated at checkout, orders are usually dispatched within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
@@ -59,9 +59,9 @@ export const serviceFacts = {
     terms: [
       "Using this website means you agree to the terms below. If you disagree with any of them, please do not use the site.",
       "Content here is informational only. The FDA has not evaluated the statements made on this site, and the products are not intended to diagnose, treat, cure or prevent any disease. Consult a physician before use, particularly if you are pregnant, nursing or on medication.",
-      "Only adults may use this site: you must be 18 years of age or older to browse with an account or place an order.",
+      "Only adults may use this site: you must be 18 years of age or older to use this site or place an order.",
       "Sales take place on external storefronts reached through links on this site. The storefront's own terms, prices and policies apply to the purchase.",
-      "If an order is not suitable, returns are accepted within 14 days of the delivery date. Items must be returned sealed and unused; refunds are issued as store credit and return shipping is paid by the customer.",
+      "If an order is not suitable, returns are accepted within 14 days of the delivery date. Items must be returned unused, in their original packaging and resalable; refunds are issued as store credit and return shipping is paid by the customer.",
       "The site's content — wording, layout, logos, images — is the property of the operator and may not be copied without permission.",
       "The operator accepts no liability for indirect, incidental or consequential damages connected with use of this site or its content.",
       "We may update these terms occasionally; using the site after an update counts as acceptance of the new version."
@@ -71,10 +71,10 @@ export const serviceFacts = {
       "There is no flat shipping rate: postage is computed at checkout from the order's weight, dimensions and destination address, and the figure displayed before you pay is final.",
       "Once payment is confirmed, the parcel is usually dispatched within 2 business days.",
       "Delivery is tracked and normally takes 2 to 7 days in transit; the tracking number is sent by email after dispatch.",
-      "Changed your mind? Request a return within 14 days of the delivery date. The product must be sealed and unused, refunds are paid as store credit, and you cover the return postage. A Certificate of Analysis for any batch is sent on request when you provide the batch number from the label."
+      "Changed your mind? Request a return within 14 days of the delivery date. The product must be in its original packaging, unused and resalable, refunds are paid as store credit, and you cover the return postage. A Certificate of Analysis for any batch is sent on request when you provide the batch number from the label."
     ],
-    faqIntro: "Plain, factual answers to the questions customers ask most often about testing, hemp regulations and shipping — {count} of them. None of it is medical advice; health questions belong with your physician.",
-    productsIndex: "Eight oils, all 9,000mg per bottle, make up the catalog, and every price is listed to the cent. Batch COAs are available on request by batch number. Shipping cost appears at checkout, dispatch is within 2 business days, and returns are accepted within 14 days if the product is sealed and unused.",
+    faqIntro: "Plain, factual answers to the questions customers ask most often about testing, hemp regulations and shipping — {count} of them.",
+    productsIndex: "Eight oils, all 9,000mg per bottle, make up the catalog, and every price is listed to the cent. Batch COAs are available on request by batch number. Shipping cost appears at checkout, dispatch is usually within 2 business days, and returns are accepted within 14 days if the product is in its original packaging, unused and resalable.",
     locationsIndex: "Delivery covers Omaha, its surrounding communities and the rest of the United States. Checkout shows the exact postage, orders usually leave within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
@@ -92,7 +92,7 @@ export const serviceFacts = {
       "Everything on this site is product information, not advice. Statements here have not been evaluated by the FDA, and nothing here is intended to diagnose, treat, cure or prevent a disease. Consult a physician before use, especially if pregnant, nursing or taking medication.",
       "You must be at least 18 years old to use this website or order from it.",
       "Orders are completed on third-party storefronts reached through links on this site; those storefronts' own terms, pricing and policies apply to the purchase.",
-      "Returns are possible within 14 days from delivery. Send items back sealed and unused; the refund is issued as store credit and the return shipping cost is yours.",
+      "Returns are possible within 14 days from delivery. Send items back in their original packaging, unused and resalable; the refund is issued as store credit and the return shipping cost is yours.",
       "All text, design, logos and imagery on the site are owned by the operator and may not be reproduced without permission.",
       "The operator shall not be liable for any indirect, incidental or consequential damages resulting from use of this website or its content.",
       "Terms may change over time; continued use after a change means acceptance of the revised terms."
@@ -102,11 +102,11 @@ export const serviceFacts = {
       "Shipping cost is calculated at checkout based on weight, dimensions and delivery address of the order.",
       "Orders are usually dispatched within 2 business days after payment clears.",
       "Tracked shipping usually takes 2 to 7 days depending on destination, with the tracking link emailed on dispatch.",
-      "Returns must be requested within 14 days of delivery: product sealed and unused, refund as store credit, return postage paid by the customer. Batch Certificates of Analysis are provided on request against the batch number on the bottle."
+      "Returns must be requested within 14 days of delivery: product unused, resalable and in its original packaging, refund as store credit, return postage paid by the customer. Batch Certificates of Analysis are provided on request against the batch number on the bottle."
     ],
-    faqIntro: "{count} questions, answered factually — covering COAs, extraction and spectrum types, hemp law, shipping and returns. This is information, not medical advice; consult your physician for health decisions.",
-    productsIndex: "The full catalog is eight oils at 9,000mg per bottle, priced to the cent. Each batch's COA is available on request by batch number. Postage is calculated at checkout, dispatch happens within 2 business days, and sealed, unused items can be returned within 14 days.",
-    locationsIndex: "We deliver to Kansas City and surrounding areas, and across the United States. Postage is shown at checkout, orders usually dispatch within 2 business days, and tracked transit runs 2 to 7 days."
+    faqIntro: "{count} questions, answered factually — covering COAs, extraction and spectrum types, hemp law, shipping and returns.",
+    productsIndex: "The full catalog is eight oils at 9,000mg per bottle, priced to the cent. Each batch's COA is available on request by batch number. Postage is calculated at checkout, dispatch usually happens within 2 business days, and unused, resalable items in their original packaging can be returned within 14 days.",
+    locationsIndex: "We deliver to Kansas City and surrounding areas, and across the United States. Postage is shown at checkout, orders usually dispatch usually within 2 business days, and tracked transit runs 2 to 7 days."
   },
 
   "louisville": {
@@ -123,7 +123,7 @@ export const serviceFacts = {
       "This website provides information about hemp-derived products only. The FDA has not evaluated statements on this site. Products are not intended to diagnose, treat, cure or prevent disease. Consult a physician before use, especially if you are pregnant, nursing or taking medication.",
       "You must be 18 years of age or older to use this website.",
       "Purchases are completed on third-party storefronts linked from this site; those transactions are governed by the storefront's own terms, pricing and policies.",
-      "Return requests are accepted within 14 days of the delivery date. The item must be sealed and unused, the refund is issued as store credit, and the customer pays return shipping.",
+      "Return requests are accepted within 14 days of the delivery date. The item must be unused, resalable and in its original packaging, the refund is issued as store credit, and the customer pays return shipping.",
       "All content on this site — text, design, logos and imagery — is the property of the operator and may not be reproduced without permission.",
       "The operator shall not be liable for indirect, incidental or consequential damages arising from use of this website or the information presented on it.",
       "We may update these terms from time to time. Continued use after changes constitutes acceptance of the revised terms."
@@ -133,10 +133,10 @@ export const serviceFacts = {
       "Postage is not fixed in advance — it is calculated at checkout from the weight, dimensions and delivery address of your order.",
       "After payment, dispatch usually happens within 2 business days.",
       "In transit, tracked delivery usually takes 2 to 7 days depending on the destination; a tracking link is emailed after shipment.",
-      "Returns: request within 14 days of delivery, product sealed and unused, refund as store credit, return postage paid by the customer. COAs are available on request by the batch number printed on the bottle."
+      "Returns: request within 14 days of delivery, product unused, in its original packaging and resalable, refund as store credit, return postage paid by the customer. COAs are available on request by the batch number printed on the bottle."
     ],
-    faqIntro: "{count} frequently asked questions with direct answers on lab reports, hemp law, delivery and returns. Nothing on this page is medical advice — for health decisions, consult your physician.",
-    productsIndex: "Browse the complete catalog: eight oils, each 9,000mg per bottle, with cent-accurate prices. Batch COAs are available on request by batch number; postage is calculated at checkout, dispatch is within 2 business days, and the return window is 14 days for sealed, unused products.",
+    faqIntro: "{count} frequently asked questions with direct answers on lab reports, hemp law, delivery and returns.",
+    productsIndex: "Browse the complete catalog: eight oils, each 9,000mg per bottle, with cent-accurate prices. Batch COAs are available on request by batch number; postage is calculated at checkout, dispatch is usually within 2 business days, and the return window is 14 days for unused, resalable products in the original packaging.",
     locationsIndex: "Louisville and nearby communities, plus delivery across the United States. Checkout calculates postage, orders are usually dispatched within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
@@ -154,7 +154,7 @@ export const serviceFacts = {
       "This site presents information about hemp-derived products. Statements here have not been evaluated by the FDA. These products are not intended to diagnose, treat, cure or prevent any disease. Consult a physician before use, particularly if you are pregnant, nursing, or taking medication.",
       "Use of this website requires you to be at least 18 years old.",
       "Purchases are completed on third-party storefronts linked from this site. Those transactions are governed by the storefront's own terms, pricing and policies.",
-      "Within 14 days of delivery you may request a return. The product must be sealed and unused, refunds are issued as store credit, and return shipping is paid by the customer.",
+      "Within 14 days of delivery you may request a return. The product must be unused, in its original packaging and resalable, refunds are issued as store credit, and return shipping is paid by the customer.",
       "Everything on this site — text, design, logos and imagery — belongs to the operator and may not be reproduced without permission.",
       "The operator shall not be liable for any indirect, incidental or consequential damages arising from use of this website or the information on it.",
       "These terms may be updated from time to time; continued use after changes constitutes acceptance of the revised terms."
@@ -164,10 +164,10 @@ export const serviceFacts = {
       "Shipping cost is calculated at checkout from the weight, dimensions and delivery address of the order; the amount shown at checkout is the final one.",
       "Orders are usually dispatched within 2 business days after payment.",
       "Tracked transit usually takes 2 to 7 days depending on the destination, and a tracking link is emailed once the order ships.",
-      "To return an order, request it within 14 days of delivery: the product must be sealed and unused, the refund is issued as store credit, and you pay the return postage. A Certificate of Analysis for any batch is available on request by batch number."
+      "To return an order, request it within 14 days of delivery: the product must be in its original packaging, unused and resalable, the refund is issued as store credit, and you pay the return postage. A Certificate of Analysis for any batch is available on request by batch number."
     ],
-    faqIntro: "{count} questions and factual answers about COAs, spectrum types, hemp law, shipping and returns. This page is not medical advice — consult your physician for health decisions.",
-    productsIndex: "The catalog contains eight oils at 9,000mg each, with all prices shown to the cent. COAs for every batch are available on request by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and returns are accepted within 14 days for sealed, unused items.",
+    faqIntro: "{count} questions and factual answers about COAs, spectrum types, hemp law, shipping and returns.",
+    productsIndex: "The catalog contains eight oils at 9,000mg each, with all prices shown to the cent. COAs for every batch are available on request by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and returns are accepted within 14 days for unused and resalable items in their original packaging.",
     locationsIndex: "Delivery covers Colorado Springs and the surrounding area as well as the wider United States. Postage is calculated at checkout, dispatch usually occurs within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
@@ -185,21 +185,21 @@ export const serviceFacts = {
       "The site provides information about hemp-derived products. No statement on this site has been evaluated by the FDA. Products are not meant to diagnose, treat, cure or prevent any disease. Consult a physician before use, especially if pregnant, nursing, or taking medication.",
       "You must be 18 or older to use this website.",
       "Purchases are completed on third-party storefronts linked here; the storefront's own terms, pricing and policies govern those transactions.",
-      "Returns can be requested within 14 days of the delivery date. Items must be sealed and unused, the refund is issued as store credit, and the return shipping is paid by the customer.",
+      "Returns can be requested within 14 days of the delivery date. Items must be in their original packaging, unused and resalable, the refund is issued as store credit, and the return shipping is paid by the customer.",
       "All content on this site — text, design, logos and imagery — belongs to the operator and may not be reproduced without permission.",
       "The operator shall not be liable for indirect, incidental or consequential damages arising from use of this website or its content.",
       "These terms may be updated from time to time. Continued use of the site after changes accepts the revised terms."
     ],
     shipping: [
-      "One shipping and returns policy applies to every order placed here; the paragraphs below are the complete statement of it.",
+      "One shipping and returns policy applies to every order placed here; the paragraphs below set it out.",
       "Postage is calculated at checkout based on the weight, dimensions and delivery address of the order.",
       "Once payment clears, dispatch usually happens within 2 business days.",
       "Tracked delivery usually takes 2 to 7 days depending on destination; the tracking link is emailed when the parcel ships.",
-      "For returns, the request must come within 14 days of delivery. The bottle must be sealed and unused, the refund goes out as store credit, and the customer covers return postage. Batch COAs are sent on request when you quote the batch number on the label."
+      "For returns, the request must come within 14 days of delivery. The bottle must be unused, resalable and in its original packaging, the refund goes out as store credit, and the customer covers return postage. Batch COAs are sent on request when you quote the batch number on the label."
     ],
-    faqIntro: "{count} common questions with factual answers about lab reports, hemp law, shipping and returns. Nothing here is medical advice; health decisions belong with your physician.",
-    productsIndex: "Eight oils, all 9,000mg per bottle, are listed with cent-exact prices. Batch COAs are sent on request by batch number. Postage is computed at checkout, orders dispatch within 2 business days, and sealed, unused products can be returned within 14 days.",
-    locationsIndex: "Tulsa, the surrounding towns and the rest of the United States are covered. Postage appears at checkout, orders usually dispatch within 2 business days, and tracked transit takes 2 to 7 days."
+    faqIntro: "{count} common questions with factual answers about lab reports, hemp law, shipping and returns.",
+    productsIndex: "Eight oils, all 9,000mg per bottle, are listed with cent-exact prices. Batch COAs are sent on request by batch number. Postage is computed at checkout, orders usually dispatch usually within 2 business days, and unused, resalable products in their original packaging can be returned within 14 days.",
+    locationsIndex: "Tulsa, the surrounding towns and the rest of the United States are covered. Postage appears at checkout, orders usually dispatch usually within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
   "raleigh": {
@@ -216,7 +216,7 @@ export const serviceFacts = {
       "This website provides information about hemp-derived products. The FDA has not reviewed the statements on this site. The products are not intended to diagnose, treat, cure or prevent disease. Consult a physician before use, particularly if you are pregnant, nursing or taking medication.",
       "You must be 18 years of age or older to use this website or place an order.",
       "Purchases are finalized on third-party storefronts linked from this site. Those transactions are governed by the storefront's own terms, prices and policies.",
-      "Return requests must be made within 14 days of delivery. The product must be returned sealed and unused, the refund is issued as store credit, and return shipping is paid by the customer.",
+      "Return requests must be made within 14 days of delivery. The product must be returned unused, resalable and in its original packaging, the refund is issued as store credit, and return shipping is paid by the customer.",
       "All material on this site — text, design, logos and imagery — is the operator's property and may not be reproduced without permission.",
       "The operator shall not be liable for any indirect, incidental or consequential damages arising from the use of this website or the information presented on it.",
       "We may revise these terms from time to time. Continued use of the site after changes means acceptance of the revised terms."
@@ -226,11 +226,11 @@ export const serviceFacts = {
       "Shipping cost is calculated at checkout based on the weight, dimensions and delivery address of the order.",
       "Dispatch usually happens within 2 business days after payment.",
       "Tracked transit usually takes 2 to 7 days depending on the destination, and a tracking link is emailed after the order ships.",
-      "Returns must be requested within 14 days of the delivery date: sealed and unused product, store-credit refund, return postage paid by the customer. A Certificate of Analysis is available on request by the batch number on the label."
+      "Returns must be requested within 14 days of the delivery date: unused, resalable product in the original packaging, store-credit refund, return postage paid by the customer. A Certificate of Analysis is available on request by the batch number on the label."
     ],
-    faqIntro: "{count} frequently asked questions, answered from facts — lab reports, hemp regulations, delivery and returns. None of this is medical advice; for health decisions, consult your physician.",
-    productsIndex: "The full catalog is eight oils, each 9,000mg per bottle, with prices listed to the cent. Every batch has a COA available on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and the return window is 14 days for sealed, unused products.",
-    locationsIndex: "Raleigh and surrounding communities are served, with delivery available across the United States. Checkout shows the exact postage, orders usually dispatch within 2 business days, and tracked delivery takes 2 to 7 days."
+    faqIntro: "{count} frequently asked questions, answered from facts — lab reports, hemp regulations, delivery and returns.",
+    productsIndex: "The full catalog is eight oils, each 9,000mg per bottle, with prices listed to the cent. Every batch has a COA available on request by batch number. Postage is calculated at checkout, dispatch is usually within 2 business days, and the return window is 14 days for unused, resalable products in the original packaging.",
+    locationsIndex: "Raleigh and surrounding communities are served, with delivery available across the United States. Checkout shows the exact postage, orders usually dispatch usually within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
   "longbeach": {
@@ -247,7 +247,7 @@ export const serviceFacts = {
       "This site offers information about hemp-derived products. The FDA has not evaluated any statement on this site. Products are not intended to diagnose, treat, cure or prevent a disease. Consult a physician before use, especially if you are pregnant, nursing, or on medication.",
       "You must be 18 or older to browse this website.",
       "Orders are finalized on third-party storefronts reached through our links; the storefront's own terms, pricing and policies govern each transaction.",
-      "If an order is not suitable, request a return within 14 days of delivery. Items must be sealed and unused; refunds are issued as store credit and return shipping is paid by the customer.",
+      "If an order is not suitable, request a return within 14 days of delivery. Items must be unused, in their original packaging and resalable; refunds are issued as store credit and return shipping is paid by the customer.",
       "Text, design, logos and imagery on this site are the operator's property and may not be reproduced without permission.",
       "The operator is not liable for indirect, incidental or consequential damages arising from use of this site or its information.",
       "These terms may be revised occasionally; continued use after a revision accepts the updated terms."
@@ -257,17 +257,17 @@ export const serviceFacts = {
       "There is no fixed postage: it is calculated at checkout from the order's weight, dimensions and delivery address, and the checkout figure is final.",
       "Dispatch usually occurs within 2 business days of payment.",
       "Tracked shipping typically takes 2 to 7 days depending on destination; the tracking link is emailed at dispatch.",
-      "Returns are accepted within 14 days of delivery — product sealed and unused, refund as store credit, return postage on the customer. COAs are provided on request by batch number from the label."
+      "Returns are accepted within 14 days of delivery — product in its original packaging, unused and resalable, refund as store credit, return postage on the customer. COAs are provided on request by batch number from the label."
     ],
-    faqIntro: "{count} questions, answered plainly — lab reports, extraction and spectrum, hemp law, shipping and returns. Information only, not medical advice; consult your physician for health decisions.",
-    productsIndex: "Eight oils at 9,000mg per bottle, all priced to the cent. Batch COAs can be requested by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and the 14-day return window covers sealed, unused products.",
+    faqIntro: "{count} questions, answered plainly — lab reports, extraction and spectrum, hemp law, shipping and returns.",
+    productsIndex: "Eight oils at 9,000mg per bottle, all priced to the cent. Batch COAs can be requested by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and the 14-day return window covers unused and resalable products in their original packaging.",
     locationsIndex: "Long Beach and nearby cities, plus nationwide delivery. Postage is shown at checkout, dispatch is usually within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
   "virginiabeach": {
     privacy: [
       "The information we hold comes in two forms: what you provide directly when contacting us (name, email address, message content), and technical data gathered automatically — IP address, browser type, pages visited.",
-      "We use it to operate and improve the site, respond to inquiries, analyze traffic and comply with legal obligations. We never pass personal information on to buyers.",
+      "We use it to operate and improve the site, respond to inquiries, analyze traffic and comply with legal obligations. We never sell your personal information.",
       "Cookies and third-party analytics may be used here to gauge usage patterns. You may disable cookies in your browser settings; the site will continue to function.",
       "Our links lead to third-party shops where orders are finalized. We are not responsible for those websites' privacy practices; please review their policies before you provide personal or payment details.",
       "Where the law allows, you can ask to access, correct or delete the personal data we hold about you. Reach us to exercise these rights.",
@@ -278,7 +278,7 @@ export const serviceFacts = {
       "This website offers information about hemp-derived products. Statements on this site have not been reviewed by the FDA. Products are not meant to diagnose, treat, cure or prevent disease. Consult a physician before use, especially if you are pregnant, nursing or on medication.",
       "Only users aged 18 or older may use this website.",
       "Purchases are completed on third-party storefronts linked from this site, and the storefront's own terms, pricing and policies govern those transactions.",
-      "A return may be requested within 14 days of the delivery date. The item must be sealed and unused, the refund is issued as store credit, and the customer pays the return shipping.",
+      "A return may be requested within 14 days of the delivery date. The item must be in its original packaging, unused and resalable, the refund is issued as store credit, and the customer pays the return shipping.",
       "The content of this site — text, design, logos and imagery — is the property of the operator and may not be reproduced without permission.",
       "The operator shall not be liable for any indirect, incidental or consequential damages arising from use of this site or the information presented on it.",
       "The terms may be updated from time to time. Staying on the site after changes constitutes acceptance of the revised terms."
@@ -288,11 +288,11 @@ export const serviceFacts = {
       "Postage is calculated at checkout from the weight, dimensions and delivery address of the order.",
       "The order is usually dispatched within 2 business days of payment.",
       "Tracked transit usually runs 2 to 7 days depending on the destination; a tracking link is emailed once the parcel ships.",
-      "Return requests must arrive within 14 days of delivery: sealed, unused product; store-credit refund; return postage paid by the customer. Batch Certificates of Analysis are available on request by batch number."
+      "Return requests must arrive within 14 days of delivery: unused, resalable product in its original packaging; store-credit refund; return postage paid by the customer. Batch Certificates of Analysis are available on request by batch number."
     ],
-    faqIntro: "{count} common questions with factual answers on COAs, hemp law, shipping and returns. Nothing on this page is medical advice — health decisions belong with your physician.",
-    productsIndex: "The catalog lists eight oils, each 9,000mg per bottle, priced to the cent. COAs for each batch are provided on request by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and sealed, unused items can be returned within 14 days.",
-    locationsIndex: "Virginia Beach and the surrounding Hampton Roads area, plus delivery nationwide. Checkout calculates postage, orders usually dispatch within 2 business days, and tracked delivery takes 2 to 7 days."
+    faqIntro: "{count} common questions with factual answers on COAs, hemp law, shipping and returns.",
+    productsIndex: "The catalog lists eight oils, each 9,000mg per bottle, priced to the cent. COAs for each batch are provided on request by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and unused, resalable items in their original packaging can be returned within 14 days.",
+    locationsIndex: "Virginia Beach and the surrounding Hampton Roads area, plus delivery nationwide. Checkout calculates postage, orders usually dispatch usually within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
   "albuquerque": {
@@ -306,10 +306,10 @@ export const serviceFacts = {
     ],
     terms: [
       "Use of this website constitutes agreement to these terms. If you do not accept them, please leave the site.",
-      "This website carries information about hemp-derived products. Statements on this site lack FDA evaluation. Products are not meant to diagnose, treat, cure or prevent a disease. Consult a physician before use, particularly if pregnant, nursing, or taking medication.",
+      "This website carries information about hemp-derived products. These statements have not been evaluated by the Food and Drug Administration. Products are not meant to diagnose, treat, cure or prevent a disease. Consult a physician before use, particularly if pregnant, nursing, or taking medication.",
       "You must be of age 18 or older to use this website.",
       "Buying is completed on third-party storefronts linked from this site. The storefront's own terms, pricing and policies govern those transactions.",
-      "Returns: request within 14 days of delivery, with the product sealed and unused. Refunds are issued as store credit, and the return shipping is paid by the customer.",
+      "Returns: request within 14 days of delivery, with the product unused, resalable and in its original packaging. Refunds are issued as store credit, and the return shipping is paid by the customer.",
       "All content on this site — text, design, logos and imagery — is the property of the operator and may not be copied without permission.",
       "The operator shall not be liable for indirect, incidental or consequential damages arising from the use of this website or the information on it.",
       "These terms may change from time to time. Continued use after changes means acceptance of the revised terms."
@@ -319,11 +319,11 @@ export const serviceFacts = {
       "The shipping cost is calculated at checkout from the weight, dimensions and delivery address of the order.",
       "Once payment is confirmed, dispatch usually happens within 2 business days.",
       "Tracked delivery usually takes 2 to 7 days depending on the destination, and the tracking link is emailed after shipment.",
-      "Returns must be requested within 14 days of the delivery date — sealed and unused product, store-credit refund, return postage paid by the customer. A Certificate of Analysis for any batch is available on request by the batch number printed on the label."
+      "Returns must be requested within 14 days of the delivery date — unused, resalable product in the original packaging, store-credit refund, return postage paid by the customer. A Certificate of Analysis for any batch is available on request by the batch number printed on the label."
     ],
-    faqIntro: "{count} questions answered from documents and facts — COAs, hemp law, delivery and returns. Not medical advice; for health decisions, consult your physician.",
-    productsIndex: "Eight oils, all at 9,000mg per bottle, with every price shown to the cent. Batch COAs can be obtained on request by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and the return window is 14 days for sealed, unused products.",
-    locationsIndex: "Albuquerque and surrounding communities are served, with delivery across the United States. Postage is calculated at checkout, orders usually dispatch within 2 business days, and tracked transit takes 2 to 7 days."
+    faqIntro: "{count} questions answered from documents and facts — COAs, hemp law, delivery and returns.",
+    productsIndex: "Eight oils, all at 9,000mg per bottle, with every price shown to the cent. Batch COAs can be obtained on request by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and the return window is 14 days for unused, resalable products in the original packaging.",
+    locationsIndex: "Albuquerque and surrounding communities are served, with delivery across the United States. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
   "sacramento": {
@@ -337,23 +337,23 @@ export const serviceFacts = {
     ],
     terms: [
       "By accessing this site you agree to these terms. If you disagree, please leave the site.",
-      "This site publishes product information, benchmarks and batch documentation as data, not guidance. Statements here have not been evaluated by the FDA; nothing here diagnoses, treats, cures or prevents any disease. Consult a physician before use, particularly if pregnant, nursing, or on medication.",
+      "This site provides information about hemp-derived products. Statements here have not been evaluated by the FDA; nothing here diagnoses, treats, cures or prevents any disease. Consult a physician before use, particularly if pregnant, nursing, or on medication.",
       "You must be at least 18 years old to use this site or place an order.",
       "Orders are placed on third-party storefronts linked from this site. Each transaction is governed by the storefront's own terms, pricing and policies.",
-      "Returns are accepted within 14 days of the delivery date. The bottle must be sealed and unused, the refund is issued as store credit, and the customer pays the return postage.",
+      "Returns are accepted within 14 days of the delivery date. The bottle must be unused, in its original packaging and resalable, the refund is issued as store credit, and the customer pays the return postage.",
       "Everything published on this site — text, design, logos and imagery — is the operator's property and may not be reproduced without permission.",
       "The operator shall not be liable for indirect, incidental or consequential damages arising from use of this website or its information.",
       "We may revise these terms occasionally. Continued use of the site after a change constitutes acceptance of the revised terms."
     ],
     shipping: [
-      "The supplier's published shipping and returns policy is the source of truth for every order; the rules below restate it in full and apply to every product on this site.",
+      "The shipping and returns rules below apply to every product on this site.",
       "Postage is calculated at checkout from the weight, dimensions and delivery address of the order — the amount shown there before payment is the final one.",
       "After payment, the order usually ships within 2 business days.",
       "Tracked transit usually takes 2 to 7 days depending on the destination, with the tracking link emailed at shipment.",
-      "Returns must be requested within 14 days of delivery: sealed and unused product, refund issued as store credit, return postage paid by the customer. Each batch's Certificate of Analysis is provided on request by the batch number on the bottle."
+      "Returns must be requested within 14 days of delivery: unused and resalable product in its original packaging, refund issued as store credit, return postage paid by the customer. Each batch's Certificate of Analysis is provided on request by the batch number on the bottle."
     ],
-    faqIntro: "{count} questions, answered the way we price — from documents and measured numbers, not slogans. Nothing here is medical advice; health questions belong with your physician.",
-    productsIndex: "Eight oils at 9,000mg per bottle, prices listed to the cent. Every batch has a third-party COA available on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and sealed, unused products can be returned within 14 days.",
+    faqIntro: "{count} questions, answered the way we price — from documents and measured numbers, not slogans.",
+    productsIndex: "Eight oils at 9,000mg per bottle, prices listed to the cent. Every batch has a third-party COA available on request by batch number. Postage is calculated at checkout, dispatch is usually within 2 business days, and unused and resalable products in their original packaging can be returned within 14 days.",
     locationsIndex: "Sacramento and the surrounding region, plus delivery across the United States. Postage is calculated at checkout, orders are usually dispatched within 2 business days, and tracked delivery takes 2 to 7 days."
   },
 
@@ -371,20 +371,20 @@ export const serviceFacts = {
       "This website carries product information about hemp-derived products. The FDA has not evaluated the statements on this site. Products are not intended to diagnose, treat, cure or prevent an illness. Consult a physician before use, especially if pregnant, nursing or on medication.",
       "You must be at least 18 to use this website.",
       "Purchases are completed on third-party storefronts reached through this site; the storefront's own terms, pricing and policies apply.",
-      "Return requests are accepted within 14 days of delivery. The product must be sealed and unused, refunds are issued as store credit, and the return shipping is paid by the customer.",
+      "Return requests are accepted within 14 days of delivery. The product must be in its original packaging, unused and resalable, refunds are issued as store credit, and the return shipping is paid by the customer.",
       "Everything on this site — text, design, logos and imagery — is the operator's property and may not be reproduced without permission.",
       "The operator shall not be liable for any indirect, incidental or consequential damages arising from use of this site or its content.",
       "The terms on this site may be revised from time to time. Continued use of the site after changes means the revised terms apply."
     ],
     shipping: [
-      "One published shipping and returns policy governs every order placed with this shop; the paragraphs below are the full statement of it.",
+      "One published shipping and returns policy governs every order placed with this shop; the paragraphs below set it out.",
       "Postage is computed at checkout from the weight, dimensions and delivery address of the order.",
-      "Usually the order is dispatched within 2 business days after payment.",
+      "Usually the order is usually dispatched within 2 business days after payment.",
       "In transit the parcel is tracked and usually takes 2 to 7 days depending on the destination; the tracking link is emailed after shipment.",
-      "To return: request within 14 days of the delivery date, product sealed and unused, refund as store credit, return postage paid by the customer. Batch COAs are available on request by the batch number on the label."
+      "To return: request within 14 days of the delivery date, product unused, resalable and in its original packaging, refund as store credit, return postage paid by the customer. Batch COAs are available on request by the batch number on the label."
     ],
-    faqIntro: "{count} frequently asked questions with factual answers about lab reports, hemp law, shipping and returns. Nothing here is medical advice — for health decisions, consult your physician.",
-    productsIndex: "The catalog is eight oils, each 9,000mg per bottle, with cent-exact prices. COAs for each batch can be requested by batch number. Postage is calculated at checkout, orders dispatch within 2 business days, and sealed, unused products qualify for the 14-day return window.",
+    faqIntro: "{count} frequently asked questions with factual answers about lab reports, hemp law, shipping and returns.",
+    productsIndex: "The catalog is eight oils, each 9,000mg per bottle, with cent-exact prices. COAs for each batch can be requested by batch number. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and unused, resalable products in their original packaging qualify for the 14-day return window.",
     locationsIndex: "Fresno and nearby cities, plus nationwide delivery. Postage is calculated at checkout, orders usually ship within 2 business days, and tracked transit takes 2 to 7 days."
   },
 
@@ -402,7 +402,7 @@ export const serviceFacts = {
       "This site provides information about hemp-derived products. The FDA has not evaluated any statements on this site. Products are not intended to diagnose, treat, cure or prevent any illness. Consult a physician before use, particularly if pregnant, nursing or on medication.",
       "You must be 18 years of age or older to use this site.",
       "Purchases are completed on third-party storefronts linked from this site, governed by the storefront's own terms, pricing and policies.",
-      "A return can be requested within 14 days of the delivery date. The product must be sealed and unused, the refund is issued as store credit, and the customer pays the return shipping.",
+      "A return can be requested within 14 days of the delivery date. The product must be unused, resalable and in its original packaging, the refund is issued as store credit, and the customer pays the return shipping.",
       "The site's content — text, design, logos and imagery — is the operator's property and may not be reproduced without permission.",
       "The operator shall not be liable for indirect, incidental or consequential damages arising from use of this site or the information presented on it.",
       "We may update the terms from time to time. Remaining on the site after changes constitutes acceptance of the revised terms."
@@ -412,11 +412,11 @@ export const serviceFacts = {
       "Shipping cost is computed at checkout based on the weight, dimensions and delivery address of the order.",
       "Dispatch usually occurs within 2 business days after payment.",
       "Tracked delivery usually takes 2 to 7 days depending on the destination; a tracking link is emailed once the order ships.",
-      "Returns: request within 14 days of delivery with the product sealed and unused; refund as store credit; return postage paid by the customer. Certificates of Analysis are available on request by batch number."
+      "Returns: request within 14 days of delivery with the product unused, in its original packaging and resalable; refund as store credit; return postage paid by the customer. Certificates of Analysis are available on request by batch number."
     ],
-    faqIntro: "{count} questions, answered factually — COAs, hemp regulations, shipping and returns. This is not medical advice; for health decisions, consult your physician.",
-    productsIndex: "Eight oils at 9,000mg per bottle, all prices shown to the cent. COAs for any batch are sent on request by batch number. Postage is calculated at checkout, dispatch is within 2 business days, and the 14-day return window applies to sealed, unused products.",
-    locationsIndex: "The Sacto area and surrounding communities, plus delivery across the United States. Postage is calculated at checkout, orders usually dispatch within 2 business days, and tracked delivery takes 2 to 7 days."
+    faqIntro: "{count} questions, answered factually — COAs, hemp regulations, shipping and returns.",
+    productsIndex: "Eight oils at 9,000mg per bottle, all prices shown to the cent. COAs for any batch are sent on request by batch number. Postage is calculated at checkout, dispatch is usually within 2 business days, and the 14-day return window applies to unused, resalable products in the original packaging.",
+    locationsIndex: "The Sacto area and surrounding communities, plus delivery across the United States. Postage is calculated at checkout, orders usually dispatch usually within 2 business days, and tracked delivery takes 2 to 7 days."
   }
 };
 
@@ -424,13 +424,14 @@ export const serviceFacts = {
 // recheck6: scrub the canonical shared clauses (FDA/returns/COA/shipping) so each
 // site renders its own unique wording from ct-phrases.js.
 import { scrubText } from './ct-phrases.js';
+import { returnTerms } from './ct-terms.js';
 const scrSvc = (o, key) => ({
   ...o,
   privacy: (o.privacy || []).map((p) => scrubText(p, key)),
-  terms: (o.terms || []).map((p) => scrubText(p, key)),
-  shipping: (o.shipping || []).map((p) => scrubText(p, key)),
+  terms: (o.terms || []).map((p) => scrubText(/\breturn/i.test(p) && /14|fourteen/i.test(p) ? `${p} ${returnTerms(key)}` : p, key)),
+  shipping: [...(o.shipping || []), returnTerms(key)].map((p) => scrubText(p, key)),
   faqIntro: scrubText(o.faqIntro, key),
-  productsIndex: scrubText(o.productsIndex, key),
-  locationsIndex: scrubText(o.locationsIndex, key),
+  productsIndex: scrubText(`${o.productsIndex} ${returnTerms(key)}`, key),
+  locationsIndex: scrubText(/\breturn/i.test(o.locationsIndex || '') ? `${o.locationsIndex} ${returnTerms(key)}` : o.locationsIndex, key),
 });
 export const serviceFor = (key) => scrSvc(serviceFacts[key] || serviceFacts.tucson, key || 'default');

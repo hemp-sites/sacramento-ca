@@ -8,14 +8,14 @@ export const dist = {
   "broken-arrow-ok": [
     {
       h2: "Broken Arrow in three ZIP codes",
-      p: "Broken Arrow is a city in Tulsa County, Oklahoma, spread across the ZIP codes 74012, 74013 and 74014. It sits directly southeast of Tulsa and ranks among the largest suburbs in the metropolitan area. Two major routes meet inside the city: State Highway 51, the Broken Arrow Expressway, and the Creek Turnpike, which carries the State Highway 364 designation, with the junction of the two sitting inside the city limits. Both routes carry the daily flow between the suburb and the city.",
+      p: "Broken Arrow is a city in Tulsa County, Oklahoma, spread across the ZIP codes 74012 and 74014. It sits directly southeast of Tulsa and ranks among the largest suburbs in the metropolitan area. Two major routes meet inside the city: State Highway 51, the Broken Arrow Expressway, and the Creek Turnpike, which carries the State Highway 364 designation, with the junction of the two sitting inside the city limits. Both routes carry the daily flow between the suburb and the city.",
     },
     {
       h2: "The commute corridor toward the city",
       p: "The trip from this southeast suburb into downtown Tulsa runs along the Broken Arrow Expressway, the local name for State Highway 51, and on an ordinary day the drive is a straight westbound run. The Creek Turnpike offers a second option, looping around the southern edge of the metro before connecting with other approach routes into the city. Either way, the distance stays short enough for a single errand trip in either direction without much planning.",
     },
     {
-      h2: "Getting a parcel to a 74012, 74013 or 74014 address",
+      h2: "Getting a parcel to a 74012 or 74014 address",
       p: "Delivery works by mail to any street address inside the three ZIP codes that cover the city. Checkout calculates the postage from the weight of the order, the dimensions of the package and the delivery address, so the total appears before payment is made. Dispatch usually happens within 2 business days, and the parcel then spends 2 to 7 days in transit with a tracking number attached from the moment it leaves the facility and a link sent by email.",
     },
     {
@@ -32,11 +32,11 @@ export const dist = {
     },
     {
       h2: "The batch number printed on every label",
-      p: "Each bottle carries a batch number printed on its label, and that number is the key to the paperwork behind it. Quote the number to support by email and the matching Certificate of Analysis comes back on request, before ordering or after delivery. The report opens with an HPLC potency panel listing the measured cannabinoid values for that batch, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. One report covers one batch, and one batch number ties them together.",
+      p: "Each bottle carries a batch number printed on its label, and that number is the key to the paperwork behind it. Quote the number to support by email and the matching Certificate of Analysis comes back on request. The report opens with an HPLC potency panel listing the measured cannabinoid values for that batch, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. One report covers one batch, and one batch number ties them together.",
     },
     {
       h2: "Fourteen days to change your mind",
-      p: "Returns run on a 14-day window counted from the delivery date recorded for the parcel. A bottle that comes back must be sealed and unused; store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Those three conditions are the complete policy. Store credit from a Broken Arrow return can be spent on any of the eight oils, in either carrier format, at the same printed price as a fresh order.",
+      p: "Returns run on a 14-day window counted from the delivery date recorded for the parcel. A bottle that comes back must be unused, resalable and in its original packaging; store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Damaged or defective items fall under a separate 90-day warranty. Store credit from a Broken Arrow return can be spent on any of the eight oils, in either carrier format, at the same printed price as a fresh order.",
     },
   ],
 
@@ -71,7 +71,7 @@ export const dist = {
     },
     {
       h2: "How a send-back works here",
-      p: "The return window spans 14 days, counted from the recorded delivery date. To use it, the bottle has to come back sealed and unused, the refund lands as store credit, and the customer pays the postage to ship it. No other conditions apply to the process. A Jenks customer who returns one bottle can put the credit toward a different compound, a different carrier format or any other oil on the shelf at the price printed on the card.",
+      p: "The return window spans 14 days, counted from the recorded delivery date. To use it, the bottle has to come back in its original packaging, unused and resalable, the refund lands as store credit, and the customer pays the postage to ship it. Damaged or defective items are a separate matter, covered by a 90-day warranty. A Jenks customer who returns one bottle can put the credit toward a different compound, a different carrier format or any other oil on the shelf at the price printed on the card.",
     },
   ],
 
@@ -102,11 +102,11 @@ export const dist = {
     },
     {
       h2: "Paperwork on request, matched to the label",
-      p: "Every bottle leaves the facility with a batch number printed on the label, and every batch number has a Certificate of Analysis behind it. The report is available on request by email — before ordering or after the parcel has been delivered. It carries the HPLC potency panel with the measured cannabinoid values for that batch, plus the screens for heavy metals, mycotoxins, pesticides and residual solvents, so the paperwork answers for the specific bottle shipped to a 74066 address.",
+      p: "Every bottle leaves the facility with a batch number printed on the label, and every batch number has a Certificate of Analysis behind it. The report is available on request by email. It carries the HPLC potency panel with the measured cannabinoid values for that batch, plus the screens for heavy metals, mycotoxins, pesticides and residual solvents, so the paperwork answers for the specific bottle shipped to a 74066 address.",
     },
     {
       h2: "Credit, not complications, on a return",
-      p: "A bottle shipped to Sapulpa can be returned within 14 days of the delivery date. The conditions are fixed and short for every customer: the product must be sealed and unused, the refund arrives as store credit, and the customer pays the return postage. The credit applies to anything in the eight-oil catalog, so a return here simply moves the balance from one bottle to the next at the printed price on the card.",
+      p: "A bottle shipped to Sapulpa can be returned within 14 days of the delivery date. The conditions are fixed and short for every customer: the product must be unused, in its original packaging and resalable, the refund arrives as store credit, and the customer pays the return postage. The credit applies to anything in the eight-oil catalog, so a return here simply moves the balance from one bottle to the next at the printed price on the card.",
     },
   ],
 
@@ -137,11 +137,11 @@ export const dist = {
     },
     {
       h2: "From label number to lab report",
-      p: "The batch number printed on an Owasso bottle matches one Certificate of Analysis on file. Customers quote that number by email and receive the report on request, either before checkout or after delivery, whichever point suits them. The report contains the measured cannabinoid values for the batch in its HPLC potency panel, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service is identical for every bottle and every covered address.",
+      p: "The batch number printed on an Owasso bottle matches one Certificate of Analysis on file. Customers quote that number by email and receive the report on request, whichever point suits them. The report contains the measured cannabinoid values for the batch in its HPLC potency panel, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service is identical for every bottle and every covered address.",
     },
     {
       h2: "The return policy, stated once",
-      p: "Returns from Owasso follow the same rulebook as returns from anywhere else in the delivery area. The window is 14 days from the delivery date; the bottle must be sealed and unused; the refund arrives as store credit; the customer pays the return postage. Those four points are the entire policy, with no local variations or hidden clauses attached. Credit from a returned bottle can be applied to any of the eight oils in either format.",
+      p: "Returns from Owasso follow the same rulebook as returns from anywhere else in the delivery area. The window is 14 days from the delivery date; the bottle must be unused, resalable and in its original packaging; the refund arrives as store credit; the customer pays the return postage. A separate 90-day warranty applies to damaged or defective items. Credit from a returned bottle can be applied to any of the eight oils in either format.",
     },
   ],
 
@@ -172,11 +172,11 @@ export const dist = {
     },
     {
       h2: "Documentation keyed to a batch number",
-      p: "Each bottle shipped to a Bixby address carries a batch number on its label, and that number opens the file behind it. Support sends the matching Certificate of Analysis on request, before or after the sale, whenever the number is quoted by email. The report prints the HPLC potency panel — the measured cannabinoid values for that specific batch — and then the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same document.",
+      p: "Each bottle shipped to a Bixby address carries a batch number on its label, and that number opens the file behind it. Support sends the matching Certificate of Analysis on request, whenever the number is quoted by email. The report prints the HPLC potency panel — the measured cannabinoid values for that specific batch — and then the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same document.",
     },
     {
       h2: "Returning a bottle: the short version",
-      p: "The return window runs 14 days from the recorded delivery date. A Bixby customer sends a bottle back sealed and unused; the refund is issued as store credit; the return postage is paid by the customer. That is the whole procedure, stated in full. The credit carries no restriction to a product line and can be put toward any of the eight oils, in either the MCT or the liposomal format, at the price printed on the card.",
+      p: "The return window runs 14 days from the recorded delivery date. A Bixby customer sends a bottle back in its original packaging, unused and resalable; the refund is issued as store credit; the return postage is paid by the customer. Damaged or defective items have a separate 90-day warranty. The credit carries no restriction to a product line and can be put toward any of the eight oils, in either the MCT or the liposomal format, at the price printed on the card.",
     },
   ],
 
@@ -207,11 +207,11 @@ export const dist = {
     },
     {
       h2: "Asking for the lab report",
-      p: "Every label carries a batch number, and every batch number corresponds to a Certificate of Analysis kept on file. A Sand Springs customer emails that number to support and receives the report on request, at any point before or after the purchase. The document lists the HPLC potency panel with the measured cannabinoid values for the batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents, all printed together in one single report.",
+      p: "Every label carries a batch number, and every batch number corresponds to a Certificate of Analysis kept on file. A Sand Springs customer emails that number to support and receives the report on request. The document lists the HPLC potency panel with the measured cannabinoid values for the batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents, all printed together in one single report.",
     },
     {
       h2: "Store credit after a send-back",
-      p: "Returns work on a 14-day window counted from the delivery date. The bottle must come back sealed and unused, the refund returns as store credit, with return postage on the customer's side — three conditions with nothing hidden behind them and no local exceptions for this address. A Sand Springs return produces credit that spends on any of the eight oils in the catalog, in either carrier format, at the same printed price as a fresh order.",
+      p: "Returns work on a 14-day window counted from the delivery date. The bottle must come back unused, in its original packaging and resalable, the refund returns as store credit, with return postage on the customer's side. A Sand Springs return produces credit that spends on any of the eight oils in the catalog, in either carrier format, at the same printed price as a fresh order.",
     },
   ],
 
@@ -242,18 +242,18 @@ export const dist = {
     },
     {
       h2: "The report behind the batch number",
-      p: "Each bottle carries a batch number printed on the label, and the matching Certificate of Analysis is available on request. A Catoosa customer emails the number to support — before ordering or after delivery — and receives the report in return. It opens with the HPLC potency panel showing the measured cannabinoid values for that batch and continues through the screens for heavy metals, mycotoxins, pesticides and residual solvents, one report per batch, matched to the bottle.",
+      p: "Each bottle carries a batch number printed on the label, and the matching Certificate of Analysis is available on request. A Catoosa customer emails the number to support and receives the report in return. It opens with the HPLC potency panel showing the measured cannabinoid values for that batch and continues through the screens for heavy metals, mycotoxins, pesticides and residual solvents, one report per batch, matched to the bottle.",
     },
     {
       h2: "If the bottle needs to go back",
-      p: "The return window for a Catoosa order is 14 days from the delivery date. The bottle must be returned sealed and unused, the refund comes through as store credit, with the customer covering return postage. There are no further steps, local exceptions or category-specific clauses in the policy. The credit can be spent on any of the eight oils in either carrier format, and the printed price on the next card is the figure the credit applies to.",
+      p: "The return window for a Catoosa order is 14 days from the delivery date. The bottle must be returned unused, resalable and in its original packaging, the refund comes through as store credit, with the customer covering return postage. There are no further steps, local exceptions or category-specific clauses in the policy. The credit can be spent on any of the eight oils in either carrier format, and the printed price on the next card is the figure the credit applies to.",
     },
   ],
 
   "claremore-ok": [
     {
       h2: "Claremore, seat of Rogers County",
-      p: "Claremore is the county seat of Rogers County, Oklahoma, served by ZIP code 74017. The Will Rogers Turnpike, carrying the Interstate 44 designation, passes directly through the city itself, junctioning with State Highway 20 and passing over State Highway 88 without a direct connection between the two roads. The Will Rogers Memorial museum stands in the city, tied to the Oklahoma figure whose name the turnpike carries on its route toward the Missouri state line.",
+      p: "Claremore is the county seat of Rogers County, Oklahoma, served by ZIP code 74017. The Will Rogers Turnpike, carrying the Interstate 44 designation, passes through the city, meeting State Highway 20. The Will Rogers Memorial museum stands in the city, tied to the Oklahoma figure whose name the turnpike carries on its route toward the Missouri state line.",
     },
     {
       h2: "The turnpike southwest to the metro",
@@ -277,11 +277,11 @@ export const dist = {
     },
     {
       h2: "Batch numbers and their paperwork",
-      p: "A batch number printed on a Claremore bottle matches a single Certificate of Analysis on file. Support sends that report on request, quoted by number, before checkout or after delivery — whichever moment the customer chooses. The report contains the HPLC potency panel listing the measured cannabinoid values for the batch, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. The document describes the specific batch, which is what ties it to the specific bottle in hand.",
+      p: "A batch number printed on a Claremore bottle matches a single Certificate of Analysis on file. Support sends that report on request, quoted by number — whichever moment the customer chooses. The report contains the HPLC potency panel listing the measured cannabinoid values for the batch, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. The document describes the specific batch, which is what ties it to the specific bottle in hand.",
     },
     {
       h2: "A 14-day window, applied simply",
-      p: "Returns from Claremore follow the standard terms without a local clause in sight. The window covers 14 days from the delivery date. The bottle must come back sealed and unused, store credit is the refund form, and the customer pays to ship it back. Those four sentences are the whole policy, and the credit they produce can be applied to any bottle on the shelf — either carrier format, any compound, at the printed price.",
+      p: "Returns from Claremore follow the standard terms without a local clause in sight. The window covers 14 days from the delivery date. The bottle must come back in its original packaging, unused and resalable, store credit is the refund form, and the customer pays to ship it back. The 90-day warranty separately covers items that arrive damaged or prove defective.",
     },
   ],
 
@@ -312,11 +312,11 @@ export const dist = {
     },
     {
       h2: "What the batch number unlocks",
-      p: "Each Collinsville bottle carries a batch number on its label, and each number corresponds to a Certificate of Analysis on file. Email the number to support and the report comes back on request — before ordering or after the parcel has arrived, whichever suits. The report prints the HPLC potency panel with the measured cannabinoid values for that batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same single document.",
+      p: "Each Collinsville bottle carries a batch number on its label, and each number corresponds to a Certificate of Analysis on file. Email the number to support and the report comes back on request. The report prints the HPLC potency panel with the measured cannabinoid values for that batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same single document.",
     },
     {
-      h2: "Sealed returns, credited in full",
-      p: "A bottle delivered to a Collinsville address can go back within 14 days of the delivery date. The conditions are the standard ones: the product must be sealed and unused, the refund comes through as store credit, with the customer covering return postage. The policy reads the same here as everywhere else in the delivery area, with no distance clause attached. Credit from the return applies to any of the eight oils, in either carrier format.",
+      h2: "Returns credited to the account",
+      p: "A bottle delivered to a Collinsville address can go back within 14 days of the delivery date. The conditions are the standard ones: the product must be unused, in its original packaging and resalable, the refund comes through as store credit, with the customer covering return postage. The policy reads the same here as everywhere else in the delivery area, with no distance clause attached. Credit from the return applies to any of the eight oils, in either carrier format.",
     },
   ],
 
@@ -327,7 +327,7 @@ export const dist = {
     },
     {
       h2: "Northwest of the city, one road south",
-      p: "Skiatook sits roughly 20 miles north and west of Tulsa, and State Highway 11 is the road that closes the distance, running from the town south toward the city. The junction with State Highway 20 inside the town itself adds the east-west connection, and the lake four miles to the west marks the opposite direction of travel. The drive to the metro is a single-corridor trip that fits comfortably inside an ordinary daily errand schedule.",
+      p: "Skiatook sits roughly 20 miles north of Tulsa, and State Highway 11 is the road that closes the distance, running from the town south toward the city. The junction with State Highway 20 inside the town itself adds the east-west connection, and the lake four miles to the west marks the opposite direction of travel. The drive to the metro is a single-corridor trip that fits comfortably inside an ordinary daily errand schedule.",
     },
     {
       h2: "Delivery to an address in 74070",
@@ -350,8 +350,8 @@ export const dist = {
       p: "The batch number printed on a Skiatook bottle matches one Certificate of Analysis on file. Quoting that number by email brings the report on request, whether the bottle was ordered the day before or delivered months earlier. The report opens with the HPLC potency panel — the measured cannabinoid values for the batch — and continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same document, matched to that batch alone.",
     },
     {
-      h2: "The return terms, without fine print",
-      p: "Returns from Skiatook run on the standard schedule shared by every covered community. The window is 14 days from the recorded delivery date, the bottle must come back sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. Nothing about the town adds a local condition to those points. The credit spends on any of the eight oils in either format, at the price printed on the product card itself.",
+      h2: "The return terms",
+      p: "Returns from Skiatook run on the standard schedule shared by every covered community. The window is 14 days from the recorded delivery date, the bottle must come back unused, resalable and in its original packaging, the refund goes out as store credit, and the return postage is paid by the customer. Nothing about the town adds a local condition to those points. The credit spends on any of the eight oils in either format, at the price printed on the product card itself.",
     },
   ],
 
@@ -382,11 +382,11 @@ export const dist = {
     },
     {
       h2: "Certificate of Analysis, by email",
-      p: "Every bottle shipped to Glenpool carries a batch number, and the report behind that number is available on request. Support emails the Certificate of Analysis — before checkout or after delivery — whenever a customer quotes the batch number printed on the label. The document carries the HPLC potency panel with the measured cannabinoid values for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents, all printed in the same report.",
+      p: "Every bottle shipped to Glenpool carries a batch number, and the report behind that number is available on request. Support emails the Certificate of Analysis whenever a customer quotes the batch number printed on the label. The document carries the HPLC potency panel with the measured cannabinoid values for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents, all printed in the same report.",
     },
     {
       h2: "The standard send-back procedure",
-      p: "A Glenpool return follows the published terms exactly, with no local variation attached. The window runs 14 days from the recorded delivery date. A bottle that goes back must be sealed and unused. The refund arrives as store credit, and the return postage is paid by the customer. Those conditions apply to every compound and both carriers alike, and the credit can be spent on any of the eight oils at the printed price when the next order is placed.",
+      p: "A Glenpool return follows the published terms exactly, with no local variation attached. The window runs 14 days from the recorded delivery date. A bottle that goes back must be in its original packaging, unused and resalable. The refund arrives as store credit, and the return postage is paid by the customer. Those conditions apply to every compound and both carriers alike, and the credit can be spent on any of the eight oils at the printed price when the next order is placed.",
     },
   ],
 
@@ -417,11 +417,11 @@ export const dist = {
     },
     {
       h2: "The report behind the label",
-      p: "Each bottle shipped to Coweta carries a batch number on its label, and each number corresponds to one Certificate of Analysis on file. The report is sent on request by email, before ordering or after delivery, whenever the number is quoted to support. It lists the HPLC potency panel — the measured cannabinoid values for that batch — and continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same document.",
+      p: "Each bottle shipped to Coweta carries a batch number on its label, and each number corresponds to one Certificate of Analysis on file. The report is sent on request by email, whenever the number is quoted to support. It lists the HPLC potency panel — the measured cannabinoid values for that batch — and continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same document.",
     },
     {
       h2: "Returns on the standard terms",
-      p: "A Coweta return runs on the 14-day window counted from the delivery date, under conditions that match the policy everywhere else. The bottle must return sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. There is no local exception for the distance southeast of the city, and none is needed. The credit applies to any of the eight oils, in either carrier format, at the printed price.",
+      p: "A Coweta return runs on the 14-day window counted from the delivery date, under conditions that match the policy everywhere else. The bottle must return unused, in its original packaging and resalable, the refund goes out as store credit, and the return postage is paid by the customer. There is no local exception for the distance southeast of the city, and none is needed. The credit applies to any of the eight oils, in either carrier format, at the printed price.",
     },
   ],
 
@@ -452,11 +452,11 @@ export const dist = {
     },
     {
       h2: "Batch documentation, on request",
-      p: "Every bottle sent to Mannford carries a batch number printed on the label, and that number matches a Certificate of Analysis kept on file. Email the number to support and the report is sent on request, before ordering or after delivery, at whichever point in time the customer chooses. It contains the full HPLC potency panel listing the measured cannabinoid values for the batch, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents.",
+      p: "Every bottle sent to Mannford carries a batch number printed on the label, and that number matches a Certificate of Analysis kept on file. Email the number to support and the report is sent on request, at whichever point in time the customer chooses. It contains the full HPLC potency panel listing the measured cannabinoid values for the batch, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents.",
     },
     {
       h2: "The 14-day rule for send-backs",
-      p: "Returns from Mannford follow the standard window: 14 days from the delivery date, counted on the recorded delivery itself. The bottle must come back sealed and unused, store credit is the refund form, and the customer pays to ship it back. Those terms apply to every compound and to both carriers alike, with nothing added for the distance west of the city. The credit applies to any of the eight oils at the printed card price.",
+      p: "Returns from Mannford follow the standard window: 14 days from the delivery date, counted on the recorded delivery itself. The bottle must come back unused, resalable and in its original packaging, store credit is the refund form, and the customer pays to ship it back. Those terms apply to every compound and to both carriers alike, with nothing added for the distance west of the city. The credit applies to any of the eight oils at the printed card price.",
     },
   ],
 
@@ -491,7 +491,7 @@ export const dist = {
     },
     {
       h2: "Returns from Sperry, same as anywhere",
-      p: "The return terms for Sperry match the terms applied everywhere in the delivery area, with no local exceptions of any kind. The window lasts 14 days from the delivery date; the bottle must be sealed and unused; the refund is issued as store credit; the customer pays the return postage. There is no distance clause and no special condition. The credit applies to any of the eight oils, in either carrier format, at the printed price.",
+      p: "The return terms for Sperry match the terms applied everywhere in the delivery area, with no local exceptions of any kind. The window lasts 14 days from the delivery date; the bottle must be in its original packaging, unused and resalable; the refund is issued as store credit; the customer pays the return postage. There is no distance clause and no special condition. The credit applies to any of the eight oils, in either carrier format, at the printed price.",
     },
   ],
 
@@ -522,11 +522,11 @@ export const dist = {
     },
     {
       h2: "Quoting a batch number by email",
-      p: "Each Kiefer bottle carries a batch number on the label, and that number is the request key for its Certificate of Analysis. Email support with the number — before ordering or after delivery — and the report is sent on request. The document prints the HPLC potency panel with the measured cannabinoid values for the batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents, all keyed to that batch and no other.",
+      p: "Each Kiefer bottle carries a batch number on the label, and that number is the request key for its Certificate of Analysis. Email support with the number and the report is sent on request. The document prints the HPLC potency panel with the measured cannabinoid values for the batch, then the screens for heavy metals, mycotoxins, pesticides and residual solvents, all keyed to that batch and no other.",
     },
     {
       h2: "The send-back terms for this town",
-      p: "Kiefer returns follow the same schedule as returns across the whole delivery area, and the terms are four sentences long. The window is 14 days from the delivery date; the product must be sealed and unused; the refund lands as store credit; the customer pays the return postage. Nothing in the policy varies by town or by compound. Credit from a returned bottle applies to any of the eight oils, in either carrier format, at the printed price.",
+      p: "Kiefer returns follow the same schedule as returns across the whole delivery area, and the terms are four sentences long. The window is 14 days from the delivery date; the product must be unused, in its original packaging and resalable; the refund lands as store credit; the customer pays the return postage. Nothing in the policy varies by town or by compound. Credit from a returned bottle applies to any of the eight oils, in either carrier format, at the printed price.",
     },
   ],
 
@@ -557,11 +557,11 @@ export const dist = {
     },
     {
       h2: "One batch, one report, on request",
-      p: "The batch number printed on every Verdigris bottle corresponds to one Certificate of Analysis held on file. The report is available on request: quote the label number by email, either before checkout or after delivery, and support sends the document in return. It carries the HPLC potency panel with the measured cannabinoid values for that batch and then continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same single report.",
+      p: "The batch number printed on every Verdigris bottle corresponds to one Certificate of Analysis held on file. The report is available on request: quote the label number by email, and support sends the document in return. It carries the HPLC potency panel with the measured cannabinoid values for that batch and then continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents in the same single report.",
     },
     {
       h2: "Returning a bottle under the standard terms",
-      p: "Verdigris returns run on the same terms as every other covered community, with no local clause attached to the address. The window is 14 days from the delivery date; the bottle must come back sealed and unused; the refund is issued as store credit; the customer pays the return postage. Those four points are the policy in full. The credit applies to any of the eight oils, in either the MCT or the liposomal format, at the printed price.",
+      p: "Verdigris returns run on the same terms as every other covered community, with no local clause attached to the address. The window is 14 days from the delivery date; the bottle must come back unused, resalable and in its original packaging; the refund is issued as store credit; the customer pays the return postage. The 90-day warranty separately covers items that arrive damaged or prove defective. The credit applies to any of the eight oils, in either the MCT or the liposomal format, at the printed price.",
     },
   ],
 };

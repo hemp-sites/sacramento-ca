@@ -4,8 +4,8 @@
   "version": "1.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/fetch-data.mjs && astro dev",
-    "build": "node scripts/fetch-data.mjs && node scripts/gen-redirect-middleware.mjs && node scripts/gen-image-variants.mjs && astro build && node scripts/absolutize-links.mjs",
+    "dev": "node scripts/fetch-data.mjs && node scripts/gen-icons.mjs && node scripts/gen-og.mjs && astro dev",
+    "build": "node scripts/fetch-data.mjs && node scripts/gen-redirect-middleware.mjs && node scripts/gen-image-variants.mjs && node scripts/gen-icons.mjs && node scripts/gen-og.mjs && astro build && node scripts/absolutize-links.mjs",
     "preview": "astro preview"
   },
   "dependencies": {

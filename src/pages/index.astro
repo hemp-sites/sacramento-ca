@@ -1,4 +1,5 @@
 ---
+import { byDistance, citySlug } from '../lib/nearest.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
 import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName, brandedName } from '../lib/data.js';
@@ -161,12 +162,12 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
               documentation passes six fixed checks.
             </p>
             <p>
-              The catalog stays at {products.length} products because measured, comparable content is the product. Price per mg
+              The catalog stays at {products.length} products because comparable, documented listings are the product. Price per mg
               only means something when the milligrams are real.
             </p>
             <blockquote class="border-l-4 border-primary pl-4 py-1">
-              <p class="italic">Every price here is a per-milligram price, because only measured milligrams count.</p>
-              <p class="mt-2 text-sm opacity-60">— The {site.brand} standard</p>
+              <p class="italic">Every price here is also a per-milligram price: the bottle price divided by the labeled milligrams.</p>
+              <p class="mt-2 text-sm opacity-70">— The {site.brand} standard</p>
             </blockquote>
           </>
         ) : SITE_KEY === 'clovis' ? (
@@ -189,7 +190,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
             </p>
             <blockquote class="border-l-4 border-primary pl-4 py-1">
               <p class="italic">{products.length} products on the shelf, a report behind every one of them.</p>
-              <p class="mt-2 text-sm opacity-60">— The {site.brand} standard</p>
+              <p class="mt-2 text-sm opacity-70">— The {site.brand} standard</p>
             </blockquote>
           </>
         ) : (
@@ -211,7 +212,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
             </p>
             <blockquote class="border-l-4 border-primary pl-4 py-1">
               <p class="italic">We would rather list {products.length} products we can defend than 80 we cannot.</p>
-              <p class="mt-2 text-sm opacity-60">— The {site.brand} standard</p>
+              <p class="mt-2 text-sm opacity-70">— The {site.brand} standard</p>
             </blockquote>
           </>
         )}
@@ -220,12 +221,12 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
       <div>
         <h3 class="font-display text-xl font-semibold">Six checks before a product goes live</h3>
         <ol class="mt-4 space-y-2 opacity-80">
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">1.</span>Supplier lot records and farm license under the Farm Bill program</li>
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">2.</span>An unannounced sample order at full price</li>
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">3.</span>Batch number on the bottle matched to the COA</li>
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">4.</span>HPLC potency panel consistent with the label claim</li>
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">5.</span>Safety screens: heavy metals, mycotoxins, pesticides, solvents</li>
-          <li class="flex gap-2"><span class="text-secondary font-semibold shrink-0">6.</span>Listing with a link to the batch documentation</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">1.</span>Supplier lot records and farm license under the Farm Bill program</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">2.</span>An unannounced sample order at full price</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">3.</span>Batch number on the bottle matched to the COA</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">4.</span>HPLC potency panel consistent with the label claim</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">5.</span>Safety screens: heavy metals, mycotoxins, pesticides, solvents</li>
+          <li class="flex gap-2"><span class="font-semibold shrink-0">6.</span>Listing that says how to request the batch report</li>
         </ol>
         <p class="mt-5 text-sm leading-relaxed opacity-60">
           The market context, for scale: 14% of US adults say they use CBD products (Gallup, 2019), the value of US
@@ -247,7 +248,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           These are the figures our pricing is computed against, published with sources so you can audit any number
           on this site. The arithmetic that matters most: market-average CBD oil runs $0.077–$0.166 per mg
           (Leafreport analysis of 3,000+ products, 2022), the "bargain tier" starts near $0.01 per mg — and our
-          9,000mg bottles compute to about $0.009–$0.016 per mg of documented content. That is the comparison to
+          9,000mg bottles compute to about $0.009–$0.016 per mg of labeled content. That is the comparison to
           run on any shop, including this one.
         </p>
       ) : SITE_KEY === 'clovis' ? (
@@ -339,7 +340,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
             style={`--reveal-delay:${i * 80}ms`}
           >
             <div class="flex items-start justify-between">
-              <span class="font-display text-5xl font-bold text-base-300 group-hover:text-secondary transition-colors">0{i + 1}</span>
+              <span aria-hidden="true" class="font-display text-5xl font-bold text-base-300 group-hover:text-secondary transition-colors">0{i + 1}</span>
               <span class="border border-base-content/25 px-2 py-1 text-[0.75rem] font-bold uppercase tracking-[0.15em]">
                 {c.products.length} products
               </span>
@@ -440,11 +441,8 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
   <section class="shell py-10">
     <h2 class="text-2xl font-bold tracking-tight">Where we deliver{site.city ? ` around ${site.city}` : ' in the US'}</h2>
     <p class="mt-4 leading-relaxed opacity-80">Delivery covers {site.city ?? 'the United States'} on the published terms and reaches nearby communities such as
-      {(site.nearby_cities || []).filter((n) => !site.city || !((n.name || '').toLowerCase().includes(site.city.split(' ')[0].toLowerCase()))).slice(0, 3).map((n, i) => (
-        <>
-          {i > 0 && ', '}
-          <a class="text-primary underline" href={`/locations/${n.slug}/`}>{n.name}</a>
-        </>
+      {byDistance(site.nearby_cities || [], { slug: citySlug(site.city, site.state_abbr) }).filter((n) => !site.city || !((n.name || '').toLowerCase().includes(site.city.split(' ')[0].toLowerCase()))).slice(0, 3).map((n, i) => (
+        <>{i > 0 && ', '}<a class="text-primary underline" href={`/locations/${n.slug}/`}>{n.name}</a></>
       ))}. Every area page carries the full eight-oil catalog and the same shipping terms.</p>
   </section>
   <FaqBlock items={homeFaqItems} heading={`Questions from ${site.city ?? 'US'} customers`} />

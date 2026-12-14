@@ -21,7 +21,7 @@ export function homeDesc(site) {
   const variants = [
     `Shop CBD oil in ${c}: eight CBD, CBG and CBN oils at 9,000mg per bottle, full spectrum and broad spectrum, MCT and liposomal. Batch lab report by number, tracked delivery, 14-day returns.`,
     `CBD oil delivered in ${c}: eight cannabinoid oils at 9,000mg per bottle across the CBD, CBG and CBN categories. Postage computed at checkout, tracked 2 to 7 day transit, batch report on request.`,
-    `Buy CBD, CBG and CBN oils in ${c}: every bottle holds 9,000mg and prints its price to the cent, from $79.95 to $145.90. Dispatch within 2 business days, tracked transit, returns within 14 days.`,
+    `Buy CBD, CBG and CBN oils in ${c}: every bottle holds 9,000mg and prints its price to the cent, from $79.95 to $145.90. Dispatch usually within 2 business days, tracked transit, returns within 14 days.`,
   ];
   let h = 0;
   for (const ch of SITE_KEY) h = (h * 31 + ch.charCodeAt(0)) | 0;
@@ -72,7 +72,7 @@ export function locTitle(h1base) {
 }
 
 export function locDesc(locName, site) {
-  return `CBD oil delivery to ${locName}: eight 9,000mg oils covering CBD, CBG and CBN, postage computed at checkout, dispatch within 2 business days, tracked 2 to 7 day transit, returns within 14 days.`;
+  return `CBD oil delivery to ${locName}: eight 9,000mg oils covering CBD, CBG and CBN, postage computed at checkout, dispatch usually within 2 business days, tracked 2 to 7 day transit, returns within 14 days.`;
 }
 
 export const homeH1 = (site) => `CBD Oil in ${cityFull(site)}`;

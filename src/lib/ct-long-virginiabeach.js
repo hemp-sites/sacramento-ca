@@ -16,7 +16,7 @@ export const home = [
   },
   {
     h2: "Reading a batch Certificate of Analysis",
-    p: "Every production batch has its own Certificate of Analysis, and the report is available on request. It carries an HPLC potency panel, which lists the measured cannabinoid values for that batch, plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Reading it is straightforward: check the potency figures, then the safety screens, then the batch identifier. The values describe the liquid in the bottles from that one batch rather than a product line in general, and the report can be requested before checkout.",
+    p: "Every production batch has its own Certificate of Analysis, and the report is available on request. It carries an HPLC potency panel, which lists the measured cannabinoid values for that batch, plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Reading it is straightforward: check the potency figures, then the safety screens, then the batch identifier. The values describe the liquid in the bottles from that one batch rather than a product line in general, and the report can be requested by batch number.",
   },
   {
     h2: "Batch numbers and where they lead",
@@ -24,7 +24,7 @@ export const home = [
   },
   {
     h2: "The MCT bottle and the liposomal bottle, compared",
-    p: "Both formats deliver the same 9,000mg total per bottle. The MCT version packs that into 30ml, giving 300mg per ml, while the liposomal version spreads it across 60ml at 150mg per ml. Neither format is stronger; the difference is concentration and volume, plus the carrier itself. A buyer who cares about bottle size or carrier can choose on those grounds alone, since every other figure, including the batch documentation, works the same way, whether the order ships to Virginia Beach or to Norfolk.",
+    p: "Both formats deliver the same 9,000mg total per bottle. The MCT version packs that into 30ml, giving 300mg per ml, while the liposomal version spreads it across 60ml at 150mg per ml. Both bottles hold 9,000mg, but each MCT drop has 15mg and each liposomal drop has 7.5mg. A buyer who cares about bottle size or carrier can choose on those grounds alone, since every other figure, including the batch documentation, works the same way, whether the order ships to Virginia Beach or to Norfolk.",
   },
   {
     h2: "The arithmetic of price per milliliter",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns, store credit, and the 14-day clock",
-    p: "A return begins inside 14 days of the delivery date, and the product must come back sealed and unused. The refund settles as store credit rather than reversing the original payment, with the customer covering the return postage. Those three conditions are the whole policy, whether the order went to Virginia Beach, Norfolk or Chesapeake. No local edition of the policy exists. Store credit then applies to any product on the site, including a different format of the same oil.",
+    p: "A return begins inside 14 days of the delivery date, and the product must come back unused, in its original packaging and resalable. The refund settles as store credit rather than reversing the original payment, with the customer covering the return postage. A damaged or defective bottle goes through the 90-day warranty instead. No local edition of the policy exists. Store credit then applies to any product on the site, including a different format of the same oil.",
   },
   {
     h2: "Full spectrum and broad spectrum, told apart",
@@ -44,7 +44,7 @@ export const home = [
   },
   {
     h2: "Where the CBG comes from",
-    p: "CBG starts in the field rather than in the lab. The CBG oils come from CBG-rich hemp cultivars, plant varieties bred to hold more cannabigerol, the compound the hemp plant builds first. The cultivar choice shows up on the potency panel, where the measured CBG value appears with its own line. Buyers in Virginia Beach and beyond can read that figure on the Certificate of Analysis before ordering, the same as for any other batch.",
+    p: "CBG starts in the field rather than in the lab. The CBG oils come from CBG-rich hemp cultivars, plant varieties bred to hold more cannabigerol, the compound the hemp plant builds first. The cultivar choice shows up on the potency panel, where the measured CBG value appears with its own line. Buyers in Virginia Beach and beyond can read that figure on the Certificate of Analysis, the same as for any other batch.",
   },
   {
     h2: "CBN as a purified single compound",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "The potency panel, read line by line",
-      p: "The potency panel on a full spectrum report runs on HPLC and lists each cannabinoid with a measured value, per ml and per container. Delta-9 THC appears there alongside CBD and the minor cannabinoids, which is the practical difference between this report and the one for a broad spectrum batch. Request the report by the batch number printed on the bottle, and the values arrive by email before the order is placed.",
+      p: "The potency panel on a full spectrum report runs on HPLC and lists each cannabinoid with a measured value, per ml and per container. Delta-9 THC appears there alongside CBD and the minor cannabinoids, which is the practical difference between this report and the one for a broad spectrum batch. Request the report by the batch number printed on the bottle, and the values arrive by email.",
     },
     {
       h2: "Safety screens on the same document",
@@ -92,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum bottles",
-      p: "Returns for this category work inside 14 days of the delivery date, on the same terms as the whole catalog: the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. A bottle delivered anywhere in the Hampton Roads region around Virginia Beach follows those three rules identically, whether it was ordered from this category or from any other in the catalog.",
+      p: "Returns for this category work inside 14 days of the delivery date, on the same terms as the whole catalog: the bottle must be unused, resalable and in its original packaging, the refund goes out as store credit, and the return postage is paid by the customer. A bottle delivered anywhere in the Hampton Roads region around Virginia Beach follows those three rules identically, whether it was ordered from this category or from any other in the catalog.",
     },
     {
       h2: "Label facts and home storage",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "What non-detect says on the report",
-      p: "Non-detect is a lab term with a specific meaning: the HPLC panel for that batch found delta-9 THC below the detection limit of the method, and the report prints that result. For these broad spectrum bottles, that line is the category's defining figure. The report is keyed to the batch number printed on each bottle and can be requested before checkout and again after delivery, from any address in the delivery area.",
+      p: "Non-detect is a lab term with a specific meaning: the HPLC panel for that batch found delta-9 THC below the detection limit of the method, and the report prints that result. For these broad spectrum bottles, that line is the category's defining figure. The report is keyed to the batch number printed on each bottle and can be requested after delivery from any address in the delivery area.",
     },
     {
       h2: "The printed prices in this category",
@@ -122,11 +122,11 @@ export const cat = {
     },
     {
       h2: "The return procedure",
-      p: "Returns for this category work on the catalog-wide terms. The window is 14 days from the delivery date, the bottle must return sealed and unused, the refund is issued as store credit, and return postage is paid by the customer. A broad spectrum bottle delivered in Suffolk or Portsmouth follows exactly those conditions; the category a bottle belongs to does not shorten or lengthen the window or change any other condition.",
+      p: "Returns for this category work on the catalog-wide terms. The window is 14 days from the delivery date, the bottle must return unused, resalable and in its original packaging, the refund is issued as store credit, and return postage is paid by the customer. A broad spectrum bottle delivered in Suffolk or Portsmouth follows exactly those conditions; the category a bottle belongs to does not shorten or lengthen the window or change any other condition.",
     },
     {
       h2: "One number, one production run",
-      p: "The batch number on a broad spectrum bottle links that one bottle to one production run. It is printed on the label, it appears on the Certificate of Analysis, and it is the only identifier support needs to pull the report. Traceability here is batch-level, not product-level: two bottles from the same run carry matching paperwork, and the report can be requested before or after purchase. The same applies to both formats in this category.",
+      p: "The batch number on a broad spectrum bottle links that one bottle to one production run. It is printed on the label, it appears on the Certificate of Analysis, and it is the only identifier support needs to pull the report. Traceability here is batch-level, not product-level: two bottles from the same run carry matching paperwork, and the report can be requested. The same applies to both formats in this category.",
     },
     {
       h2: "Labels, sizes, and storage",
@@ -144,7 +144,7 @@ export const cat = {
     },
     {
       h2: "Pricing the CBG pair",
-      p: "The CBG pair is priced at $89.90 for the MCT bottle and $139.90 for the liposomal bottle. Both totals are 9,000mg, so the $50.00 gap reflects the carrier, the volume and the production cost of the CBG-rich cultivars rather than a difference in content. Dividing either price by 9,000 gives a per-mg figure for comparing the two CBG cards side by side. The same arithmetic works on every category page in the catalog.",
+      p: "The CBG pair is priced at $89.90 for the MCT bottle and $139.90 for the liposomal bottle. Both totals are 9,000mg, so the $50.00 price difference is between the 30ml MCT bottle and the 60ml liposomal bottle rather than a difference in content. Dividing either price by 9,000 gives a per-mg figure for comparing the two CBG cards side by side. The same arithmetic works on every category page in the catalog.",
     },
     {
       h2: "Trace THC on the CBG report",
@@ -156,15 +156,15 @@ export const cat = {
     },
     {
       h2: "Returns without special conditions",
-      p: "The returns policy covers the CBG category without exceptions of its own. Fourteen days from the delivery date is the window; the bottle must be sealed and unused; the refund is store credit; return postage is paid by the customer. A CBG bottle delivered in Chesapeake or Hampton comes back under those four conditions, the same as every other product on the site. The conditions are complete; nothing is added for CBG.",
+      p: "The returns policy covers the CBG category without exceptions of its own. Fourteen days from the delivery date is the window; the bottle must be unused, in its original packaging and resalable; the refund is store credit; return postage is paid by the customer. A CBG bottle delivered in Chesapeake or Hampton comes back under those four conditions, the same as every other product on the site. The conditions are complete; nothing is added for CBG.",
     },
     {
       h2: "Reading a CBG label",
-      p: "The CBG labels print the same facts in both formats: the compound, the 9,000mg total, the volume, the batch number and the price to the cent, $89.90 or $139.90 depending on the bottle. Storage is ordinary: sealed until first use, closed between uses, room temperature, out of direct sunlight, and it does not differ between the MCT bottle and the liposomal bottle. A cupboard shelf in a Virginia Beach home covers both conditions.",
+      p: "The CBG labels print the same facts in both formats: the compound, the 9,000mg total, the volume, the batch number and the price to the cent, $89.90 or $139.90 depending on the bottle. Storage is ordinary: sealed until first use, closed between uses, room temperature, out of direct sunlight, and it does not differ between the MCT bottle and the liposomal bottle. ",
     },
     {
       h2: "Comparing the two CBG cards",
-      p: "Comparing the two CBG products is a matter of carrier arithmetic rather than strength: the totals are identical at 9,000mg, and the batch documentation works the same way for both. Quote a batch number from either bottle and the matching Certificate of Analysis comes back, with the measured CBG value on the potency panel and the four safety screens alongside it, before or after the order ships to Virginia Beach.",
+      p: "Comparing the two CBG products is a matter of carrier arithmetic rather than strength: the totals are identical at 9,000mg, and the batch documentation works the same way for both. Quote a batch number from either bottle and the matching Certificate of Analysis comes back, with the measured CBG value on the potency panel and the four safety screens alongside it, once the order reaches Virginia Beach.",
     },
   ],
   "cbn-oil": [
@@ -174,11 +174,11 @@ export const cat = {
     },
     {
       h2: "The headline number on a CBN report",
-      p: "A CBN report has one headline number: the measured cannabinol value on the HPLC potency panel, reported per ml and per container. The delta-9 THC line reads non-detect, which is the defining result for an isolate batch. Around it sit the same screens every other batch carries, namely heavy metals, mycotoxins, pesticides and residual solvents, and the whole document is keyed to the batch number. Request it by that number, before checkout or after delivery in Virginia Beach.",
+      p: "A CBN report has one headline number: the measured cannabinol value on the HPLC potency panel, reported per ml and per container. The delta-9 THC line reads non-detect, which is the defining result for an isolate batch. Around it sit the same screens every other batch carries, namely heavy metals, mycotoxins, pesticides and residual solvents, and the whole document is keyed to the batch number. Request it by that number after delivery in Virginia Beach.",
     },
     {
       h2: "Where the CBN prices sit",
-      p: "The CBN category spans $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle. Both carry 9,000mg, so the printed prices differ by carrier and volume, not by strength. In the whole catalog, these two oils are at the top of the price range that runs from $79.95 to $145.90 across all eight oils. The same per-ml division used elsewhere on this site applies to both figures here.",
+      p: "The CBN category spans $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle. Both carry 9,000mg, so the printed prices differ by carrier and volume, not by strength. In the whole catalog, these two oils are the most expensive in their formats: $95.90 for MCT and $145.90 for liposomal. The same per-ml division used elsewhere on this site applies to both figures here.",
     },
     {
       h2: "What purification looks like on paper",
@@ -190,7 +190,7 @@ export const cat = {
     },
     {
       h2: "Sending a CBN bottle back",
-      p: "If a CBN bottle has to come back, the window is 14 days counted from the delivery date. A sealed, unused bottle qualifies, the refund comes back as store credit, and the customer covers the return postage. Those conditions govern every product on the site, so a return from Hampton or Newport News is processed exactly like a return from Virginia Beach. Store credit from the refund applies to any product in the catalog.",
+      p: "If a CBN bottle has to come back, the window is 14 days counted from the delivery date. An unused and resalable bottle in its original packaging qualifies, the refund comes back as store credit, and the customer covers the return postage. Those conditions govern every product on the site, so a return from Hampton or Newport News is processed exactly like a return from Virginia Beach. Store credit from the refund applies to any product in the catalog.",
     },
     {
       h2: "Handling a CBN bottle at home",

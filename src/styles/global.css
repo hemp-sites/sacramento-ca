@@ -394,3 +394,24 @@ body:not(.lv-page-night):not(.lv-page-market):not(.lv-page-reserve):not(.lv-page
 /* section-tag на primary-фоні: чисте золото дає лише 4.08:1, тому текст
    бере primary-content (8.3:1), а золото лишається смужкою ::before */
 .bg-primary .section-tag { color: var(--color-primary-content); }
+
+/* Текстові посилання: домішуємо колір тексту, щоб лишалось >= 4.5:1 і всередині
+   приглушених (opacity-80) абзаців; відтінок теми зберігається. */
+main a.text-primary, main a.link-primary {
+  color: color-mix(in oklab, var(--color-primary) 70%, var(--color-base-content));
+}
+footer a.text-secondary {
+  color: color-mix(in oklab, var(--color-secondary) 75%, var(--color-neutral-content));
+}
+
+/* Дрібні посилання карток головної: зона натискання 44px без зсуву верстки */
+.lv .row a, .lv .bottle > a, .lv .threes a, .lv .tl-item > a { position: relative; }
+.lv .row a::after, .lv .bottle > a::after, .lv .threes a::after, .lv .tl-item > a::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
+}

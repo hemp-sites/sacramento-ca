@@ -28,11 +28,11 @@ export const dist = {
     },
     {
       h2: "When the courier hands the parcel over",
-      p: "Ordinary indoor conditions cover everything a fresh bottle needs. Keep the seal unbroken until first use, keep the storage spot at room temperature, and keep it away from direct sunlight. A cupboard shelf or a drawer meets those three requirements without any special equipment. The seal does double duty, because the return terms ask for an unused bottle, so a sealed one keeps its options open. The label should stay readable for later reference. Both carrier formats store the same way.",
+      p: "Ordinary indoor conditions cover everything a fresh bottle needs. Keep the seal unbroken until first use, keep the storage spot at room temperature, and keep it away from direct sunlight. A cupboard shelf or a drawer meets those three requirements without any special equipment. The seal does double duty, because the return terms ask for an unused bottle, so an unused one keeps its options open. The label should stay readable for later reference. Both carrier formats store the same way.",
     },
     {
       h2: "The batch number printed on the bottle",
-      p: "Printed near the label edge, the batch number identifies the production run behind the liquid in a bottle. Send that number by email and the matching Certificate of Analysis is sent on request, before ordering or after delivery. The report opens with an HPLC potency panel and continues through screens for heavy metals, mycotoxins, pesticides and residual solvents. Two bottles of the same oil, filled from different batches, reference two different reports, each tied to its own run.",
+      p: "Printed near the label edge, the batch number identifies the production run behind the liquid in a bottle. Send that number by email and the matching Certificate of Analysis is sent on request. The report opens with an HPLC potency panel and continues through screens for heavy metals, mycotoxins, pesticides and residual solvents. Two bottles of the same oil, filled from different batches, reference two different reports, each tied to its own run.",
     },
     {
       h2: "Fourteen days, four conditions",
@@ -54,7 +54,7 @@ export const dist = {
     },
     {
       h2: "Choosing among four categories",
-      p: "Buyers here can order from eight oils, each holding 9,000mg per bottle. The range splits into full spectrum CBD, broad spectrum CBD, CBG and CBN, which gives each order a clear set of labels to read. Prices start at $79.95 and reach $145.90 at the top of the catalog, stated to the cent on the product cards. A Durham order can include one bottle or several, with the postage computed on the whole parcel as a single shipment.",
+      p: "Buyers here can order from eight oils, each holding 9,000mg per bottle. The range splits into full spectrum CBD, broad spectrum CBD, CBG and CBN,  Prices start at $79.95 and reach $145.90 at the top of the catalog, stated to the cent on the product cards. A Durham order can include one bottle or several, with the postage computed on the whole parcel as a single shipment.",
     },
     {
       h2: "Concentration versus bottle size",
@@ -70,7 +70,7 @@ export const dist = {
     },
     {
       h2: "Store credit instead of a refund",
-      p: "Returns run on store credit. A request made within 14 days of delivery qualifies, provided the bottle is sealed and unused, and the refund lands as credit against a future order rather than back to the payment card. The postage for the return leg falls to the buyer. The terms hold for every one of the eight oils and for delivery addresses across the region, so a Durham return follows the same steps as any other. That credit then works toward anything in the catalog.",
+      p: "Returns run on store credit. A request made within 14 days of delivery qualifies, provided the bottle is in its original packaging, unused and resalable, and the refund lands as credit against a future order rather than back to the payment card. The postage for the return leg falls to the buyer. The terms hold for every one of the eight oils and for delivery addresses across the region, so a Durham return follows the same steps as any other. That credit then works toward anything in the catalog.",
     },
   ],
   "apex-nc": [
@@ -100,11 +100,11 @@ export const dist = {
     },
     {
       h2: "Lab paperwork for an Apex batch",
-      p: "Each bottle carries a batch number near the label edge, and quoting that number by email pulls up the Certificate of Analysis for the exact production run. The report opens with an HPLC potency panel listing measured cannabinoids, then covers screens for heavy metals, mycotoxins, pesticides and residual solvents. The service works before an order or long after delivery. Number on the bottle, number on the report: one match. Each batch has its own document on file.",
+      p: "Each bottle carries a batch number near the label edge, and quoting that number by email pulls up the Certificate of Analysis for the exact production run. The report opens with an HPLC potency panel listing measured cannabinoids, then covers screens for heavy metals, mycotoxins, pesticides and residual solvents. The process is the same for both. Number on the bottle, number on the report: one match. Each batch has its own document on file.",
     },
     {
       h2: "If the bottle needs to go back",
-      p: "A bottle that is not the right fit can go back within 14 days of the delivery date. It must still be sealed and unused. The refund arrives as store credit, and the customer pays the return postage. Those terms apply to all eight oils equally, whether an order shipped to Apex or to any other town in the delivery area, and the credit applies to the next purchase. The request itself starts with an email to support.",
+      p: "A bottle that is not the right fit can go back within 14 days of the delivery date. It must still be unused, resalable and in its original packaging. The refund arrives as store credit, and the customer pays the return postage. Those terms apply to all eight oils equally, whether an order shipped to Apex or to any other town in the delivery area, and the credit applies to the next purchase. The request itself starts with an email to support.",
     },
   ],
   "wake-forest-nc": [
@@ -134,21 +134,21 @@ export const dist = {
     },
     {
       h2: "Asking for the certificate by email",
-      p: "Support sends the Certificate of Analysis on request, and the batch number printed on the bottle is the reference to quote. One email with the product name and the batch number is enough, before ordering or months after delivery. The report carries the HPLC potency panel with measured cannabinoids, plus the screens for heavy metals, mycotoxins, pesticides and residual solvents. Each batch has its own document. The number on the label and the number on the report always match.",
+      p: "Support sends the Certificate of Analysis on request, and the batch number printed on the bottle is the reference to quote. One email with the product name and the batch number is enough. The report carries the HPLC potency panel with measured cannabinoids, plus the screens for heavy metals, mycotoxins, pesticides and residual solvents. Each batch has its own document. The number on the label and the number on the report always match.",
     },
     {
       h2: "The return window, counted from delivery",
-      p: "Fourteen days from the delivery date is the window for requesting a return, and the clock starts at delivery rather than at the order date. The bottle goes back sealed and unused, the refund comes through as store credit, and the return postage is covered by the customer. The policy covers every product and every address in the delivery area, including orders that shipped to Wake Forest. The credit then applies to a later purchase from the catalog. Requests run by email.",
+      p: "Fourteen days from the delivery date is the window for requesting a return, and the clock starts at delivery rather than at the order date. The bottle goes back unused, in its original packaging and resalable, the refund comes through as store credit, and the return postage is covered by the customer. The policy covers every product and every address in the delivery area, including orders that shipped to Wake Forest. The credit then applies to a later purchase from the catalog. Requests run by email.",
     },
   ],
   "garner-nc": [
     {
       h2: "Garner south of the capital",
-      p: "Garner is a town in Wake County, North Carolina, with some addresses near the Johnston County line. ZIP code 27529 covers the town, and Interstate 40 passes along its north and east sides, with US 70 also serving the area. The town lies south of Raleigh, close enough that the interstate wraps around the two communities. Parcels ordered online reach local street addresses by mail. The town shares its county with the capital and most of the delivery list.",
+      p: "Garner is a town in Wake County, North Carolina, with some addresses near the Johnston County line. ZIP code 27529 covers the town, and Interstate 40 passes nearby, with US 70 also serving the area. The town lies south of Raleigh, just a few miles from downtown. Parcels ordered online reach local street addresses by mail. The town shares its county with the capital and most of the delivery list.",
     },
     {
-      h2: "Interstate 40 past the north and east sides",
-      p: "I-40 skirts the north and east sides of town and connects the area to the wider Triangle road network, while US 70 carries local traffic toward the capital. The short distance south of Raleigh keeps couriers in the region for the final leg of a delivery. Orders are usually dispatched within 2 business days, and the tracked transit window of 2 to 7 days covers the whole trip. A tracking number follows the parcel from the warehouse onward.",
+      h2: "Interstate 40 and US 70",
+      p: "I-40 passes near the town and connects the area to the wider Triangle road network, while US 70 carries local traffic toward the capital. The short distance south of Raleigh keeps couriers in the region for the final leg of a delivery. Orders are usually dispatched within 2 business days, and the tracked transit window of 2 to 7 days covers the whole trip. A tracking number follows the parcel from the warehouse onward.",
     },
     {
       h2: "A parcel bound for Garner",
@@ -172,7 +172,7 @@ export const dist = {
     },
     {
       h2: "Sending a sealed bottle back",
-      p: "A return request made within 14 days of delivery qualifies for store credit, as long as the bottle comes back sealed and unused. The customer pays the postage for the return trip, and the credit applies to a future order from the catalog. The same four conditions govern all eight oils and every delivery address, so a Garner return matches the procedure anywhere else. Requests start by email, and the credit is issued once the bottle arrives.",
+      p: "A return request made within 14 days of delivery qualifies for store credit, as long as the bottle comes back in its original packaging, unused and resalable. The customer pays the postage for the return trip, and the credit applies to a future order from the catalog. The same four conditions govern all eight oils and every delivery address, so a Garner return matches the procedure anywhere else. Requests start by email, and the credit is issued once the bottle arrives.",
     },
   ],
   "holly-springs-nc": [
@@ -198,15 +198,15 @@ export const dist = {
     },
     {
       h2: "Keeping the seal intact at home",
-      p: "Once the parcel lands, the storage rules are simple: sealed until first use, room temperature, and away from direct sunlight. A hallway cupboard or kitchen shelf in a Holly Springs home satisfies all three without extra equipment. The unbroken seal does double duty, because the return terms ask for unused bottles, so a sealed bottle remains eligible for store credit under the 14-day window. The cap gets tightened again after each use. The label and its batch number stay readable throughout.",
+      p: "Once the parcel lands, the storage rules are simple: sealed until first use, room temperature, and away from direct sunlight. A hallway cupboard or kitchen shelf in a Holly Springs home satisfies all three without extra equipment. The unbroken seal does double duty, because the return terms ask for unused bottles, so an unused bottle in its original packaging remains eligible for store credit under the 14-day window. The cap gets tightened again after each use. The label and its batch number stay readable throughout.",
     },
     {
       h2: "Batch reports available on request",
-      p: "The Certificate of Analysis for any batch is available on request, and the batch number printed near the label edge is the reference to quote. Support sends the report by email, before an order or after delivery. Each report covers one production run, with an HPLC potency panel for measured cannabinoids and screens for heavy metals, mycotoxins, pesticides and residual solvents on the same document. The number on the report and the number on the bottle are the same. That match is the whole check.",
+      p: "The Certificate of Analysis for any batch is available on request, and the batch number printed near the label edge is the reference to quote. Support sends the report by email. Each report covers one production run, with an HPLC potency panel for measured cannabinoids and screens for heavy metals, mycotoxins, pesticides and residual solvents on the same document. The number on the report and the number on the bottle are the same. That match is the whole check.",
     },
     {
       h2: "Returns paid as store credit",
-      p: "A request filed within 14 days of the delivery date starts a return. The bottle has to be sealed and unused for the trip back. The refund is issued as store credit for a later order, and the customer pays the postage for that trip. Those terms apply across the catalog and the whole delivery area, so a return from Holly Springs follows the same path as one from Raleigh. The credit then goes toward any of the eight oils.",
+      p: "A request filed within 14 days of the delivery date starts a return. The bottle has to be unused, resalable and in its original packaging for the trip back. The refund is issued as store credit for a later order, and the customer pays the postage for that trip. Those terms apply across the catalog and the whole delivery area, so a return from Holly Springs follows the same path as one from Raleigh. The credit then goes toward any of the eight oils.",
     },
   ],
   "knightdale-nc": [
@@ -216,7 +216,7 @@ export const dist = {
     },
     {
       h2: "I-540 and the road into Raleigh",
-      p: "The interstate through the north side of town gives Knightdale a direct link toward Raleigh, ending its run near the junction with I-87, US 64 and US 264. US 64 also carries traffic between the town and the city. Couriers use the same network of roads for the last miles of a delivery. Orders usually dispatch within 2 business days and then travel 2 to 7 days in tracked transit. The tracking number issued at shipment follows the parcel the whole way.",
+      p: "The interstate through the north side of town gives Knightdale a direct link toward Raleigh, ending its run near the junction with I-87, US 64 and US 264. US 64 also carries traffic between the town and the city. Couriers use the same network of roads for the last miles of a delivery. Orders usually dispatch usually within 2 business days and then travel 2 to 7 days in tracked transit. The tracking number issued at shipment follows the parcel the whole way.",
     },
     {
       h2: "Orders handled from Knightdale",
@@ -236,11 +236,11 @@ export const dist = {
     },
     {
       h2: "A report keyed to one production run",
-      p: "Every Certificate of Analysis is keyed to a production run rather than to a product line. The batch number on the bottle is the key: send it by email and the matching report comes back on request, before or after an order. Its HPLC potency panel lists the measured cannabinoids, and its screens cover heavy metals, mycotoxins, pesticides and residual solvents. A single batch gets a single report. The number on the paperwork matches the number on the label. That is the arrangement in full.",
+      p: "Every Certificate of Analysis is keyed to a production run rather than to a product line. The batch number on the bottle is the key: send it by email and the matching report comes back on request. Its HPLC potency panel lists the measured cannabinoids, and its screens cover heavy metals, mycotoxins, pesticides and residual solvents. A single batch gets a single report. The number on the paperwork matches the number on the label. That is the arrangement in full.",
     },
     {
       h2: "Fourteen days to request a return",
-      p: "Returns get a 14-day window, counted from the delivery date. A qualifying bottle is sealed and unused, the refund comes through as store credit, with the customer covering return postage. Every category and every carrier format follows the same rule, and every delivery address gets the same treatment, so a Knightdale return matches the process for any other town in the area. The credit works toward any of the eight oils later on. Requests open by email.",
+      p: "Returns get a 14-day window, counted from the delivery date. A qualifying bottle is unused, in its original packaging and resalable, the refund comes through as store credit, with the customer covering return postage. Every category and every carrier format follows the same rule, and every delivery address gets the same treatment, so a Knightdale return matches the process for any other town in the area. The credit works toward any of the eight oils later on. Requests open by email.",
     },
   ],
   "rolesville-nc": [
@@ -270,17 +270,17 @@ export const dist = {
     },
     {
       h2: "Batch numbers and their paperwork",
-      p: "A batch number printed on a label stands for one production run, and the paperwork behind that run is the Certificate of Analysis. Requesting it is a matter of emailing the number, before or after purchase. The report arrives with the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the paperwork and the number on the bottle match exactly. Requests are welcome from any address in the delivery area.",
+      p: "A batch number printed on a label stands for one production run, and the paperwork behind that run is the Certificate of Analysis. Requesting it is a matter of emailing the number. The report arrives with the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the paperwork and the number on the bottle match exactly. Requests are welcome from any address in the delivery area.",
     },
     {
       h2: "The store-credit route for returns",
-      p: "Store credit is the refund method for returns. A request inside 14 days of the delivery date starts the process, the bottle must return sealed and unused, and the customer pays the return postage. The credit then applies to any later order from the eight-oil catalog. Rolesville orders follow the same terms as orders shipped anywhere else in the delivery area, with no local exceptions. The request itself starts by email. The window is counted from delivery, not from the order date.",
+      p: "Store credit is the refund method for returns. A request inside 14 days of the delivery date starts the process, the bottle must return in its original packaging, unused and resalable, and the customer pays the return postage. The credit then applies to any later order from the eight-oil catalog. Rolesville orders follow the same terms as orders shipped anywhere else in the delivery area, with no local exceptions. The request itself starts by email. The window is counted from delivery, not from the order date.",
     },
   ],
   "fuquay-varina-nc": [
     {
       h2: "Two names joined in one town",
-      p: "Fuquay-Varina is a town in Wake County, North Carolina, formed from two communities whose hyphenated names appear together on the map. ZIP code 27526 covers its addresses. NC Highways 55 and 42 both serve the area, crossing the town as they link it with the rest of the county. The town sits south of Raleigh inside the delivery area, and orders reach local street addresses by mail. The county it shares with the capital covers most of the delivery list.",
+      p: "Fuquay-Varina is a town in Wake County, North Carolina, formed from two communities, Fuquay Springs and Varina. ZIP code 27526 covers its addresses. NC Highways 55 and 42 both serve the area, crossing the town as they link it with the rest of the county. The town sits south of Raleigh inside the delivery area, and orders reach local street addresses by mail. The county it shares with the capital covers most of the delivery list.",
     },
     {
       h2: "South of Raleigh by NC 55 and NC 42",
@@ -308,7 +308,7 @@ export const dist = {
     },
     {
       h2: "A fourteen-day window from delivery",
-      p: "Fourteen days from delivery is the window for a return, and the clock starts on the delivery date rather than the order date. The bottle qualifies by being sealed and unused. The refund comes through as store credit, and the customer covers the cost of the return trip. Fuquay-Varina orders and orders shipped anywhere else in the area run under the same four conditions across all eight oils. The credit applies to the next order from the catalog.",
+      p: "Fourteen days from delivery is the window for a return, and the clock starts on the delivery date rather than the order date. The bottle qualifies by being unused, resalable and in its original packaging. The refund comes through as store credit, and the customer covers the cost of the return trip. Fuquay-Varina orders and orders shipped anywhere else in the area run under the same four conditions across all eight oils. The credit applies to the next order from the catalog.",
     },
   ],
   "morrisville-nc": [
@@ -334,15 +334,15 @@ export const dist = {
     },
     {
       h2: "Storage in an ordinary cupboard",
-      p: "Once the parcel is inside, storage stays ordinary. Keep the bottle sealed until you first open it, hold it at room temperature, and set it somewhere away from direct sunlight. A cupboard, a drawer or a closet shelf answers all three conditions in a Morrisville home. The unbroken seal also preserves eligibility for a return, since the 14-day terms require a bottle that is still sealed and unused. The label stays readable so the batch number remains quotable.",
+      p: "Once the parcel is inside, storage stays ordinary. Keep the bottle sealed until you first open it, hold it at room temperature, and set it somewhere away from direct sunlight. A cupboard, a drawer or a closet shelf answers all three conditions in a Morrisville home. The unbroken seal also preserves eligibility for a return, since the 14-day terms require a bottle that is still in its original packaging, unused and resalable. The label stays readable so the batch number remains quotable.",
     },
     {
       h2: "Email a batch number, receive a report",
-      p: "The route to a lab report runs through the batch number. Email it, along with the product name, and the Certificate of Analysis for that production batch comes back on request. The report covers potency in an HPLC panel and safety in screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the bottle and the number on the report match, which is the point of the exercise. Requests work before an order and long after delivery.",
+      p: "The route to a lab report runs through the batch number. Email it, along with the product name, and the Certificate of Analysis for that production batch comes back on request. The report covers potency in an HPLC panel and safety in screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the bottle and the number on the report match, so you know the report belongs to your bottle. Requests work before an order and long after delivery.",
     },
     {
       h2: "Return terms for Morrisville orders",
-      p: "Returns open for 14 days from the delivery date. The four conditions hold for the full catalog and the full delivery area, so a Morrisville return runs on the same terms as one from Raleigh or from any neighboring town. The bottle has to be sealed and unused, the refund comes through as store credit, and return postage is the buyer's cost. The credit applies to a future order. Requests begin by contacting support. The window starts on the delivery date itself.",
+      p: "Returns open for 14 days from the delivery date. The four conditions hold for the full catalog and the full delivery area, so a Morrisville return runs on the same terms as one from Raleigh or from any neighboring town. The bottle has to be unused, in its original packaging and resalable, the refund comes through as store credit, and return postage is the buyer's cost. The credit applies to a future order. Requests begin by contacting support. The window starts on the delivery date itself.",
     },
   ],
   "wendell-nc": [
@@ -364,11 +364,11 @@ export const dist = {
     },
     {
       h2: "Carrier formats compared",
-      p: "Compare the formats by their numbers. MCT reads 30ml at 300mg per ml. Liposomal reads 60ml at 150mg per ml. Multiply either pair and the answer is 9,000mg, which is why the catalog describes the difference as carrier and bottle size rather than content. A Wendell shopper reading both cards for the same category sees equal totals, different volumes, and two prices printed to the cent. The choice between them stays with the buyer, and both formats ship alike.",
+      p: "Compare the formats by their numbers. MCT comes in 30ml at 300mg per ml. Liposomal reads 60ml at 150mg per ml. Multiply either pair and the answer is 9,000mg, which is why the catalog describes the difference as carrier and bottle size rather than content. A Wendell shopper reading both cards for the same category sees equal totals, different volumes, and two prices printed to the cent. The choice between them stays with the buyer, and both formats ship alike.",
     },
     {
       h2: "After the parcel arrives",
-      p: "Once the courier has come and gone, the bottle settles into storage. Keep it sealed until first use, keep it at room temperature, and keep it out of direct sunlight. A cupboard or drawer in Wendell meets the standard. The seal matters beyond freshness, because a return under the 14-day terms needs a bottle that is still sealed and unused, and the label needs to stay legible for batch references. Both carrier formats store under the same conditions.",
+      p: "Once the courier has come and gone, the bottle settles into storage. Keep it sealed until first use, keep it at room temperature, and keep it out of direct sunlight. A cupboard or drawer in Wendell meets the standard. The seal matters beyond freshness, because a return under the 14-day terms needs a bottle that is still unused, resalable and in its original packaging, and the label needs to stay legible for batch references. Both carrier formats store under the same conditions.",
     },
     {
       h2: "Batch-level lab reports",
@@ -376,7 +376,7 @@ export const dist = {
     },
     {
       h2: "The rules for returns",
-      p: "Four rules govern returns. A request has to arrive within 14 days of the delivery date. The bottle goes back sealed and untouched. Store credit is how the refund is issued. The buyer pays the return postage. Those rules cover every oil in the catalog and every address in the delivery area, from Wendell west to the capital and beyond, with no product-specific exceptions anywhere on the list. The credit can be applied to any later purchase. The request opens by email to support.",
+      p: "Four rules govern returns. A request has to arrive within 14 days of the delivery date. The bottle goes back in its original packaging, unused and resalable. Store credit is how the refund is issued. The buyer pays the return postage. Those rules cover every oil in the catalog and every address in the delivery area, from Wendell west to the capital and beyond, with no product-specific exceptions anywhere on the list. The credit can be applied to any later purchase. The request opens by email to support.",
     },
   ],
   "clayton-nc": [
@@ -406,11 +406,11 @@ export const dist = {
     },
     {
       h2: "Certificates tied to production runs",
-      p: "Each Certificate of Analysis is tied to one production run, and the batch number printed on the bottle is the tie. Email the number, and the report for that run comes back on request, before an order or after delivery. The document carries the HPLC potency panel with measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Bottles from different batches carry different reports. The number on the label and the number on the report match.",
+      p: "Each Certificate of Analysis is tied to one production run, and the batch number printed on the bottle is the tie. Email the number, and the report for that run comes back on request. The document carries the HPLC potency panel with measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Bottles from different batches carry different reports. The number on the label and the number on the report match.",
     },
     {
       h2: "How a return is handled",
-      p: "A return is handled by email, within 14 days of the delivery date. The bottle must come back sealed and unused, and the refund is issued as store credit toward a future order. Return postage is the buyer's responsibility. Clayton orders follow the same procedure as orders anywhere in the delivery area, and the terms are identical across all eight oils in the catalog. The window is counted from delivery, not from the order date.",
+      p: "A return is handled by email, within 14 days of the delivery date. The bottle must come back unused, resalable and in its original packaging, and the refund is issued as store credit toward a future order. Return postage is the buyer's responsibility. Clayton orders follow the same procedure as orders anywhere in the delivery area, and the terms are identical across all eight oils in the catalog. The window is counted from delivery, not from the order date.",
     },
   ],
   "zebulon-nc": [
@@ -440,11 +440,11 @@ export const dist = {
     },
     {
       h2: "Requesting lab paperwork",
-      p: "Lab paperwork is available on request for every batch. The request runs by email with the batch number printed on the bottle, and the Certificate of Analysis for that production run comes back as a reply. The report opens with an HPLC potency panel listing measured cannabinoids and continues with screens for heavy metals, mycotoxins, pesticides and residual solvents. Requests are welcome before ordering or after delivery. One email, one batch, one report. The number on the reply matches the number on the bottle.",
+      p: "Lab paperwork is available on request for every batch. The request runs by email with the batch number printed on the bottle, and the Certificate of Analysis for that production run comes back as a reply. The report opens with an HPLC potency panel listing measured cannabinoids and continues with screens for heavy metals, mycotoxins, pesticides and residual solvents. Requests go to support by email. One email, one batch, one report. The number on the reply matches the number on the bottle.",
     },
     {
-      h2: "Sealed returns within two weeks",
-      p: "Returns are accepted within two weeks, stated precisely as 14 days from the delivery date. The terms apply across the whole catalog and the whole delivery area, so a Zebulon return follows the same steps as one from the capital or from any neighboring town. The bottle goes back sealed and unused, the refund comes as store credit, and the return postage is the buyer's to pay. The credit works toward any of the eight oils at a later date.",
+      h2: "Returns within two weeks",
+      p: "Returns are accepted within two weeks, stated precisely as 14 days from the delivery date. The terms apply across the whole catalog and the whole delivery area, so a Zebulon return follows the same steps as one from the capital or from any neighboring town. The bottle goes back unused, in its original packaging and resalable, the refund comes as store credit, and the return postage is the buyer's to pay. The credit works toward any of the eight oils at a later date.",
     },
   ],
   "youngsville-nc": [
@@ -478,7 +478,7 @@ export const dist = {
     },
     {
       h2: "Postage and the return trip",
-      p: "The return trip, like the outbound trip, works on stated terms. A request within 14 days of the delivery date opens the return, the bottle must be sealed and unused, store credit is the refund form, and the customer pays to ship it back. Youngsville orders follow those four conditions exactly as orders from the capital do, across all eight oils and every carrier format on the catalog. The store credit then applies to a later purchase.",
+      p: "The return trip, like the outbound trip, works on stated terms. A request within 14 days of the delivery date opens the return, the bottle must be in its original packaging, unused and resalable, store credit is the refund form, and the customer pays to ship it back. Youngsville orders follow those four conditions exactly as orders from the capital do, across all eight oils and every carrier format on the catalog. The store credit then applies to a later purchase.",
     },
   ],
   "angier-nc": [
@@ -504,15 +504,15 @@ export const dist = {
     },
     {
       h2: "Storage away from windows",
-      p: "The storage advice is short: keep the bottle sealed until first use, keep it at room temperature, and keep it away from direct sunlight, which usually means a cupboard rather than a windowsill. A shelf inside an Angier home does the job. The seal also holds the return option open, because a 14-day return requires a sealed and unused bottle, and the label needs to stay readable for its batch number. Both carrier formats store under the same short rule.",
+      p: "The storage advice is short: keep the bottle sealed until first use, keep it at room temperature, and keep it away from direct sunlight, which usually means a cupboard rather than a windowsill. A shelf inside an Angier home does the job. The seal also holds the return option open, because a 14-day return requires an unused, resalable bottle in the original packaging, and the label needs to stay readable for its batch number. Both carrier formats store under the same short rule.",
     },
     {
       h2: "COA requests, answered per batch",
-      p: "Certificate of Analysis requests are answered per batch. The email carries the product name and the batch number printed on the bottle, and the reply carries the report for that production run. Inside the report: an HPLC potency panel with measured cannabinoids, and screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, before ordering or after delivery, and always keyed to the batch. The number on the reply matches the number on the label.",
+      p: "Certificate of Analysis requests are answered per batch. The email carries the product name and the batch number printed on the bottle, and the reply carries the report for that production run. Inside the report: an HPLC potency panel with measured cannabinoids, and screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, and always keyed to the batch. The number on the reply matches the number on the label.",
     },
     {
       h2: "Credit back on a return",
-      p: "A return brings credit rather than cash. The request goes in within 14 days of the delivery date, the bottle must be sealed and unused, the refund comes through as store credit, with the customer covering return postage. Angier orders share those terms with every other delivery address and every other product in the catalog, and the credit applies to a later purchase from the eight oils. The window is counted from the delivery date itself.",
+      p: "A return brings credit rather than cash. The request goes in within 14 days of the delivery date, the bottle must be unused, resalable and in its original packaging, the refund comes through as store credit, with the customer covering return postage. Angier orders share those terms with every other delivery address and every other product in the catalog, and the credit applies to a later purchase from the eight oils. The window is counted from the delivery date itself.",
     },
   ],
 };

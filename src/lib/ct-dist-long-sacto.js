@@ -24,7 +24,7 @@ export const dist = {
     },
     {
       h2: "MCT and liposomal side by side",
-      p: "Each category comes in two carriers, and both carry the same 9,000mg total. The MCT format runs 30ml at 300mg per ml, and the liposomal format runs 60ml at 150mg per ml. One trades concentration for volume against the other, and the cannabinoid content stays the same either way. The choice between bottles is a choice of carrier liquid and volume, plus the price difference printed on the two cards. Either format ships to the same addresses on the same terms.",
+      p: "Each category comes in two carriers, and both carry the same 9,000mg total. The MCT format runs 30ml at 300mg per ml, and the liposomal format runs 60ml at 150mg per ml. The MCT bottle is more concentrated, the liposomal bottle is larger, and both contain 9,000mg. The choice between bottles is a choice of carrier liquid and volume, plus the price difference printed on the two cards. Either format ships to the same addresses on the same terms.",
     },
     {
       h2: "When the parcel arrives",
@@ -32,17 +32,17 @@ export const dist = {
     },
     {
       h2: "The batch number on the label",
-      p: "Every bottle leaves the shelf with a batch number printed on the label, and that number ties it to one production run and one lab report. Quote the number by email and the matching Certificate of Analysis is sent on request, before ordering or after delivery. The report carries the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents, keyed to that exact batch. No document is sent without the matching number being quoted first.",
+      p: "Every bottle leaves the shelf with a batch number printed on the label, and that number ties it to one production run and one lab report. Quote the number by email and the matching Certificate of Analysis is sent on request. The report carries the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents, keyed to that exact batch. No document is sent without the matching number being quoted first.",
     },
     {
       h2: "Fourteen days to change course",
-      p: "A return begins inside 14 days of delivery. The bottle returns sealed and unused, store credit settles the refund, and return postage sits with the customer. Those terms cover every order in the delivery area, from a grid address to the outer communities. The credit can be spent on any of the eight oils at its printed price, whenever the next order goes in. The store credit does not expire with the return request itself.",
+      p: "A return begins inside 14 days of delivery. The bottle returns unused, resalable and in its original packaging, store credit settles the refund, and return postage sits with the customer. Those terms cover every order in the delivery area, from a grid address to the outer communities. The credit can be spent on any of the eight oils at its printed price, whenever the next order goes in. The store credit does not expire with the return request itself.",
     },
   ],
   "downtown-sacramento": [
     {
       h2: "Downtown and the river",
-      p: "Downtown Sacramento sits in Sacramento County under ZIP code 95814, the grid that holds the state Capitol, the government offices around it, and Old Sacramento along the waterfront. Interstate 5 runs down the western edge, separating the historic district from the rest of downtown. The Sacramento River flows past the old district on its east bank, between the Tower Bridge and the I Street Bridge, a short walk from the office towers. Both bridges carry traffic over the river a short distance apart.",
+      p: "Downtown Sacramento sits in Sacramento County under ZIP code 95814, the grid that holds the state Capitol, the government offices around it, and Old Sacramento along the waterfront. Interstate 5 runs down the western edge, separating the historic district from the rest of downtown. Old Sacramento sits on the east bank of the Sacramento River, between the Tower Bridge and the I Street Bridge, a short walk from the office towers. Both bridges carry traffic over the river a short distance apart.",
     },
     {
       h2: "One grid away from Midtown",
@@ -66,11 +66,11 @@ export const dist = {
     },
     {
       h2: "Lab reports keyed to production runs",
-      p: "Each production batch has one Certificate of Analysis, and the batch number printed on the label retrieves it. The document lists the measured cannabinoids from HPLC testing and the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it by email before ordering or after the parcel arrives; either way the report describes the liquid in the bottle carrying that number, not a general product line. One email, one number, one document: that is the whole request process.",
+      p: "Each production batch has one Certificate of Analysis, and the batch number printed on the label retrieves it. The document lists the measured cannabinoids from HPLC testing and the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it by email; either way the report describes the liquid in the bottle carrying that number, not a general product line. One email, one number, one document: that is the whole request process.",
     },
     {
-      h2: "Sealed returns, credited to the account",
-      p: "The return window runs 14 days from the delivery date, and the conditions are short: the bottle goes back sealed and unused, the refund arrives as store credit, and return postage is paid by the customer. The credit applies to any of the eight oils at its printed price. The same terms cover orders delivered anywhere in the delivery area, with no separate downtown version of the policy. Store credit lands in the account once the bottle is received back.",
+      h2: "Returns credited to the account",
+      p: "The return window runs 14 days from the delivery date, and the conditions are short: the bottle goes back unused, in its original packaging and resalable, the refund arrives as store credit, and return postage is paid by the customer. The credit applies to any of the eight oils at its printed price. The same terms cover orders delivered anywhere in the delivery area, with no separate downtown version of the policy. Store credit lands in the account once the bottle is received back.",
     },
   ],
   "land-park": [
@@ -100,11 +100,11 @@ export const dist = {
     },
     {
       h2: "Certificates on request",
-      p: "The batch number printed on each label opens the paperwork for that production run. Send the number by email and the matching Certificate of Analysis comes back on request, before checkout or after delivery. The report shows the HPLC potency panel with the measured cannabinoids for that batch, along with the screens for heavy metals, mycotoxins, pesticides and residual solvents. The document is keyed to the bottle, not to a product description. The request takes one email either way, number in hand.",
+      p: "The batch number printed on each label opens the paperwork for that production run. Send the number by email and the matching Certificate of Analysis comes back on request. The report shows the HPLC potency panel with the measured cannabinoids for that batch, along with the screens for heavy metals, mycotoxins, pesticides and residual solvents. The document is keyed to the bottle, not to a product description. The request takes one email either way, number in hand.",
     },
     {
       h2: "The return terms, briefly",
-      p: "Fourteen days from the delivery date is the window for a return. The bottle must be sealed and unused when it ships back, the refund is issued as store credit, and return postage is paid by the customer. Those terms match the policy across the whole delivery area, and the credit can go toward any of the eight oils at the printed price on the next order placed. The printed prices stay fixed while the credit waits to be used.",
+      p: "Fourteen days from the delivery date is the window for a return. The bottle must be in its original packaging, unused and resalable when it ships back, the refund is issued as store credit, and return postage is paid by the customer. Those terms match the policy across the whole delivery area, and the credit can go toward any of the eight oils at the printed price on the next order placed. The printed prices stay fixed while the credit waits to be used.",
     },
   ],
   "east-sacramento": [
@@ -134,11 +134,11 @@ export const dist = {
     },
     {
       h2: "One report for one batch",
-      p: "Each production batch carries a single third-party report, and the number printed on the bottle label is the key to it. Requesting the document is a matter of quoting that batch number by email; the report then arrives, before or after the order. It lists the measured cannabinoid values from HPLC testing plus the screens for heavy metals, mycotoxins, pesticides and residual solvents, and it describes that batch alone. The request works by email at any point in the order cycle.",
+      p: "Each production batch carries a single third-party report, and the number printed on the bottle label is the key to it. Requesting the document is a matter of quoting that batch number by email; the report then arrives. It lists the measured cannabinoid values from HPLC testing plus the screens for heavy metals, mycotoxins, pesticides and residual solvents, and it describes that batch alone. The request works by email at any point in the order cycle.",
     },
     {
       h2: "If a bottle comes back",
-      p: "A return can be requested within 14 days of delivery, and the bottle must be sealed and unused when it goes back. The refund lands as store credit instead of reversing the original payment, and return postage is the customer's cost. The credit spends on any of the eight oils at the printed price. The procedure matches the policy that covers the entire delivery area without exception. The window and the conditions are printed once for everyone covered.",
+      p: "A return can be requested within 14 days of delivery, and the bottle must be unused, resalable and in its original packaging when it goes back. The refund lands as store credit instead of reversing the original payment, and return postage is the customer's cost. The credit spends on any of the eight oils at the printed price. The procedure matches the policy that covers the entire delivery area without exception. The window and the conditions are printed once for everyone covered.",
     },
   ],
   "natomas": [
@@ -168,11 +168,11 @@ export const dist = {
     },
     {
       h2: "Testing behind every production run",
-      p: "Third-party HPLC testing produces one Certificate of Analysis per batch, and the batch number on the label matches the number on the report. The document covers the measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request by email, before ordering or after delivery, and it describes the liquid in the bottle that carries the printed number, batch by batch. One number, one report, one production batch; nothing general in between.",
+      p: "Third-party HPLC testing produces one Certificate of Analysis per batch, and the batch number on the label matches the number on the report. The document covers the measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request by email, and it describes the liquid in the bottle that carries the printed number, batch by batch. One number, one report, one production batch; nothing general in between.",
     },
     {
       h2: "Counting the return window",
-      p: "The clock on a return starts on the delivery date and runs 14 days. Inside that window the bottle can be sent back sealed and unused; the refund is issued as store credit and return postage is paid by the customer. The credit applies to any bottle on the shelf at its printed price. Orders delivered here follow the same steps as orders delivered anywhere else in the covered area. The same four conditions apply from the first day to the last.",
+      p: "The clock on a return starts on the delivery date and runs 14 days. Inside that window the bottle can be sent back unused, in its original packaging and resalable; the refund is issued as store credit and return postage is paid by the customer. The credit applies to any bottle on the shelf at its printed price. Orders delivered here follow the same steps as orders delivered anywhere else in the covered area. The same four conditions apply from the first day to the last.",
     },
   ],
   "arden-arcade": [
@@ -202,11 +202,11 @@ export const dist = {
     },
     {
       h2: "Paperwork that travels with the batch",
-      p: "A Certificate of Analysis exists for every production batch, and the bottle label prints the number that matches it. Requesting the document is done by email, quoting the batch number, at any point before or after the purchase. The report lists the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. It describes the batch on the label, not the product line in general. One email with the batch number brings the whole document back.",
+      p: "A Certificate of Analysis exists for every production batch, and the bottle label prints the number that matches it. Requesting the document is done by email, quoting the batch number. The report lists the HPLC potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. It describes the batch on the label, not the product line in general. One email with the batch number brings the whole document back.",
     },
     {
-      h2: "Store credit for sealed returns",
-      p: "Returns are accepted within 14 days of delivery, provided the bottle is sealed and unused. The refund returns as store credit, with return postage on the customer's side. The credit can be applied to any of the eight oils at its printed price, in either format. The policy is written once for the whole delivery area, so an order delivered here follows the same steps as any other order. The four steps are the same here as everywhere else covered.",
+      h2: "Store credit for returns",
+      p: "Returns are accepted within 14 days of delivery, provided the bottle is in its original packaging, unused and resalable. The refund returns as store credit, with return postage on the customer's side. The credit can be applied to any of the eight oils at its printed price, in either format. The policy is written once for the whole delivery area, so an order delivered here follows the same steps as any other order. The four steps are the same here as everywhere else covered.",
     },
   ],
   "carmichael": [
@@ -239,8 +239,8 @@ export const dist = {
       p: "The batch number printed on the label is the reference for the report. Quote it by email, and the third-party Certificate of Analysis for that production batch is sent on request, whether or not an order has been placed. The report prints the HPLC potency panel with the measured cannabinoids, plus the screens for heavy metals, mycotoxins, pesticides and residual solvents, and the numbers describe the bottle in hand. The number is the only reference the request needs to work.",
     },
     {
-      h2: "Fourteen days for a sealed bottle",
-      p: "A return can be requested within 14 days of the delivery date, and the bottle must still be sealed and unused. The refund arrives as store credit, return postage is paid by the customer, and the credit spends on any oil on the shelf at its printed price. The four conditions are the same ones that govern returns across the whole delivery area, written once and applied everywhere. Store credit arrives once the returned bottle is checked and accepted.",
+      h2: "Fourteen days for an unused bottle",
+      p: "A return can be requested within 14 days of the delivery date, and the bottle must still be unused, resalable and in its original packaging. The refund arrives as store credit, return postage is paid by the customer, and the credit spends on any oil on the shelf at its printed price. The four conditions are the same ones that govern returns across the whole delivery area, written once and applied everywhere. Store credit arrives once the returned bottle is checked and accepted.",
     },
   ],
   "fair-oaks": [
@@ -270,11 +270,11 @@ export const dist = {
     },
     {
       h2: "The number that opens the lab report",
-      p: "Each bottle label prints a batch number, and each batch number matches one third-party Certificate of Analysis. The request goes by email, quoting the number, at any point before or after the purchase. What comes back is the HPLC potency panel for that batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report describes the liquid in the bottle with the number quoted, and no other. One email, one number, and the report is sent in return.",
+      p: "Each bottle label prints a batch number, and each batch number matches one third-party Certificate of Analysis. The request goes by email, quoting the number. What comes back is the HPLC potency panel for that batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report describes the liquid in the bottle with the number quoted, and no other. One email, one number, and the report is sent in return.",
     },
     {
       h2: "Returns handled the same way",
-      p: "A return here follows the standard steps, identical to every other community on the delivery list. The request must start within 14 days of the delivery date, a sealed, unused bottle qualifies, the refund lands as store credit, and the customer covers the postage. The credit applies to any of the eight oils at the printed price. No local variations exist in the policy. The printed policy is the single version applied across the area.",
+      p: "A return here follows the standard steps, identical to every other community on the delivery list. The request must start within 14 days of the delivery date, an unused, resalable bottle in the original packaging qualifies, the refund lands as store credit, and the customer covers the postage. The credit applies to any of the eight oils at the printed price. No local variations exist in the policy. The printed policy is the single version applied across the area.",
     },
   ],
 };

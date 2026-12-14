@@ -8,7 +8,7 @@ export const dist = {
   "elk-grove": [
     {
       h2: "Elk Grove, a Sacramento County neighbor to the south",
-      p: "Elk Grove is a city in Sacramento County, California, south of the state capital, and its neighborhoods fall under the ZIP codes 95624, 95757, 95758 and 95759. State Route 99 passes through the center of the city, while Interstate 5 runs along its western edge. Those two highways carry most of the commuter traffic between here and Sacramento. A parcel crossing the region toward this part of the county travels along the same corridors the traffic uses each day.",
+      p: "Elk Grove is a city in Sacramento County, California, south of the state capital, and its neighborhoods fall under the ZIP codes 95624, 95757 and 95758. State Route 99 passes through the center of the city, while Interstate 5 runs along its western edge. Those two highways carry most of the commuter traffic between here and Sacramento. A parcel crossing the region toward this part of the county travels along the same corridors the traffic uses each day.",
     },
     {
       h2: "Routes between Elk Grove and the capital",
@@ -28,15 +28,15 @@ export const dist = {
     },
     {
       h2: "When the parcel reaches an Elk Grove doorstep",
-      p: "When the parcel lands, a few plain habits keep the bottle in good condition. Keep it sealed until the first use, since the return policy rewards an intact seal. Store it at room temperature rather than in a hot garage or a cold outdoor space, and stand it away from direct sunlight, where a kitchen cupboard or a shelf inside a hallway closet does the job. The label stays readable in any of those spots, which matters when the batch number is needed.",
+      p: "When the parcel lands, a few plain habits keep the bottle in good condition. Keep it sealed until the first use, since a change-of-mind return needs an unused bottle. Store it at room temperature rather than in a hot garage or a cold outdoor space, and stand it away from direct sunlight, where a kitchen cupboard or a shelf inside a hallway closet does the job. The label stays readable in any of those spots, which matters when the batch number is needed.",
     },
     {
       h2: "Batch numbers and lab paperwork for Elk Grove orders",
-      p: "Every bottle carries a batch number on its label, and that number retrieves its paperwork. Quote it by email — before ordering or after the parcel arrives — and the Certificate of Analysis for that production run comes back. The report lists the measured cannabinoids for the batch and the contaminant screens that ran alongside them. A shopper here can read the document for the exact bottles that would ship to Elk Grove, not a sample from a different run.",
+      p: "Every bottle carries a batch number on its label, and that number retrieves its paperwork. Quote it by email and the Certificate of Analysis for that production run comes back. The report lists the measured cannabinoids for the batch and the contaminant screens that ran alongside them. A shopper here can read the document for the exact bottles that would ship to Elk Grove, not a sample from a different run.",
     },
     {
       h2: "Sending an Elk Grove order back",
-      p: "Returns run on a simple clock: 14 days from the delivery date. The bottle must come back sealed and unused, so the seal matters from the moment the parcel is opened. Store credit, not a refund to the original payment method, closes the return, and the customer pays the postageustomer. An Elk Grove return follows these four conditions exactly as a return from the capital does, with no local variations in the policy.",
+      p: "Returns run on a simple clock: 14 days from the delivery date. The bottle must come back unused, in its original packaging and resalable, so the seal matters from the moment the parcel is opened. The refund is issued as store credit rather than to the original payment method, and the customer pays the return postage. An Elk Grove return follows these four conditions exactly as a return from the capital does, with no local variations in the policy.",
     },
   ],
   "roseville": [
@@ -66,11 +66,11 @@ export const dist = {
     },
     {
       h2: "Certificates of Analysis for a Roseville batch",
-      p: "The Certificate of Analysis behind a bottle is keyed to its batch number, and any customer can ask for it. The report carries an HPLC potency panel listing the measured cannabinoids for that run, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. A Roseville customer can quote the number before checkout and read the report first, then check it again after the parcel arrives; the number never changes between those two moments.",
+      p: "The Certificate of Analysis behind a bottle is keyed to its batch number, and any customer can ask for it. The report carries an HPLC potency panel listing the measured cannabinoids for that run, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. A Roseville customer can quote the number after the parcel arrives and read the report for that bottle's batch.",
     },
     {
       h2: "Roseville returns and store credit",
-      p: "The return window runs 14 days from the delivery date, and the conditions are fixed. The bottle goes back sealed and unused; the refund is issued as store credit; the customer pays the return postage. Store credit applies to anything in the catalog, so a return from Roseville can be put toward a different carrier or a different category on the next order. The window is counted from delivery rather than dispatch, which keeps the terms fair when transit runs long.",
+      p: "The return window runs 14 days from the delivery date, and the conditions are fixed. The bottle goes back in its original packaging, unused and resalable; the refund is issued as store credit; the customer pays the return postage. Store credit applies to anything in the catalog, so a return from Roseville can be put toward a different carrier or a different category on the next order. The window is counted from delivery rather than dispatch, which keeps the terms fair when transit runs long.",
     },
   ],
   "folsom": [
@@ -96,15 +96,15 @@ export const dist = {
     },
     {
       h2: "Unboxing and storing a Folsom parcel",
-      p: "Storage after delivery asks for three things: keep the bottle sealed until it is needed, keep it at room temperature, and keep it out of direct sunlight. A cupboard inside a Folsom kitchen satisfies all three without any special equipment. The seal deserves care because a sealed, unused bottle is the only condition the return policy accepts. The label should stay readable too, since the batch number printed there is the reference for the batch lab report.",
+      p: "Storage after delivery asks for three things: keep the bottle sealed until it is needed, keep it at room temperature, and keep it out of direct sunlight. A cupboard inside a Folsom kitchen satisfies all three without any special equipment. The seal deserves care because an unused, resalable bottle in the original packaging is the only condition the return policy accepts. The label should stay readable too, since the batch number printed there is the reference for the batch lab report.",
     },
     {
       h2: "Lab reports keyed to a Folsom bottle",
-      p: "Every production run has a batch number and a matching Certificate of Analysis. The number is printed on the bottle label; the report is available on request, before or after the order. The document covers the HPLC potency panel for that run and the contaminant screens beside it: heavy metals, mycotoxins, pesticides and residual solvents. A Folsom customer who quotes the number receives the report written for those specific bottles, which is what makes the paperwork checkable rather than promotional.",
+      p: "Every production run has a batch number and a matching Certificate of Analysis. The number is printed on the bottle label; the report is available on request. The document covers the HPLC potency panel for that run and the contaminant screens beside it: heavy metals, mycotoxins, pesticides and residual solvents. A Folsom customer who quotes the number receives the report written for those specific bottles, which is what makes the paperwork checkable rather than promotional.",
     },
     {
       h2: "Fourteen days to return from Folsom",
-      p: "The return policy gives 14 days from the delivery date, and its conditions do not vary by community. The bottle comes back sealed and unused, the refund goes out as store credit, and the customer covers the return postage. Those rules apply to a parcel opened in Folsom exactly as they apply anywhere else in the delivery area. Store credit can be spent on any of the eight oils, including a swap between carriers or categories on a later order.",
+      p: "The return policy gives 14 days from the delivery date, and its conditions do not vary by community. The bottle comes back unused, resalable and in its original packaging, the refund goes out as store credit, and the customer covers the return postage. Those rules apply to a parcel opened in Folsom exactly as they apply anywhere else in the delivery area. Store credit can be spent on any of the eight oils, including a swap between carriers or categories on a later order.",
     },
   ],
   "davis": [
@@ -130,21 +130,21 @@ export const dist = {
     },
     {
       h2: "Handling a delivery at a Davis address",
-      p: "Between the doorstep and the cupboard, the handling rules stay simple. Keep the bottle sealed until first use, hold it at room temperature, and set it where direct sunlight does not reach; most homes in Davis offer several shelves that qualify. The intact seal matters beyond freshness, because the return policy accepts only bottles that come back sealed and unused. The label should remain legible for the same reason: the batch number on it is what retrieves the lab report.",
+      p: "Between the doorstep and the cupboard, the handling rules stay simple. Keep the bottle sealed until first use, hold it at room temperature, and set it where direct sunlight does not reach; most homes in Davis offer several shelves that qualify. The intact seal matters beyond freshness, because the return policy accepts only bottles that come back in their original packaging, unused and resalable. The label should remain legible for the same reason: the batch number on it is what retrieves the lab report.",
     },
     {
       h2: "Batch paperwork available to Davis customers",
-      p: "A Certificate of Analysis exists for every batch, and the batch number on the label is the reference that retrieves it. Request it by email with the product name and the batch number, and the report comes back for that production run. The pages list the measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Davis customer can read the document before ordering or after the box arrives; the report and the bottle stay matched either way.",
+      p: "A Certificate of Analysis exists for every batch, and the batch number on the label is the reference that retrieves it. Request it by email with the product name and the batch number, and the report comes back for that production run. The pages list the measured cannabinoids and the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Davis customer can read the document; the report and the bottle stay matched either way.",
     },
     {
       h2: "The return route from Davis",
-      p: "Returns follow one rulebook everywhere in the delivery area, and this city is no exception. The window is 14 days from delivery, the bottle must be sealed and unused, the refund is store credit, and return postage is paid by the customer. A parcel sent back from Davis runs through the same steps as one sent back from the capital. Store credit from a return can be applied to any later order in the catalog.",
+      p: "Returns follow one rulebook everywhere in the delivery area, and this city is no exception. The window is 14 days from delivery, the bottle must be unused, in its original packaging and resalable, the refund is store credit, and return postage is paid by the customer. A parcel sent back from Davis runs through the same steps as one sent back from the capital. Store credit from a return can be applied to any later order in the catalog.",
     },
   ],
   "rancho-cordova": [
     {
       h2: "Rancho Cordova along Highway 50",
-      p: "Rancho Cordova is a city in Sacramento County, California, about 12 miles east of downtown Sacramento, with ZIP codes 95670, 95741, 95742 and 95743 serving its addresses. United States Highway 50 runs through the city and connects it into the wider metropolitan area. The freeway is the main east-west route through this part of the county. The four ZIP codes spread across its residential and commercial districts, and any of them can appear on a shipping label for a catalog order.",
+      p: "Rancho Cordova is a city in Sacramento County, California, about 12 miles east of downtown Sacramento, with ZIP codes 95670 and 95742 serving its addresses. United States Highway 50 runs through the city and connects it into the wider metropolitan area. The freeway is the main east-west route through this part of the county. The four ZIP codes spread across its residential and commercial districts, and any of them can appear on a shipping label for a catalog order.",
     },
     {
       h2: "Where Rancho Cordova sits east of Sacramento",
@@ -164,15 +164,15 @@ export const dist = {
     },
     {
       h2: "Storing an order in Rancho Cordova",
-      p: "Once the courier hands the parcel over, storage is a matter of three habits. The bottle stays sealed until first use, sits at room temperature afterward, and stays out of direct sunlightnlight. A shelf in a Rancho Cordova hallway closet or kitchen cupboard covers the list. Leave the seal intact whenever a return is still possible, because sealed and unused is the condition the refund depends on, and the batch number stays on the label.",
+      p: "Once the courier hands the parcel over, storage is a matter of three habits. The bottle stays sealed until first use, sits at room temperature afterward, and stays out of direct sunlight. A shelf in a Rancho Cordova hallway closet or kitchen cupboard covers the list. Leave the seal intact whenever a return is still possible, because unused, resalable and in its original packaging is the condition the refund depends on, and the batch number stays on the label.",
     },
     {
       h2: "Certificates tied to Rancho Cordova batches",
-      p: "The lab paperwork sits behind a simple request. Every bottle prints its batch number on the label, and emailing that number brings back the Certificate of Analysis for the run the bottle came from. The report states the measured cannabinoids and the contaminant screens: heavy metals, mycotoxins, pesticides and residual solvents. Customers in Rancho Cordova can request the report before checkout or after delivery; either way, the document describes the batch, and the batch is what ships.",
+      p: "The lab paperwork sits behind a simple request. Every bottle prints its batch number on the label, and emailing that number brings back the Certificate of Analysis for the run the bottle came from. The report states the measured cannabinoids and the contaminant screens: heavy metals, mycotoxins, pesticides and residual solvents. Customers in Rancho Cordova can request the report; either way, the document describes the batch, and the batch is what ships.",
     },
     {
       h2: "Returns from Rancho Cordova explained",
-      p: "Fourteen days from delivery is the whole of the return window. Within it, a bottle can go back sealed and unused, store credit is the refund form, and the customer pays to ship it back. The rules read identically for an order opened in Rancho Cordova and one opened in the capital next door. A credit balance from a returned bottle can be spent on any of the eight oils, in either carrier, on a later order.",
+      p: "Fourteen days from delivery is the whole of the return window. Within it, a bottle can go back in its original packaging, unused and resalable, store credit is the refund form, and the customer pays to ship it back. The rules read identically for an order opened in Rancho Cordova and one opened in the capital next door. A credit balance from a returned bottle can be spent on any of the eight oils, in either carrier, on a later order.",
     },
   ],
   "citrus-heights": [
@@ -198,7 +198,7 @@ export const dist = {
     },
     {
       h2: "From doorstep to cupboard in Citrus Heights",
-      p: "After the parcel arrives, the care instructions are brief. Keep the bottle sealed until it is needed, store it at room temperature, and keep it away from direct sunlight; a cupboard in a Citrus Heights kitchen or bedroom closet meets the standard. The seal should stay intact while a return remains possible, since sealed and unused is the condition the policy requires. The label keeps the batch number, and readable labels make the lab report easier to request.",
+      p: "After the parcel arrives, the care instructions are brief. Keep the bottle sealed until it is needed, store it at room temperature, and keep it away from direct sunlight; a cupboard in a Citrus Heights kitchen or bedroom closet meets the standard. The seal should stay intact while a return remains possible, since unused, in its original packaging and resalable is the condition the policy requires. The label keeps the batch number, and readable labels make the lab report easier to request.",
     },
     {
       h2: "Requesting lab results in Citrus Heights",
@@ -206,7 +206,7 @@ export const dist = {
     },
     {
       h2: "The return rules for Citrus Heights",
-      p: "The return window counts 14 days from the day the parcel is delivered, and the conditions hold everywhere in the delivery area. A bottle goes back sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Parcels opened in Citrus Heights follow exactly those rules. Store credit from a return can cover any of the eight oils, in either format, whenever the next order is placed. The clock runs from delivery, not dispatch.",
+      p: "The return window counts 14 days from the day the parcel is delivered, and the conditions hold everywhere in the delivery area. A bottle goes back unused, resalable and in its original packaging, the refund arrives as store credit, and the customer pays the return postage. Parcels opened in Citrus Heights follow exactly those rules. Store credit from a return can cover any of the eight oils, in either format, whenever the next order is placed. The clock runs from delivery, not dispatch.",
     },
   ],
 };

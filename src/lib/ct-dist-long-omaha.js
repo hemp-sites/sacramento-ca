@@ -27,15 +27,15 @@ export const dist = {
     },
     {
       h2: "Unboxing the Parcel and Storing the Bottle",
-      p: "When the parcel lands, check the carton for damage, then confirm the bottles inside match the order. Each bottle should stay sealed until it is needed. Keep it at room temperature, stand it upright, and put it somewhere away from direct sunlight; a cupboard shelf does the job. The sealed condition matters for returns too, because only product that is sealed and unused goes back within the 14-day window. Nothing in the box needs refrigeration on arrival.",
+      p: "When the parcel lands, check the carton for damage, then confirm the bottles inside match the order. Each bottle should stay sealed until it is needed. Keep it at room temperature, stand it upright, and put it somewhere away from direct sunlight; a cupboard shelf does the job. The unused condition matters for returns too, because only product that is unused, resalable and in its original packaging goes back within the 14-day window. Nothing in the box needs refrigeration on arrival.",
     },
     {
       h2: "Batch Numbers and the Report Behind Them",
-      p: "Every bottle prints a batch number on its label, and that number ties it to a specific production batch. Each batch has its own third-party Certificate of Analysis, which lists the measured cannabinoid values plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: email customer service with the product name and batch number, before or after purchase, and the document arrives by email. The reply usually comes quickly, with the report attached.",
+      p: "Every bottle prints a batch number on its label, and that number ties it to a specific production batch. Each batch has its own third-party Certificate of Analysis, which lists the measured cannabinoid values plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: email customer service with the product name and batch number, and the document arrives by email. The reply usually comes quickly, with the report attached.",
     },
     {
       h2: "The 14-Day Rule for Sending a Bottle Back",
-      p: "A return begins inside 14 days of delivery, counted from the day the parcel arrived rather than the day it was ordered. The bottle goes back sealed and unused, the refund lands as store credit instead of reversing the original payment, and the customer pays the return postage. The credit can be spent on any of the eight oils, so a Council Bluffs returner can switch formats or compounds. The steps are handled by email, end to end.",
+      p: "A return begins inside 14 days of delivery, counted from the day the parcel arrived rather than the day it was ordered. The bottle goes back in its original packaging, unused and resalable, the refund lands as store credit instead of reversing the original payment, and the customer pays the return postage. The credit can be spent on any of the eight oils, so a Council Bluffs customer can choose a different format or product. The steps are handled by email, end to end.",
     },
   ],
   "bellevue-ne": [
@@ -65,11 +65,11 @@ export const dist = {
     },
     {
       h2: "Paperwork for Every Batch",
-      p: "Each production batch has its own third-party Certificate of Analysis. The document opens with an HPLC potency panel listing measured cannabinoid values, then covers screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request rather than posted as a public link: email customer service with the batch number printed on the bottle, and the matching report arrives by email, before or after the order is placed. The request can come at any point after the batch is known.",
+      p: "Each production batch has its own third-party Certificate of Analysis. The document opens with an HPLC potency panel listing measured cannabinoid values, then covers screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request rather than posted as a public link: email customer service with the batch number printed on the bottle, and the matching report arrives by email. The request can come at any point after the batch is known.",
     },
     {
       h2: "Sending a Bottle Back From Bellevue",
-      p: "The return window runs 14 days from the delivery date. Inside that window, a bottle can go back sealed and unused, with the refund issued as store credit and the return postage paid by the customer. The credit applies to any product in the catalog, including the other format of the same compound. Requests go through customer service with the order details, and the terms match those for every other address in the delivery area. Every rule in the policy is printed.",
+      p: "The return window runs 14 days from the delivery date. Inside that window, a bottle can go back unused, resalable and in its original packaging, with the refund issued as store credit and the return postage paid by the customer. The credit applies to any product in the catalog, including the other format of the same compound. Requests go through customer service with the order details, and the terms match those for every other address in the delivery area. Every rule in the policy is printed.",
     },
   ],
   "papillion-ne": [
@@ -95,7 +95,7 @@ export const dist = {
     },
     {
       h2: "Storing the Delivery in Good Condition",
-      p: "After the parcel arrives, keep the bottles sealed until they are needed. Room temperature storage is the rule: upright, tightly capped, and away from direct sunlight and heat. A cupboard shelf away from a window does the job, and no special equipment is required. The sealed condition also protects the return option, because the 14-day window only accepts product that is sealed and unused when it goes back. Keep the bottles upright while they wait, and the routine is complete.",
+      p: "After the parcel arrives, keep the bottles sealed until they are needed. Room temperature storage is the rule: upright, tightly capped, and away from direct sunlight and heat. A cupboard shelf away from a window does the job, and no special equipment is required. The unused condition also protects the return option, because the 14-day window only accepts product that is in its original packaging, unused and resalable when it goes back. Keep the bottles upright while they wait, and the routine is complete.",
     },
     {
       h2: "Certificates Matched to Batch Numbers",
@@ -103,7 +103,7 @@ export const dist = {
     },
     {
       h2: "Returns, Credit and the Clock",
-      p: "The clock on a return starts at delivery, not at ordering, and it runs 14 days. Within that window a bottle goes back sealed and unused; store credit is the refund form, and the customer pays to ship it back. Store credit works on any of the eight oils, in either format. A Papillion return follows the same steps and the same terms as any other address in the area. The whole exchange can finish inside a week.",
+      p: "The clock on a return starts at delivery, not at ordering, and it runs 14 days. Within that window a bottle goes back unused, in its original packaging and resalable; store credit is the refund form, and the customer pays to ship it back. Store credit works on any of the eight oils, in either format. A Papillion return follows the same steps and the same terms as any other address in the area. The whole exchange can finish inside a week.",
     },
   ],
   "la-vista-ne": [
@@ -132,12 +132,12 @@ export const dist = {
       p: "When the box arrives, check that the bottles match the order and set them somewhere sensible: room temperature, away from direct sunlight, and sealed until needed. A cupboard or drawer does the job. Nothing about the product requires refrigeration or special handling, and the label keeps the product name, content, bottle size and batch number readable for as long as the bottle is stored at home. Keep the bottles upright and tightly capped, and the routine is finished.",
     },
     {
-      h2: "Reports Available Before You Pay",
-      p: "Every batch of every oil has a third-party Certificate of Analysis, and the report can be read before purchase. The document lists the measured cannabinoid values on its potency panel and follows with screens for heavy metals, mycotoxins, pesticides and residual solvents. Email customer service with the batch number from the label, and the report for that batch arrives by email, whether the bottle is still on the shelf or already home. The service answers questions about the report as well.",
+      h2: "Reports Available on Request",
+      p: "Every batch of every oil has a third-party Certificate of Analysis, and the report is sent on request by batch number. The document lists the measured cannabinoid values on its potency panel and follows with screens for heavy metals, mycotoxins, pesticides and residual solvents. Email customer service with the batch number from the label, and the report for that batch arrives by email, whether the bottle is still on the shelf or already home. The service answers questions about the report as well.",
     },
     {
       h2: "The Return Route From La Vista",
-      p: "Returns open a 14-day window that starts on the delivery date. The bottle must be sealed and unused, the refund comes as store credit rather than a payment reversal, and the return postage is paid by the customer. Credit applies to anything in the catalog, in either format. The steps are handled through customer service, and they are the same for La Vista as for every other covered address. The terms are the same for every product on the list.",
+      p: "Returns open a 14-day window that starts on the delivery date. The bottle must be in its original packaging, unused and resalable, the refund comes as store credit rather than a payment reversal, and the return postage is paid by the customer. Credit applies to anything in the catalog, in either format. The steps are handled through customer service, and they are the same for La Vista as for every other covered address. The terms are the same for every product on the list.",
     },
   ],
   "elkhorn-ne": [
@@ -163,7 +163,7 @@ export const dist = {
     },
     {
       h2: "Where the Bottles Live After Arrival",
-      p: "Storage after delivery is simple: keep the bottles sealed until use, hold them at room temperature, and keep them out of direct sunlight. A cupboard shelf away from the window covers all three requirements. The batch number printed on each label stays readable for the life of the bottle, and the sealed condition preserves the return option inside the 14-day window if the order needs to go back. A drawer works as well as a shelf, as long as it stays shut.",
+      p: "Storage after delivery is simple: keep the bottles sealed until use, hold them at room temperature, and keep them out of direct sunlight. A cupboard shelf away from the window covers all three requirements. The batch number printed on each label stays readable for the life of the bottle, and the unused condition preserves the return option inside the 14-day window if the order needs to go back. ",
     },
     {
       h2: "The Batch Number on the Label",
@@ -171,7 +171,7 @@ export const dist = {
     },
     {
       h2: "Returns Counted From Delivery Day",
-      p: "The return policy gives 14 days, counted from the day the parcel was delivered. The bottle goes back sealed and unused, the refund settles as store credit, and return postage is the customer's to cover. The credit can go toward any of the other oils in either format. Elkhorn is inside the delivery area, so the same window and the same terms apply as everywhere else on the list. Nothing about the location changes a word of the policy.",
+      p: "The return policy gives 14 days, counted from the day the parcel was delivered. The bottle goes back unused, resalable and in its original packaging, the refund settles as store credit, and return postage is the customer's to cover. The credit can go toward any of the other oils in either format. Elkhorn is inside the delivery area, so the same window and the same terms apply as everywhere else on the list. Nothing about the location changes a word of the policy.",
     },
   ],
   "gretna-ne": [
@@ -197,15 +197,15 @@ export const dist = {
     },
     {
       h2: "A Cupboard Shelf Works Best",
-      p: "Kitchens and cupboards handle storage without any special arrangement. The rule is the same for every product: keep the bottle sealed until needed, store at room temperature, and keep it away from direct sunlight and heat. The label carries the product name, total content, bottle size and batch number, and the sealed bottle stays eligible for return inside the 14-day window counted from delivery. Nothing in the storage routine requires equipment beyond a shelf and a closed door.",
+      p: "Kitchens and cupboards handle storage without any special arrangement. The rule is the same for every product: keep the bottle sealed until needed, store at room temperature, and keep it away from direct sunlight and heat. The label carries the product name, total content, bottle size and batch number, and an unused bottle in its original packaging stays eligible for return inside the 14-day window counted from delivery. Nothing in the storage routine requires equipment beyond a shelf and a closed door.",
     },
     {
       h2: "Reading the Report for a Batch",
-      p: "Each batch is tested by a third party, and each batch has its own report. The Certificate of Analysis opens with the potency panel, listing the measured cannabinoid values, and then covers heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, keyed to the batch number printed on the bottle, and it is the same document whether it is requested before an order or after delivery. The report reads the same either way.",
+      p: "Each batch is tested by a third party, and each batch has its own report. The Certificate of Analysis opens with the potency panel, listing the measured cannabinoid values, and then covers heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request, keyed to the batch number printed on the bottle, and it describes that batch only. The report reads the same either way.",
     },
     {
       h2: "When an Order Goes Back",
-      p: "A Gretna return follows the standard procedure. The request must begin within 14 days of the delivery date, and the bottle must be sealed and unused. The refund is issued as store credit, the original shipping cost is not refunded, and the return postage is paid by the customer. Store credit applies to any of the eight oils, so a return can end in a different compound or format. The window and the credit rules are printed, not negotiated.",
+      p: "A Gretna return follows the standard procedure. The request must begin within 14 days of the delivery date, and the bottle must be unused, in its original packaging and resalable. The refund is issued as store credit, the original shipping cost is not refunded, and the return postage is paid by the customer. Store credit applies to any of the eight oils, so a return can end in a different compound or format. The window and the credit rules are printed, not negotiated.",
     },
   ],
   "bennington-ne": [
@@ -231,15 +231,15 @@ export const dist = {
     },
     {
       h2: "Keeping the Delivered Bottles at Home",
-      p: "Once the parcel arrives, the storage rules are short. Keep each bottle sealed until it is needed, hold it at room temperature, and keep it away from direct sunlight. A cupboard shelf meets all three conditions, and no refrigeration is required. The batch number on each label remains the reference point for questions about the batch, and the sealed bottle stays eligible for the 14-day return window. The routine is the same for all eight bottles, whatever the compound or format.",
+      p: "Once the parcel arrives, the storage rules are short. Keep each bottle sealed until it is needed, hold it at room temperature, and keep it away from direct sunlight. A cupboard shelf meets all three conditions, and no refrigeration is required. The batch number on each label remains the reference point for questions about the batch, and an unused bottle in its original packaging stays eligible for the 14-day return window. The routine is the same for all eight bottles, whatever the compound or format.",
     },
     {
       h2: "Requesting the Lab Report by Email",
-      p: "The lab report for any batch is one email away. Customer service needs the product name and the batch number printed on the label, and the Certificate of Analysis for that batch comes back by email. The report lists measured cannabinoid values on its potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The service works before ordering and after delivery alike, for any of the eight oils. The report pages read in plain figures, line by line.",
+      p: "The lab report for any batch is one email away. Customer service needs the product name and the batch number printed on the label, and the Certificate of Analysis for that batch comes back by email. The report lists measured cannabinoid values on its potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The service covers any of the eight oils. ",
     },
     {
-      h2: "Fourteen Days, Sealed and Unused",
-      p: "The return terms are fixed and short to state. A request must start within 14 days of the delivery date, a sealed, unused bottle qualifies, the refund lands as store credit, and the customer covers the postage. Bennington customers follow the same steps as buyers in every other covered community, and the store credit can be applied to any product in the catalog. Nothing in the policy depends on where the buyer lives inside the delivery area.",
+      h2: "Fourteen Days, Unused and Resalable",
+      p: "The return terms are fixed and short to state. A request must start within 14 days of the delivery date, an unused and resalable bottle in its original packaging qualifies, the refund lands as store credit, and the customer covers the postage. Bennington customers follow the same steps as buyers in every other covered community, and the store credit can be applied to any product in the catalog. Nothing in the policy depends on where the buyer lives inside the delivery area.",
     },
   ],
   "ralston-ne": [
@@ -265,7 +265,7 @@ export const dist = {
     },
     {
       h2: "Storing Oil at Room Temperature",
-      p: "After the parcel arrives, storage is a matter of finding the right shelf. Keep the bottles sealed until needed, keep them at room temperature, and keep them away from direct sunlight; a cupboard satisfies all three. The 14-day return window depends on the sealed condition, so a bottle that might go back should stay unopened until the decision is made. The label keeps its facts readable the whole time. The shelf, the temperature and the light are the whole checklist.",
+      p: "After the parcel arrives, storage is a matter of finding the right shelf. Keep the bottles sealed until needed, keep them at room temperature, and keep them away from direct sunlight; a cupboard satisfies all three. The 14-day return window depends on the unused condition, so a bottle that might go back should stay unused until the decision is made. The label keeps its facts readable the whole time. The shelf, the temperature and the light are the whole checklist.",
     },
     {
       h2: "The Batch Number on Every Ralston Bottle",
@@ -273,7 +273,7 @@ export const dist = {
     },
     {
       h2: "Store Credit for a Returned Bottle",
-      p: "If a bottle needs to come back, the window is 14 days from the delivery date. The product must be sealed and unused, the refund arrives as store credit, and the return postage is paid by the customer. Credit from a returned Ralston bottle can be spent on any of the eight oils, including a different compound or the other format of the same compound. The same policy text covers the first return and any later one, without variation.",
+      p: "If a bottle needs to come back, the window is 14 days from the delivery date. The product must be unused, resalable and in its original packaging, the refund arrives as store credit, and the return postage is paid by the customer. Credit from a returned Ralston bottle can be spent on any of the eight oils, including a different compound or the other format of the same compound. The same policy text covers the first return and any later one, without variation.",
     },
   ],
   "waterloo-ne": [
@@ -299,7 +299,7 @@ export const dist = {
     },
     {
       h2: "Unpacking and Putting the Bottles Away",
-      p: "When the parcel arrives, open it, check the contents against the confirmation, and find a storage spot. The requirements are room temperature, no direct sunlight, and sealed bottles until use. A cupboard shelf away from the window satisfies everything on that list. The batch number printed on each label stays available for questions about the batch, and the sealed condition keeps the 14-day return option open. The label on each bottle repeats the facts while it sits in storage.",
+      p: "When the parcel arrives, open it, check the contents against the confirmation, and find a storage spot. The requirements are room temperature, no direct sunlight, and sealed bottles until use. A cupboard shelf away from the window satisfies everything on that list. The batch number printed on each label stays available for questions about the batch, and the unused condition keeps the 14-day return option open. The label on each bottle repeats the facts while it sits in storage.",
     },
     {
       h2: "The Paperwork That Follows Each Batch",
@@ -307,7 +307,7 @@ export const dist = {
     },
     {
       h2: "A Return, Step by Step",
-      p: "The return process has four fixed elements. The request starts within 14 days of the delivery date. The bottle goes back sealed and unused. The refund comes through as store credit, with the customer covering return postage. Waterloo addresses follow those four steps exactly as they are written, and the credit applies to any of the eight oils in either format once it is issued. Four sentences describe the whole policy, and none of them carries an exception for the village.",
+      p: "The return process has four fixed elements. The request starts within 14 days of the delivery date. The bottle goes back unused, in its original packaging and resalable. The refund comes through as store credit, with the customer covering return postage. Waterloo addresses follow those four steps exactly as they are written, and the credit applies to any of the eight oils in either format once it is issued. These return rules are stated once, and none of them carries an exception for the village.",
     },
   ],
   "valley-ne": [
@@ -317,7 +317,7 @@ export const dist = {
     },
     {
       h2: "The Road East Into Omaha",
-      p: "From Valley, the route to Omaha runs east along the highway corridor, through Waterloo and the west side of the metro, until the city grid takes over. The distance places Valley at the far western edge of the delivery map, but the terms do not change with distance: the same tracked schedule, the same checkout calculation and the same product list apply to 68064 as to every other ZIP code covered. The drive is a straight run east, end to end.",
+      p: "From Valley, the route to Omaha runs east along the highway corridor, through Waterloo and the west side of the metro, until the city grid takes over. The distance places Valley at the far western edge of the delivery map, but the terms do not change with distance: the same tracked schedule, the same checkout calculation and the same product list apply to 68064 as to every other ZIP code covered. ",
     },
     {
       h2: "Delivery Terms for Valley Homes",
@@ -337,11 +337,11 @@ export const dist = {
     },
     {
       h2: "A Certificate for Each Production Batch",
-      p: "Each batch in the catalog has its own third-party Certificate of Analysis, and any customer in Valley can read it. The report opens with the HPLC potency panel and its measured cannabinoid values, then lists the screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it takes an email with the product name and batch number, and the report comes back by email, before or after purchase. The request is answered with the document, not a summary of it.",
+      p: "Each batch in the catalog has its own third-party Certificate of Analysis, and any customer in Valley can read it. The report opens with the HPLC potency panel and its measured cannabinoid values, then lists the screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it takes an email with the product name and batch number, and the report comes back by email. The request is answered with the document, not a summary of it.",
     },
     {
       h2: "The Fourteen-Day Window From Delivery",
-      p: "Valley returns run on the same clock as everywhere else. The window opens on the delivery date and closes 14 days later. Inside it, a bottle can go back sealed and unused; store credit settles the refund, and return postage falls to the customer. The credit works on any of the eight oils in either format, so a return can end in a different bottle. The count is the same for a first order or a repeat one.",
+      p: "Valley returns run on the same clock as everywhere else. The window opens on the delivery date and closes 14 days later. Inside it, a bottle can go back in its original packaging, unused and resalable; store credit settles the refund, and return postage falls to the customer. The credit works on any of the eight oils in either format, so a return can end in a different bottle. The count is the same for a first order or a repeat one.",
     },
   ],
   "springfield-ne": [
@@ -367,15 +367,15 @@ export const dist = {
     },
     {
       h2: "Storing Bottles After the Courier Leaves",
-      p: "Once the parcel is in hand, the storage rules take over. Keep the bottles sealed until they are needed, hold them at room temperature, and keep them away from direct sunlight; a cupboard shelf away from the window satisfies all of it. Sealed storage also keeps the return option intact, since the 14-day window only accepts product that comes back unused and unopened. The routine works the same in a kitchen, a hallway closet or an office shelf.",
+      p: "Once the parcel is in hand, the storage rules take over. Keep the bottles sealed until they are needed, hold them at room temperature, and keep them away from direct sunlight; a cupboard shelf away from the window satisfies all of it. Leaving a bottle unused in its packaging keeps the return option intact, since the 14-day window only accepts unused, resalable product. The routine works the same in a kitchen, a hallway closet or an office shelf.",
     },
     {
       h2: "COAs Matched to the Label",
-      p: "The Certificate of Analysis for a batch is matched to the batch number printed on the bottle label. The report lists the measured cannabinoid values from the HPLC potency panel and adds screens for heavy metals, mycotoxins, pesticides and residual solvents. Springfield customers request it by email with the product name and batch number, and it arrives by email, on request, before or after the purchase. The report and the label agree, and that agreement is the point of the system.",
+      p: "The Certificate of Analysis for a batch is matched to the batch number printed on the bottle label. The report lists the measured cannabinoid values from the HPLC potency panel and adds screens for heavy metals, mycotoxins, pesticides and residual solvents. Springfield customers request it by email with the product name and batch number, and it arrives by email, on request. The report and the label agree, and that agreement is the point of the system.",
     },
     {
-      h2: "Returns: Sealed, Unused, Within the Window",
-      p: "Springfield returns work inside the same window as all others: 14 days from the delivery date. The bottle goes back sealed and unused, the refund is issued as store credit, the original shipping cost is not refunded, and the return postage is paid by the customer. The credit applies across the whole catalog, so a returned bottle can be exchanged for any of the other seven oils. The credit lands with the customer once the return is received and checked.",
+      h2: "Returns: Unused, Resalable, Within the Window",
+      p: "Springfield returns work inside the same window as all others: 14 days from the delivery date. The bottle goes back unused, resalable and in its original packaging, the refund is issued as store credit, the original shipping cost is not refunded, and the return postage is paid by the customer. The credit applies across the whole catalog, so a returned bottle can be exchanged for any of the other seven oils. The credit lands with the customer once the return is received and checked.",
     },
   ],
   "plattsmouth-ne": [
@@ -389,7 +389,7 @@ export const dist = {
     },
     {
       h2: "Delivery to the 68048 ZIP Code",
-      p: "Shipping to Plattsmouth runs on the published terms. Postage is calculated at checkout from the weight, the dimensions and the delivery address, and the amount shown before payment is final. Orders are usually dispatched within 2 business days, and the tracked transit leg takes 2 to 7 days, with a tracking link emailed once the parcel is moving. The return window of 14 days starts at delivery. The 68048 ZIP code is entered like any other, with the same result.",
+      p: "Shipping to Plattsmouth runs on the published terms. Postage is calculated at checkout from the weight, the dimensions and the delivery address, and the amount shown before payment is final. Orders are usually dispatched within 2 business days, and the tracked transit leg takes 2 to 7 days, with a tracking link emailed once the parcel is moving.  The 68048 ZIP code is entered like any other, with the same result.",
     },
     {
       h2: "The Catalog Reaches Cass County",
@@ -405,11 +405,11 @@ export const dist = {
     },
     {
       h2: "Lab Reports on Request, Batch by Batch",
-      p: "Every batch has a third-party Certificate of Analysis, and the report is available to Plattsmouth customers before or after purchase. The document carries the HPLC potency panel with the measured cannabinoid values, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. An email to customer service with the product name and the batch number from the label is all the request takes. The reply carries the full report for the batch, not a summary or a chart excerpt.",
+      p: "Every batch has a third-party Certificate of Analysis, and the report is available to Plattsmouth customers. The document carries the HPLC potency panel with the measured cannabinoid values, followed by screens for heavy metals, mycotoxins, pesticides and residual solvents. An email to customer service with the product name and the batch number from the label is all the request takes. The reply carries the full report for the batch, not a summary or a chart excerpt.",
     },
     {
       h2: "Sending a Bottle Back South",
-      p: "A Plattsmouth return follows the fixed policy. The request must start within 14 days of the delivery date; the bottle goes back sealed and unused; the refund is issued as store credit; and the customer pays the return postage. Store credit from the return can be applied to any of the eight oils in either format, in the same order or a later one. Every clause of the policy reads the same north of the county line as south of it.",
+      p: "A Plattsmouth return follows the fixed policy. The request must start within 14 days of the delivery date; the bottle goes back unused, in its original packaging and resalable; the refund is issued as store credit; and the customer pays the return postage. Store credit from the return can be applied to any of the eight oils in either format on a later order. ",
     },
   ],
   "carter-lake-ia": [
@@ -435,15 +435,15 @@ export const dist = {
     },
     {
       h2: "Storage Notes for the Delivered Box",
-      p: "Once the parcel lands in Carter Lake, the storage rules take over. Keep the bottles sealed until they are needed, hold them at room temperature, and keep them away from direct sunlight and heat. A cupboard shelf satisfies the whole list. The sealed condition also keeps the 14-day return option open, since only unused product goes back, and the batch number on the label stays readable throughout. The storage rules are the same here as anywhere else in the area.",
+      p: "Once the parcel lands in Carter Lake, the storage rules take over. Keep the bottles sealed until they are needed, hold them at room temperature, and keep them away from direct sunlight and heat. A cupboard shelf satisfies the whole list. The unused condition also keeps the 14-day return option open, since only unused product goes back, and the batch number on the label stays readable throughout. The storage rules are the same here as anywhere else in the area.",
     },
     {
       h2: "Batch Numbers and Requested Reports",
-      p: "The batch number printed on each bottle is the reference for its paperwork. The Certificate of Analysis keyed to that number lists the measured cannabinoid values on its potency panel and covers heavy metals, mycotoxins, pesticides and residual solvents. Carter Lake customers request it by email with the product name and batch number, and the report for that exact batch comes back by email, before or after the order. The reply carries the full report, keyed to that one batch.",
+      p: "The batch number printed on each bottle is the reference for its paperwork. The Certificate of Analysis keyed to that number lists the measured cannabinoid values on its potency panel and covers heavy metals, mycotoxins, pesticides and residual solvents. Carter Lake customers request it by email with the product name and batch number, and the report for that exact batch comes back by email. The reply carries the full report, keyed to that one batch.",
     },
     {
       h2: "Fourteen Days From the Delivery Date",
-      p: "The return window for Carter Lake orders is 14 days, counted from the day the parcel was delivered. The bottle returns sealed and unused, store credit settles the refund, and return postage sits with the customer. The credit can be spent on any of the eight oils in either format. The steps run through customer service and match the terms everywhere else in the area. The exchange runs the same inside the city as around it.",
+      p: "The return window for Carter Lake orders is 14 days, counted from the day the parcel was delivered. The bottle returns in its original packaging, unused and resalable, store credit settles the refund, and return postage sits with the customer. The credit can be spent on any of the eight oils in either format. The steps run through customer service and match the terms everywhere else in the area. ",
     },
   ],
   "blair-ne": [
@@ -453,7 +453,7 @@ export const dist = {
     },
     {
       h2: "The Highway 30 Corridor Toward Omaha",
-      p: "The route from Blair to Omaha follows Highway 30 south toward the metro, covering roughly 25 miles depending on the exact start and end points. The corridor ties Washington County to the city, and parcels use it in the same way. Dispatch usually lands within 2 business days of the order, and tracked transit covers 2 to 7 days from that point to a Blair address. The route stays on the highway the whole way down.",
+      p: "The route from Blair to Omaha follows Highway 30 south toward the metro, covering roughly 25 miles depending on the exact start and end points. The corridor ties Washington County to the city, and parcels use it in the same way. Dispatch usually lands within 2 business days of the order, and tracked transit covers 2 to 7 days from that point to a Blair address. ",
     },
     {
       h2: "How Blair Orders Are Dispatched",
@@ -469,15 +469,15 @@ export const dist = {
     },
     {
       h2: "Keeping a Sealed Bottle at Room Temperature",
-      p: "Storage after delivery follows the same three rules everywhere. Keep the bottle sealed until it is needed, keep it at room temperature, and keep it away from direct sunlight. A cupboard shelf away from the window covers all three. The batch number stays on the label for the life of the bottle, and the sealed condition keeps the 14-day return window available if the order needs to go back. The shelf, the temperature and the light are the entire checklist.",
+      p: "Storage after delivery follows the same three rules everywhere. Keep the bottle sealed until it is needed, keep it at room temperature, and keep it away from direct sunlight. A cupboard shelf away from the window covers all three. The batch number stays on the label for the life of the bottle, and the unused condition keeps the 14-day return window available if the order needs to go back. The shelf, the temperature and the light are the entire checklist.",
     },
     {
       h2: "Lab Reports Available by Email",
-      p: "Every batch of every product has a Certificate of Analysis from a third-party lab. The report lists the measured cannabinoid values on the potency panel and adds the screens for heavy metals, mycotoxins, pesticides and residual solvents. Blair customers email the product name and the batch number printed on the label, and the report for that batch arrives by email, on request, before or after purchase. The request can go in before the order does, with the batch number to hand.",
+      p: "Every batch of every product has a Certificate of Analysis from a third-party lab. The report lists the measured cannabinoid values on the potency panel and adds the screens for heavy metals, mycotoxins, pesticides and residual solvents. Blair customers email the product name and the batch number printed on the label, and the report for that batch arrives by email, on request. The request only needs the batch number to hand.",
     },
     {
       h2: "Return Rules for Blair Customers",
-      p: "The return policy for Blair matches the policy across the delivery area. A request starts within 14 days of the delivery date, the bottle goes back sealed and unused, the refund arrives as store credit, and the customer pays the return postage. The credit can be applied to any of the eight oils in either format, from the same compound or a different one. The policy reads identically in Washington County and in Douglas or Sarpy.",
+      p: "The return policy for Blair matches the policy across the delivery area. A request starts within 14 days of the delivery date, the bottle goes back unused, resalable and in its original packaging, the refund arrives as store credit, and the customer pays the return postage. The credit can be applied to any of the eight oils in either format, from the same compound or a different one. The policy reads identically in Washington County and in Douglas or Sarpy.",
     },
   ],
   "glenwood-ia": [
@@ -503,15 +503,15 @@ export const dist = {
     },
     {
       h2: "Storing the Oil After Delivery",
-      p: "Once the parcel reaches a Glenwood address, storage is straightforward. Keep the bottles sealed until needed, hold them at room temperature, and keep them away from direct sunlight and heat. A cupboard shelf does the job. The batch number printed on the label keeps each bottle tied to its paperwork, and the sealed condition keeps the return option open inside the 14-day window. The same three rules apply to all eight bottles, in both formats and every compound.",
+      p: "Once the parcel reaches a Glenwood address, storage is straightforward. Keep the bottles sealed until needed, hold them at room temperature, and keep them away from direct sunlight and heat. A cupboard shelf does the job. The batch number printed on the label keeps each bottle tied to its paperwork, and the unused condition keeps the return option open inside the 14-day window. The same three rules apply to all eight bottles, in both formats and every compound.",
     },
     {
       h2: "The Paper Trail Behind Each Bottle",
-      p: "Each bottle in the catalog carries a batch number, and each batch has a Certificate of Analysis. The report opens with the HPLC potency panel listing the measured cannabinoid values and then covers heavy metals, mycotoxins, pesticides and residual solvents. Glenwood customers request the document by email with the product name and batch number, and it arrives the same way, before or after purchase. The request goes in by email and the document comes back the same way, batch by batch.",
+      p: "Each bottle in the catalog carries a batch number, and each batch has a Certificate of Analysis. The report opens with the HPLC potency panel listing the measured cannabinoid values and then covers heavy metals, mycotoxins, pesticides and residual solvents. Glenwood customers request the document by email with the product name and batch number, and it arrives the same way. The request goes in by email and the document comes back the same way, batch by batch.",
     },
     {
       h2: "Returns and Store Credit in Practice",
-      p: "In practice, a Glenwood return runs on four fixed points. The request begins within 14 days of delivery. The bottle goes back sealed and unused. The refund is issued as store credit. The return postage is paid by the customer. The credit can then be spent on any of the eight oils, in either format, on a later order placed from the same address. Every word of the policy applies to a Mills County address exactly as written.",
+      p: "In practice, a Glenwood return runs on four fixed points. The request begins within 14 days of delivery. The bottle goes back unused, in its original packaging and resalable. The refund is issued as store credit. The return postage is paid by the customer. The credit can then be spent on any of the eight oils, in either format, on a later order placed from the same address. Every word of the policy applies to a Mills County address exactly as written.",
     },
   ],
 };

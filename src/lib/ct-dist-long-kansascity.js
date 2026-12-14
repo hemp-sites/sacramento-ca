@@ -32,17 +32,17 @@ export const dist = {
     },
     {
       h2: "Overland Park: batch numbers and the COA",
-      p: "Each bottle carries a batch number printed on its label, and that number is the key to the paperwork. Quote it by email and the Certificate of Analysis for that exact production run is sent on request, before ordering or after delivery. The report lists the measured cannabinoids for the batch plus the standard contaminant screens, and the number on the document always matches the number on the bottle. The same email works for any of the eight oils and both carriers.",
+      p: "Each bottle carries a batch number printed on its label, and that number is the key to the paperwork. Quote it by email and the Certificate of Analysis for that exact production run is sent on request. The report lists the measured cannabinoids for the batch plus the standard contaminant screens, and the number on the document always matches the number on the bottle. The same email works for any of the eight oils and both carriers.",
     },
     {
       h2: "Overland Park: the 14-day return rule",
-      p: "Returns run on a fixed rule: 14 days counted from the delivery date, not from the order date. The bottle must come back sealed and unused, the refund is issued as store credit rather than to a payment card, and the customer pays the return postage. That credit then applies to any of the eight oils, so switching formats after a return is a single reorder. The request itself takes one email to the support address, with the order number attached.",
+      p: "Returns run on a fixed rule: 14 days counted from the delivery date, not from the order date. The bottle must come back unused, resalable and in its original packaging, the refund is issued as store credit rather than to a payment card, and the customer pays the return postage. That credit then applies to any of the eight oils, so switching formats after a return is a single reorder. The request itself takes one email to the support address, with the order number attached.",
     },
   ],
   "olathe-ks": [
     {
       h2: "Olathe, Kansas: Johnson County and the 660 ZIPs",
-      p: "Olathe is a city in Johnson County, Kansas, near the southwestern edge of the Kansas City metropolitan area. Its ZIP codes run 66051, 66061, 66062 and 66063, covering the older center and the outward growth around it. Interstate 35 passes directly through the city on a northeast-to-southwest diagonal, giving most neighborhoods a straight highway connection toward downtown Kansas City in one direction and open Kansas farmland in the other. Downtown Kansas City sits to the northeast along that same corridor.",
+      p: "Olathe is a city in Johnson County, Kansas, near the southwestern edge of the Kansas City metropolitan area. Its ZIP codes include 66061 and 66062, covering the older center and the outward growth around it. Interstate 35 passes directly through the city on a northeast-to-southwest diagonal, giving most neighborhoods a straight highway connection toward downtown Kansas City in one direction and open Kansas farmland in the other. Downtown Kansas City sits to the northeast along that same corridor.",
     },
     {
       h2: "Olathe's position southwest of downtown",
@@ -66,17 +66,17 @@ export const dist = {
     },
     {
       h2: "Olathe: one bottle, one report",
-      p: "Traceability is a matter of one number. The batch number printed on the label identifies the production run the bottle came from, and quoting that number by email brings back the Certificate of Analysis for that run, on request, at any point before or after purchase. The certificate covers the measured cannabinoid values for the batch and the contaminant screens that sit behind them. The report is a complete document, not a summary line, and it arrives by return email.",
+      p: "Traceability is a matter of one number. The batch number printed on the label identifies the production run the bottle came from, and quoting that number by email brings back the Certificate of Analysis for that run, on request. The certificate covers the measured cannabinoid values for the batch and the contaminant screens that sit behind them. The report is a complete document, not a summary line, and it arrives by return email.",
     },
     {
       h2: "Olathe: sending a bottle back",
-      p: "The return window is 14 days from the delivery date. A bottle that comes back sealed and unused qualifies, the refund is paid as store credit, and the cost of the return postage sits with the customer. The credit can be spent on any of the eight oils in the catalog, which makes a change of carrier or category straightforward once the first order has been returned. The window is short and fixed, so the delivery date is worth circling.",
+      p: "The return window is 14 days from the delivery date. A bottle that comes back unused, in its original packaging and resalable qualifies, the refund is paid as store credit, and the cost of the return postage sits with the customer. The credit can be spent on any of the eight oils in the catalog, which makes a change of carrier or category straightforward once the first order has been returned. The window is short and fixed, so the delivery date is worth circling.",
     },
   ],
   "independence-mo": [
     {
       h2: "Independence, Missouri: Jackson County ground",
-      p: "Independence is a city in Jackson County, Missouri, on the eastern side of the Kansas City metropolitan area. Its ZIP codes run from 64050 through 64058 across the older core and the newer outlying subdivisions. Interstate 70 passes through the city on its way between downtown Kansas City and the eastern Missouri counties, so most residents live within a short drive of a major east-west highway. That block places the whole city inside one continuous run of codes on the postal map.",
+      p: "Independence is a city in Jackson County, Missouri, on the eastern side of the Kansas City metropolitan area. Its ZIP codes run from 64050 through 64058 across the older core and the newer outlying subdivisions. Interstate 70 passes through the city on its way between downtown Kansas City and the eastern Missouri counties, so most residents live within a short drive of a major east-west highway. ",
     },
     {
       h2: "The drive between Independence and Kansas City",
@@ -92,7 +92,7 @@ export const dist = {
     },
     {
       h2: "Independence: 30ml MCT versus 60ml liposomal",
-      p: "Both CBD categories, both CBG bottles and both CBN bottles come in the same two carriers. The MCT carrier measures 30ml at 300mg per ml; the liposomal carrier measures 60ml at 150mg per ml. The math is exact either way: 30 times 300 and 60 times 150 both equal 9,000mg, so a buyer in Independence compares carrier and volume, not total content, when choosing between the formats. Both formats carry the same printed total on the front of the label.",
+      p: "All four categories come in the same two carriers. The MCT carrier measures 30ml at 300mg per ml; the liposomal carrier measures 60ml at 150mg per ml. The math is exact either way: 30 times 300 and 60 times 150 both equal 9,000mg, so a buyer in Independence compares carrier and volume, not total content, when choosing between the formats. Both formats carry the same printed total on the front of the label.",
     },
     {
       h2: "Storing a bottle in Independence",
@@ -100,11 +100,11 @@ export const dist = {
     },
     {
       h2: "Independence: paperwork on request",
-      p: "Every production batch has a Certificate of Analysis, and the report is available on request rather than posted as a public link. The batch number printed on the bottle label is all a customer needs to quote by email; the matching report comes back with the potency values for that run and the screens for metals, pesticides and solvents. The service works before checkout and long after delivery. The answer is the full panel set, never a single quoted figure.",
+      p: "Every production batch has a Certificate of Analysis, and the report is available on request rather than posted as a public link. The batch number printed on the bottle label is all a customer needs to quote by email; the matching report comes back with the potency values for that run and the screens for metals, pesticides and solvents. The service is still open long after delivery. We send the full report.",
     },
     {
       h2: "Independence returns: store credit terms",
-      p: "The 14-day return clock starts on the delivery date. The conditions are fixed: the product must be sealed and unused, the refund returns as store credit, with return postage on the customer's side. Credit from a returned bottle applies to anything in the eight-oil catalog, so an Independence household can switch between the MCT and liposomal formats without paying the difference twice. The policy applies to every category and to both carriers in the catalog.",
+      p: "The 14-day return clock starts on the delivery date. The conditions are fixed: the product must be in its original packaging, unused and resalable, the refund returns as store credit, with return postage on the customer's side. Credit from a returned bottle applies to anything in the eight-oil catalog, so an Independence household can switch between the MCT and liposomal formats. The policy applies to every category and to both carriers in the catalog.",
     },
   ],
   "lees-summit-mo": [
@@ -138,7 +138,7 @@ export const dist = {
     },
     {
       h2: "Lee's Summit: returns inside the window",
-      p: "Fourteen days from the delivery date is the whole return window. Inside it, a sealed and unused bottle can be sent back at the customer's expense, and the refund lands as store credit rather than a card reversal. The credit then buys any of the eight oils, so a Lee's Summit customer who ordered the MCT format can move to the liposomal bottle without starting over. The fourteen days are calendar days, counted from the date on the delivery record.",
+      p: "Fourteen days from the delivery date is the whole return window. Inside it, an unused, resalable bottle in its original packaging can be sent back at the customer's expense, and the refund lands as store credit rather than a card reversal. The credit then buys any of the eight oils, so a Lee's Summit customer who ordered the MCT format can move to the liposomal bottle without starting over. The fourteen days are calendar days, counted from the date on the delivery record.",
     },
   ],
   "shawnee-ks": [
@@ -148,7 +148,7 @@ export const dist = {
     },
     {
       h2: "Shawnee on the western side of the metro",
-      p: "Downtown Kansas City, Missouri sits east of Shawnee across the state line, and the connecting roads are familiar to any local driver. Shawnee Mission Parkway runs east out of the city and links up with the Interstate 435 loop, which carries traffic into the Missouri side of the metro. The position makes the city one of the first stops for a parcel crossing from the Kansas highways into the regional distribution grid. The state line marks the last mile of the trip.",
+      p: "Downtown Kansas City, Missouri sits east of Shawnee across the state line, and the connecting roads are familiar to any local driver. Shawnee Mission Parkway runs east out of the city and links up with the Interstate 435 loop, which carries traffic into the Missouri side of the metro. The position makes the city one of the first stops for a parcel crossing from the Kansas highways into the regional distribution grid. ",
     },
     {
       h2: "How a Shawnee delivery runs",
@@ -172,7 +172,7 @@ export const dist = {
     },
     {
       h2: "Shawnee: the return path",
-      p: "Returns follow the store policy exactly. The window is 14 days from delivery, the bottle must arrive back sealed and unused, store credit settles the refund, and return postage falls to the customer. The credit applies across the whole eight-oil catalog, so a Shawnee buyer can trade one format for another without a second outlay beyond the postage. The credit stays usable across categories, so a change from CBD to CBG is just a reorder.",
+      p: "Returns follow the store policy exactly. The window is 14 days from delivery, the bottle must arrive back unused, in its original packaging and resalable, store credit settles the refund, and return postage falls to the customer. The credit applies across the whole eight-oil catalog, so a Shawnee buyer can trade one format for another without a second outlay beyond the postage. The credit stays usable across categories, so a change from CBD to CBG is just a reorder.",
     },
   ],
   "blue-springs-mo": [
@@ -182,11 +182,11 @@ export const dist = {
     },
     {
       h2: "Blue Springs east of downtown Kansas City",
-      p: "The city lies east of downtown Kansas City, and Interstate 70 is the straight line between them; the same corridor continues west into the downtown freeway loop and east toward Independence's outer edge. Surface streets parallel the interstate on both sides, so a driver or a delivery vehicle has more than one way in and out. The whole trip stays inside Missouri on a single county line. The distance is short enough that the drive stays within one county for the entire route.",
+      p: "The city lies east of downtown Kansas City, and Interstate 70 is the straight line between them; the same corridor continues west into the downtown freeway loop and east toward Independence's outer edge. Surface streets parallel the interstate on both sides, so a driver or a delivery vehicle has more than one way in and out. The whole trip stays inside Missouri. The distance is short enough that the drive stays within one county for the entire route.",
     },
     {
       h2: "Getting orders out to Blue Springs",
-      p: "Every order to this part of the metro is handled on the published terms. The postage comes from the checkout calculation based on weight, dimensions and address, shown before payment. Dispatch usually happens inside 2 business days, and the box then travels 2 to 7 days with a tracking number attached from the moment it ships. Blue Springs ZIPs 64014 and 64015 are covered like any other metro address. Every order over the catalog is covered, from the $79.95 bottle upward.",
+      p: "Every order to this part of the metro is handled on the published terms. The postage comes from the checkout calculation based on weight, dimensions and address, shown before payment. Dispatch usually happens inside 2 business days, and the box then travels 2 to 7 days with a tracking number attached from the moment it ships. Blue Springs ZIPs 64014 and 64015 are covered like any other metro address. ",
     },
     {
       h2: "Blue Springs orders from the catalog",
@@ -198,15 +198,15 @@ export const dist = {
     },
     {
       h2: "Blue Springs: keeping the bottle right",
-      p: "Receiving the parcel is the last shipping step; storing the bottle is the first keeping step. The guidance is threefold: keep it sealed until use, hold it at room temperature, and keep it out of direct sunlight. A pantry shelf or a medicine cabinet does the job. The one place to avoid is a hot, bright spot, such as a windowsill over a radiator or a shelf above the stove. The sealed rule matters most for returns, so the cap stays on.",
+      p: " The guidance is threefold: keep it sealed until use, hold it at room temperature, and keep it out of direct sunlight. A pantry shelf or a medicine cabinet does the job. The one place to avoid is a hot, bright spot, such as a windowsill over a radiator or a shelf above the stove. The unused rule matters most for returns, so the cap stays on.",
     },
     {
       h2: "Blue Springs: certificates, batch by batch",
-      p: "Each batch of each product has its own Certificate of Analysis, and the bottle label carries the batch number that matches it. A customer emails the number, and the report for that batch is sent on request, before buying or at any point afterward. The document shows the measured cannabinoid figures for that run and the contaminant screens performed on the same material. Potency and contamination results share one document for one batch, with no separate paperwork to request.",
+      p: "Each batch of each product has its own Certificate of Analysis, and the bottle label carries the batch number that matches it. A customer emails the number, and the report for that batch is sent on request. The document shows the measured cannabinoid figures for that run and the contaminant screens performed on the same material. Potency and contamination results share one document for one batch, with no separate paperwork to request.",
     },
     {
-      h2: "Blue Springs: unopened bottles and credit",
-      p: "The return terms are short and fixed. Fourteen days counted from the delivery date, the product sealed and unused, the refund paid as store credit, and the return postage borne by the customer. Once issued, the credit can be spent on any bottle in the eight-oil catalog, so a Blue Springs customer who picked the wrong format simply returns it and reorders with the balance. The same terms cover every category in the catalog, isolate or full spectrum alike.",
+      h2: "Blue Springs: unused bottles and credit",
+      p: "The return terms are short and fixed. Fourteen days counted from the delivery date, the product in its original packaging, unused and resalable, the refund paid as store credit, and the return postage borne by the customer. Once issued, the credit can be spent on any bottle in the eight-oil catalog, so a Blue Springs customer who picked the wrong format simply returns it and reorders with the balance. The same terms cover every category in the catalog, isolate or full spectrum alike.",
     },
   ],
   "gladstone-mo": [
@@ -236,17 +236,17 @@ export const dist = {
     },
     {
       h2: "Gladstone: asking for the Certificate of Analysis",
-      p: "The lab report for any bottle is one email away. The batch number printed on the label identifies the production run, and quoting it brings the Certificate of Analysis for that exact batch, on request, before purchase or at any time after. The report includes the potency values measured for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents run on the same sample. Any of the eight oils can be asked about in the same email thread.",
+      p: "The lab report for any bottle is one email away. The batch number printed on the label identifies the production run, and quoting it brings the Certificate of Analysis for that exact batch, on request. The report includes the potency values measured for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents run on the same sample. Any of the eight oils can be asked about in the same email thread.",
     },
     {
       h2: "Gladstone: return postage and credit",
-      p: "If an order needs to go back, the terms are settled in advance. The window is 14 days from the delivery date, the bottle must be sealed and unused, and the refund is issued as store credit, with the customer paying the return postage. The credit covers any of the eight oils, so a Gladstone household can change category or carrier and keep the difference in balance. Store credit from a return covers the same catalog that the original order came from.",
+      p: "If an order needs to go back, the terms are settled in advance. The window is 14 days from the delivery date, the bottle must be unused, resalable and in its original packaging, and the refund is issued as store credit, with the customer paying the return postage. The credit covers any of the eight oils, so a Gladstone household can change category or carrier and keep the difference in balance. Store credit from a return covers the same catalog that the original order came from.",
     },
   ],
   "raytown-mo": [
     {
       h2: "Raytown: inside the Jackson County map",
-      p: "Raytown is a city in Jackson County, Missouri, sitting between Kansas City and Independence on the eastern side of the metro. Its ZIP codes are 64133 and 64138, one of the most compact ZIP pairs in the region. Missouri Route 350 runs through as the main commercial corridor, and Raytown Road follows an older historic path that once connected southern Jackson County to Independence. The county surrounds the city on every side, keeping the whole map inside one jurisdiction.",
+      p: "Raytown is a city in Jackson County, Missouri, sitting between Kansas City and Independence on the eastern side of the metro. Its ZIP codes are 64133 and 64138, one of the most compact ZIP pairs in the region. Missouri Route 350 runs through as the main commercial corridor, and Raytown Road follows an older historic path that once connected southern Jackson County to Independence. ",
     },
     {
       h2: "Raytown between Kansas City and Independence",
@@ -266,15 +266,15 @@ export const dist = {
     },
     {
       h2: "Raytown: a place for the parcel",
-      p: "After the box is opened and the packing material set aside, the bottle needs a home. The rules are the same for every product: sealed until use, room temperature, out of direct sunlight. A cupboard, a drawer or the corner of a pantry does the job without any special container. The bottle should simply not live on a windowsill, a stovetop edge or the dashboard of a parked car. Nothing needs buying, and nothing needs programming or preparing.",
+      p: "After the box is opened and the packing material set aside, the bottle needs a home. The rules are the same for every product: sealed until use, room temperature, out of direct sunlight. A cupboard, a drawer or the corner of a pantry does the job without any special container. The bottle should simply not live on a windowsill, a stovetop edge or the dashboard of a parked car. ",
     },
     {
       h2: "Raytown: the batch trail, explained",
-      p: "The trail from a Raytown kitchen back to the laboratory runs through one printed number. The batch number on the label marks the production run, and the Certificate of Analysis for that run is provided on request against the number. The report carries the cannabinoid measurements for the batch and the screens for metals, mycotoxins, pesticides and residual solvents, and the request is welcome before or after an order. The number is short, printed plainly, and easy to quote from the label.",
+      p: "The trail from a Raytown kitchen back to the laboratory runs through one printed number. The batch number on the label marks the production run, and the Certificate of Analysis for that run is provided on request against the number. The report carries the cannabinoid measurements for the batch and the screens for metals, mycotoxins, pesticides and residual solvents, and the request is welcome. The number is short, printed plainly, and easy to quote from the label.",
     },
     {
       h2: "Raytown: the sealed-bottle policy",
-      p: "The return policy asks for a sealed bottle. Within 14 days of delivery, an unused and unopened product can be sent back, the customer pays the return postage, and the refund lands as store credit instead of reversing the original payment. The credit then spends on any of the eight oils, which keeps a change of mind inexpensive for a Raytown customer. The sealed condition is the one that decides the outcome of the request.",
+      p: "The return policy asks for an unused, resalable bottle in its original packaging. Within 14 days of delivery, an unused, resalable product in its original packaging can be sent back, the customer pays the return postage, and the refund lands as store credit instead of reversing the original payment. The credit then spends on any of the eight oils, which keeps a change of mind inexpensive for a Raytown customer. The unused condition is the one that decides the outcome of the request.",
     },
   ],
   "grandview-mo": [
@@ -308,7 +308,7 @@ export const dist = {
     },
     {
       h2: "Grandview: 14 days, counted from delivery",
-      p: "The return clock starts when the parcel is delivered, not when the order is placed. Within those 14 days, a sealed and unused bottle can be returned, with the customer paying the return postage and the refund issued as store credit. The credit applies to the whole eight-oil catalog, so a Grandview customer can swap carriers or categories and keep the transaction simple. Because the refund is store credit, the balance stays inside the catalog for the next order.",
+      p: "The return clock starts when the parcel is delivered, not when the order is placed. Within those 14 days, an unused and resalable bottle in its original packaging can be returned, with the customer paying the return postage and the refund issued as store credit. The credit applies to the whole eight-oil catalog, so a Grandview customer can swap carriers or categories and keep the transaction simple. Because the refund is store credit, the balance stays inside the catalog for the next order.",
     },
   ],
   "prairie-village-ks": [
@@ -342,7 +342,7 @@ export const dist = {
     },
     {
       h2: "Prairie Village: how a return works",
-      p: "A return here works the same as anywhere in the delivery area. Within 14 days of delivery, a sealed and unused bottle goes back at the customer's expense, and the refund is issued as store credit rather than a card refund. The credit spends on any of the eight oils, so the full catalog stays open after a return, including both carriers and all four categories. Store credit is the refund form, and the catalog is where it applies.",
+      p: "A return here works the same as anywhere in the delivery area. Within 14 days of delivery, an unused, resalable bottle in its original packaging goes back at the customer's expense, and the refund is issued as store credit rather than a card refund. The credit spends on any of the eight oils, so the full catalog stays open after a return, including both carriers and all four categories. Store credit is the refund form, and the catalog is where it applies.",
     },
   ],
   "leawood-ks": [
@@ -372,11 +372,11 @@ export const dist = {
     },
     {
       h2: "Leawood: the report behind every batch",
-      p: "Every production run has its own Certificate of Analysis, and the batch number on the bottle label is the reference that pulls it up. Quote the number by email, and the report for that exact batch is provided on request, at any time before or after purchase. The document lists the measured cannabinoid content for the batch alongside the contaminant screens run on the same material. Any of the eight products can be asked about in the same message.",
+      p: "Every production run has its own Certificate of Analysis, and the batch number on the bottle label is the reference that pulls it up. Quote the number by email, and the report for that exact batch is provided on request. The document lists the measured cannabinoid content for the batch alongside the contaminant screens run on the same material. Any of the eight products can be asked about in the same message.",
     },
     {
       h2: "Leawood: returns and store credit",
-      p: "The return rules are fixed and short. Fourteen days from the delivery date, product sealed and unused, refund issued as store credit, return postage paid by the customer. The credit applies to all eight oils, so a Leawood customer who returns an MCT bottle can reorder the liposomal version, or switch between CBD, CBG and CBN categories, with the balance carrying across. Because the refund is a credit, the money stays in the catalog instead of leaving it.",
+      p: "The return rules are fixed and short. Fourteen days from the delivery date, product unused, in its original packaging and resalable, refund issued as store credit, return postage paid by the customer. The credit applies to all eight oils, so a Leawood customer who returns an MCT bottle can reorder the liposomal version, or switch between CBD, CBG and CBN categories, with the balance carrying across. Because the refund is a credit, the money stays in the catalog instead of leaving it.",
     },
   ],
   "lenexa-ks": [
@@ -390,7 +390,7 @@ export const dist = {
     },
     {
       h2: "Lenexa delivery, explained",
-      p: "A parcel for a Lenexa address travels on standard terms. The postage is computed at checkout from the parcel weight, the box dimensions and the delivery address, and the total appears before payment. Orders usually dispatch within 2 business days, spend 2 to 7 days in tracked transit, and carry a tracking number from the moment of shipment. Any of the local ZIP codes is served identically. The number is issued the moment the box ships and stays active through delivery.",
+      p: "A parcel for a Lenexa address travels on standard terms. The postage is computed at checkout from the parcel weight, the box dimensions and the delivery address, and the total appears before payment. Orders usually dispatch usually within 2 business days, spend 2 to 7 days in tracked transit, and carry a tracking number from the moment of shipment. Any of the local ZIP codes is served identically. The number is issued the moment the box ships and stays active through delivery.",
     },
     {
       h2: "Lenexa: the eight-bottle menu",
@@ -406,17 +406,17 @@ export const dist = {
     },
     {
       h2: "Lenexa: batch identity and proof",
-      p: "The proof sits in the batch number printed on the label. Each number marks one production run, and each run has one Certificate of Analysis covering its measured cannabinoid values and its contaminant screens. A Lenexa customer emails the number and receives the report on request, before ordering or at any point after the parcel has been delivered and opened. The report covers the measured cannabinoids and the contaminant screens for the same batch of material, in one document.",
+      p: "The proof sits in the batch number printed on the label. Each number marks one production run, and each run has one Certificate of Analysis covering its measured cannabinoid values and its contaminant screens. A Lenexa customer emails the number and receives the report on request at any point after the parcel has been delivered and opened. The report covers the measured cannabinoids and the contaminant screens for the same batch of material, in one document.",
     },
     {
       h2: "Lenexa: the return checklist",
-      p: "The return checklist has four items, and none of them varies by address. The request goes in within 14 days of delivery; the bottle comes back sealed and unused; the refund is issued as store credit; and the return postage is paid by the customer. Credit from a returned Lenexa order spends on any of the eight oils across all four categories of the catalog. The four conditions are the same for every one of the eight oils.",
+      p: "The return checklist has four items, and none of them varies by address. The request goes in within 14 days of delivery; the bottle comes back in its original packaging, unused and resalable; the refund is issued as store credit; and the return postage is paid by the customer. Credit from a returned Lenexa order spends on any of the eight oils across all four categories of the catalog. The four conditions are the same for every one of the eight oils.",
     },
   ],
   "mission-ks": [
     {
       h2: "Mission, Kansas: Johnson County next to I-35",
-      p: "Mission is a small city in Johnson County, Kansas, in the northeastern corner of the county. Its ZIP codes are 66201, 66202, 66205 and 66222, one of the most compact sets in the metro. The city lies adjacent to Interstate 35, and Johnson Drive runs east-west through the heart of it, with Metcalf Avenue, which carries US-69 traffic, crossing the local street grid nearby. The city is compact, and all four codes fall within a few minutes of the interstate.",
+      p: "Mission is a small city in Johnson County, Kansas, in the northeastern corner of the county. Its ZIP codes are 66202 and 66205, a compact set. The city lies adjacent to Interstate 35, and Johnson Drive runs east-west through the heart of it, with Metcalf Avenue, which carries US-69 traffic, crossing the local street grid nearby. The city is compact, and all four codes fall within a few minutes of the interstate.",
     },
     {
       h2: "Mission's short run to downtown",
@@ -424,7 +424,7 @@ export const dist = {
     },
     {
       h2: "How a Mission order travels",
-      p: "Orders bound for 66201, 66202, 66205 or 66222 run on the published shipping terms. Postage is a checkout calculation based on weight, dimensions and address, shown before the order is confirmed. Dispatch usually happens within 2 business days, tracked transit lasts 2 to 7 days, and the tracking number is issued at shipment. The compact geography changes nothing about the schedule. Dispatch, transit and tracking run on the same figures as every other address in the delivery area.",
+      p: "Orders bound for 66202 or 66205 run on the published shipping terms. Postage is a checkout calculation based on weight, dimensions and address, shown before the order is confirmed. Dispatch usually happens within 2 business days, tracked transit lasts 2 to 7 days, and the tracking number is issued at shipment. The compact geography changes nothing about the schedule. Dispatch, transit and tracking run on the same figures as every other address in the delivery area.",
     },
     {
       h2: "Mission orders from the oil list",
@@ -444,13 +444,13 @@ export const dist = {
     },
     {
       h2: "Mission: reversing an order",
-      p: "Reversing an order is a fixed procedure. The window is 14 days from the delivery date; the bottle must come back sealed and unused; the refund is issued as store credit; and the customer pays the return postage. Once the credit is on the account it can be applied to any of the eight oils, so reversing one order does not close off the rest of the catalog. The window and the conditions apply equally across the whole eight-bottle list.",
+      p: "Reversing an order is a fixed procedure. The window is 14 days from the delivery date; the bottle must come back unused, resalable and in its original packaging; the refund is issued as store credit; and the customer pays the return postage. Once the credit is on the account it can be applied to any of the eight oils, so reversing one order does not close off the rest of the catalog. The window and the conditions apply equally across the whole eight-bottle list.",
     },
   ],
   "liberty-mo": [
     {
       h2: "Liberty, Missouri: Clay County on I-35",
-      p: "Liberty is a city in Clay County, Missouri, on the northern side of the Kansas City metropolitan area. Its addresses use ZIP codes 64068 and 64069, covering the city and the surrounding area of the county. Interstate 35 runs along the city's side of the map, the same highway that continues south toward the downtown core, so most residents live within a short drive of an on-ramp. Clay County sits along the northern edge of the metro on the Missouri side.",
+      p: "Liberty is a city in Clay County, Missouri, on the northern side of the Kansas City metropolitan area. Its addresses use ZIP code 64068, covering the city and the surrounding area of the county. Interstate 35 runs along the city's side of the map, the same highway that continues south toward the downtown core, so most residents live within a short drive of an on-ramp. Clay County sits along the northern edge of the metro on the Missouri side.",
     },
     {
       h2: "Liberty on the northern side of the metro",
@@ -458,7 +458,7 @@ export const dist = {
     },
     {
       h2: "Liberty deliveries from dispatch to door",
-      p: "An order for 64068 or 64069 follows the standard sequence from dispatch to door. Checkout calculates the postage from weight, dimensions and address and shows it before payment. The parcel usually leaves within 2 business days, travels 2 to 7 days under a tracking number emailed at shipment, and arrives at the printed address. The northern position does not alter any part of that sequence. The parcel travels the same routes whether it holds one bottle or several.",
+      p: "An order for 64068 follows the standard sequence from dispatch to door. Checkout calculates the postage from weight, dimensions and address and shows it before payment. The parcel usually leaves within 2 business days, travels 2 to 7 days under a tracking number emailed at shipment, and arrives at the printed address. The northern position does not alter any part of that sequence. The parcel travels the same routes whether it holds one bottle or several.",
     },
     {
       h2: "Liberty: what the catalog contains",
@@ -474,11 +474,11 @@ export const dist = {
     },
     {
       h2: "Liberty: reports matched to bottles",
-      p: "Reports are matched to bottles by batch number. The number on the label belongs to one production run, and the Certificate of Analysis for that run covers the measured cannabinoids and the contaminant screens performed on the same batch. A Liberty customer requests the report by email, quoting the number, and receives it on request before buying or at any point after the bottle has arrived. The request is answered with the complete document, screens and all.",
+      p: "Reports are matched to bottles by batch number. The number on the label belongs to one production run, and the Certificate of Analysis for that run covers the measured cannabinoids and the contaminant screens performed on the same batch. A Liberty customer requests the report by email, quoting the number, and receives it on request at any point after the bottle has arrived. The request is answered with the complete document, screens and all.",
     },
     {
       h2: "Liberty: return basics",
-      p: "The return basics apply from the delivery date, not the order date. Fourteen days is the window, the bottle must be sealed and unused, the refund arrives as store credit, and the customer pays the return postage. A Liberty household that returns one of the eight oils keeps the full catalog open, because the credit spends on any product in the list. Calendar days count, weekends included, so the delivery date is the anchor.",
+      p: "The return basics apply from the delivery date, not the order date. Fourteen days is the window, the bottle must be unused, in its original packaging and resalable, the refund arrives as store credit, and the customer pays the return postage. A Liberty household that returns one of the eight oils keeps the full catalog open, because the credit spends on any product in the list. Calendar days count, weekends included, so the delivery date is the anchor.",
     },
   ],
   "parkville-mo": [
@@ -508,11 +508,11 @@ export const dist = {
     },
     {
       h2: "Parkville: verification by batch number",
-      p: "Verification is a one-number exercise. The batch number printed on the label marks the production run, and the Certificate of Analysis for that run is provided on request against the number, before purchase or at any point after. The report lists the measured cannabinoid values for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents run on the same production material. Any batch from any of the eight oils can be checked the same way.",
+      p: "Verification is a one-number exercise. The batch number printed on the label marks the production run, and the Certificate of Analysis for that run is provided on request against the number. The report lists the measured cannabinoid values for the batch and the screens for heavy metals, mycotoxins, pesticides and residual solvents run on the same production material. Any batch from any of the eight oils can be checked the same way.",
     },
     {
       h2: "Parkville: the return window",
-      p: "The return window is 14 days long and starts on the delivery date. Inside it, a sealed and unused bottle can be sent back with the postage paid by the customer, and the refund is issued as store credit rather than to a payment card. The credit then spends on any of the eight oils, so a Parkville customer keeps the full range of the catalog after a return. The credit applies to both carriers and to all four categories.",
+      p: "The return window is 14 days long and starts on the delivery date. Inside it, an unused and resalable bottle in its original packaging can be sent back with the postage paid by the customer, and the refund is issued as store credit rather than to a payment card. The credit then spends on any of the eight oils, so a Parkville customer keeps the full range of the catalog after a return. The credit applies to both carriers and to all four categories.",
     },
   ],
   "raymore-mo": [
@@ -522,7 +522,7 @@ export const dist = {
     },
     {
       h2: "Raymore on the southern rim",
-      p: "The city sits south of the Kansas City core, with the drive north running through Cass County toward the Jackson County line and the metro freeway network. Route 58 carries local traffic east toward the US and interstate corridors that head into the city. The position places Raymore beside Belton and Grandview on the map, on the southern tier of the delivery area served. The same southern corridor carries traffic from the Cass County towns into the city.",
+      p: "The city sits south of the Kansas City core, with the drive north running through Cass County toward the Jackson County line and the metro freeway network. Route 58 carries local traffic east toward the US and interstate corridors that head into the city. The position places Raymore beside Belton and Grandview on the map, on the southern side of the delivery area. The same southern corridor carries traffic from the Cass County towns into the city.",
     },
     {
       h2: "Raymore delivery, door to door",
@@ -546,7 +546,7 @@ export const dist = {
     },
     {
       h2: "Raymore: if the order goes back",
-      p: "If an order goes back, the procedure is fixed. The return is requested within 14 days of delivery, the bottle must be sealed and unused, store credit settles the refund, and return postage falls to the customer. The credit applies to any of the eight oils, so a Raymore customer who sends one bottle back can order a different category with the balance. The credit carries across categories and carriers, so the next order stays open.",
+      p: "If an order goes back, the procedure is fixed. The return is requested within 14 days of delivery, the bottle must be unused, resalable and in its original packaging, store credit settles the refund, and return postage falls to the customer. The credit applies to any of the eight oils, so a Raymore customer who sends one bottle back can order a different category with the balance. The credit carries across categories and carriers, so the next order stays open.",
     },
   ],
   "belton-mo": [
@@ -568,11 +568,11 @@ export const dist = {
     },
     {
       h2: "Belton: the carrier split in numbers",
-      p: "The carrier split is the same in every category. MCT bottles are 30ml at 300mg per ml; liposomal bottles are 60ml at 150mg per ml; and both reach 9,000mg per bottle. Multiply one way and the concentration halves as the volume doubles; multiply the other and the reverse holds. The numbers on the two Belton format options differ only in volume and per-milliliter strength. The two formats share a total and split on every other printed number.",
+      p: "The carrier split is the same in every category. MCT bottles are 30ml at 300mg per ml; liposomal bottles are 60ml at 150mg per ml; and both reach 9,000mg per bottle. The 60ml bottle has twice the volume and half the concentration of the 30ml bottle. The numbers on the two Belton format options differ only in volume and per-milliliter strength. Both formats hold 9,000mg per bottle but differ in volume and concentration.",
     },
     {
       h2: "Belton: simple storage, no fuss",
-      p: "Once the parcel is inside, storage is deliberately unfussy. The bottle stays sealed until first use, sits at room temperature, and stays out of direct sunlight, and a cupboard shelf in a Belton home covers all three without any gadget or special container. The shipping carton goes to recycling. Prolonged heat and bright light are the only conditions the storage plan asks a customer to avoid. The standard is met by the simplest furniture in the house.",
+      p: "Once the parcel is inside, storage is deliberately unfussy. The bottle stays sealed until first use, sits at room temperature, and stays out of direct sunlight, and a cupboard shelf in a Belton home covers all three without any gadget or special container. The shipping carton goes to recycling. Keep the bottle away from prolonged heat and bright light. The standard is met by the simplest furniture in the house.",
     },
     {
       h2: "Belton: the certificate on your bottle",
@@ -580,7 +580,7 @@ export const dist = {
     },
     {
       h2: "Belton: credit, not cash back",
-      p: "Returns are settled in store credit rather than cash back. The window is 14 days from delivery, the bottle must be sealed and unused, and the return postage is paid by the customer. Once the credit is issued it can be spent on any of the eight oils, across all four categories and both carriers, so a Belton customer who returns a bottle keeps every option open for the next order. Counting starts on the delivery date and stops fourteen days later.",
+      p: "Returns are settled in store credit rather than cash back. The window is 14 days from delivery, the bottle must be unused, in its original packaging and resalable, and the return postage is paid by the customer. Once the credit is issued it can be spent on any of the eight oils, across all four categories and both carriers, so a Belton customer who returns a bottle keeps every option open for the next order. Counting starts on the delivery date and stops fourteen days later.",
     },
   ],
 };

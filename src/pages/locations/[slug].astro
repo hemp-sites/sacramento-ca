@@ -6,6 +6,7 @@ import { distLongAll } from '../../lib/ct-dist-long-all.js';
 import FaqBlock from '../../components/FaqBlock.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import { site, products, locations, nearbyCities, isCitySite, catalogEnabled, locationSections, locStateAbbrOf, siteUrl, SITE_KEY } from '../../lib/data.js';
+import { byDistance } from '../../lib/nearest.js';
 import { locShell } from '../../lib/customtext.js';
 import { scrubText, scrubSections, crumbLabel, parasOf } from '../../lib/ct-phrases.js';
 
@@ -17,7 +18,7 @@ export function getStaticPaths() {
 
 const { loc } = Astro.props;
 const featured = catalogEnabled ? products : [];
-const others = (isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug).slice(0, 12);
+const others = byDistance((isCitySite ? nearbyCities : locations).filter((l) => l.slug !== loc.slug), loc).slice(0, 12);
 const locAbbr = locStateAbbrOf(loc);
 const area = isCitySite ? `${loc.name}, ${locAbbr}` : 'the United States';
 const sections = scrubSections(locationSections(loc), SITE_KEY);
@@ -203,10 +204,7 @@ const jsonLd = siteUrl
     <h2 class="text-2xl font-bold tracking-tight">Delivery areas near {loc.name}</h2>
     <p class="mt-4 leading-relaxed opacity-80">From {loc.name}, the same catalog also reaches
       {others.slice(0, 2).map((o, i) => (
-        <>
-          {i > 0 && ' and '}
-          <a class="text-primary underline" href={`/locations/${o.slug}/`}>{o.name}</a>
-        </>
+        <>{i > 0 && ' and '}<a class="text-primary underline" href={`/locations/${o.slug}/`}>{o.name}</a></>
       ))}; the full list is under <a class="text-primary underline" href="/locations/">Delivery Areas</a>. The oils themselves are on the category pages:
       <a class="text-primary underline" href="/full-spectrum-cbd-oil/">full spectrum</a>,
       <a class="text-primary underline" href="/broad-spectrum-cbd-oil/">broad spectrum</a>,

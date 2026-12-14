@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit, briefly",
-    p: "If a bottle needs to go back, the window is 14 days counted from the delivery date. The product needs to reach the shop sealed and untouched, the refund goes out as store credit, and return postage stays with the customer. Those are all the conditions. An order delivered in Long Beach follows the same steps as one delivered in Bellflower or Lakewood: request the return, send the parcel back, and the credit lands in the account for a future order.",
+    p: "If a bottle needs to go back, the window is 14 days counted from the delivery date. The product needs to reach the shop unused, in its original packaging and resalable, the refund goes out as store credit, and return postage stays with the customer. Those are all the conditions. An order delivered in Long Beach follows the same steps as one delivered in Bellflower or Lakewood: request the return, send the parcel back, and the credit lands in the account for a future order.",
   },
   {
     h2: "Full spectrum and broad spectrum, distinguished",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "The potency panel for a full spectrum batch",
-      p: "When a full spectrum batch report arrives, the HPLC potency panel is the first table to read. It lists the measured CBD and the other cannabinoids the batch contains, including the delta-9 THC figure, which sits within the 0.3% federal ceiling for hemp. The same report continues into screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it by quoting the batch number printed on the bottle — before or after purchase.",
+      p: "When a full spectrum batch report arrives, the HPLC potency panel is the first table to read. It lists the measured CBD and the other cannabinoids the batch contains, including the delta-9 THC figure, which sits within the 0.3% federal ceiling for hemp. The same report continues into screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it by quoting the batch number printed on the bottle.",
     },
     {
       h2: "Trace THC and the 2018 Farm Bill line",
@@ -88,11 +88,11 @@ export const cat = {
     },
     {
       h2: "Storage for a full spectrum bottle",
-      p: "A full spectrum bottle keeps best in ordinary indoor conditions: room temperature, upright, cap tightened after each use, and out of direct sunlight. Keep the bottle sealed until it is needed, since a return requires sealed and unused product. The label lists the total content, the volume, the carrier and the batch number, so the facts needed for storage and for documentation requests stay on the bottle itself. These handling habits cost nothing and keep the printed label accurate.",
+      p: "A full spectrum bottle keeps best in ordinary indoor conditions: room temperature, upright, cap tightened after each use, and out of direct sunlight. Keep the bottle sealed until it is needed, since a return requires unused and resalable product in its original packaging. The label lists the total content, the volume, the carrier and the batch number, so the facts needed for storage and for documentation requests stay on the bottle itself. These handling habits cost nothing and keep the printed label accurate.",
     },
     {
       h2: "Full spectrum returns, step by step",
-      p: "Returns for this category use the same policy as the rest of the catalog. The return window spans 14 days from delivery, applies to sealed and unused bottles, and settles as store credit credit, and the return postage is paid by the customer. A full spectrum order delivered anywhere in Long Beach or the nearby communities follows those four rules — no category-specific exceptions exist on this site.",
+      p: "Returns for this category use the same policy as the rest of the catalog. The return window spans 14 days from delivery, applies to unused, resalable bottles in their original packaging, and is refunded as store credit, and the return postage is paid by the customer. A full spectrum order delivered anywhere in Long Beach or the nearby communities follows those four rules — no category-specific exceptions exist on this site.",
     },
     {
       h2: "What the full spectrum price range covers",
@@ -114,7 +114,7 @@ export const cat = {
     },
     {
       h2: "Checking the screens behind a broad spectrum batch",
-      p: "Every broad spectrum batch is documented the same way. The report begins with the HPLC potency panel, where the THC line reads non-detect while the CBD figure appears in milligrams per milliliter. It then lists the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. A customer in Long Beach can request the report for the exact batch before ordering, and the answer arrives with the same numbers the lab measured.",
+      p: "Every broad spectrum batch is documented the same way. The report begins with the HPLC potency panel, where the THC line reads non-detect while the CBD figure appears in milligrams per milliliter. It then lists the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. A customer in Long Beach can request the report for the exact batch, and the answer arrives with the same numbers the lab measured.",
     },
     {
       h2: "Placing a broad spectrum order from this area",
@@ -122,11 +122,11 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "The return policy treats a broad spectrum bottle like any other product in the catalog. Four conditions define it: the request goes in within 14 days of the delivery date, the product is sealed and unused, store credit settles the refund, and return postage falls to the customer. An address in Long Beach, Seal Beach or Cerritos changes nothing about those steps — the policy is written once and applied everywhere in the delivery area.",
+      p: "The return policy treats a broad spectrum bottle like any other product in the catalog. Four conditions define it: the request goes in within 14 days of the delivery date, the product is unused, resalable and in its original packaging, store credit settles the refund, and return postage falls to the customer. An address in Long Beach, Seal Beach or Cerritos changes nothing about those steps — the policy is written once and applied everywhere in the delivery area.",
     },
     {
       h2: "Handling and storing broad spectrum oil",
-      p: "Broad spectrum bottles are straightforward to store: room temperature, upright, tightly capped, away from direct sunlight and heat. Keep the product sealed until first use — the return window only covers sealed, unused bottles. The label prints the total content of 9,000mg, the volume, the carrier type and the batch number, so both the storage facts and the documentation request key stay visible on the packaging without any separate paperwork or lookup.",
+      p: "Broad spectrum bottles are straightforward to store: room temperature, upright, tightly capped, away from direct sunlight and heat. Keep the product sealed until first use — the return window only covers unused, resalable bottles in the original packaging. The label prints the total content of 9,000mg, the volume, the carrier type and the batch number, so both the storage facts and the documentation request key stay visible on the packaging without any separate paperwork or lookup.",
     },
     {
       h2: "Two bottles, one decision",
@@ -156,11 +156,11 @@ export const cat = {
     },
     {
       h2: "Storage notes for CBG bottles",
-      p: "CBG oils keep well under the same conditions as the rest of the catalog: sealed until first use, stored upright at room temperature, away from direct sunlight. The 30ml MCT bottle and the 60ml liposomal bottle carry their batch number on the label, which keeps the storage facts and the documentation key together on one panel. Sealed handling also preserves the return option, since the 14-day window covers only sealed and unused product.",
+      p: "CBG oils keep well under the same conditions as the rest of the catalog: sealed until first use, stored upright at room temperature, away from direct sunlight. The 30ml MCT bottle and the 60ml liposomal bottle carry their batch number on the label, which keeps the storage facts and the documentation key together on one panel. Sealed handling also preserves the return option, since the 14-day window covers only unused, resalable product in the original packaging.",
     },
     {
       h2: "CBG returns and store credit",
-      p: "If a CBG bottle needs to go back, the process matches the catalog-wide policy. The request must be made within 14 days of the delivery date, the product must be sealed and unused, the money returns as store credit instead of going back to the original payment method, with return postage on the customerustomer. The same terms hold from Long Beach out to every nearby community the delivery area serves.",
+      p: "If a CBG bottle needs to go back, the process matches the catalog-wide policy. The request must be made within 14 days of the delivery date, the product must be in its original packaging, unused and resalable, the money returns as store credit instead of going back to the original payment method, with return postage on the customer. The same terms hold from Long Beach out to every nearby community the delivery area serves.",
     },
     {
       h2: "Where CBG sits in the price range",
@@ -178,7 +178,7 @@ export const cat = {
     },
     {
       h2: "The THC line on a CBN report",
-      p: "Because these CBN products are isolates, the delta-9 THC line on the HPLC panel reads non-detect for each batch. The number that does appear is the measured CBN content, printed in milligrams per milliliter. The report is keyed to the batch number on the bottle, so the values describe the specific liquid rather than a product line in general, and it is available on request before or after an order is placed.",
+      p: "Because these CBN products are isolates, the delta-9 THC line on the HPLC panel reads non-detect for each batch. The number that does appear is the measured CBN content, printed in milligrams per milliliter. The report is keyed to the batch number on the bottle, so the values describe the specific liquid rather than a product line in general, and it is available on request.",
     },
     {
       h2: "The price position of the CBN pair",
@@ -190,11 +190,11 @@ export const cat = {
     },
     {
       h2: "Keeping a CBN bottle between uses",
-      p: "Storage guidance for CBN oil is the same as for the rest of the catalog: keep the bottle sealed until first use, stand it upright, store it at room temperature, and keep it away from direct sunlight and heat. The cap goes back on tightly after each use. Because the return window covers sealed and unused product only, keeping the bottle unopened preserves every option until the decision is finally made.",
+      p: "Storage guidance for CBN oil is the same as for the rest of the catalog: keep the bottle sealed until first use, stand it upright, store it at room temperature, and keep it away from direct sunlight and heat. The cap goes back on tightly after each use. Because the return window covers unused and resalable product in its original packaging only, keeping the bottle unopened preserves every option until the decision is finally made.",
     },
     {
       h2: "CBN returns under the standard policy",
-      p: "The CBN category adds no special return rules. A bottle comes back within 14 days of the delivery date, sealed and unused; the refund is issued as store credit; and the customer pays the return postage. That applies whether the order went to a Long Beach address, a Lakewood address or any other covered destination. Store credit can then be spent on any product in the catalog, including either CBN format.",
+      p: "The CBN category adds no special return rules. A bottle comes back within 14 days of the delivery date, unused, resalable and in its original packaging; the refund is issued as store credit; and the customer pays the return postage. That applies whether the order went to a Long Beach address, a Lakewood address or any other covered destination. Store credit can then be spent on any product in the catalog, including either CBN format.",
     },
     {
       h2: "Two formats, one isolated compound",

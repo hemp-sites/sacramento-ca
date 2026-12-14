@@ -8,7 +8,7 @@ export const dist = {
   "norfolk-va": [
     {
       h2: "Norfolk: an independent city on the harbor",
-      p: "Norfolk is an independent city in Virginia, which means it operates outside any county and keeps its own records. Twenty-one ZIP codes serve its addresses, running from 23501 through 23551. Interstate 64 passes through the city as the key regional artery, linking it with Richmond to the west. Across the water from the downtown side, the Elizabeth River divides the city from Portsmouth on the opposite bank. Parcels reach street addresses in all of those ZIP codes on the same published terms.",
+      p: "Norfolk is an independent city in Virginia, which means it operates outside any county and keeps its own records. Its addresses use a range of ZIP codes that begin with 235. Interstate 64 passes through the city as the key regional artery, linking it with Richmond to the west. Across the water from the downtown side, the Elizabeth River divides the city from Portsmouth on the opposite bank. Parcels reach street addresses in all of those ZIP codes on the same published terms.",
     },
     {
       h2: "The run east from Norfolk toward the oceanfront",
@@ -20,7 +20,7 @@ export const dist = {
     },
     {
       h2: "Eight oils on the Norfolk order form",
-      p: "The catalog holds eight oils, every one of them carrying 9,000mg of cannabinoids per bottle. Four compounds make up the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two bottle formats. Printed prices run from $79.95 to $145.90 across the shelf, each figure stated to the cent on its product card. An order from Norfolk can include any combination of the eight, or several of one, in a single checkout.",
+      p: "The catalog holds eight oils, every one of them carrying 9,000mg of cannabinoids per bottle. There are four categories: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each compound comes in two bottle formats. Printed prices run from $79.95 to $145.90 across the shelf, each figure stated to the cent on its product card. An order from Norfolk can include any combination of the eight, or several of one, in a single checkout.",
     },
     {
       h2: "MCT or liposomal for a Norfolk address",
@@ -32,17 +32,17 @@ export const dist = {
     },
     {
       h2: "Batch numbers, COAs and Norfolk orders",
-      p: "Every bottle leaves the line with a batch number printed on its label. That number is the key to the paperwork: quoting it to support by email brings back the Certificate of Analysis for that exact production run. The certificate lists the measured cannabinoid values on its potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Norfolk customer can request it before ordering or months after delivery; the report is issued on request rather than posted as a standing link.",
+      p: "Every bottle leaves the line with a batch number printed on its label. That number is the key to the paperwork: quoting it to support by email brings back the Certificate of Analysis for that exact production run. The certificate lists the measured cannabinoid values on its potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Norfolk customer can request it; the report is issued on request rather than posted as a standing link.",
     },
     {
       h2: "Fourteen days to change a Norfolk order",
-      p: "The 14-day return clock starts on the delivery date, counted on the calendar rather than from the order date. The bottle must come back sealed and unused, which protects the batch integrity for the next customer. The refund settles as store credit rather than a reversal of the original payment. The customer covers the cost of the return postage. Credit from a Norfolk return then applies to any product in the catalog, including a different compound or format.",
+      p: "The 14-day return clock starts on the delivery date, counted on the calendar rather than from the order date. The bottle must come back unused, resalable and in its original packaging, which protects the batch integrity for the next customer. The refund settles as store credit rather than a reversal of the original payment. The customer covers the cost of the return postage. Credit from a Norfolk return then applies to any product in the catalog, including a different compound or format.",
     },
   ],
   "chesapeake-va": [
     {
       h2: "Chesapeake, where two interstates meet",
-      p: "Chesapeake is an independent city in southeastern Virginia, governing itself outside the county system. Nine ZIP codes serve it, running from 23320 through 23328. Interstates 64 and 664 both pass through the city, and the latter begins at Bower's Hill, where it splits from 64 and 264 as part of the Hampton Roads Beltway. Freight and mail moving through that junction reaches every ZIP in the city under one published set of delivery terms, with no ZIP-level exceptions.",
+      p: "Chesapeake is an independent city in southeastern Virginia, governing itself outside the county system. Its ZIP codes begin at 23320. Interstates 64 and 664 both pass through the city, and the latter begins at Bower's Hill, where it splits from 64 and 264 as part of the Hampton Roads Beltway. Freight and mail moving through that junction reaches every ZIP in the city under one published set of delivery terms, with no ZIP-level exceptions.",
     },
     {
       h2: "Chesapeake and the corridor to the coast",
@@ -66,17 +66,17 @@ export const dist = {
     },
     {
       h2: "Chesapeake batch paperwork",
-      p: "Each bottle carries a batch number, printed on the label at production. That identifier ties the bottle to one production run and to the Certificate of Analysis covering it. Request the document by email, quoting the number, and it arrives with the potency panel and the four safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Chesapeake customers can ask before checkout or after the parcel lands; the same report serves both moments equally, whichever format was purchased.",
+      p: "Each bottle carries a batch number, printed on the label at production. That identifier ties the bottle to one production run and to the Certificate of Analysis covering it. Request the document by email, quoting the number, and it arrives with the potency panel and the four safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Chesapeake customers can ask; the same report serves both moments equally, whichever format was purchased.",
     },
     {
       h2: "Sending a Chesapeake bottle back",
-      p: "Returns run on four published conditions. First, the request is submitted within 14 days of the delivery date. Second, the bottle must return sealed and unused. Third, the refund settles as store credit rather than a payment reversal. Fourth, the customer covers the return postage. A Chesapeake return follows those conditions exactly as a return from any other address would, and the resulting credit can be spent on any product in the catalog, in any format.",
+      p: "Returns run on four published conditions. First, the request is submitted within 14 days of the delivery date. Second, the bottle must return unused, in its original packaging and resalable. Third, the refund settles as store credit rather than a payment reversal. Fourth, the customer covers the return postage. A Chesapeake return follows those conditions exactly as a return from any other address would, and the resulting credit can be spent on any product in the catalog, in any format.",
     },
   ],
   "suffolk-va": [
     {
       h2: "Suffolk, city on the Nansemond River",
-      p: "Suffolk ranks among the independent cities of Virginia, holding its own records rather than sitting inside a county. Its post office uses eight ZIP codes, occupying the 23432 to 23439 range. The Nansemond River runs through the area, and Route 58 serves as the main east-west corridor, with riverfront communities such as Nansemond River Estates sitting near it. Deliveries cover every address in those Suffolk ZIPs under the same published terms as the rest of the delivery area.",
+      p: "Suffolk ranks among the independent cities of Virginia, holding its own records rather than sitting inside a county. Its ZIP codes begin with 234. The Nansemond River runs through the area, and Route 58 serves as the main east-west corridor, with riverfront communities such as Nansemond River Estates sitting near it. Deliveries cover every address in those Suffolk ZIPs under the same published terms as the rest of the delivery area.",
     },
     {
       h2: "Suffolk and the drive toward the coast",
@@ -84,7 +84,7 @@ export const dist = {
     },
     {
       h2: "Mail routes to Suffolk ZIPs",
-      p: "Every parcel headed to the 23432 to 23439 range is quoted its own postage at checkout, computed from the weight, the dimensions and the full delivery address. Payment clears, and dispatch usually follows within 2 business days. The tracked leg then runs 2 to 7 days. The tracking link works the same for a riverside address near the Nansemond as for a house closer to downtown; no route inside the city changes the published steps.",
+      p: "Every parcel headed to Suffolk is quoted its own postage at checkout, computed from the weight, the dimensions and the full delivery address. Payment clears, and dispatch usually follows within 2 business days. The tracked leg then runs 2 to 7 days. The tracking link works the same for a riverside address near the Nansemond as for a house closer to downtown; no route inside the city changes the published steps.",
     },
     {
       h2: "The shelf behind a Suffolk order",
@@ -100,11 +100,11 @@ export const dist = {
     },
     {
       h2: "Lab reports for Suffolk customers",
-      p: "A batch number is printed on every label, set there when the bottle was filled. Support matches that number to the Certificate of Analysis for the production run and sends the document by email. It carries the measured potency figures plus the screens for heavy metals, mycotoxins, pesticides and residual solvents. Suffolk customers can make the request before buying or after the bottle has been sitting in the cupboard for weeks; the report does not expire.",
+      p: "A batch number is printed on every label, set there when the bottle was filled. Support matches that number to the Certificate of Analysis for the production run and sends the document by email. It carries the measured potency figures plus the screens for heavy metals, mycotoxins, pesticides and residual solvents. Suffolk customers can make the request even after the bottle has been sitting in the cupboard for weeks; the report does not expire.",
     },
     {
       h2: "Returns from Suffolk under standard terms",
-      p: "The return window spans 14 days from the delivery date, and the calendar does the counting. Inside that window, a sealed and unused bottle qualifies for a refund, which arrives as store credit. The customer pays the return postage, which keeps the terms uniform across every community in the delivery region. A Suffolk return is handled by the same process as one from any other community, and the credit afterward buys any of the eight oils.",
+      p: "The return window spans 14 days from the delivery date, and the calendar does the counting. Inside that window, an unused and resalable bottle in its original packaging qualifies for a refund, which arrives as store credit. The customer pays the return postage, which keeps the terms uniform across every community in the delivery region. A Suffolk return is handled by the same process as one from any other community, and the credit afterward buys any of the eight oils.",
     },
   ],
   "portsmouth-va": [
@@ -134,11 +134,11 @@ export const dist = {
     },
     {
       h2: "Certificates for the batch in a Portsmouth bottle",
-      p: "The Certificate of Analysis exists for every batch, and the batch number on the label is how to reach it. Email the number to support and the report comes back, showing the potency panel with its measured cannabinoid values alongside the screens for heavy metals, mycotoxins, pesticides and residual solvents. A buyer in Portsmouth can read the report for the exact bottle before paying, or check it again after the parcel has arrived and been shelved.",
+      p: "The Certificate of Analysis exists for every batch, and the batch number on the label is how to reach it. Email the number to support and the report comes back, showing the potency panel with its measured cannabinoid values alongside the screens for heavy metals, mycotoxins, pesticides and residual solvents. A buyer in Portsmouth can check the report for the exact bottle after the parcel has arrived and been shelved.",
     },
     {
       h2: "The Portsmouth return procedure",
-      p: "Returns open with a request filed inside 14 days of the delivery date. The bottle goes back sealed and unused, and the refund lands as store credit in the account. Return postage is a customer cost, whichever product and whichever format is involved. The procedure for a Portsmouth order matches the one for every other address in the region, and the credit afterward can be pointed at any of the eight oils, in either format.",
+      p: "Returns open with a request filed inside 14 days of the delivery date. The bottle goes back unused, resalable and in its original packaging, and the refund lands as store credit in the account. Return postage is a customer cost, whichever product and whichever format is involved. The procedure for a Portsmouth order matches the one for every other address in the region, and the credit afterward can be pointed at any of the eight oils, in either format.",
     },
   ],
   "hampton-va": [
@@ -168,11 +168,11 @@ export const dist = {
     },
     {
       h2: "Paperwork behind Hampton deliveries",
-      p: "Every bottle that ships carries a batch number on its label, and that number opens the lab record for the production run behind it. The Certificate of Analysis lists the measured cannabinoid values on its potency panel, with the heavy metals, mycotoxins, pesticides and residual solvents screens printed on the same document. Requesting it takes one email quoting the number, before or after purchase. The report serves Hampton customers before checkout and long after delivery on equal terms.",
+      p: "Every bottle that ships carries a batch number on its label, and that number opens the lab record for the production run behind it. The Certificate of Analysis lists the measured cannabinoid values on its potency panel, with the heavy metals, mycotoxins, pesticides and residual solvents screens printed on the same document. Requesting it takes one email quoting the number. The report stays available to Hampton customers long after delivery.",
     },
     {
       h2: "Credits and windows: Hampton returns",
-      p: "The return window is 14 days, measured from the delivery date rather than the order date. A sealed and unused bottle qualifies for the refund; an opened one does not. The refund lands as store credit, and the customer covers the return postage for sending the bottle back. Hampton returns run through the same process as returns from any other address, and the credit afterwards can be spent on any product in the catalog, in either format.",
+      p: "The return window is 14 days, measured from the delivery date rather than the order date. An unused, resalable bottle in the original packaging qualifies for the refund; an opened one does not. The refund lands as store credit, and the customer covers the return postage for sending the bottle back. Hampton returns run through the same process as returns from any other address, and the credit afterwards can be spent on any product in the catalog, in either format.",
     },
   ],
   "newport-news-va": [
@@ -182,7 +182,7 @@ export const dist = {
     },
     {
       h2: "Newport News and the route to the coast",
-      p: "The coastal city sits across the harbor and the river mouth from Newport News. Road traffic leaves the peninsula on Interstate 64 and crosses the Hampton Roads Bridge-Tunnel to reach Norfolk, with the route continuing toward the oceanfront. Parcels bound for the city make the reverse trip as part of ordinary transit. The published schedule covers the whole journey: dispatch within 2 business days, then 2 to 7 days of tracked travel to the door.",
+      p: "The coastal city sits across the harbor and the river mouth from Newport News. Road traffic leaves the peninsula on Interstate 64 and crosses the Hampton Roads Bridge-Tunnel to reach Norfolk, with the route continuing toward the oceanfront. Parcels bound for the city make the reverse trip as part of ordinary transit. The published schedule covers the whole journey: dispatch usually within 2 business days, then 2 to 7 days of tracked travel to the door.",
     },
     {
       h2: "Transit steps for Newport News parcels",
@@ -202,11 +202,11 @@ export const dist = {
     },
     {
       h2: "A Newport News batch number in use",
-      p: "The batch number printed on a label has one job: linking the bottle to its production run behind the liquid inside. Quote the number in an email and support returns the Certificate of Analysis for that run, with the potency panel and the heavy metals, mycotoxins, pesticides and residual solvents screens on the same pages. The request works from a Newport News address before checkout or after delivery, and the report matches whatever bottle carries the number quoted.",
+      p: "The batch number printed on a label has one job: linking the bottle to its production run. Quote the number in an email and support returns the Certificate of Analysis for that run, with the potency panel and the heavy metals, mycotoxins, pesticides and residual solvents screens on the same pages. The request works from a Newport News address, and the report matches whatever bottle carries the number quoted.",
     },
     {
       h2: "Newport News returns, plainly stated",
-      p: "Four sentences cover the return policy. The window is 14 days long, counted from the delivery date. The bottle comes back sealed and unused, exactly as it arrived. The refund settles as store credit, and the return postage is paid by the customer. A return started from Newport News runs the same track as one started anywhere else, and the credit lands in an account that can spend it on any product in the catalog, in either bottle format.",
+      p: "Four sentences cover the return policy. The window is 14 days long, counted from the delivery date. The bottle comes back in its original packaging, unused and resalable, exactly as it arrived. The refund settles as store credit, and the return postage is paid by the customer. A return started from Newport News runs the same track as one started anywhere else, and the credit lands in an account that can spend it on any product in the catalog, in either bottle format.",
     },
   ],
   "poquoson-va": [
@@ -236,17 +236,17 @@ export const dist = {
     },
     {
       h2: "Certificates for Poquoson orders",
-      p: "Every batch gets a Certificate of Analysis before any bottle from it is sold. The document pairs the cannabinoid values from the potency panel with the screens for heavy metals, mycotoxins, pesticides and residual solvents. The batch number printed on the label is the only reference that pulls the right report. Poquoson customers email that number over, before checkout or after delivery, and the matching report comes back to the same inbox, whichever product the bottle is.",
+      p: "Every batch gets a Certificate of Analysis before any bottle from it is sold. The document pairs the cannabinoid values from the potency panel with the screens for heavy metals, mycotoxins, pesticides and residual solvents. The batch number printed on the label is the only reference that pulls the right report. Poquoson customers email that number over, and the matching report comes back to the same inbox, whichever product the bottle is.",
     },
     {
       h2: "Poquoson return rules",
-      p: "Returns run inside 14 days of the delivery date, counted on the calendar. The bottle must come back sealed and unused, with its original condition fully intact. The refund settles as store credit in the account, and the customer pays the return postage. Those rules hold for a return from Poquoson exactly as they hold for one from any other city, and the credit afterwards spends on any of the eight oils in the catalog.",
+      p: "Returns run inside 14 days of the delivery date, counted on the calendar. The bottle must come back unused, resalable and in its original packaging, with its original condition fully intact. The refund settles as store credit in the account, and the customer pays the return postage. Those rules hold for a return from Poquoson exactly as they hold for one from any other city, and the credit afterwards spends on any of the eight oils in the catalog.",
     },
   ],
   "smithfield-va": [
     {
       h2: "Smithfield: a town inside the county",
-      p: "Smithfield sits inside Isle of Wight County, one of the genuine counties on the map of Virginia, and carries ZIP code 23430, with 23431 reserved for post office boxes. The Pagan River runs through the town area on its way toward the bigger water nearby. Parcel routes reach the riverfront streets and the inland blocks alike. Deliveries to 23430 follow the standard published terms, the same sequence of checkout, dispatch and tracking that covers the rest of the delivery region.",
+      p: "Smithfield sits inside Isle of Wight County, one of the genuine counties on the map of Virginia, and carries ZIP code 23430. The Pagan River runs through the town area on its way toward the bigger water nearby. Parcel routes reach the riverfront streets and the inland blocks alike. Deliveries to 23430 follow the standard published terms, the same sequence of checkout, dispatch and tracking that covers the rest of the delivery region.",
     },
     {
       h2: "From Smithfield toward the coast",
@@ -270,11 +270,11 @@ export const dist = {
     },
     {
       h2: "Smithfield batch documentation",
-      p: "Documentation follows the batch, not the town. Each bottle carries a printed batch number, and each batch has a Certificate of Analysis holding the potency panel plus the heavy metals, mycotoxins, pesticides and residual solvents screens. Email the number to support and the report arrives as a reply, before or after purchase. The same service covers Smithfield customers as everyone else, before the order and after the delivery, with no waiting period and no separate process.",
+      p: "Documentation follows the batch, not the town. Each bottle carries a printed batch number, and each batch has a Certificate of Analysis holding the potency panel plus the heavy metals, mycotoxins, pesticides and residual solvents screens. Email the number to support and the report arrives as a reply. The same service covers Smithfield customers as everyone else, before the order and after the delivery, with no waiting period and no separate process.",
     },
     {
       h2: "Smithfield returns and store credit",
-      p: "A return starts with a request inside 14 days of the delivery date, and the clock does not reset. The bottle goes back sealed and unused, its seal unbroken from the day it arrived. Store credit is the refund form, and the customer covers the return postage, whichever bottle is involved. Smithfield returns take the same path as any others, and the credit that lands afterward buys from the full catalog, all eight oils included.",
+      p: "A return starts with a request inside 14 days of the delivery date, and the clock does not reset. The bottle goes back unused, in its original packaging and resalable, its seal unbroken from the day it arrived. Store credit is the refund form, and the customer covers the return postage, whichever bottle is involved. Smithfield returns take the same path as any others, and the credit that lands afterward buys from the full catalog, all eight oils included.",
     },
   ],
   "franklin-va": [
@@ -284,11 +284,11 @@ export const dist = {
     },
     {
       h2: "Franklin, Route 58 and the coastal trip",
-      p: "Franklin sits west of the harbor cities, and Route 58 carries the road trip east toward Suffolk and the rest of the region from there. The distance makes the drive a corridor trip rather than a hop across a line. Parcels bound for the city travel the same corridor as freight and mail. Whatever the direction, the ordering steps hold: postage at checkout, dispatch within 2 business days, tracked transit of 2 to 7 days.",
+      p: "Franklin sits west of the harbor cities, and Route 58 carries the road trip east toward Suffolk and the rest of the region from there. The distance makes the drive a corridor trip rather than a hop across a line. Parcels bound for the city travel the same corridor as freight and mail. Whatever the direction, the ordering steps hold: postage at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days.",
     },
     {
       h2: "How parcels reach Franklin",
-      p: "Postage for a Franklin parcel is worked out at checkout from the weight, the dimensions and the address, and the figure appears before payment rather than after. Orders usually leave for dispatch within 2 business days of clearing. The tracked leg runs 2 to 7 days, with the tracking link emailed once the label is scanned. The single ZIP keeps the route simple, and the published terms describe every parcel the city receives, from dispatch to doorstep.",
+      p: "Postage for a Franklin parcel is worked out at checkout from the weight, the dimensions and the address, and the figure appears before payment rather than after. Orders usually leave for dispatch usually within 2 business days of clearing. The tracked leg runs 2 to 7 days, with the tracking link emailed once the label is scanned. The single ZIP keeps the route simple, and the published terms describe every parcel the city receives, from dispatch to doorstep.",
     },
     {
       h2: "Catalog options for Franklin customers",
@@ -308,7 +308,7 @@ export const dist = {
     },
     {
       h2: "Franklin returns inside the window",
-      p: "The return window is 14 days from the delivery date, and the delivery date is where the counting starts, not the order date. A sealed and unused bottle qualifies for the refund, exactly as it arrived. The refund lands as store credit, and the customer pays the postage to send the bottle back. A Franklin return follows those terms identically to a return from anywhere else, and the credit spends across the full catalog afterward.",
+      p: "The return window is 14 days from the delivery date, and the delivery date is where the counting starts, not the order date. An unused and resalable bottle in its original packaging qualifies for the refund, exactly as it arrived. The refund lands as store credit, and the customer pays the postage to send the bottle back. A Franklin return follows those terms identically to a return from anywhere else, and the credit spends across the full catalog afterward.",
     },
   ],
   "windsor-va": [
@@ -318,7 +318,7 @@ export const dist = {
     },
     {
       h2: "Windsor and the drive to the oceanfront",
-      p: "Windsor sits inland from the harbor, and trips toward the coast leave town on the regional roads before joining the highway network that crosses the water. The route is ordinary driving for the area, and parcels make the trip as a matter of course. An order placed from a Windsor address follows the same published steps as any coastal order: postage at checkout, dispatch within 2 business days, tracked transit of 2 to 7 days.",
+      p: "Windsor sits inland from the harbor, and trips toward the coast leave town on the regional roads before joining the highway network that crosses the water. The route is ordinary driving for the area, and parcels make the trip as a matter of course. An order placed from a Windsor address follows the same published steps as any coastal order: postage at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days.",
     },
     {
       h2: "Mail service for ZIP 23487",
@@ -338,21 +338,21 @@ export const dist = {
     },
     {
       h2: "Windsor orders and batch reports",
-      p: "A batch report request starts with the number printed on the label, not with the order history. Email that number to support, and the Certificate of Analysis for the matching production run comes back, complete with the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service works the same for Windsor customers as for any others, before checkout and long after the parcel has been delivered, opened and shelved.",
+      p: "A batch report request starts with the number printed on the label, not with the order history. Email that number to support, and the Certificate of Analysis for the matching production run comes back, complete with the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service works the same for Windsor customers as for any others, long after the parcel has been delivered, opened and shelved.",
     },
     {
       h2: "Windsor return conditions",
-      p: "Four conditions govern a return. The request lands inside 14 days of the recorded delivery date. The bottle comes back sealed and unused, as it went out. The refund settles as store credit rather than a payment reversal. The customer pays for the return shipping. Those four apply to Windsor returns exactly as they apply to every other return in the region, and the credit that results can be spent on any bottle in the catalog.",
+      p: "Four conditions govern a return. The request lands inside 14 days of the recorded delivery date. The bottle comes back unused, resalable and in its original packaging, as it went out. The refund settles as store credit rather than a payment reversal. The customer pays for the return shipping. Those four apply to Windsor returns exactly as they apply to every other return in the region, and the credit that results can be spent on any bottle in the catalog.",
     },
   ],
   "elizabeth-city-nc": [
     {
       h2: "Elizabeth City in Pasquotank County",
-      p: "Elizabeth City sits in Pasquotank County, North Carolina, and its addresses carry ZIP codes 27906, 27907 and 27909. US Route 17 runs through the area, with a bypass route and a business route both signed in the city. The state line puts the community in a different state from the coastal city, but the delivery terms cross it without a pause. Parcels reach all three ZIP codes on the standard published schedule, whichever side of the line the order came from.",
+      p: "Elizabeth City sits in Pasquotank County, North Carolina, and its addresses carry ZIP code 27909. US Route 17 runs through the area, with a bypass route and a business route both signed in the city. The state line puts the community in a different state from the coastal city, but the delivery terms cross it without a pause. Parcels reach all three ZIP codes on the standard published schedule, whichever side of the line the order came from.",
     },
     {
       h2: "Elizabeth City and the trip to the coast",
-      p: "Elizabeth City lies south of the Virginia state line, which puts the coastal city in another state to its north. US 17 provides the through route that carries regional traffic, signed with its bypass and business branches through town in both directions. The delivery relationship is straightforward despite the line: postage at checkout from the weight, dimensions and address, dispatch within 2 business days, and 2 to 7 days of tracked transit to the door.",
+      p: "Elizabeth City lies south of the Virginia state line, which puts the coastal city in another state to its north. US 17 provides the through route that carries regional traffic, signed with its bypass and business branches through town in both directions. The delivery relationship is straightforward despite the line: postage at checkout from the weight, dimensions and address, dispatch usually within 2 business days, and 2 to 7 days of tracked transit to the door.",
     },
     {
       h2: "Shipping to 27909 and nearby ZIPs",
@@ -376,7 +376,7 @@ export const dist = {
     },
     {
       h2: "Returns from Elizabeth City",
-      p: "Returns work on the same terms south of the line as north of it. The window is 14 days long, counted from the recorded delivery date. The bottle returns sealed and unused, as it was delivered. The refund settles as store credit, and the customer pays the return postage. An Elizabeth City return moves through the same process as one from Virginia, and the store credit afterward buys any of the eight oils in the catalog, formats included.",
+      p: "Returns work on the same terms south of the line as north of it. The window is 14 days long, counted from the recorded delivery date. The bottle returns unused, in its original packaging and resalable, as it was delivered. The refund settles as store credit, and the customer pays the return postage. An Elizabeth City return moves through the same process as one from Virginia, and the store credit afterward buys any of the eight oils in the catalog, formats included.",
     },
   ],
   "carrollton-va": [
@@ -386,7 +386,7 @@ export const dist = {
     },
     {
       h2: "Carrollton and the coastal connection",
-      p: "Carrollton sits on the county side of the regional water, with the harbor cities across it. Trips toward the coast cross the water on the regional crossings, which makes the drive a crossing trip rather than a straight shot. Parcels make the same crossings every day in the ordinary course of delivery work. The ordering steps hold regardless of geography: postage at checkout, dispatch inside 2 business days, tracked transit of 2 to 7 days.",
+      p: "Carrollton sits on the county side of the regional water, with the harbor cities across it. Trips toward the coast cross the water on the regional crossings, which makes the drive a crossing trip rather than a straight shot. Parcels make the same crossings every day in the ordinary course of delivery work. The ordering steps hold regardless of geography: postage at checkout, dispatch usually inside 2 business days, tracked transit of 2 to 7 days.",
     },
     {
       h2: "Postage and transit for 23314",
@@ -406,11 +406,11 @@ export const dist = {
     },
     {
       h2: "Certificates and Carrollton batch numbers",
-      p: "Each label carries a batch number, and behind each batch number stands a Certificate of Analysis. The certificate reports the cannabinoid values from the potency panel and the results of the heavy metals, mycotoxins, pesticides and residual solvents screens. An email quoting the number to support brings the report back to the sender, before or after the purchase. The service covers Carrollton orders at any point, before checkout or well after the parcel has landed and the bottle has been shelved.",
+      p: "Each label carries a batch number, and behind each batch number stands a Certificate of Analysis. The certificate reports the cannabinoid values from the potency panel and the results of the heavy metals, mycotoxins, pesticides and residual solvents screens. An email quoting the number to support brings the report back to the sender. The service covers Carrollton orders at any point, before checkout or well after the parcel has landed and the bottle has been shelved.",
     },
     {
       h2: "The Carrollton return path",
-      p: "A return from Carrollton follows the published path exactly. The request goes in within 14 days of the recorded delivery date, not the order date. The bottle returns sealed and unused in its original condition, and the refund settles as store credit. The customer covers the return postage, as customers do everywhere in the region. The credit that lands afterward spends on any product in the catalog, so the return closes without a dead end.",
+      p: "A return from Carrollton follows the published path exactly. The request goes in within 14 days of the recorded delivery date, not the order date. The bottle returns in its original packaging, unused and resalable in its original condition, and the refund settles as store credit. The customer covers the return postage, as customers do everywhere in the region. The credit that lands afterward spends on any product in the catalog, so the return closes without a dead end.",
     },
   ],
   "moyock-nc": [
@@ -420,7 +420,7 @@ export const dist = {
     },
     {
       h2: "Moyock and the trip north",
-      p: "Moyock sits about 25 miles south of downtown Norfolk, just across the state line from the Virginia addresses. NC 168 carries traffic north toward the line, where the road network continues into the region. Parcels make the same trip in reverse every day as ordinary delivery work. An order placed from Moyock follows the standard steps regardless of the line: postage calculated at checkout, dispatch within 2 business days, tracked transit of 2 to 7 days.",
+      p: "Moyock sits about 25 miles south of downtown Norfolk, just across the state line from the Virginia addresses. NC 168 carries traffic north toward the line, where the road network continues into the region. Parcels make the same trip in reverse every day as ordinary delivery work. An order placed from Moyock follows the standard steps regardless of the line: postage calculated at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days.",
     },
     {
       h2: "Getting parcels to 27958",
@@ -444,13 +444,13 @@ export const dist = {
     },
     {
       h2: "Moyock returns, step by step",
-      p: "A return runs in four steps. First, the request is filed within 14 days of the delivery date. Second, the bottle goes back sealed and unused, as it was delivered. Third, the refund settles as store credit in the account. Fourth, the customer covers the return postage for the parcel. Moyock returns follow those steps in that order, like every other return in the region, and the credit from a completed return spends on any bottle in the catalog afterward.",
+      p: "A return runs in four steps. First, the request is filed within 14 days of the delivery date. Second, the bottle goes back unused, resalable and in its original packaging, as it was delivered. Third, the refund settles as store credit in the account. Fourth, the customer covers the return postage for the parcel. Moyock returns follow those steps in that order, like every other return in the region, and the credit from a completed return spends on any bottle in the catalog afterward.",
     },
   ],
   "currituck-nc": [
     {
       h2: "Currituck on US 168",
-      p: "Currituck is a community in Currituck County, North Carolina, standing on US Highway 168, and its addresses carry the ZIP code 27929. The community shares its name with the county that surrounds it. Parcels addressed here cross the state line as a routine part of the route from the Virginia addresses, and the delivery terms do not pause at the line. Deliveries to 27929 run on the standard terms: checkout, dispatch inside 2 business days, tracked transit of 2 to 7 days.",
+      p: "Currituck is a community in Currituck County, North Carolina, standing on US Highway 168, and its addresses carry the ZIP code 27929. The community shares its name with the county that surrounds it. Parcels addressed here cross the state line as a routine part of the route from the Virginia addresses, and the delivery terms do not pause at the line. Deliveries to 27929 run on the standard terms: checkout, dispatch usually inside 2 business days, tracked transit of 2 to 7 days.",
     },
     {
       h2: "Currituck, North Carolina, by road",
@@ -458,7 +458,7 @@ export const dist = {
     },
     {
       h2: "Delivery terms for ZIP 27929",
-      p: "Postage for a 27929 parcel is computed at checkout from the weight, the dimensions and the address as typed, and the figure stands once payment is made. The order usually goes to dispatch within 2 business days. The tracked leg runs 2 to 7 days, and the tracking link arrives by email once the parcel is scanned into the system. The terms are the published ones, with no state-line edition and no rural edition anywhere in them.",
+      p: "Postage for a 27929 parcel is computed at checkout from the weight, the dimensions and the address as typed, and the figure stands once payment is made. The order usually goes to dispatch usually within 2 business days. The tracked leg runs 2 to 7 days, and the tracking link arrives by email once the parcel is scanned into the system. The terms are the published ones, with no state-line edition and no rural edition anywhere in them.",
     },
     {
       h2: "Eight oils for Currituck orders",
@@ -474,11 +474,11 @@ export const dist = {
     },
     {
       h2: "Batch paperwork for Currituck customers",
-      p: "Batch paperwork travels with the bottle, not with the town. The batch number printed at production is the reference; the Certificate of Analysis behind it carries the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Email the number to support, and the report comes back to the inbox. Currituck customers get the same document and the same service as buyers anywhere in the region, before checkout and after delivery alike.",
+      p: "Batch paperwork travels with the bottle, not with the town. The batch number printed at production is the reference; the Certificate of Analysis behind it carries the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents. Email the number to support, and the report comes back to the inbox. Currituck customers get the same document and the same service as buyers anywhere in the region.",
     },
     {
       h2: "Currituck return handling",
-      p: "Return handling is uniform. The window is 14 days from the recorded delivery date, and the request inside it starts the process. The bottle comes back sealed and unused, the way it was delivered. The refund settles as store credit, and the customer pays the return postage. Currituck returns move through those conditions exactly as returns from the Virginia addresses do, and the credit that lands at the end spends across the whole catalog, all eight oils included.",
+      p: "Return handling is uniform. The window is 14 days from the recorded delivery date, and the request inside it starts the process. The bottle comes back unused, in its original packaging and resalable, the way it was delivered. The refund settles as store credit, and the customer pays the return postage. Currituck returns move through those conditions exactly as returns from the Virginia addresses do, and the credit that lands at the end spends across the whole catalog, all eight oils included.",
     },
   ],
 };

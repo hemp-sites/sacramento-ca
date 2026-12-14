@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Batch numbers and traceability",
-    p: "The batch number printed near the label edge is the traceability link between a single bottle and its lab paperwork. That number identifies one batch, not a whole product line, so two bottles of the same oil from different batches carry two different reports. Anyone in Raleigh can email support with a batch number, before or after ordering, and receive the matching Certificate of Analysis for that exact batch. Report and bottle always share one number, which is what makes the check exact.",
+    p: "The batch number printed near the label edge is the traceability link between a single bottle and its lab paperwork. That number identifies one batch, not a whole product line, so two bottles of the same oil from different batches carry two different reports. Anyone in Raleigh can email support with a batch number, and receive the matching Certificate of Analysis for that exact batch. Report and bottle always share one number, which is what makes the check exact.",
   },
   {
     h2: "MCT carrier or liposomal carrier",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns, store credit and the 14-day window",
-    p: "A return can be requested within 14 days of the delivery date, and the window is counted from delivery, not from the order date. The product must be sealed and unused to qualify. The refund lands as store credit instead of reversing the original payment, and return postage is paid by the customer. Those four conditions apply equally to orders delivered in Raleigh, in Cary, in Durham, in Wake Forest and everywhere else this site ships.",
+    p: "A return can be requested within 14 days of the delivery date, and the window is counted from delivery, not from the order date. The product must be in its original packaging, unused and resalable to qualify. The refund lands as store credit instead of reversing the original payment, and return postage is paid by the customer. Those four conditions apply equally to orders delivered in Raleigh, in Cary, in Durham, in Wake Forest and everywhere else this site ships.",
   },
   {
     h2: "Full spectrum and broad spectrum, side by side",
@@ -92,11 +92,11 @@ export const cat = {
     },
     {
       h2: "When a full spectrum order comes back",
-      p: "If a bottle from this category needs to go back, the request starts within 14 days of the delivery date. The product must still be sealed and unused. The refund is issued as store credit for a later purchase from the same catalog, and the return postage is paid by the customer. The procedure is the same whether the parcel was delivered in Raleigh or in any of the surrounding communities.",
+      p: "If a bottle from this category needs to go back, the request starts within 14 days of the delivery date. The product must still be unused, in its original packaging and resalable. The refund is issued as store credit for a later purchase from the same catalog, and the return postage is paid by the customer. The procedure is the same whether the parcel was delivered in Raleigh or in any of the surrounding communities.",
     },
     {
       h2: "Keeping a full spectrum bottle after delivery",
-      p: "A bottle from this category keeps well under ordinary household conditions: sealed until first use, stored upright with the cap tightened, and kept at room temperature away from direct sunlight. A cupboard or drawer is enough. The label with the batch number should stay legible, because that number is what support needs when the Certificate of Analysis for the exact batch is requested later on. The 14-day return window also assumes the bottle stays sealed.",
+      p: "A bottle from this category keeps well under ordinary household conditions: sealed until first use, stored upright with the cap tightened, and kept at room temperature away from direct sunlight. A cupboard or drawer is enough. The label with the batch number should stay legible, because that number is what support needs when the Certificate of Analysis for the exact batch is requested later on. The 14-day return window also assumes the bottle stays unused.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "The THC line on a broad spectrum COA",
-      p: "On the Certificate of Analysis for these bottles, the delta-9 THC line reads non-detect: the HPLC panel did not measure THC above its detection limit for that batch. The remaining cannabinoids are listed with measured values per ml and per container. The report also includes the screens for heavy metals, mycotoxins, pesticides and residual solvents. Anyone can request it by quoting the batch number printed on the bottle, before ordering or after.",
+      p: "On the Certificate of Analysis for these bottles, the delta-9 THC line reads non-detect: the HPLC panel did not measure THC above its detection limit for that batch. The remaining cannabinoids are listed with measured values per ml and per container. The report also includes the screens for heavy metals, mycotoxins, pesticides and residual solvents. Anyone can request it by quoting the batch number printed on the bottle.",
     },
     {
       h2: "Prices across the broad spectrum category",
@@ -126,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Returning a broad spectrum bottle",
-      p: "The return window for this category is 14 days from the delivery date. A bottle qualifies only if it is sealed and unused. The refund arrives as store credit against a future order from this catalog, and the customer pays the return postage. There is no separate rule for the broad spectrum pair: the same conditions govern all eight oils, for delivery addresses in Raleigh and everywhere else in the area.",
+      p: "The return window for this category is 14 days from the delivery date. A bottle qualifies only if it is in its original packaging, unused and resalable. The refund arrives as store credit against a future order from this catalog, and the customer pays the return postage. There is no separate rule for the broad spectrum pair: the same conditions govern all eight oils, for delivery addresses in Raleigh and everywhere else in the area.",
     },
     {
       h2: "Handling the two broad spectrum bottles at home",
@@ -156,11 +156,11 @@ export const cat = {
     },
     {
       h2: "Reading a CBG bottle before opening it",
-      p: "The label on either CBG bottle carries the product name, the 9,000mg total content, the bottle size and the batch number. The 30ml bottle is the MCT format at 300mg per ml, and the 60ml bottle is the liposomal format at 150mg per ml, so the label confirms which of the two is in hand. That confirmation matters when the batch number is quoted for a lab report before or after ordering.",
+      p: "The label on either CBG bottle carries the product name, the 9,000mg total content, the bottle size and the batch number. The 30ml bottle is the MCT format at 300mg per ml, and the 60ml bottle is the liposomal format at 150mg per ml, so the label confirms which of the two is in hand. That confirmation matters when the batch number is quoted for a lab report.",
     },
     {
       h2: "CBG orders inside the return window",
-      p: "Every CBG order delivered in Raleigh or elsewhere in the area gets the same 14-day return window, counted from the delivery date. The bottle goes back sealed and unused, the refund is issued as store credit, and the return postage is the responsibility of the customer. Those three conditions are the complete policy for this category and for the catalog as a whole. Store credit can be used toward any of the eight oils.",
+      p: "Every CBG order delivered in Raleigh or elsewhere in the area gets the same 14-day return window, counted from the delivery date. The bottle goes back unused, resalable and in its original packaging, the refund is issued as store credit, and the return postage is the responsibility of the customer. The Shipping and Returns page sets out the full terms, including the 90-day warranty for damaged or defective items. Store credit can be used toward any of the eight oils.",
     },
     {
       h2: "Where to keep a CBG bottle",
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "CO2 extraction and the CBN certificate",
-      p: "These CBN products are CO2-extracted isolates, and the extraction method is one reason the batch Certificate of Analysis matters as the reference document. The report is available on request keyed to the batch number printed on the bottle. Its HPLC potency panel shows the cannabinol content per ml and per container, and the THC line reads non-detect for the batch. Screens for heavy metals, mycotoxins, pesticides and residual solvents ride on the same report.",
+      p: "These CBN products are CO2-extracted isolates, and the batch Certificate of Analysis is the reference document for them. The report is available on request keyed to the batch number printed on the bottle. Its HPLC potency panel shows the cannabinol content per ml and per container, and the THC line reads non-detect for the batch. Screens for heavy metals, mycotoxins, pesticides and residual solvents ride on the same report.",
     },
     {
       h2: "The price range for CBN oil",
@@ -194,7 +194,7 @@ export const cat = {
     },
     {
       h2: "Sending a CBN order back",
-      p: "A CBN bottle can be returned within 14 days of its delivery date, provided it is still sealed and unused. The refund comes through as store credit, and the customer pays the return postage. The policy reads the same for both CBN formats and for every other product in the catalog, and it applies to addresses across the delivery area, from Raleigh outward. Requesting the return by email starts the process.",
+      p: "A CBN bottle can be returned within 14 days of its delivery date, provided it is still unused, in its original packaging and resalable. The refund comes through as store credit, and the customer pays the return postage. The policy reads the same for both CBN formats and for every other product in the catalog, and it applies to addresses across the delivery area, from Raleigh outward. Requesting the return by email starts the process.",
     },
     {
       h2: "Room-temperature storage for CBN bottles",
