@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, hideProducts, HIDDEN_NOTICE } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
@@ -20,12 +20,13 @@ const cardName = (p) => productName(p)
 <div class="topbar"><span>Hemp Document Series — Catalog Edition</span><span>{site.city ? `${site.city}${site.state_abbr ? ', ' + site.state_abbr : ''}` : 'US'} · US HEMP</span></div>
 <div class="vhero">
   <div><h1>{homeH1(site)}</h1>
-  <p style="margin-top:12px;font-size:14px;opacity:.75">The {cityFull(site)} order sheet: eight cannabinoid oils at 9,000mg, each with its batch report.</p>
-  <p class="lede">{home.labsheetP}</p></div>
+  <p style="margin-top:12px;font-size:14px;opacity:.75">{hideProducts ? `The ${cityFull(site)} reference sheet: CBD, CBG and CBN oils at 9,000mg, each batch with its lab report.` : `The ${cityFull(site)} order sheet: eight cannabinoid oils at 9,000mg, each with its batch report.`}</p>
+  <p class="lede">{home.labsheetP || (hideProducts ? home.ctaP || home.lede : home.labsheetP)}</p></div>
   <div class="doc"><div class="stamp">COA ON REQUEST</div>
   <h2>BATCH DOCUMENTATION</h2>
-  <p>Each production batch is tested by an independent third-party laboratory, and the Certificate of Analysis is available on request by the batch number printed on the bottle. This page shows catalog values from the product labels; the batch report is the document to check for your exact bottle.</p></div>
+  <p>Each production batch is tested by an independent third-party laboratory, and the Certificate of Analysis is available on request by the batch number printed on the bottle.{!hideProducts && ' This page shows catalog values from the product labels; the batch report is the document to check for your exact bottle.'}</p></div>
 </div>
+{hideProducts ? (<p style="margin:34px 0 20px;padding:16px 18px;border:1px solid currentColor;font-weight:700">{HIDDEN_NOTICE}</p>) : (
 <div class="grid">
 {products.map((p, i) => (
   <div class="vcard">
@@ -37,8 +38,9 @@ const cardName = (p) => productName(p)
   </div>
 ))}
 </div>
+)}
 <div class="vstats">
-<div><b>{products.length}</b><span>listings total</span></div><div><b>Per batch</b><span>COA on request</span></div>
+<div><b>{hideProducts ? 4 : products.length}</b><span>{hideProducts ? 'oil types' : 'listings total'}</span></div><div><b>Per batch</b><span>COA on request</span></div>
 <div><b>2 days</b><span>dispatch window</span></div><div><b>14d</b><span>return window</span></div>
 </div>
 </div>

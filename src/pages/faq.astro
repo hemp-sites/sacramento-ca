@@ -1,16 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site, defaultFaq, siteUrl, SITE_KEY, citySuffix } from '../lib/data.js';
+import { site, defaultFaq, siteUrl, SITE_KEY, citySuffix, hideFaq, hideText } from '../lib/data.js';
 import { displayCity, cityLabel } from '../lib/seo.js';
 import { serviceFor } from '../lib/ct-service.js';
 import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
-const siteFaq = (site.faq || []).map((f) => ({ ...f, q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));
+const siteFaq = hideFaq((site.faq || []).map((f) => ({ ...f, q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) })));
 const seen = new Set(siteFaq.map((f) => (f.q || '').toLowerCase()));
 // audit6: "Is CBD legal in my state?" дублює site-питання "Is CBD legal in <State>?"
 const hasLegalQ = siteFaq.some((f) => /^is cbd legal in/i.test(f.q || ''));
-const faqs = [...siteFaq, ...defaultFaq.filter((f) => f.q && !seen.has(f.q.toLowerCase()) && !(hasLegalQ && /^is cbd legal in my state\??$/i.test(f.q)))];
+const faqs = [...siteFaq, ...hideFaq(defaultFaq).filter((f) => f.q && !seen.has(f.q.toLowerCase()) && !(hasLegalQ && /^is cbd legal in my state\??$/i.test(f.q)))];
 
 const jsonLd = siteUrl
   ? [
@@ -31,7 +31,7 @@ const jsonLd = siteUrl
   <section class="max-w-6xl mx-auto px-4 py-14">
     <p class="section-tag">Support — factual answers</p>
     <h1 class="text-4xl font-bold tracking-tight mt-3">Frequently asked questions about CBD oil in {displayCity(site) ?? 'the United States'}</h1>
-    <p class="mt-3 opacity-70">{scrubText(svc.faqIntro.replace('{count}', String(faqs.length)), SITE_KEY)}</p>
+    <p class="mt-3 opacity-70">{hideText(scrubText(svc.faqIntro.replace('{count}', String(faqs.length)), SITE_KEY)) || `${faqs.length} questions about lab reports, hemp law, delivery and returns, answered from documents and measured numbers.`}</p>
     <div class="mt-8 space-y-3">
       {faqs.map((f) => (
         <details class="cool-faq bg-base-100 border border-base-content/15 p-4">

@@ -1,5 +1,5 @@
 ---
-import { site, catalogEnabled, locations, nearbyCities, isCitySite, citySuffix, SITE_KEY, supportEmail } from '../lib/data.js';
+import { site, catalogEnabled, locations, nearbyCities, isCitySite, citySuffix, SITE_KEY, supportEmail, hideText } from '../lib/data.js';
 import { byDistance, citySlug } from '../lib/nearest.js';
 import { siteNav } from '../lib/sitecontent.js';
 import { phraseFor } from '../lib/ct-phrases.js';
@@ -16,7 +16,7 @@ const email = supportEmail();
   <div class="shell py-14 grid grid-cols-2 md:grid-cols-5 gap-10">
     <div class="col-span-2 md:col-span-2">
       <p class="font-display text-xl font-bold flex items-center gap-2">🌿 {brand}</p>
-      <p class="mt-3 text-sm opacity-80 max-w-sm">{site.hero?.subtitle}</p>
+      <p class="mt-3 text-sm opacity-80 max-w-sm">{hideText(site.hero?.subtitle)}</p>
       {site.city && (
         <p class="mt-2 text-sm opacity-80">Serving {site.city}{site.state_abbr ? `, ${site.state_abbr}` : ''} and nearby areas · <a class="inline-block py-0.5 underline hover:opacity-100" href="/locations/">all delivery locations</a></p>
       )}

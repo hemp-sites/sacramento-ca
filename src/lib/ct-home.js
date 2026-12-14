@@ -238,11 +238,14 @@ export const homeShell = {
 // Lookup helper: homeShell[SITE_KEY] with fallback to the default set.
 // recheck6: scrub the canonical shared clauses (returns/COA/shipping) per site.
 import { scrubText } from './ct-phrases.js';
+import { hideText, hideProducts } from './hide.js';
 const scrHome = (o, key) => {
   const out = {};
   for (const k of Object.keys(o || {})) {
-    out[k] = typeof o[k] === 'string' ? scrubText(o[k], key) : o[k];
+    out[k] = typeof o[k] === 'string' ? hideText(scrubText(o[k], key)) : o[k];
   }
+  // hide_products: підпис-кікер, що весь був про ціни, замінюємо нейтральним.
+  if (hideProducts && !out.kicker) out.kicker = 'Lab-documented CBD, CBG and CBN oils';
   return out;
 };
 export const homeFor = (siteKey) => scrHome(homeShell[siteKey] || homeShell.default, siteKey || 'default');

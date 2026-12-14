@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, productName, productAlt, SITE_KEY } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, productName, productAlt, SITE_KEY, hideProducts, HIDDEN_NOTICE } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
@@ -16,16 +16,19 @@ const cardName = (p) => productName(p)
 ---
 
 <div class="lv">
+{!hideProducts && (
 <div class="ticker" aria-hidden="true">
 {[0, 1].map(() => products.map((p) => (
   <span>{p.id.toUpperCase().slice(0, 12)} ${pmg(p)}/MG</span>
 )))}
 </div>
+)}
 <div class="wrap">
 <div class="vhero"><div class="kicker">{home.kicker}</div>
 <h1>{homeH1(site)}</h1>
-<p style="margin-top:12px;font-size:14px;opacity:.75">On offer in {cityFull(site)}: the complete 9,000mg range, prices to the cent.</p>
-<p class="lede">{home.marketP}</p></div>
+<p style="margin-top:12px;font-size:14px;opacity:.75">{hideProducts ? `CBD, CBG and CBN oils in ${cityFull(site)}: one 9,000mg strength, batch reports on request.` : `On offer in ${cityFull(site)}: the complete 9,000mg range, prices to the cent.`}</p>
+<p class="lede">{home.marketP || (hideProducts ? home.ctaP || home.lede : home.marketP)}</p></div>
+{hideProducts ? (<p style="margin:34px 0 20px;padding:16px 18px;border:1px solid currentColor;font-weight:700">{HIDDEN_NOTICE}</p>) : (
 <div class="grid">
 {products.map((p) => (
   <a class="card" href={`/products/${p.id}/`}>
@@ -37,6 +40,7 @@ const cardName = (p) => productName(p)
   </a>
 ))}
 </div>
+)}
 <p class="note">{home.lede}</p>
 </div>
 </div>

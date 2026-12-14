@@ -3,10 +3,15 @@
 // Якщо кастомного домену немає — middleware прибирається, щоб pages.dev
 // продовжував працювати як є. Запускається після fetch-data, перед astro build.
 import fs from 'node:fs';
-import { siteUrl } from '../src/lib/data.js';
+import { siteUrl, hideProducts } from '../src/lib/data.js';
 
 const host = siteUrl.replace(/^https?:\/\//, '');
 const out = 'functions/_middleware.js';
+// hide_products: Pages не застосовує _redirects до запитів через Functions, тому
+// тимчасовий 302 з /products/ на головну робить сам middleware.
+const canonicalLine = hideProducts
+  ? "  if (url.hostname === CANONICAL) return url.pathname === '/products' || url.pathname.startsWith('/products/') ? Response.redirect(REDIRECT + '/', 302) : next();"
+  : '  if (url.hostname === CANONICAL) return next();';
 
 if (!host || host.endsWith('.pages.dev')) {
   if (fs.existsSync(out)) fs.rmSync(out);
@@ -21,7 +26,7 @@ const CANONICAL = ${JSON.stringify(host)};
 const REDIRECT = ${JSON.stringify(siteUrl)};
 export const onRequest = ({ request, next }) => {
   const url = new URL(request.url);
-  if (url.hostname === CANONICAL) return next();
+${canonicalLine}
   if (url.hostname === 'www.' + CANONICAL) return Response.redirect(REDIRECT + url.pathname + url.search, 301);
   return Response.redirect(REDIRECT + url.pathname + url.search, 308);
 };

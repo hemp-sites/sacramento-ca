@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, citySuffix } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, productName , productAlt, SITE_KEY, citySuffix, hideProducts, HIDDEN_NOTICE } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 import { scrub } from '../../lib/ct-phrases.js';
@@ -22,11 +22,12 @@ const cardName = (p) => productName(p)
 <div class="orn">—— ◆ ——</div>
 <div class="kicker">{home.kicker}</div>
 <h1>{homeH1(site)}</h1>
-<p style="margin-top:14px;font-size:14px;opacity:.75">Reserved for {cityFull(site)}: the complete eight-oil catalog at 9,000mg per bottle.</p>
-<p class="lede">{home.ctaP}</p>
-<a class="cta" href="/products/">Shop the catalog</a>
+<p style="margin-top:14px;font-size:14px;opacity:.75">{hideProducts ? `For ${cityFull(site)}: CBD, CBG and CBN oils at 9,000mg per bottle, batch reports on request.` : `Reserved for ${cityFull(site)}: the complete eight-oil catalog at 9,000mg per bottle.`}</p>
+<p class="lede">{home.ctaP || (hideProducts ? home.lede || home.kicker : home.ctaP)}</p>
+{!hideProducts && <a class="cta" href="/products/">Shop the catalog</a>}
 <div class="limits"><span>Strength <b>9,000 MG</b></span><span>Δ9-THC <b>≤0.3% DW</b></span><span>COA <b>ON REQUEST</b></span></div>
 </div>
+{hideProducts ? (<p style="margin:34px 0 20px;padding:16px 18px;border:1px solid currentColor;font-weight:700">{HIDDEN_NOTICE}</p>) : (
 <div class="cards">
 {products.map((p, i) => (
   <div class="gcard"><div class="in"><div class="suit">{['◆', '♠', '♣', '♦'][i % 4]}</div>
@@ -35,6 +36,7 @@ const cardName = (p) => productName(p)
   <div class="row"><span class="price">{fmt(priceOf(p))}</span><a href={`/products/${p.id}/`}><span class="sr-only">{cardName(p)} at 9,000mg: </span>View →</a></div></div></div>
 ))}
 </div>
+)}
 <div class="foot"><span>{scrub("14-day returns · dispatch usually within 2 business days")}</span><span>Tracked delivery across {citySuffix ?? 'the United States'}</span></div>
 </div>
 </div>

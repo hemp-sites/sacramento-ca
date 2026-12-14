@@ -2,7 +2,7 @@
 import { byDistance, citySlug } from '../lib/nearest.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName, brandedName } from '../lib/data.js';
+import { site, products, categories, catalogEnabled, citySuffix, imgOf, SITE_KEY, layoutName, productName, brandedName, hideProducts, hideText, hideFaq, HIDDEN_NOTICE } from '../lib/data.js';
 import { homeExtra } from '../lib/sitecontent.js';
 import { homeTitle, homeDesc, homeH1, cityFull } from '../lib/seo.js';
 import { homeFaq, faqSchema } from '../lib/faqbank.js';
@@ -24,7 +24,7 @@ const HomeVariant = HOME_VARIANTS[layoutName] || null;
 
 const cats = catalogEnabled ? categories() : [];
 const featured = catalogEnabled ? products.slice(0, 8) : [];
-const heroProduct = featured[0];
+const heroProduct = hideProducts ? undefined : featured[0];
 const homeSections = homeExtra(site);
 const homeFaqItems = homeFaq(site.city, site.state, `${SITE_KEY}|home`);
 const homeJsonLd = [faqSchema(homeFaqItems)];
@@ -39,6 +39,18 @@ const marquee = [
 ];
 // Порядок marquee обертається per сайт (детерміновано за SITE_KEY)
 const _h = (s) => { let x = 0; for (const ch of s) x = (x * 31 + ch.charCodeAt(0)) | 0; return Math.abs(x); };
+// hide_products: тексти класичної головної без речень про ціни (hide.js).
+const siteFaqTop = hideProducts ? hideFaq(site.faq || []) : site.faq || [];
+// Сакраменто: історія побудована на цінах за мг, тому без товарів — коротша версія з тих самих фактів.
+const sacStoryHidden = [
+  `${site.brand} started with a spreadsheet, not a storefront. We kept comparing CBD labels with lab reports and finding the same problem: 69% of products sold online carried inaccurate CBD or THC values (JAMA, 2017).`,
+  `So we built the shop the way an analyst would: US-grown hemp, the 2018 Farm Bill, CO2 extraction, and a listing only after the batch documentation passes six fixed checks. Labeled milligrams only mean something when they are real.`,
+].map(hideText).filter(Boolean);
+const marketIntroHidden = hideText(SITE_KEY === 'sacramento'
+  ? 'We publish the market figures below with their sources, so you can audit any number on this site. These are the benchmarks the whole CBD category is measured against.'
+  : SITE_KEY === 'clovis'
+  ? 'We keep a short table of market figures on the homepage because they answer the question everyone actually has: is this normal? Normal is a checkable word.'
+  : 'We publish the figures we benchmark ourselves against, with their sources, so any number on this site can be checked rather than trusted.');
 const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee.slice(0, _h(SITE_KEY) % marquee.length));
 ---
 
@@ -56,12 +68,14 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           {homeH1(site)}
         </h1>
         <p class="rise rise-3 mt-3 text-base opacity-70">Lab-tested CBD, CBG and CBN oils delivered in {cityFull(site)}.</p>
-        <p class="rise rise-3 mt-6 text-lg opacity-70">{site.hero?.subtitle}</p>
-        {site.intro && <p class="rise rise-3 mt-4 text-base">{site.intro}</p>}
+        {(!hideProducts || hideText(site.hero?.subtitle)) && <p class="rise rise-3 mt-6 text-lg opacity-70">{hideText(site.hero?.subtitle)}</p>}
+        {hideText(site.intro) && <p class="rise rise-3 mt-4 text-base">{hideText(site.intro)}</p>}
         <div class="rise rise-4 mt-8 flex gap-4 flex-wrap">
+          {!hideProducts && (
           <a href="/products/" class="btn-hard">Shop Products
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
+          )}
           <a href="/about/" class="btn-hard btn-hard--ghost">Our Quality Standard</a>
         </div>
       </div>
@@ -146,7 +160,11 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
     </div>
     <div class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
       <div class="space-y-5 leading-relaxed opacity-80">
-        {SITE_KEY === 'sacramento' ? (
+        {hideProducts && SITE_KEY === 'sacramento' ? (
+          <>
+            {sacStoryHidden.map((t) => <p>{t}</p>)}
+          </>
+        ) : SITE_KEY === 'sacramento' ? (
           <>
             <p>
               {site.brand} started with a spreadsheet, not a storefront. We kept benchmarking CBD prices per
@@ -228,12 +246,14 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           <li class="flex gap-2"><span class="font-semibold shrink-0">5.</span>Safety screens: heavy metals, mycotoxins, pesticides, solvents</li>
           <li class="flex gap-2"><span class="font-semibold shrink-0">6.</span>Listing that says how to request the batch report</li>
         </ol>
+        {!hideProducts && (
         <p class="mt-5 text-sm leading-relaxed opacity-60">
           The market context, for scale: 14% of US adults say they use CBD products (Gallup, 2019), the value of US
           hemp production grew 46% in a year to $417 million (USDA NASS, 2024), and US hemp-derived CBD retail sales
           are forecast at about $2.8 billion (Brightfield Group, 2025). A market this size can afford fewer claims
           and more certificates.
         </p>
+        )}
       </div>
     </div>
   </section>
@@ -243,7 +263,9 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
     <div class="reveal max-w-3xl">
       <p class="section-tag">01c — Market Data</p>
       <h2 class="text-3xl md:text-5xl mt-3">What the market data says</h2>
-      {SITE_KEY === 'sacramento' ? (
+      {hideProducts ? (
+        <p class="mt-5 leading-relaxed opacity-80">{marketIntroHidden}</p>
+      ) : SITE_KEY === 'sacramento' ? (
         <p class="mt-5 leading-relaxed opacity-80">
           These are the figures our pricing is computed against, published with sources so you can audit any number
           on this site. The arithmetic that matters most: market-average CBD oil runs $0.077–$0.166 per mg
@@ -283,11 +305,13 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">14% → 21.1%</td>
             <td class="py-3">Gallup (2019); Frontiers in Public Health, citing nationally representative surveys (2023)</td>
           </tr>
+          {!hideProducts && (
           <tr class="border-b border-base-content/10">
             <td class="py-3 pr-6">US hemp-derived CBD retail sales, forecast</td>
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">≈ $2.8 billion</td>
             <td class="py-3">Brightfield Group (2025)</td>
           </tr>
+          )}
           <tr class="border-b border-base-content/10">
             <td class="py-3 pr-6">Share of CBD sales going through e-commerce — the largest single channel</td>
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">30.7%</td>
@@ -303,16 +327,18 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">≈ 75%</td>
             <td class="py-3">Brightfield Group (2019)</td>
           </tr>
-          <tr class="border-b border-base-content/10">
+          <tr class={hideProducts ? undefined : 'border-b border-base-content/10'}>
             <td class="py-3 pr-6">Oils and tinctures as a share of global CBD product revenue</td>
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">34–42%</td>
             <td class="py-3">Straits Research (2025); Emergen Research (2024)</td>
           </tr>
+          {!hideProducts && (
           <tr>
             <td class="py-3 pr-6">US hemp production value, year-over-year growth</td>
             <td class="py-3 pr-6 whitespace-nowrap font-semibold">+46% → $417M</td>
             <td class="py-3">USDA NASS (2024)</td>
           </tr>
+          )}
         </tbody>
       </table>
     </div>
@@ -328,9 +354,9 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
       <div class="reveal flex items-end justify-between flex-wrap gap-4">
         <div>
           <p class="section-tag">02 — Catalog</p>
-          <h2 class="text-3xl md:text-5xl mt-3">Shop by type</h2>
+          <h2 class="text-3xl md:text-5xl mt-3">{hideProducts ? 'CBD oil by type' : 'Shop by type'}</h2>
         </div>
-        <a href="/products/" class="btn-hard btn-hard--ghost !py-2 !px-4 !text-[0.75rem]">View all products</a>
+        {!hideProducts && <a href="/products/" class="btn-hard btn-hard--ghost !py-2 !px-4 !text-[0.75rem]">View all products</a>}
       </div>
       <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {cats.map((c, i) => (
@@ -341,14 +367,15 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           >
             <div class="flex items-start justify-between">
               <span aria-hidden="true" class="font-display text-5xl font-bold text-base-300 group-hover:text-secondary transition-colors">0{i + 1}</span>
+              {!hideProducts && (
               <span class="border border-base-content/25 px-2 py-1 text-[0.75rem] font-bold uppercase tracking-[0.15em]">
                 {c.products.length} products
               </span>
+              )}
             </div>
             <h3 class="font-display text-2xl mt-4">{c.title}</h3>
             <p class="mt-2 text-sm opacity-60 line-clamp-2">{c.blurb}</p>
-            <span class="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em] text-primary group-hover:gap-3.5 transition-all">
-              Browse <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em] text-primary group-hover:gap-3.5 transition-all">{hideProducts ? '\nLearn more' : '\nBrowse'} <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </a>
         ))}
@@ -357,7 +384,12 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
   )}
 
   <!-- 03 — БЕСТСЕЛЕРИ -->
-  {featured.length > 0 && (
+  {hideProducts && catalogEnabled && (
+    <section class="shell py-16 border-t-2 border-base-content/10">
+      <p class="border-2 border-base-content/20 px-4 py-4 text-lg font-semibold">{HIDDEN_NOTICE}</p>
+    </section>
+  )}
+  {!hideProducts && featured.length > 0 && (
     <section class="bg-primary text-primary-content leaf-pattern slant-down">
       <div class="shell py-20">
         <div class="reveal flex items-end justify-between flex-wrap gap-4">
@@ -388,7 +420,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
           <p class="mt-4 text-sm opacity-60">Everything about testing, delivery and hemp law — <a class="text-primary font-semibold underline" href="/faq/">the full FAQ</a>.</p>
         </div>
         <div class="space-y-3">
-          {site.faq.slice(0, 5).map((f, i) => (
+          {siteFaqTop.slice(0, 5).map((f, i) => (
             <details class="cool-faq reveal bg-base-100 border border-base-content/15 p-4" style={`--reveal-delay:${i * 60}ms`}>
               <summary class="flex items-center justify-between gap-4 font-display font-semibold">
                 {f.q}
@@ -443,7 +475,7 @@ const marqueeRot = marquee.slice((_h(SITE_KEY) % marquee.length)).concat(marquee
     <p class="mt-4 leading-relaxed opacity-80">Delivery covers {site.city ?? 'the United States'} on the published terms and reaches nearby communities such as
       {byDistance(site.nearby_cities || [], { slug: citySlug(site.city, site.state_abbr) }).filter((n) => !site.city || !((n.name || '').toLowerCase().includes(site.city.split(' ')[0].toLowerCase()))).slice(0, 3).map((n, i) => (
         <>{i > 0 && ', '}<a class="text-primary underline" href={`/locations/${n.slug}/`}>{n.name}</a></>
-      ))}. Every area page carries the full eight-oil catalog and the same shipping terms.</p>
+      ))}. {hideProducts ? 'Every area page lists the same shipping terms.' : 'Every area page carries the full eight-oil catalog and the same shipping terms.'}</p>
   </section>
   <FaqBlock items={homeFaqItems} heading={`Questions from ${site.city ?? 'US'} customers`} />
 </BaseLayout>

@@ -78,6 +78,8 @@ export const themeVars = () => {
 export const catalog = YAML.parse(read('products.yaml'));
 export const geo = (site.geo || 'us').toLowerCase();
 export const catalogEnabled = site.catalog !== false;
+// hide_products (settings.yaml бази): товари тимчасово сховані, категорії лишаються.
+export { hideProducts, HIDDEN_NOTICE, hideText, hideSections, hideFaq, isProductSentence, hideHeading } from './hide.js';
 export const locations = site.locations || [];
 // Локальний сайт (1 сайт = 1 місто): site.city заданий у sites/<id>.yaml
 export const city = site.city || null;

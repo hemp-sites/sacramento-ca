@@ -34,7 +34,8 @@ npm run build    # фетч бази + збірка в dist/
 
 ## Скрипти
 
-- `scripts/fetch-data.mjs` — тягне `sites/<SITE_ID>.yaml`, `products.yaml`, описи товарів і зображення з бази в `src/data` та `public/products`.
+- `scripts/fetch-data.mjs` — тягне `sites/<SITE_ID>.yaml`, `settings.yaml`, `products.yaml`, описи товарів і зображення з бази в `src/data` та `public/products`.
+- `scripts/hide-products.mjs` — коли в `settings.yaml` бази `hide_products: true`, прибирає з `dist` теку `/products/` і дописує в `_redirects` 302 з `/products/*` на головну; товари також зникають з усіх сторінок, sitemap і JSON-LD (`src/lib/hide.js`). `false` — збірка байт-у-байт як без перемикача.
 - `scripts/gen-image-variants.mjs` — генерує 400w/800w WebP-варіанти товарних зображень для `srcset` (потрібен `sharp`).
 - `scripts/gen-redirect-middleware.mjs` — middleware для редиректів із `public/_redirects`.
 - `scripts/absolutize-links.mjs` — пост-обробка зібраного HTML.
