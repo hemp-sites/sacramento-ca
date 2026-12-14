@@ -65,7 +65,7 @@ h1 span{color:var(--s-accent,#b3542e);font-style:italic}
 .vbadge{display:inline-block;background:var(--s-sand,#e7ddc8);border:1.5px solid var(--s-olive,#6b5b34);padding:7px 16px;font-size:13px;font-weight:600;color:var(--s-olive,#6b5b34);margin-bottom:20px;letter-spacing:.04em}
 .dropper{justify-self:center}
 .shelfzone{padding:30px 0 70px}
-.shelf{display:flex;gap:28px;overflow-x:auto;padding:10px 6px 0;align-items:flex-end}
+.shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:10px 6px 0;align-items:end}
 .bottle{flex:0 0 190px;text-align:center;position:relative;padding-bottom:6px}
 .bottle img{width:150px;height:210px;object-fit:contain;filter:drop-shadow(0 14px 10px rgba(51,48,42,.18))}
 .plank{height:16px;border-radius:4px;background:linear-gradient(var(--s-brown,#9c6b3f),var(--s-brown2,#6d4426) 60%,var(--s-brown3,#5a371e));box-shadow:0 18px 22px -8px rgba(90,55,30,.45)}
@@ -77,6 +77,6 @@ h1 span{color:var(--s-accent,#b3542e);font-style:italic}
 .threes h3{font-family:'Fraunces',serif;font-size:24px;margin-bottom:8px}
 .threes h3 i{font-style:normal;font-size:12px;vertical-align:middle;border:1.5px solid var(--s-accent,#b3542e);color:var(--s-accent,#b3542e);padding:3px 10px;margin-right:12px;font-family:'Inter',sans-serif;font-weight:700;letter-spacing:.14em}
 .threes p{color:var(--s-muted,#5c574d);font-size:15px;line-height:1.6}
-@media(max-width:900px){.vhero{grid-template-columns:minmax(0,1fr)}.threes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.vhero{grid-template-columns:minmax(0,1fr)}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.threes{grid-template-columns:minmax(0,1fr)}}
 
 </style>
