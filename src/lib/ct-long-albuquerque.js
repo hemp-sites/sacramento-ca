@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "The batch number printed on every label",
-    p: "Traceability here is deliberately simple: every bottle leaves the production run with a batch number printed on its label, and that number connects the bottle to one specific Certificate of Analysis. A customer who emails support with the number receives the report for that exact batch, before or after ordering. The same number also matters for returns and for questions about storage, because it identifies the production run the bottle came from rather than only the product name.",
+    p: "Traceability here is deliberately simple: every bottle leaves the production run with a batch number printed on its label, and that number connects the bottle to one specific Certificate of Analysis. A customer who emails support with the number receives the report for that exact batch. The same number also matters for returns and for questions about storage, because it identifies the production run the bottle came from rather than only the product name.",
   },
   {
     h2: "MCT or liposomal: the two bottle formats",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back sealed and unused, store credit, rather than the original payment method, is how the refund arrives, and the customer covers the return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
+    p: "The return window runs 14 days from the delivery date, and the conditions are short. The product must come back unused, resalable and in its original packaging, store credit, rather than the original payment method, is how the refund arrives, and the customer covers the return postage. Those rules apply to every order delivered in Albuquerque and across the delivery area, from Bernalillo to Los Lunas, with no separate local procedure for any community. The count starts on the delivery date, not the order date.",
   },
   {
     h2: "Full spectrum and broad spectrum, separated by one step",
@@ -44,11 +44,11 @@ export const home = [
   },
   {
     h2: "Where the CBG in the bottles comes from",
-    p: "CBG oil starts in the field rather than the lab. Ordinary hemp converts most of its CBG into other compounds as the plant matures, so the CBG bottles here begin with cultivars bred and grown to be CBG-rich. The extracted oil carries 9,000mg per bottle in the same two formats as the rest of the shelf. The measured CBG value for each batch prints on its Certificate of Analysis, and an Albuquerque shopper can request it with the batch number before ordering.",
+    p: "CBG oil starts in the field rather than the lab. Ordinary hemp converts most of its CBG into other compounds as the plant matures, so the CBG bottles here begin with cultivars bred and grown to be CBG-rich. The extracted oil carries 9,000mg per bottle in the same two formats as the rest of the shelf. The measured CBG value for each batch prints on its Certificate of Analysis, and an Albuquerque shopper can request it with the batch number.",
   },
   {
     h2: "CBN as an isolate, plainly stated",
-    p: "The CBN category is different in kind from the other three. Each CBN bottle holds purified cannabinol as a single cannabinoid, processed as an isolate, with the rest of the plant material removed. The batch report reads non-detect for THC. The oils still come in the same two formats, MCT and liposomal, with the 9,000mg total printed on both labels. An Albuquerque customer can verify any of it on the report before ordering. The report goes out by email on request.",
+    p: "The CBN category is different in kind from the other three. Each CBN bottle holds purified cannabinol as a single cannabinoid, processed as an isolate, with the rest of the plant material removed. The batch report reads non-detect for THC. The oils still come in the same two formats, MCT and liposomal, with the 9,000mg total printed on both labels. An Albuquerque customer can verify any of it on the report. The report goes out by email on request.",
   },
   {
     h2: "How the checkout figures the shipping charge",
@@ -56,11 +56,11 @@ export const home = [
   },
   {
     h2: "What a tracking number covers",
-    p: "Every shipment leaves with a tracking number attached, and the number documents the parcel rather than the product. It records when the carrier accepts the parcel, each scan along the route, and the final delivery confirmation. Transit under tracking runs 2 to 7 days after the usual dispatch within 2 business days. A customer in Rio Rancho or Los Lunas follows the link and sees the same scan history for their own order. The link goes out by email after shipment.",
+    p: "Every shipment leaves with a tracking number attached, and the number documents the parcel rather than the product. It records when the carrier accepts the parcel, each scan along the route, and the final delivery confirmation. Transit under tracking runs 2 to 7 days after the usual dispatch usually within 2 business days. A customer in Rio Rancho or Los Lunas follows the link and sees the same scan history for their own order. The link goes out by email after shipment.",
   },
   {
     h2: "Why the shelf stays at eight oils",
-    p: "The catalog stays at eight oils, and the structure explains the count. Four categories cover the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each category carries exactly two bottles, one on the MCT carrier and one on the liposomal carrier, so four times two makes eight. The fixed list keeps the shelf legible and keeps the batch documentation uniform, and every price prints to the cent from $79.95 to $145.90. The count is the same for every category page.",
+    p: "The catalog stays at eight oils, and the structure explains the count. Four categories cover the range: full spectrum CBD, broad spectrum CBD, CBG and CBN. Each category carries exactly two bottles, one on the MCT carrier and one on the liposomal carrier, so four times two makes eight. The fixed list keeps the shelf legible and keeps the batch documentation uniform, and every price prints to the cent from $79.95 to $145.90. ",
   },
 ];
 
@@ -92,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum orders",
-      p: "A full spectrum bottle that needs to go back starts the 14-day clock on its delivery date. The bottle must still be sealed and unused, the refund is issued as store credit, and the customer covers the cost of return postage. The conditions are the same for every address in the delivery area, whether the parcel went to Albuquerque, Corrales or Placitas. There is no separate local procedure to check.",
+      p: "A full spectrum bottle that needs to go back starts the 14-day clock on its delivery date. The bottle must still be in its original packaging, unused and resalable, the refund is issued as store credit, and the customer covers the cost of return postage. The conditions are the same for every address in the delivery area, whether the parcel went to Albuquerque, Corrales or Placitas. There is no separate local procedure to check.",
     },
     {
       h2: "Adding full spectrum to a larger order",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "What non-detect means on the report",
-      p: "Non-detect is a laboratory statement, not an adjective: it records that the HPLC panel for the batch found THC below the detection limit of the method. The phrase appears as a printed line on the Certificate of Analysis, which is available on request keyed to the batch number on the bottle. A customer in Albuquerque can therefore read the measured result for the exact batch before paying for either bottle in this category.",
+      p: "Non-detect is a laboratory statement, not an adjective: it records that the HPLC panel for the batch found THC below the detection limit of the method. The phrase appears as a printed line on the Certificate of Analysis, which is available on request keyed to the batch number on the bottle. A customer in Albuquerque can therefore read the measured result for the exact batch of either bottle in this category.",
     },
     {
       h2: "Choosing between the two broad spectrum formats",
@@ -126,11 +126,11 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "The return rules for this category are the published ones for the whole catalog. The window is 14 days from the delivery date, the bottle must arrive sealed and unused, the refund arrives as store credit, and the customer pays the return postage. An order delivered anywhere from Albuquerque to Rio Rancho follows those four conditions, and there is no different procedure for a broad spectrum return.",
+      p: "The return rules for this category are the published ones for the whole catalog. The window is 14 days from the delivery date, the bottle must arrive unused, resalable and in its original packaging, the refund arrives as store credit, and the customer pays the return postage. An order delivered anywhere from Albuquerque to Rio Rancho follows those four conditions, and there is no different procedure for a broad spectrum return.",
     },
     {
       h2: "Broad spectrum next to full spectrum",
-      p: "The two CBD categories in this catalog differ by one documented step. Full spectrum keeps the whole-plant profile including trace THC within the federal 0.3% limit; broad spectrum removes the THC, and the batch report shows the non-detect result. Everything else (the 9,000mg total, the two carriers, the printed prices and the delivery terms) matches across the two categories, so the lab report is the document that separates them before checkout.",
+      p: "The two CBD categories in this catalog differ by one documented step. Full spectrum keeps the whole-plant profile including trace THC within the federal 0.3% limit; broad spectrum removes the THC, and the batch report shows the non-detect result. Everything else (the 9,000mg total, the two carriers, the printed prices and the delivery terms) matches across the two categories, so the lab report is the document that separates them.",
     },
   ],
   "cbg-oil": [
@@ -160,7 +160,7 @@ export const cat = {
     },
     {
       h2: "CBG returns, in plain terms",
-      p: "A CBG bottle that needs to be returned goes back within 14 days of the delivery date, sealed and unused. The refund shows up as store credit, and the customer handles return postage. Those three rules cover the whole procedure for CBG orders delivered in Albuquerque or anywhere in the surrounding delivery area; no restocking fee and no category-specific fine print exists. The window starts on the date the parcel is delivered, not the date of the order.",
+      p: "A CBG bottle that needs to be returned goes back within 14 days of the delivery date, unused, in its original packaging and resalable. The refund shows up as store credit, and the customer handles return postage. Those three rules apply to CBG orders delivered in Albuquerque or anywhere in the surrounding delivery area. The window starts on the date the parcel is delivered, not the date of the order.",
     },
     {
       h2: "CBG alongside the rest of the shelf",
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "One cannabinoid, nothing else",
-      p: "The word isolate describes the composition accurately: the liquid in a CBN bottle from this category holds purified cannabinol as its single cannabinoid, with the other plant compounds removed during processing. The Certificate of Analysis backs that description with its measured panel, and the THC line reads non-detect. Requesting the report is a matter of quoting the batch number printed on the bottle label to support, before or after an order.",
+      p: "The word isolate describes the composition accurately: the liquid in a CBN bottle from this category holds purified cannabinol as its single cannabinoid, with the other plant compounds removed during processing. The Certificate of Analysis backs that description with its measured panel, and the THC line reads non-detect. Requesting the report is a matter of quoting the batch number printed on the bottle label to support.",
     },
     {
       h2: "The two CBN bottles and their carriers",
@@ -194,11 +194,11 @@ export const cat = {
     },
     {
       h2: "The return window for CBN purchases",
-      p: "CBN purchases are covered by the catalog-wide return policy: 14 days starting from the delivery date, with the product sealed and unused, the refund issued as store credit, and the return postage paid by the customer. The policy makes no distinction between the isolate bottles in this category and the extract bottles in the others, and it applies across the whole delivery area around Albuquerque. Store credit from a return can be put toward any of the eight oils.",
+      p: "CBN purchases are covered by the catalog-wide return policy: 14 days starting from the delivery date, with the product in its original packaging, unused and resalable, the refund issued as store credit, and the return postage paid by the customer. The policy makes no distinction between the isolate bottles in this category and the extract bottles in the others, and it applies across the whole delivery area around Albuquerque. Store credit from a return can be put toward any of the eight oils.",
     },
     {
       h2: "Batch numbers on the CBN labels",
-      p: "Each CBN bottle carries a batch number printed on its label, and that number is the link between the physical bottle and its Certificate of Analysis. Because the CBN products are isolates, the report confirms both the measured CBN content and the non-detect THC result for the named batch. A customer in Albuquerque or Rio Rancho who quotes the number receives the report for that batch on request, before or after ordering.",
+      p: "Each CBN bottle carries a batch number printed on its label, and that number is the link between the physical bottle and its Certificate of Analysis. Because the CBN products are isolates, the report confirms both the measured CBN content and the non-detect THC result for the named batch. A customer in Albuquerque or Rio Rancho who quotes the number receives the report for that batch on request.",
     },
   ],
 };

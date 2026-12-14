@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Batch numbers and traceability",
-    p: "Traceability on this site starts with a number printed on the label. That batch number ties the bottle to one production run and to one lab report, so nothing about the contents rests on a general product description. A customer in Land Park or East Sacramento can quote the number by email before paying, receive the matching Certificate of Analysis, and compare the report against the label. The number on the bottle and the number on the report always match each other.",
+    p: "Traceability on this site starts with a number printed on the label. That batch number ties the bottle to one production run and to one lab report, so nothing about the contents rests on a general product description. A customer in Land Park or East Sacramento can quote the number by email, receive the matching Certificate of Analysis, and compare the report against the label. The number on the bottle and the number on the report always match each other.",
   },
   {
     h2: "The MCT bottle and the liposomal bottle side by side",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit in plain terms",
-    p: "A return begins inside 14 days of the delivery date. The product goes back sealed and unused, and store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. Those three rules apply to every order delivered anywhere in the Sacramento delivery area, from Downtown to Arden-Arcade, and the credit from a returned bottle can be spent on any of the eight oils at its printed price.",
+    p: "A return begins inside 14 days of the delivery date. The product goes back unused, resalable and in its original packaging, and store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. Those three rules apply to every order delivered anywhere in the Sacramento delivery area, from Downtown to Arden-Arcade, and the credit from a returned bottle can be spent on any of the eight oils at its printed price.",
   },
   {
     h2: "Full spectrum and broad spectrum, stated plainly",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "The potency panel for a full spectrum batch",
-      p: "On a full spectrum Certificate of Analysis, the HPLC potency panel lists the measured cannabinoids in that batch, and the delta-9 THC line shows a trace value inside the 0.3% federal ceiling. The same report runs the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: send the batch number from the label by email and the document for that exact batch comes back, before or after the order.",
+      p: "On a full spectrum Certificate of Analysis, the HPLC potency panel lists the measured cannabinoids in that batch, and the delta-9 THC line shows a trace value inside the 0.3% federal ceiling. The same report runs the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: send the batch number from the label by email and the document for that exact batch comes back.",
     },
     {
       h2: "Where the trace THC figure comes from",
@@ -92,11 +92,11 @@ export const cat = {
     },
     {
       h2: "Sending a full spectrum bottle back",
-      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be sealed and unused when it goes back. Store credit closes the refund, and return postage stays with the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
+      p: "The return window for this category runs 14 days from the delivery date, like every other product on the site. The bottle must be in its original packaging, unused and resalable when it goes back. Store credit closes the refund, and return postage stays with the customer. A full spectrum return from Natomas or Fair Oaks follows exactly the same steps as one from anywhere else in the delivery area, because one policy covers the whole region.",
     },
     {
       h2: "Checking the batch before the bottle ships",
-      p: "The batch number on a full spectrum label can be quoted before any money changes hands. Send the number by email and the matching Certificate of Analysis arrives first, which means the potency panel and the safety screens can be read before the order is placed. The same pre-order check works for delivery addresses across Sacramento, Arden-Arcade and the other communities on the delivery list, and it works for either of the two bottles in this category.",
+      p: "The batch number on a full spectrum label can be quoted before any money changes hands. Send the number by email and the matching Certificate of Analysis arrives, so the potency panel and the safety screens can be read for that bottle. The same pre-order check works for delivery addresses across Sacramento, Arden-Arcade and the other communities on the delivery list, and it works for either of the two bottles in this category.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -126,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Returns for the broad spectrum category",
-      p: "Four conditions govern a broad spectrum return, and none of them is local. The request starts within 14 days of the delivery date. The bottle goes back sealed and unused. The refund is issued as store credit. The customer pays the return postage. An address in East Sacramento or Arden-Arcade follows the same four steps as any other address in the delivery area, because the policy has one written version for the whole area.",
+      p: "Four conditions govern a broad spectrum return, and none of them is local. The request starts within 14 days of the delivery date. The bottle goes back unused, resalable and in its original packaging. The refund is issued as store credit. The customer pays the return postage. An address in East Sacramento or Arden-Arcade follows the same four steps as any other address in the delivery area, because the policy has one written version for the whole area.",
     },
     {
       h2: "The paperwork behind a broad spectrum bottle",
@@ -144,7 +144,7 @@ export const cat = {
     },
     {
       h2: "The CBG line on the potency panel",
-      p: "On the Certificate of Analysis for a CBG batch, the HPLC potency panel gives the measured cannabigerol content alongside the other cannabinoids, and the batch number on the report matches the one on the label. Safety screens for heavy metals, mycotoxins, pesticides and residual solvents sit in the same document. The report is available on request, and asking for it before checkout is the normal way to read the panel first.",
+      p: "On the Certificate of Analysis for a CBG batch, the HPLC potency panel gives the measured cannabigerol content alongside the other cannabinoids, and the batch number on the report matches the one on the label. Safety screens for heavy metals, mycotoxins, pesticides and residual solvents sit in the same document. The report is available on request by the batch number on the bottle.",
     },
     {
       h2: "Why CBG cultivars matter to the label",
@@ -160,7 +160,7 @@ export const cat = {
     },
     {
       h2: "Bringing a CBG bottle back",
-      p: "If a CBG bottle needs to go back, the clock starts on the delivery date and runs 14 days. The bottle must still be sealed and unused when the return ships. The refund is issued as store credit, and the return postage is the responsibility of the customer. The procedure is identical for an address in Land Park or Carmichael and for every other address on the delivery list; no community has its own version.",
+      p: "If a CBG bottle needs to go back, the clock starts on the delivery date and runs 14 days. The bottle must still be unused, in its original packaging and resalable when the return ships. The refund is issued as store credit, and the return postage is the responsibility of the customer. The procedure is identical for an address in Land Park or Carmichael and for every other address on the delivery list; no community has its own version.",
     },
     {
       h2: "Traceability for the CBG line",
@@ -174,11 +174,11 @@ export const cat = {
     },
     {
       h2: "The two CBN formats, in numbers",
-      p: "Both CBN products are built on the same total of 9,000mg per bottle. The MCT version concentrates it at 300mg per ml across 30ml. The liposomal version spreads it at 150mg per ml across 60ml. The printed prices sit at $95.90 and $145.90 respectively, and dividing each price by its volume gives a per-milliliter figure for a direct comparison between the two cards. Whichever option is cheaper per ml, the isolate content is identical.",
+      p: "Both CBN products are built on the same total of 9,000mg per bottle. The MCT version concentrates it at 300mg per ml across 30ml. The liposomal version spreads it at 150mg per ml across 60ml. The printed prices sit at $95.90 and $145.90 respectively, and dividing each price by its volume gives a per-milliliter figure for a direct comparison between the two cards. The liposomal bottle is cheaper per ml, and both bottles hold 9,000mg.",
     },
     {
       h2: "Reading a CBN Certificate of Analysis",
-      p: "The CBN batch report opens with the HPLC potency panel, where the cannabinol measurement appears with the delta-9 THC line reading non-detect. The rest of the document carries the screens for heavy metals, mycotoxins, pesticides and residual solvents. Because the product is an isolate, the panel is short to read: one measured cannabinoid in quantity, and the rest of the profile absent from the page. Quoting the batch number from the bottle brings the report on request.",
+      p: "The CBN batch report opens with the HPLC potency panel, where the cannabinol measurement appears with the delta-9 THC line reading non-detect. The rest of the document carries the screens for heavy metals, mycotoxins, pesticides and residual solvents. Because the product is an isolate, the panel is short to read: CBN is the only measured cannabinoid, with non-detect THC. Quoting the batch number from the bottle brings the report on request.",
     },
     {
       h2: "CO2 extraction and the isolate character",
@@ -190,11 +190,11 @@ export const cat = {
     },
     {
       h2: "Prices across the CBN pair",
-      p: "The CBN prices print at $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle, which are the upper end of the catalog range of $79.95 to $145.90. Both figures appear on the product cards to the cent and apply at checkout for any address in the delivery area. Postage is calculated separately at checkout from the weight, dimensions and address of the order. There is no separate local price list for the area.",
+      p: "The CBN prices print at $95.90 for the 30ml MCT bottle and $145.90 for the 60ml liposomal bottle, which is the highest price in each format. Both figures appear on the product cards to the cent and apply at checkout for any address in the delivery area. Postage is calculated separately at checkout from the weight, dimensions and address of the order. There is no separate local price list for the area.",
     },
     {
       h2: "The CBN return procedure",
-      p: "A CBN return follows the standard four points. The window is 14 days from the delivery date. The bottle goes back sealed and unused. The refund arrives as store credit, usable toward any oil on the shelf at its printed price. The customer covers the return postage. The same procedure applies to CBN orders delivered in Natomas, Fair Oaks or any other covered community around Sacramento, without a separate local procedure.",
+      p: "A CBN return follows the standard four points. The window is 14 days from the delivery date. The bottle goes back in its original packaging, unused and resalable. The refund arrives as store credit, usable toward any oil on the shelf at its printed price. The customer covers the return postage. The same procedure applies to CBN orders delivered in Natomas, Fair Oaks or any other covered community around Sacramento, without a separate local procedure.",
     },
     {
       h2: "Matching a CBN bottle to its batch report",

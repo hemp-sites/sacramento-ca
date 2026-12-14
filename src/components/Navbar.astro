@@ -7,7 +7,7 @@ const nav = siteNav();
 
 <header class="site-nav fixed inset-x-0 top-0 z-50 bg-base-100 border-b-2 border-transparent transition-all duration-300">
   <div class="shell flex h-16 items-center justify-between">
-    <a href="/" class="inline-flex min-h-11 items-center text-lg font-display font-bold tracking-tight" aria-label={brand}>
+    <a href="/" class="inline-flex min-h-11 items-center whitespace-nowrap text-base sm:text-lg font-display font-bold tracking-tight" aria-label={brand}>
       {brand}
     </a>
 
@@ -17,7 +17,7 @@ const nav = siteNav();
 
     <div class="flex items-center gap-3">
       {catalogEnabled && (
-        <a href="/products/" class="hidden sm:inline-flex btn-hard !py-2 !px-4 !text-[0.75rem]">{nav.shopLabel === 'Shop All' ? 'Shop Now' : nav.shopLabel === 'All Products' ? 'View Products' : 'Browse'}</a>
+        <a href="/products/" class="max-sm:!hidden btn-hard !py-2 !px-4 !text-[0.75rem]">{nav.shopLabel === 'Shop All' ? 'Shop Now' : nav.shopLabel === 'All Products' ? 'View Products' : 'Browse'}</a>
       )}
       <details class="relative lg:hidden">
         <summary class="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center p-2" aria-label="Menu">

@@ -16,7 +16,7 @@ export const home = [
   },
   {
     h2: "Reading a batch Certificate of Analysis",
-    p: "Every production batch has its own Certificate of Analysis, and the report is available on request keyed to the batch number printed on the bottle. The HPLC potency panel lists the measured cannabinoid values, and the same report runs the screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it before you order and it arrives before payment; request it after delivery and the number on the report matches the number on the bottle in your hand.",
+    p: "Every production batch has its own Certificate of Analysis, and the report is available on request keyed to the batch number printed on the bottle. The HPLC potency panel lists the measured cannabinoid values, and the same report runs the screens for heavy metals, mycotoxins, pesticides and residual solvents. Request it after delivery and the number on the report matches the number on the bottle in your hand.",
   },
   {
     h2: "Batch numbers and traceability",
@@ -28,7 +28,7 @@ export const home = [
   },
   {
     h2: "Price-per-milliliter arithmetic",
-    p: "Prices across the catalog run from $79.95 to $145.90, printed to the cent on every card. To compare the two formats on cost, divide the printed price of the MCT bottle by 30 and the printed price of the liposomal bottle by 60: the results are what each milliliter of carrier costs. Because both bottles hold the same 9,000mg total, the per-milliliter figure is a measure of the carrier, and the per-milligram figure comes from dividing by 9,000 instead.",
+    p: "Prices across the catalog run from $79.95 to $145.90, printed to the cent on every card. To compare the two formats on cost, divide the printed price of the MCT bottle by 30 and the printed price of the liposomal bottle by 60: the results are the price per milliliter of each bottle. Because both bottles hold 9,000mg, divide each price by 9,000 to compare cost per milligram.",
   },
   {
     h2: "Storing and handling a bottle",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "How returns and store credit work",
-    p: "If a bottle needs to go back, the return window runs 14 days from the delivery date. The product must be sealed and unused, and the refund lands as store credit instead of reversing the original payment; the customer pays the return postage. Those four conditions are the complete policy, and they apply identically to every order delivered in Colorado Springs and to the neighboring communities on the Delivery Areas list, such as Security-Widefield or Woodland Park.",
+    p: "If a bottle needs to go back, the return window runs 14 days from the delivery date. The product must be in its original packaging, unused and resalable, and the refund lands as store credit instead of reversing the original payment; the customer pays the return postage. Damage and defects are handled apart from these points, under a 90-day warranty.",
   },
   {
     h2: "Full spectrum and broad spectrum, side by side",
@@ -48,7 +48,7 @@ export const home = [
   },
   {
     h2: "CBN as an isolate, and what that means",
-    p: "The CBN line is built on an isolate: a single cannabinoid, cannabinol, separated from the plant extract and carried in the bottle without the surrounding profile. On the batch Certificate of Analysis the THC line reads non-detect, and the potency panel centers on CBN alone. Isolate does not change the shopping mechanics — the two CBN bottles follow the same pricing band of $79.95 to $145.90, the same 9,000mg total, and the same delivery terms to Colorado Springs.",
+    p: "The CBN line is built on an isolate: a single cannabinoid, cannabinol, separated from the plant extract and carried in the bottle without the surrounding profile. On the batch Certificate of Analysis the THC line reads non-detect, and the potency panel centers on CBN alone. Isolate does not change the shopping mechanics — the two CBN bottles cost $95.90 for MCT and $145.90 for liposomal, with the same 9,000mg total, and the same delivery terms to Colorado Springs.",
   },
   {
     h2: "How the checkout computes postage",
@@ -56,7 +56,7 @@ export const home = [
   },
   {
     h2: "What a tracking number actually reports",
-    p: "The tracking number sent with each shipment reports the parcel, not the product. It shows when the order left dispatch, which facilities handled it along the way, and where it sits between the 2-to-7-day transit window's endpoints. For an address anywhere from downtown to Woodland Park, the number is the same tool: a lookup that places the box on its route until the carrier records the delivery. The batch number on the label is the separate reference for the bottle inside.",
+    p: "The tracking number sent with each shipment reports the parcel, not the product. It shows when the order left dispatch, which facilities handled it along the way, and its latest location. For an address anywhere from downtown to Woodland Park, the number is the same tool: a lookup that places the box on its route until the carrier records the delivery. The batch number on the label is the separate reference for the bottle inside.",
   },
   {
     h2: "Why the catalog holds eight oils, no more",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "Reading the COA panel for a full spectrum batch",
-      p: "The Certificate of Analysis for a full spectrum batch opens with the HPLC potency panel, which measures the cannabinoids the extract actually contains, including the trace delta-9 THC that defines the category. The same report screens for heavy metals, mycotoxins, pesticides and residual solvents. Request the report through the contact page, quote the batch number printed on the bottle, and the returned document describes that exact batch before or after the order is placed.",
+      p: "The Certificate of Analysis for a full spectrum batch opens with the HPLC potency panel, which measures the cannabinoids the extract actually contains, including the trace delta-9 THC that defines the category. The same report screens for heavy metals, mycotoxins, pesticides and residual solvents. Request the report through the contact page, quote the batch number printed on the bottle, and the returned document describes that exact batch.",
     },
     {
       h2: "Prices printed for this category",
@@ -88,7 +88,7 @@ export const cat = {
     },
     {
       h2: "Returns on full spectrum orders",
-      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is sealed and unused. The refund settles as store credit, and return postage is the customer's to cover. Those are all the conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
+      p: "A full spectrum bottle can go back within 14 days of the delivery date, provided it is unused, resalable and in its original packaging. The refund settles as store credit, and return postage is the customer's to cover. Those are all the conditions, printed on the Shipping and Returns page. If the store credit is then spent on the other format in this category, the ordinary ordering terms apply to that second purchase as well.",
     },
     {
       h2: "The 0.3% line and the 2018 Farm Bill",
@@ -126,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "The return conditions are short: 14 days from the delivery date, the bottle sealed and unused, the refund issued as store credit, and the return postage paid by the customer. That is the complete procedure for a broad spectrum order delivered anywhere in the delivery area, from downtown Colorado Springs to the smaller communities on the Delivery Areas list. Store credit issued this way can be spent on any product in the catalog.",
+      p: "The return conditions are short: 14 days from the delivery date, the bottle in its original packaging, unused and resalable, the refund issued as store credit, and the return postage paid by the customer. The same procedure covers a broad spectrum order delivered anywhere in the delivery area, from downtown Colorado Springs to the smaller communities on the Delivery Areas list. Store credit issued this way can be spent on any product in the catalog.",
     },
     {
       h2: "How this category sits in the wider shelf",
@@ -156,7 +156,7 @@ export const cat = {
     },
     {
       h2: "Returns on CBG orders",
-      p: "If a CBG bottle needs to come back, start the return within 14 days of the delivery date. The bottle must remain sealed and unused, store credit settles the refund, and return postage falls to the customer. The policy is the same one printed on the Shipping and Returns page, and it covers CBG orders in Colorado Springs exactly as it covers every other category and every other address.",
+      p: "If a CBG bottle needs to come back, start the return within 14 days of the delivery date. The bottle must remain in its original packaging, unused and resalable, store credit settles the refund, and return postage falls to the customer. The policy is the same one printed on the Shipping and Returns page, and it covers CBG orders in Colorado Springs exactly as it covers every other category and every other address.",
     },
     {
       h2: "Why cultivars matter for CBG",
@@ -164,7 +164,7 @@ export const cat = {
     },
     {
       h2: "Checking the paperwork for a CBG order",
-      p: "The paperwork behind a CBG bottle can be requested at any point, before or after checkout. Quote the batch number printed on the label and the matching Certificate of Analysis comes back, with the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents all belonging to that one batch. Because the report is keyed to the batch, its measurements describe the liquid in the bottle that reaches a Colorado Springs mailbox.",
+      p: "The paperwork behind a CBG bottle can be requested by its batch number. Quote the batch number printed on the label and the matching Certificate of Analysis comes back, with the potency panel and the screens for heavy metals, mycotoxins, pesticides and residual solvents all belonging to that one batch. Because the report is keyed to the batch, its measurements describe the liquid in the bottle that reaches a Colorado Springs mailbox.",
     },
   ],
   "cbn-oil": [
@@ -194,7 +194,7 @@ export const cat = {
     },
     {
       h2: "The return window for CBN purchases",
-      p: "Four conditions govern a CBN return: the request goes in within 14 days of the delivery date, the bottle is sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Nothing in the policy is specific to this category, and nothing in it is specific to Colorado Springs — the same four conditions apply to a return from any address in the delivery area, whatever the product on the receipt.",
+      p: "Four conditions govern a CBN return: the request goes in within 14 days of the delivery date, the bottle is unused, in its original packaging and resalable, the refund arrives as store credit, and the customer pays the return postage. Nothing in the policy is specific to this category, and nothing in it is specific to Colorado Springs — the same four conditions apply to a return from any address in the delivery area, whatever the product on the receipt.",
     },
     {
       h2: "The batch number on an isolate bottle",

@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Batch Numbers and Traceability",
-    p: "Every bottle in the catalog carries a batch number printed on its label, and that number is the link between the physical product and its paperwork. Quote it to customer service by email and the matching Certificate of Analysis comes back. The system works the same before and after purchase, so a customer in Omaha can read the report for a batch before ordering it, or check a bottle that has already arrived at the door.",
+    p: "Every bottle in the catalog carries a batch number printed on its label, and that number is the link between the physical product and its paperwork. Quote it to customer service by email and the matching Certificate of Analysis comes back. A customer in Omaha can use the system to check a bottle that has already arrived at the door.",
   },
   {
     h2: "The MCT Bottle and the Liposomal Bottle, Side by Side",
@@ -32,11 +32,11 @@ export const home = [
   },
   {
     h2: "Storing and Handling a Bottle",
-    p: "The label on each bottle states the product name, the total content of 9,000mg, the bottle size and the batch number, so the facts travel with the product. Storage is straightforward: keep the bottle sealed until it is needed, hold it at room temperature, and keep it away from direct sunlight. A cupboard shelf does the job. The sealed condition also matters for returns, because the 14-day window accepts only product that is sealed and unused.",
+    p: "The label on each bottle states the product name, the total content of 9,000mg, the bottle size and the batch number, so the facts travel with the product. Storage is straightforward: keep the bottle sealed until it is needed, hold it at room temperature, and keep it away from direct sunlight. A cupboard shelf does the job. The unused condition also matters for returns, because the 14-day window accepts only product that is in its original packaging, unused and resalable.",
   },
   {
     h2: "How Returns and Store Credit Work",
-    p: "A return begins inside 14 days of the delivery date, and the window is counted from delivery rather than from the order date. The product goes back sealed and unused, store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Store credit can be applied to any product in the catalog, including the other seven oils. A customer in Bellevue or La Vista follows exactly the same steps as one in Omaha itself.",
+    p: "A return begins inside 14 days of the delivery date, and the window is counted from delivery rather than from the order date. The product goes back unused, resalable and in its original packaging, store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Store credit can be applied to any product in the catalog, including the other seven oils. A customer in Bellevue or La Vista follows exactly the same steps as one in Omaha itself.",
   },
   {
     h2: "Full Spectrum and Broad Spectrum, Distinguished",
@@ -44,11 +44,11 @@ export const home = [
   },
   {
     h2: "Where the CBG Oils Start",
-    p: "The CBG oils in the catalog come from CBG-rich hemp cultivars, plant varieties bred and grown to yield CBG rather than leaving the compound in trace amounts. Sourcing is the reason CBG stands as its own category with its own two bottles, MCT and liposomal, both at 9,000mg. The batch Certificate of Analysis carries the measured CBG value for each production run, which documents what the cultivar delivered. The same sourcing note appears in every CBG product card in the catalog.",
+    p: "The CBG oils in the catalog come from CBG-rich hemp cultivars, plant varieties bred and grown to yield CBG rather than leaving the compound in trace amounts. Sourcing is the reason CBG stands as its own category with its own two bottles, MCT and liposomal, both at 9,000mg. The batch Certificate of Analysis carries the measured CBG value for each production run, which documents what the cultivar delivered. ",
   },
   {
     h2: "CBN as an Isolate",
-    p: "The CBN category is built on an isolate: single-compound material with the rest of the hemp profile removed and THC reading non-detect on the batch report. Like the other categories, it offers the 30ml MCT bottle at 300mg per ml and the 60ml liposomal bottle at 150mg per ml, each holding 9,000mg. The potency panel on each Certificate of Analysis lists what the isolate contains, batch by batch. That is the whole definition of the category, stated in one paragraph.",
+    p: "The CBN category is built on an isolate: single-compound material with the rest of the hemp profile removed and THC reading non-detect on the batch report. Like the other categories, it offers the 30ml MCT bottle at 300mg per ml and the 60ml liposomal bottle at 150mg per ml, each holding 9,000mg. The potency panel on each Certificate of Analysis lists what the isolate contains, batch by batch. ",
   },
   {
     h2: "How Checkout Works Out the Postage",
@@ -68,7 +68,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What the Full Spectrum Category Contains",
-      p: "This category holds full spectrum CBD oil, which keeps the whole-plant profile of the hemp extract, including trace THC within the federal limit of no more than 0.3% delta-9 THC set by the 2018 Farm Bill. Two products fill the category, and both carry 9,000mg per bottle. Each product card in the category prints its price to the cent and states its format, so the two can be compared directly. No other compound appears in the full spectrum category.",
+      p: "This category holds full spectrum CBD oil, which keeps the whole-plant profile of the hemp extract, including trace THC within the federal limit of no more than 0.3% delta-9 THC set by the 2018 Farm Bill. Two products fill the category, and both carry 9,000mg per bottle. Each product card in the category prints its price to the cent and states its format, so the two can be compared directly. ",
     },
     {
       h2: "How the Two Full Spectrum Bottles Differ",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "The Potency Panel on a Full Spectrum Report",
-      p: "When a full spectrum batch is tested, the Certificate of Analysis opens with an HPLC potency panel. That panel lists the measured cannabinoid values for the batch, and for this category it includes the trace THC figure that sits within the federal limit. The report is available on request: quote the batch number printed on the bottle, and the document for that exact batch is sent by email, before or after purchase.",
+      p: "When a full spectrum batch is tested, the Certificate of Analysis opens with an HPLC potency panel. That panel lists the measured cannabinoid values for the batch, and for this category it includes the trace THC figure that sits within the federal limit. The report is available on request: quote the batch number printed on the bottle, and the document for that exact batch is sent by email.",
     },
     {
       h2: "The Farm Bill Definition Behind the Label",
@@ -92,11 +92,11 @@ export const cat = {
     },
     {
       h2: "Sending a Full Spectrum Bottle Back",
-      p: "A full spectrum bottle that needs to go back follows the standard policy: the request starts within 14 days of the delivery date, the product must be sealed and unused, store credit settles the refund, and return postage falls to the customer. The window applies from the delivery date, not the order date, which leaves the full two weeks after the parcel arrives. This holds for every address in the delivery area.",
+      p: "A full spectrum bottle that needs to go back follows the standard policy: the request starts within 14 days of the delivery date, the product must be in its original packaging, unused and resalable, store credit settles the refund, and return postage falls to the customer. The window applies from the delivery date, not the order date, which leaves the full two weeks after the parcel arrives. This holds for every address in the delivery area.",
     },
     {
       h2: "Batch Traceability for Full Spectrum Buyers",
-      p: "Traceability in this category runs through one number. Each full spectrum bottle prints a batch number on its label, and that number ties the bottle to a specific Certificate of Analysis covering the HPLC potency panel and the safety screens. A buyer in Omaha can request the report before ordering and receive the same document that describes the batch the parcel will carry. The number on the paperwork and the number on the bottle match.",
+      p: "Traceability in this category runs through one number. Each full spectrum bottle prints a batch number on its label, and that number ties the bottle to a specific Certificate of Analysis covering the HPLC potency panel and the safety screens. A buyer in Omaha can request the report and receive the document that describes the batch the parcel carried. The number on the paperwork and the number on the bottle match.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -126,7 +126,7 @@ export const cat = {
     },
     {
       h2: "Returning a Broad Spectrum Bottle",
-      p: "The return policy for this category is the catalog policy. A request must start within 14 days of the delivery date, the bottle goes back sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Store credit from a returned broad spectrum bottle can be spent on any of the eight oils, in either format. The same terms apply from every delivery address in the area.",
+      p: "The return policy for this category is the catalog policy. A request must start within 14 days of the delivery date, the bottle goes back unused, resalable and in its original packaging, the refund arrives as store credit, and the customer pays the return postage. Store credit from a returned broad spectrum bottle can be spent on any of the eight oils, in either format. The same terms apply from every delivery address in the area.",
     },
     {
       h2: "The Broad Spectrum Category, Summarized",
@@ -160,7 +160,7 @@ export const cat = {
     },
     {
       h2: "CBG Returns and Store Credit",
-      p: "If a CBG bottle needs to come back, the window is 14 days counted from the delivery date. The product must be sealed and unused, the refund shows up as store credit, and the customer handles return postage. The credit can go toward any bottle in the catalog, including the other CBG format or a different compound entirely. Requests are handled through customer service with the order details and the batch number.",
+      p: "If a CBG bottle needs to come back, the window is 14 days counted from the delivery date. The product must be unused, in its original packaging and resalable, the refund shows up as store credit, and the customer handles return postage. The credit can go toward any bottle in the catalog, including the other CBG format or a different compound entirely. Requests are handled through customer service with the order details and the batch number.",
     },
     {
       h2: "Keeping Track of a CBG Batch",
@@ -178,7 +178,7 @@ export const cat = {
     },
     {
       h2: "Non-Detect THC on the CBN Report",
-      p: "For an isolate category, the THC line on the Certificate of Analysis reads non-detect, and that result is part of what defines the product. The HPLC potency panel lists the measured values for the batch, and the safety screens cover heavy metals, mycotoxins, pesticides and residual solvents. The full report is available on request by quoting the batch number printed on the bottle, before ordering or after delivery in Omaha or anywhere in the delivery area.",
+      p: "For an isolate category, the THC line on the Certificate of Analysis reads non-detect, and that result is part of what defines the product. The HPLC potency panel lists the measured values for the batch, and the safety screens cover heavy metals, mycotoxins, pesticides and residual solvents. The full report is available on request by quoting the batch number printed on the bottle, from Omaha or anywhere in the delivery area.",
     },
     {
       h2: "What CO2 Extraction Means Here",
@@ -194,11 +194,11 @@ export const cat = {
     },
     {
       h2: "The CBN Return Window",
-      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product sealed and unused. Store credit, not a refund to the original payment method, closes the return, and the customer pays the postageustomer. The credit applies to any product in the catalog, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
+      p: "Returns of CBN bottles follow the catalog-wide window: 14 days from the delivery date, with the product in its original packaging, unused and resalable. The refund is issued as store credit rather than to the original payment method, and the customer pays the return postage. The credit applies to any product in the catalog, so a returned CBN isolate bottle can go toward a CBD or CBG bottle instead. The steps are identical for every address in the delivery area.",
     },
     {
       h2: "Traceability for a Single-Compound Product",
-      p: "Even a single-compound isolate carries a batch number, and the CBN bottles are no exception. The number printed on the label ties each bottle to one Certificate of Analysis, with the HPLC potency panel and the four safety screens inside. That is how an isolate stays traceable: the paperwork names the batch, and the bottle names the same batch back. Customer service can send the report on request at any point, before or after the order.",
+      p: "Even a single-compound isolate carries a batch number, and the CBN bottles are no exception. The number printed on the label ties each bottle to one Certificate of Analysis, with the HPLC potency panel and the four safety screens inside. That is how an isolate stays traceable: the paperwork names the batch, and the bottle names the same batch back. Customer service can send the report on request at any point.",
     },
   ],
 };

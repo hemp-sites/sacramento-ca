@@ -93,11 +93,11 @@ const whoItFitsRaw = pick({
   },
   sacramento: {
     heading: 'The price, decomposed',
-    body: `Shop the CBD market the way an analyst would: ignore the sticker, divide the price by the documented milligrams. At $${pricePerMg} per mg, this bottle prices ${tierPhrase} the "bargain tier" (~$0.01/mg) of the market benchmark — the tier where independent testing most often finds the gap between label claim and measured content widest. The difference here is that the content is documented: the same batch report that sets the price backs the number on the label.`,
+    body: `Shop the CBD market the way an analyst would: ignore the sticker, divide the price by the labeled milligrams. At $${pricePerMg} per mg, this bottle prices ${tierPhrase} the "bargain tier" (~$0.01/mg) of the market benchmark — the tier where independent testing most often finds the gap between label claim and measured content widest. The difference here is that the content is documented: a batch report, available on request, is there to check the number on the label against.`,
   },
   clovis: {
     heading: 'Who this bottle suits',
-    body: `This suits the plain approach: a measured 9,000mg of ${catName.toLowerCase()}, a dropper with serving marks on it, and a label that says what the batch report says. Follow the serving printed on the label, keep the bottle out of direct sunlight, and keep the batch number somewhere you can find it — it's what ties your bottle to its batch report available on request if you ever want to read it.`,
+    body: `This suits the plain approach: a labeled 9,000mg of ${catName.toLowerCase()}, a dropper with serving marks on it, and a label that says what the batch report says. Follow the serving printed on the label, keep the bottle out of direct sunlight, and keep the batch number somewhere you can find it — it's what ties your bottle to its batch report available on request if you ever want to read it.`,
   },
   default: {
     heading: 'What comes with the bottle',
@@ -120,12 +120,12 @@ const productFaqRaw = pick({
   clovis: [
     { q: `How do I start with this bottle?`, a: `Follow the serving printed on the label. The bottle stores upright in a cupboard, away from sunlight, and stays good for 12 to 24 months from the date on the label.` },
     { q: `Can I see the lab report before buying?`, a: `Yes — that's kind of our whole thing. Email us the product name and batch number and we'll send the report over, whether you've ordered or not.` },
-    { q: `What if I don't like it?`, a: `Request a return within 14 days of receipt — the product must be sealed and unused. Refunds are issued as store credit; return shipping is paid by the customer.` },
+    { q: `What if I don't like it?`, a: `Request a return within 14 days of receipt — the product must be unused, resalable and in its original packaging. Refunds are issued as store credit; return shipping is paid by you and the original shipping charge is not refunded. Damaged or defective items have a 90-day warranty.` },
   ],
   default: [
     { q: `Do you deliver to ${site.city || 'my address'}?`, a: `Yes — we ship across the United States. Shipping cost is calculated at checkout; orders are usually dispatched within 2 business days and arrive in 2 to 7 days with tracking.` },
     { q: `How do I get the lab report for this bottle?`, a: `The batch number printed on the bottle keys the third-party report. Email support with the product name and batch number — before ordering or after delivery — and the report comes back to you.` },
-    { q: `What if I'm not satisfied?`, a: `Request a return within 14 days of receipt (sealed, unused) for a store-credit refund. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
+    { q: `What if I'm not satisfied?`, a: `Request a return within 14 days of receipt (unused, resalable, in original packaging) for a store-credit refund; damaged or defective items have a 90-day warranty. Storage guidance is on the label: upright, out of direct sunlight, room temperature.` },
   ],
 });
 const productFaq = productFaqRaw.map((f) => ({ q: scrubText(f.q, SITE_KEY), a: scrubText(f.a, SITE_KEY) }));

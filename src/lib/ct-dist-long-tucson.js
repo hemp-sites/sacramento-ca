@@ -8,11 +8,11 @@ export const dist = {
   "oro-valley-az": [
     {
       h2: "Oro Valley at a glance",
-      p: "Oro Valley is an incorporated town in Pima County, Arizona, standing roughly 6 miles north of Tucson. Residential and business addresses there carry ZIP codes 85737 and 85704, and Oracle Road serves as the main north-south artery through the community, linking it directly to the city on its southern border. Pima County spans the whole metro area, so every neighboring community on the delivery list shares the same county. Shoppers in Oro Valley browse the same cannabinoid oil catalog as buyers across the region.",
+      p: "Oro Valley is an incorporated town in Pima County, Arizona, standing north of Tucson. Residential and business addresses there carry ZIP codes 85737 and 85704, and Oracle Road serves as the main north-south artery through the community, linking it directly to the city on its southern border. Pima County spans the whole metro area, so every neighboring community on the delivery list shares the same county. Shoppers in Oro Valley browse the same cannabinoid oil catalog as buyers across the region.",
     },
     {
       h2: "The road down to Tucson",
-      p: "The trip into the city runs along Oracle Road, the north-south route that ties Oro Valley to Tucson and carries daily commuter traffic in both directions. A distance of about 6 miles separates the town from its larger neighbor, which keeps the drive short for anyone heading into the city for errands, appointments or work. Parcels ordered online cover the same ground by courier, and the tracked transit window of 2 to 7 days accounts for the short hop south.",
+      p: "The trip into the city runs along Oracle Road, the north-south route that ties Oro Valley to Tucson and carries daily commuter traffic in both directions.  Parcels ordered online cover the same ground by courier, and the tracked transit window of 2 to 7 days accounts for the short hop south.",
     },
     {
       h2: "Addresses on the delivery list",
@@ -28,15 +28,15 @@ export const dist = {
     },
     {
       h2: "When the parcel gets there",
-      p: "A bottle keeps best in ordinary indoor conditions: cap closed, contents sealed until a decision is made, storage at room temperature and away from direct sunlight. Refrigeration is optional, and cold can cloud the MCT carrier, a cloud that clears again at room temperature without changing the contents. Keeping the seal intact matters beyond storage, because the return terms require unused, sealed product. A cupboard shelf away from a window does the job in any home.",
+      p: "A bottle keeps best in ordinary indoor conditions: cap closed, contents sealed until a decision is made, storage at room temperature and away from direct sunlight. Refrigeration is optional, and cold can cloud the MCT carrier, a cloud that clears again at room temperature without changing the contents. Keeping the seal intact matters beyond storage, because the return terms require unused and resalable product in its original packaging. A cupboard shelf away from a window does the job in any home.",
     },
     {
       h2: "Batch numbers and lab paperwork",
-      p: "Each bottle carries a batch number on its label, and that number identifies the production run behind the liquid inside. Quote the number in a message and the matching Certificate of Analysis is sent on request, before an order or after delivery. The report carries an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. It describes the specific batch rather than the product line in general, so the paperwork matches the bottle.",
+      p: "Each bottle carries a batch number on its label, and that number identifies the production run behind the liquid inside. Quote the number in a message and the matching Certificate of Analysis is sent on request. The report carries an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. It describes the specific batch rather than the product line in general, so the paperwork matches the bottle.",
     },
     {
       h2: "The 14-day return terms",
-      p: "A return begins inside 14 days of delivery. The bottle must come back sealed and unused, store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Those conditions apply to every product in the catalog, so an order follows the same terms as a parcel sent anywhere else in the delivery area. Damaged or defective products run on a separate track, with warranty claims possible within 90 days of delivery.",
+      p: "A return begins inside 14 days of delivery. The bottle must come back unused, in its original packaging and resalable, store credit, rather than the original payment method, is how the refund arrives, and the customer pays the return postage. Those conditions apply to every product in the catalog, so an order follows the same terms as a parcel sent anywhere else in the delivery area. Damaged or defective products run on a separate track, with warranty claims possible within 90 days of delivery.",
     },
   ],
   "marana-az": [
@@ -66,11 +66,11 @@ export const dist = {
     },
     {
       h2: "Asking for the COA",
-      p: "Every production batch has a Certificate of Analysis, available on request rather than posted as a public link. The request takes a batch number, the short string printed on the bottle label, sent to support before or after ordering. The report that returns is keyed to that number and covers the potency panel, heavy metals, mycotoxins, pesticides and residual solvents for the exact run. Requests are answered whether the order went out last week or months ago.",
+      p: "Every production batch has a Certificate of Analysis, available on request rather than posted as a public link. The request takes a batch number, the short string printed on the bottle label, sent to support. The report that returns is keyed to that number and covers the potency panel, heavy metals, mycotoxins, pesticides and residual solvents for the exact run. Requests are answered whether the order went out last week or months ago.",
     },
     {
-      h2: "Returning an unopened bottle",
-      p: "The return window lasts 14 days from the delivery date. A qualifying bottle is sealed and unused, the refund arrives as store credit, and the return postage is the responsibility of the customer. The credit applies to any product on the shelf, so a household that returns one oil can put the credit toward a different category or carrier on a later order. Damaged or defective bottles follow the warranty route, open for 90 days from delivery.",
+      h2: "Returning an unused bottle",
+      p: "The return window lasts 14 days from the delivery date. A qualifying bottle is in its original packaging, unused and resalable, the refund arrives as store credit, and the return postage is the responsibility of the customer. The credit applies to any product on the shelf, so a household that returns one oil can put the credit toward a different category or carrier on a later order. Damaged or defective bottles follow the warranty route, open for 90 days from delivery.",
     },
   ],
   "sahuarita-az": [
@@ -100,11 +100,11 @@ export const dist = {
     },
     {
       h2: "The number on the label",
-      p: "Every bottle prints a batch number, and that number is the reference for the Certificate of Analysis. Send the number to support and the report for the exact production run comes back by email, whether the request lands before ordering or months after delivery. The panel covers potency by HPLC plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the report and the number on the bottle match, which is what makes the document useful.",
+      p: "Every bottle prints a batch number, and that number is the reference for the Certificate of Analysis. Send the number to support and the report for the exact production run comes back by email. The panel covers potency by HPLC plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the report and the number on the bottle match, which is what makes the document useful.",
     },
     {
       h2: "Store credit explained",
-      p: "Returns are accepted within 14 days of delivery, on bottles that are still sealed and unused. The refund is issued as store credit, not as a payment reversal, and the customer covers the return postage. The credit then spends on any of the eight oils in either carrier, so a customer can switch categories on a future order without losing the balance. A damaged or defective bottle is a warranty matter instead, open for 90 days from delivery.",
+      p: "Returns are accepted within 14 days of delivery, on bottles that are still unused, resalable and in their original packaging. The refund is issued as store credit, not as a payment reversal, and the customer covers the return postage. The credit then spends on any of the eight oils in either carrier, so a customer can switch categories on a future order without losing the balance. A damaged or defective bottle is a warranty matter instead, open for 90 days from delivery.",
     },
   ],
   "catalina-foothills-az": [
@@ -138,7 +138,7 @@ export const dist = {
     },
     {
       h2: "If a bottle comes back",
-      p: "The return window opens on the delivery date and lasts 14 days. A bottle that comes back must be sealed and unused, and the refund lands as store credit instead of reversing the original payment. The customer covers the cost of sending it back. The credit applies to the whole catalog, so an order returned under these terms funds any later purchase, in either carrier. Damaged or defective bottles are a warranty matter, open for 90 days from delivery.",
+      p: "The return window opens on the delivery date and lasts 14 days. A bottle that comes back must be unused, in its original packaging and resalable, and the refund lands as store credit instead of reversing the original payment. The customer covers the cost of sending it back. The credit applies to the whole catalog, so an order returned under these terms funds any later purchase, in either carrier. Damaged or defective bottles are a warranty matter, open for 90 days from delivery.",
     },
   ],
   "green-valley-az": [
@@ -168,11 +168,11 @@ export const dist = {
     },
     {
       h2: "Requesting a certificate",
-      p: "The Certificate of Analysis for a batch is available on request, before or after purchase. Send the batch number from the bottle label to support and the document arrives by email, keyed to that production run. It lists the measured cannabinoids on an HPLC potency panel, and the same report carries screens for heavy metals, mycotoxins, pesticides and residual solvents. One message quoting the number is the whole request. The request costs nothing and takes one message quoting the number from the label.",
+      p: "The Certificate of Analysis for a batch is available on request. Send the batch number from the bottle label to support and the document arrives by email, keyed to that production run. It lists the measured cannabinoids on an HPLC potency panel, and the same report carries screens for heavy metals, mycotoxins, pesticides and residual solvents. One message quoting the number is the whole request. The request costs nothing and takes one message quoting the number from the label.",
     },
     {
       h2: "Fourteen days to decide",
-      p: "The return window runs 14 days from the delivery date, which gives time to confirm the order before the seal comes off. A qualifying return is sealed and unused, and the refund lands as store credit. Return postage is the responsibility of the customer. The credit spends on any of the eight oils in either carrier on a later order. Damaged or defective products run on the separate warranty track, open for 90 days from delivery.",
+      p: "The return window runs 14 days from the delivery date, which gives time to confirm the order before the seal comes off. A qualifying return is in its original packaging, unused and resalable, and the refund lands as store credit. Return postage is the responsibility of the customer. The credit spends on any of the eight oils in either carrier on a later order. Damaged or defective products run on the separate warranty track, open for 90 days from delivery.",
     },
   ],
   "casas-adobes-az": [
@@ -198,15 +198,15 @@ export const dist = {
     },
     {
       h2: "After the courier leaves",
-      p: "Keep the bottle sealed until the decision to keep it is settled, then store it capped, at room temperature and out of direct sunlight. The seal matters for returns as much as for storage, because only sealed, unused bottles qualify for store credit. A cupboard or a closed shelf keeps the purchase in good order through the whole 14-day window. Refrigeration is optional, and cold may cloud the MCT carrier until the bottle warms up again.",
+      p: "Keep the bottle sealed until the decision to keep it is settled, then store it capped, at room temperature and out of direct sunlight. The seal matters for returns as much as for storage, because only unused, resalable bottles in the original packaging qualify for store credit. A cupboard or a closed shelf keeps the purchase in good order through the whole 14-day window. Refrigeration is optional, and cold may cloud the MCT carrier until the bottle warms up again.",
     },
     {
       h2: "Matching a bottle to its report",
-      p: "The batch number on the label is the link between a bottle and its paperwork. Send that number to support and the Certificate of Analysis for the same production run is returned, before ordering or afterward. The document reports the measured cannabinoids on an HPLC potency panel, alongside screens for heavy metals, mycotoxins, pesticides and residual solvents for that batch. Because the report is keyed to the number, there is no ambiguity about which liquid the document describes.",
+      p: "The batch number on the label is the link between a bottle and its paperwork. Send that number to support and the Certificate of Analysis for the same production run is returned. The document reports the measured cannabinoids on an HPLC potency panel, alongside screens for heavy metals, mycotoxins, pesticides and residual solvents for that batch. Because the report is keyed to the number, there is no ambiguity about which liquid the document describes.",
     },
     {
       h2: "Returns and store credit",
-      p: "A return must be requested within 14 days of the delivery date, and the bottle must be sealed and unused when it goes back. The refund arrives as store credit, and the customer pays the return postage. Credit from a Casas Adobes return applies to any of the eight oils, in either carrier, on any future order. A damaged or defective bottle takes the warranty route instead, which stays open for 90 days from delivery.",
+      p: "A return must be requested within 14 days of the delivery date, and the bottle must be unused, resalable and in its original packaging when it goes back. The refund arrives as store credit, and the customer pays the return postage. Credit from a Casas Adobes return applies to any of the eight oils, in either carrier, on any future order. A damaged or defective bottle takes the warranty route instead, which stays open for 90 days from delivery.",
     },
   ],
   "flowing-wells-az": [
@@ -240,7 +240,7 @@ export const dist = {
     },
     {
       h2: "What qualifies for a return",
-      p: "Three conditions define a qualifying return: the request comes within 14 days of delivery, the bottle is sealed and unused, and the refund arrives as store credit. Return postage is also the responsibility of the customer. Any of the eight oils can come back under those terms, and the credit then spends anywhere in the catalog, in either carrier. Damaged or defective products follow the warranty route, which stays open for 90 days from the delivery date.",
+      p: "Three conditions define a qualifying return: the request comes within 14 days of delivery, the bottle is unused, in its original packaging and resalable, and the refund arrives as store credit. Return postage is also the responsibility of the customer. Any of the eight oils can come back under those terms, and the credit then spends anywhere in the catalog, in either carrier. Damaged or defective products follow the warranty route, which stays open for 90 days from the delivery date.",
     },
   ],
   "drexel-heights-az": [
@@ -266,15 +266,15 @@ export const dist = {
     },
     {
       h2: "Storing bottles near the desert",
-      p: "Storage near open desert follows the same rules as anywhere: sealed until the keep decision, stored at room temperature, kept out of direct sunlight. A home with a closed cupboard meets all three conditions without effort. Keeping the seal intact also keeps the return option open, since only sealed, unused bottles qualify for store credit. Refrigeration is optional, and a cloud in the MCT carrier from the cold clears once the bottle sits at room temperature again.",
+      p: "Storage near open desert follows the same rules as anywhere: sealed until the keep decision, stored at room temperature, kept out of direct sunlight. A home with a closed cupboard meets all three conditions without effort. Keeping the seal intact also keeps the return option open, since only unused, resalable bottles in their original packaging qualify for store credit. Refrigeration is optional, and a cloud in the MCT carrier from the cold clears once the bottle sits at room temperature again.",
     },
     {
       h2: "Certificates keyed to batches",
-      p: "A Certificate of Analysis exists for every batch, and each report is keyed to the batch number printed on the bottle. Requesting the document is a matter of sending that number to support, before or after an order. What returns is a report on the exact production run: an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the report matches the number on the bottle, which is the whole system.",
+      p: "A Certificate of Analysis exists for every batch, and each report is keyed to the batch number printed on the bottle. Requesting the document is a matter of sending that number to support. What returns is a report on the exact production run: an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the report matches the number on the bottle, which is the whole system.",
     },
     {
       h2: "Sending one back",
-      p: "When a bottle needs to go back, the window opened on the delivery date and runs 14 days. The bottle must be sealed and unused, the refund arrives as store credit, and the customer pays the return postage. Credit from a Drexel Heights return works on any later order from the eight-oil catalog, in either carrier format. A damaged or defective bottle belongs on the warranty track instead, which stays open for 90 days from delivery.",
+      p: "When a bottle needs to go back, the window opened on the delivery date and runs 14 days. The bottle must be in its original packaging, unused and resalable, the refund arrives as store credit, and the customer pays the return postage. Credit from a Drexel Heights return works on any later order from the eight-oil catalog, in either carrier format. A damaged or defective bottle belongs on the warranty track instead, which stays open for 90 days from delivery.",
     },
   ],
   "vail-az": [
@@ -304,17 +304,17 @@ export const dist = {
     },
     {
       h2: "Lab reports on request",
-      p: "Lab reports for every batch are available on request. The batch number printed on the bottle is the reference, and a message quoting that number brings back the Certificate of Analysis for the exact production run, before ordering or afterward. The report lists the measured cannabinoids on an HPLC panel with screens for heavy metals, mycotoxins, pesticides and residual solvents. The document describes the batch behind the bottle, not the category in general. The reply arrives by email with the report attached.",
+      p: "Lab reports for every batch are available on request. The batch number printed on the bottle is the reference, and a message quoting that number brings back the Certificate of Analysis for the exact production run. The report lists the measured cannabinoids on an HPLC panel with screens for heavy metals, mycotoxins, pesticides and residual solvents. The document describes the batch behind the bottle, not the category in general. The reply arrives by email with the report attached.",
     },
     {
       h2: "The return window, counted",
-      p: "The 14-day return window counts from the delivery date, not the order date. Inside that window, a sealed and unused bottle qualifies for a refund issued as store credit, with the return postage paid by the customer. The credit then applies to any of the eight oils in either carrier, for a Vail household or any other address on the list. Damaged or defective bottles go the warranty route, open for 90 days from delivery.",
+      p: "The 14-day return window counts from the delivery date, not the order date. Inside that window, an unused, resalable bottle in its original packaging qualifies for a refund issued as store credit, with the return postage paid by the customer. The credit then applies to any of the eight oils in either carrier, for a Vail household or any other address on the list. Damaged or defective bottles go the warranty route, open for 90 days from delivery.",
     },
   ],
   "summit-az": [
     {
       h2: "Summit south of the city",
-      p: "Summit is a census-designated place in Pima County, Arizona, located south of Tucson near Interstate 19. The community is served by ZIP code 85706, and the Nogales Highway passes through the area with the interstate running close by. Households in Summit shop the same eight-oil cannabinoid catalog as the rest of the delivery area, on the same terms. The county covers the whole region, so every listed community shares it with Tucson and with each other.",
+      p: "Summit is a census-designated place in Pima County, Arizona, located south of Tucson near Interstate 19. The Nogales Highway passes through the area with the interstate running close by. Households in Summit shop the same eight-oil cannabinoid catalog as the rest of the delivery area, on the same terms. The county covers the whole region, so every listed community shares it with Tucson and with each other.",
     },
     {
       h2: "Nogales Highway and the interstate",
@@ -322,7 +322,7 @@ export const dist = {
     },
     {
       h2: "Deliveries along the southern route",
-      p: "Parcels ship by mail to street addresses in the 85706 area. Postage is calculated at checkout from the parcel weight, its dimensions and the delivery address, and the figure appears before payment. After dispatch, usually within 2 business days, the parcel moves through a tracked transit leg of 2 to 7 days and arrives at the door. The tracking number reports the parcel from the moment it leaves until it is delivered to the address on the order.",
+      p: "Parcels ship by mail to street addresses in the Summit area. Postage is calculated at checkout from the parcel weight, its dimensions and the delivery address, and the figure appears before payment. After dispatch, usually within 2 business days, the parcel moves through a tracked transit leg of 2 to 7 days and arrives at the door. The tracking number reports the parcel from the moment it leaves until it is delivered to the address on the order.",
     },
     {
       h2: "What eight oils means",
@@ -334,15 +334,15 @@ export const dist = {
     },
     {
       h2: "Holding onto a shipment",
-      p: "A delivered bottle holds up under ordinary handling: keep it sealed until certain, capped between uses, at room temperature and out of direct sunlight. The storage rules are short and apply to both carriers. Keeping the seal intact also matters for the return terms, which accept only sealed, unused bottles within the 14-day window. Cold storage is allowed, and the MCT carrier may cloud in it until the bottle warms. The rules apply to either carrier.",
+      p: "A delivered bottle holds up under ordinary handling: keep it sealed until certain, capped between uses, at room temperature and out of direct sunlight. The storage rules are short and apply to both carriers. Keeping the seal intact also matters for the return terms, which accept only unused and resalable bottles in their original packaging within the 14-day window. Cold storage is allowed, and the MCT carrier may cloud in it until the bottle warms. The rules apply to either carrier.",
     },
     {
       h2: "Batch records and reports",
-      p: "Batch records exist for every production run, and the report for a specific batch is available on request. The batch number printed on the bottle label is the reference to quote. The Certificate of Analysis that comes back lists the measured cannabinoids on an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. A request sent before ordering returns the same document a request sent after delivery would. The document describes the batch behind the bottle.",
+      p: "Batch records exist for every production run, and the report for a specific batch is available on request. The batch number printed on the bottle label is the reference to quote. The Certificate of Analysis that comes back lists the measured cannabinoids on an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The batch number is all a request needs. The document describes the batch behind the bottle.",
     },
     {
       h2: "Rules for returns",
-      p: "The return rules are uniform: 14 days from the delivery date, sealed and unused condition, a refund issued as store credit, and return postage paid by the customer. A Summit household returning a bottle under those terms receives credit that spends on any of the eight oils, in either carrier, on any later order placed from the catalog. Damaged or defective bottles run on the warranty track instead, which accepts claims for 90 days from the delivery date.",
+      p: "The return rules are uniform: 14 days from the delivery date, unused, in its original packaging and resalable condition, a refund issued as store credit, and return postage paid by the customer. A Summit household returning a bottle under those terms receives credit that spends on any of the eight oils, in either carrier, on any later order placed from the catalog. Damaged or defective bottles run on the warranty track instead, which accepts claims for 90 days from the delivery date.",
     },
   ],
   "picture-rocks-az": [
@@ -368,15 +368,15 @@ export const dist = {
     },
     {
       h2: "Where to keep the bottle",
-      p: "The bottle belongs in a spot with a steady indoor temperature, out of direct sunlight, with the cap closed and the seal untouched until the keep decision is made. A cupboard or closet shelf works in any home. Keeping the seal intact also preserves the return option, since sealed and unused bottles are the ones the return terms accept. Cold storage is optional, and the MCT carrier may cloud in the refrigerator before clearing at room temperature.",
+      p: "The bottle belongs in a spot with a steady indoor temperature, out of direct sunlight, with the cap closed and the seal untouched until the keep decision is made. A cupboard or closet shelf works in any home. Keeping the seal intact also preserves the return option, since unused, resalable bottles in their original packaging are the ones the return terms accept. Cold storage is optional, and the MCT carrier may cloud in the refrigerator before clearing at room temperature.",
     },
     {
       h2: "A certificate for the asking",
-      p: "A Certificate of Analysis accompanies every batch on request. Quote the batch number from the bottle, before or after ordering, and the document for that production run arrives by email. It carries an HPLC potency panel with the measured cannabinoids, plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is keyed to the batch number, so the match between the document and the bottle is exact rather than approximate. The request takes one message and costs nothing.",
+      p: "A Certificate of Analysis accompanies every batch on request. Quote the batch number from the bottle, and the document for that production run arrives by email. It carries an HPLC potency panel with the measured cannabinoids, plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is keyed to the batch number, so the match between the document and the bottle is exact rather than approximate. The request takes one message and costs nothing.",
     },
     {
       h2: "Credit instead of a refund",
-      p: "Refunds are issued as store credit rather than to the original payment method. A return needs to be requested within 14 days of delivery, with the bottle sealed and unused, and return postage falls to the customer. The credit then applies across the whole catalog, so a buyer can switch oils, carriers or categories on a future order. Damaged or defective products take the warranty route, which stays open for 90 days from the delivery date.",
+      p: "Refunds are issued as store credit rather than to the original payment method. A return needs to be requested within 14 days of delivery, with the bottle in its original packaging, unused and resalable, and return postage falls to the customer. The credit then applies across the whole catalog, so a buyer can switch oils, carriers or categories on a future order. Damaged or defective products take the warranty route, which stays open for 90 days from the delivery date.",
     },
   ],
   "tanque-verde-az": [
@@ -406,11 +406,11 @@ export const dist = {
     },
     {
       h2: "From label to lab report",
-      p: "The path from label to lab report runs through one number. The batch number printed on the bottle identifies the production run, and quoting it to support brings back the Certificate of Analysis for that run on request. The report covers an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents, before ordering or after delivery. The number on the report matches the number on the bottle, which closes the loop.",
+      p: "The path from label to lab report runs through one number. The batch number printed on the bottle identifies the production run, and quoting it to support brings back the Certificate of Analysis for that run on request. The report covers an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The number on the report matches the number on the bottle, which closes the loop.",
     },
     {
-      h2: "Unopened and within 14 days",
-      p: "Two facts summarize the return terms: unopened, and within 14 days. The window counts from the delivery date, sealed and unused bottles are the ones that qualify, the refund arrives as store credit, and return postage is the responsibility of the customer. Credit from a Tanque Verde return then spends on any of the eight oils in the catalog, in either carrier. Damaged or defective bottles qualify for warranty service instead, with claims accepted for 90 days after delivery.",
+      h2: "Unused and within 14 days",
+      p: "The return terms: unused, resalable, in original packaging, and requested within 14 days. The window counts from the delivery date, unused, resalable bottles in their original packaging are the ones that qualify, the refund arrives as store credit, and return postage is the responsibility of the customer. Credit from a Tanque Verde return then spends on any of the eight oils in the catalog, in either carrier. Damaged or defective bottles qualify for warranty service instead, with claims accepted for 90 days after delivery.",
     },
   ],
   "corona-de-tucson-az": [
@@ -436,15 +436,15 @@ export const dist = {
     },
     {
       h2: "Storage in a warm climate",
-      p: "Warm-climate storage comes down to keeping the bottle indoors: room temperature, away from direct sunlight, cap closed, seal intact until the keep decision is made. A cupboard satisfies the guidance. The sealed condition also keeps the return option available, since the return terms accept only sealed, unused bottles inside the window. Refrigeration stays optional, and a cold cloud in the MCT carrier clears once the bottle warms again at room temperature. The guidance covers both carrier formats.",
+      p: "Warm-climate storage comes down to keeping the bottle indoors: room temperature, away from direct sunlight, cap closed, seal intact until the keep decision is made. A cupboard satisfies the guidance. The unused condition also keeps the return option available, since the return terms accept only unused and resalable bottles in their original packaging inside the window. Refrigeration stays optional, and a cold cloud in the MCT carrier clears once the bottle warms again at room temperature. The guidance covers both carrier formats.",
     },
     {
       h2: "Batch number, batch report",
-      p: "Every bottle carries a batch number, and every batch has a report. Send the number to support, before ordering or after delivery, and the Certificate of Analysis for that production run arrives on request. The document reports the measured cannabinoids on an HPLC potency panel, plus screens for heavy metals, mycotoxins, pesticides and residual solvents, all keyed to the number quoted. The paperwork and the bottle share the number, which is the point of the system.",
+      p: "Every bottle carries a batch number, and every batch has a report. Send the number to support, and the Certificate of Analysis for that production run arrives on request. The document reports the measured cannabinoids on an HPLC potency panel, plus screens for heavy metals, mycotoxins, pesticides and residual solvents, all keyed to the number quoted. The paperwork and the bottle share the number, which is the point of the system.",
     },
     {
       h2: "Returns paid by the customer",
-      p: "Return postage is paid by the customer, one of three fixed conditions. The others: the request arrives within 14 days of the delivery date, and the bottle comes back sealed and unused. The refund is issued as store credit, which then applies to any product in the catalog, giving a household full flexibility on a later order at any address on the list. Damaged or defective bottles take the warranty route instead, open for 90 days from delivery.",
+      p: "Return postage is paid by the customer, one of three fixed conditions. The others: the request arrives within 14 days of the delivery date, and the bottle comes back unused, in its original packaging and resalable. The refund is issued as store credit, which then applies to any product in the catalog, giving a household full flexibility on a later order at any address on the list. Damaged or defective bottles take the warranty route instead, open for 90 days from delivery.",
     },
   ],
   "three-points-az": [
@@ -470,15 +470,15 @@ export const dist = {
     },
     {
       h2: "Keeping parcels in good condition",
-      p: "A bottle in good condition stays that way under simple rules: sealed until the keep decision, stored at room temperature, kept away from direct sunlight. A home with a closed cupboard meets all three. An intact seal keeps the return option alive for the full 14-day window, since the terms require unused, sealed product. The printed label keeps its batch number readable. Refrigeration is optional, and cold may cloud the MCT carrier before it clears at room temperature.",
+      p: "A bottle in good condition stays that way under simple rules: sealed until the keep decision, stored at room temperature, kept away from direct sunlight. A home with a closed cupboard meets all three. An intact seal keeps the return option alive for the full 14-day window, since the terms require unused, resalable product in its original packaging. The printed label keeps its batch number readable. Refrigeration is optional, and cold may cloud the MCT carrier before it clears at room temperature.",
     },
     {
       h2: "Certificates of Analysis explained",
-      p: "A Certificate of Analysis is a lab report for one production batch. Requesting it is simple: quote the batch number printed on the bottle, and support sends the document for that run, before or after the order. It lists the measured cannabinoids on an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The document exists whether or not it is requested, and it stays on file for the batch. Requests by email are answered with the report.",
+      p: "A Certificate of Analysis is a lab report for one production batch. Requesting it is simple: quote the batch number printed on the bottle, and support sends the document for that run. It lists the measured cannabinoids on an HPLC potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. The document exists whether or not it is requested, and it stays on file for the batch. Requests by email are answered with the report.",
     },
     {
       h2: "Store credit after a return",
-      p: "After a return, the refund lands as store credit. The conditions are fixed: request within 14 days of the delivery date, bottle sealed and unused, return postage paid by the customer. Credit earned that way applies to the whole eight-oil catalog, in either carrier, so a Three Points household can change product on the next order without penalty. Damaged or defective bottles follow the warranty track instead, which stays open for 90 days from delivery.",
+      p: "After a return, the refund lands as store credit. The conditions are fixed: request within 14 days of the delivery date, bottle in its original packaging, unused and resalable, return postage paid by the customer. Credit earned that way applies to the whole eight-oil catalog, in either carrier, so a Three Points household can change product on the next order without penalty. Damaged or defective bottles follow the warranty track instead, which stays open for 90 days from delivery.",
     },
   ],
   "south-tucson-az": [
@@ -504,15 +504,15 @@ export const dist = {
     },
     {
       h2: "Indoor storage matters",
-      p: "Indoor storage matters more than any other handling detail: the bottle stays sealed until the keep decision, sits at room temperature and stays out of direct sunlight. An apartment or house with a cupboard meets the requirement. The sealed condition keeps the contents untouched and keeps the bottle eligible for the 14-day return terms. Refrigeration is optional, and a chilled MCT carrier clears once the bottle warms up. Both carrier formats follow the same three rules.",
+      p: "Indoor storage matters more than any other handling detail: the bottle stays sealed until the keep decision, sits at room temperature and stays out of direct sunlight. An apartment or house with a cupboard meets the requirement. The unused condition keeps the contents untouched and keeps the bottle eligible for the 14-day return terms. Refrigeration is optional, and a chilled MCT carrier clears once the bottle warms up. Both carrier formats follow the same three rules.",
     },
     {
       h2: "Batch numbers and COAs",
-      p: "Batch numbers and Certificates of Analysis pair up: the number on the bottle label identifies the batch, and the report for that batch is available on request. Quote the number in a message to support, before or after ordering, and the document comes back. It carries an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is keyed to the number, so the paperwork and the bottle stay connected.",
+      p: "Batch numbers and Certificates of Analysis pair up: the number on the bottle label identifies the batch, and the report for that batch is available on request. Quote the number in a message to support, and the document comes back. It carries an HPLC potency panel plus screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is keyed to the number, so the paperwork and the bottle stay connected.",
     },
     {
       h2: "How a return resolves",
-      p: "A return resolves in store credit. The window is 14 days from the delivery date, the bottle must be sealed and unused, and the customer covers the return postage. Once the credit is issued, it applies to any of the eight oils in either carrier, so the next South Tucson order can differ from the first in category, carrier or both. Damaged or defective bottles fall under the warranty instead, with claims possible for 90 days after delivery.",
+      p: "A return resolves in store credit. The window is 14 days from the delivery date, the bottle must be unused, resalable and in its original packaging, and the customer covers the return postage. Once the credit is issued, it applies to any of the eight oils in either carrier, so the next South Tucson order can differ from the first in category, carrier or both. Damaged or defective bottles fall under the warranty instead, with claims possible for 90 days after delivery.",
     },
   ],
 };

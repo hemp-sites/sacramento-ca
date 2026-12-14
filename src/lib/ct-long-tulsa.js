@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "The batch number printed on the label",
-    p: "Each bottle leaves our facility with a batch number printed on its label. That number is the traceability key: quote it to support and the matching Certificate of Analysis comes back on request, before checkout or after delivery. The report and the bottle carry the same number, so the values on the report describe the liquid in the specific bottle ordered to Tulsa — not the product line in general. Traceability runs from label to lab report and back again.",
+    p: "Each bottle leaves our facility with a batch number printed on its label. That number is the traceability key: quote it to support and the matching Certificate of Analysis comes back on request. The report and the bottle carry the same number, so the values on the report describe the liquid in the specific bottle ordered to Tulsa — not the product line in general. Traceability runs from label to lab report and back again.",
   },
   {
     h2: "MCT carrier or liposomal carrier",
@@ -28,7 +28,7 @@ export const home = [
   },
   {
     h2: "Price per milliliter, worked out on paper",
-    p: "Prices across the catalog run from $79.95 to $145.90, printed to the cent on the card itself. Per-milliliter arithmetic is worth a minute before checkout: divide a printed price by 30 for the MCT bottle, or by 60 for the liposomal bottle, and the two formats produce different per-ml figures even at the same 9,000mg total. The printed price remains the reference either way — checkout applies exactly the figure the card shows, with postage added separately.",
+    p: "Prices across the catalog run from $79.95 to $145.90, printed to the cent on the card itself. Per-milliliter arithmetic is worth a minute before checkout: divide a printed price by 30 for the MCT bottle, or by 60 for the liposomal bottle, and since both hold 9,000mg, price per milligram compares them directly. The printed price remains the reference either way — checkout applies exactly the figure the card shows, with postage added separately.",
   },
   {
     h2: "Keeping a bottle after it arrives",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit, in plain terms",
-    p: "Returns run on a 14-day window counted from the delivery date. A bottle that comes back must be sealed and unused; money comes back as store credit rather than to the original payment method, with the customer covering return postage. Those three conditions are the complete policy. The store credit applies to anything in the catalog, so a return from Tulsa or Bixby can go toward a different bottle under the same terms as a fresh order.",
+    p: "Returns run on a 14-day window counted from the delivery date. A bottle that comes back must be unused, resalable and in its original packaging; money comes back as store credit rather than to the original payment method, with the customer covering return postage. Damaged or defective items fall under a separate 90-day warranty. The store credit applies to anything in the catalog, so a return from Tulsa or Bixby can go toward a different bottle under the same terms as a fresh order.",
   },
   {
     h2: "Full spectrum and broad spectrum, drawn apart",
@@ -56,7 +56,7 @@ export const home = [
   },
   {
     h2: "What a tracking number reports",
-    p: "A tracking number reports the journey of a parcel, not its contents. It records when the parcel leaves the facility, each scan along the route, and the final delivery scan that closes the shipment. For an order shipped to Tulsa, that delivery scan is also the marker that starts the 14-day return window counting. The number is issued at dispatch, which usually happens within 2 business days, with the tracked transit itself lasting 2 to 7 days.",
+    p: "A tracking number reports the journey of a parcel, not its contents. It records when the parcel leaves the facility, each scan along the route, and the final delivery scan that closes the shipment. For an order shipped to Tulsa, the 14-day return window starts on the delivery date. The number is issued at dispatch, which usually happens within 2 business days, with the tracked transit itself lasting 2 to 7 days.",
   },
   {
     h2: "Why eight bottles is the whole catalog",
@@ -92,11 +92,11 @@ export const cat = {
     },
     {
       h2: "The hemp definition this category sits under",
-      p: "The 2018 Farm Bill draws the line at 0.3% delta-9 THC, and everything in this catalog sits inside it by dry weight. Full spectrum bottles in this category are hemp products under that definition: the trace THC they retain stays inside the federal limit, and the measured value appears on the batch Certificate of Analysis. The definition is stated here as the framework the catalog operates under; the lab report is the document where the numbers are checked.",
+      p: "The 2018 Farm Bill draws the line at 0.3% delta-9 THC, and everything in this catalog sits inside it by dry weight. Full spectrum bottles in this category are hemp products under that definition: the trace THC they retain stays inside the federal limit, and the measured value appears on the batch Certificate of Analysis. ",
     },
     {
       h2: "Returning a full spectrum bottle",
-      p: "A full spectrum bottle ordered to Tulsa can come back within 14 days of the delivery date. The conditions are fixed: only sealed, unused product qualifies, the refund lands as store credit, and the customer pays to ship it back. Store credit from a returned full spectrum bottle can be put toward any of the eight oils, including the other format in this same category, under the same checkout terms as before.",
+      p: "A full spectrum bottle ordered to Tulsa can come back within 14 days of the delivery date. The conditions are fixed: only unused, resalable product in its original packaging qualifies, the refund lands as store credit, and the customer pays to ship it back. Store credit from a returned full spectrum bottle can be put toward any of the eight oils, including the other format in this same category, under the same checkout terms as before.",
     },
   ],
 
@@ -107,7 +107,7 @@ export const cat = {
     },
     {
       h2: "Same total, two carriers",
-      p: "The pairing inside this category is straightforward: an MCT bottle of 30ml at 300mg per ml and a liposomal bottle of 60ml at 150mg per ml, both holding 9,000mg of broad spectrum content. A customer comparing the two cards is comparing volume and carrier, because the cannabinoid total is identical. Prices are printed to the cent on each card, and either bottle carries the same batch documentation structure as the other once the batch number is quoted.",
+      p: "The pairing inside this category is straightforward: an MCT bottle of 30ml at 300mg per ml and a liposomal bottle of 60ml at 150mg per ml, both holding 9,000mg of broad spectrum content. A customer comparing the two cards is comparing volume and carrier, because the cannabinoid total is identical. Prices are printed to the cent on each card, and both bottles have a batch lab report available on request.",
     },
     {
       h2: "The non-detect line on the report",
@@ -115,7 +115,7 @@ export const cat = {
     },
     {
       h2: "Screens that travel with the potency panel",
-      p: "A broad spectrum batch report does not stop at potency. The same Certificate of Analysis carries the screens recorded for that batch: heavy metals, mycotoxins, pesticides and residual solvents. Each screen is listed with its result, and the whole document is available on request — by email, quoting the batch number printed on the label. For a customer in Tulsa or Sapulpa, the paperwork for the exact bottle is the same paperwork support sends back.",
+      p: "A broad spectrum batch report does not stop at potency. The same Certificate of Analysis carries the screens recorded for that batch: heavy metals, mycotoxins, pesticides and residual solvents. Each screen is listed with its result, and the whole document is available on request — by email, quoting the batch number printed on the label. For a customer in Tulsa or Sapulpa, support emails the report for the batch number on your bottle.",
     },
     {
       h2: "Pricing across the broad spectrum pair",
@@ -131,7 +131,7 @@ export const cat = {
     },
     {
       h2: "Bringing a broad spectrum bottle back",
-      p: "If a broad spectrum bottle delivered in the Tulsa area needs to go back, the window is 14 days from the delivery date. The bottle must be sealed and unused, the refund goes out as store credit, and the return postage is paid by the customer. Those conditions match the policy printed across the site — no category carries its own return rules, and the store credit can be spent on any bottle in the catalog.",
+      p: "If a broad spectrum bottle delivered in the Tulsa area needs to go back, the window is 14 days from the delivery date. The bottle must be in its original packaging, unused and resalable, the refund goes out as store credit, and the return postage is paid by the customer. Those conditions match the policy printed across the site — no category carries its own return rules, and the store credit can be spent on any bottle in the catalog.",
     },
   ],
 
@@ -146,7 +146,7 @@ export const cat = {
     },
     {
       h2: "Reading the CBG value on a COA",
-      p: "The HPLC potency panel on a CBG batch report gives the measured cannabinoid values for that batch, and the CBG line is the one this category is built around. The panel states the measurement in plain figures; the screens for heavy metals, mycotoxins, pesticides and residual solvents follow in the same document. Customers in Tulsa or Owasso who request the report receive the complete pages, and the report is sent on request before ordering or after delivery.",
+      p: "The HPLC potency panel on a CBG batch report gives the measured cannabinoid values for that batch, and the CBG line is the one this category is built around. The panel states the measurement in plain figures; the screens for heavy metals, mycotoxins, pesticides and residual solvents follow in the same document. Customers in Tulsa or Owasso who request the report receive the complete pages, and the report is sent on request.",
     },
     {
       h2: "Why CBG-rich cultivars matter here",
@@ -162,11 +162,11 @@ export const cat = {
     },
     {
       h2: "The batch trail behind a CBG bottle",
-      p: "Traceability in this category runs through the batch number printed on each label. Quote that number to support and the matching Certificate of Analysis is sent on request — the report carries the measured CBG value, the other cannabinoids, and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service is the same before ordering and after delivery, and it covers every batch shipped to Tulsa and the surrounding communities.",
+      p: "Traceability in this category runs through the batch number printed on each label. Quote that number to support and the matching Certificate of Analysis is sent on request — the report carries the measured CBG value, the other cannabinoids, and the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service covers every batch shipped to Tulsa and the surrounding communities.",
     },
     {
       h2: "Returns for CBG orders",
-      p: "The return window for a CBG bottle is 14 days from the delivery date, and the conditions are the standard three: sealed and unused product, refund issued as store credit, return postage paid by the customer. A CBG return from Tulsa works no differently from one from any covered community, and the credit it produces can be applied to any of the eight oils on the next order, in either format.",
+      p: "The return window for a CBG bottle is 14 days from the delivery date, and the conditions are the standard three: unused, resalable product in the original packaging, refund issued as store credit, return postage paid by the customer. A CBG return from Tulsa works no differently from one from any covered community, and the credit it produces can be applied to any of the eight oils on the next order, in either format.",
     },
   ],
 
@@ -189,7 +189,7 @@ export const cat = {
     },
     {
       h2: "CBN prices, printed to the cent",
-      p: "The two CBN cards print their prices to the cent, inside a catalog range of $79.95 to $145.90 across all eight oils. Both CBN bottles hold 9,000mg, so the price on the card is the number to compare — split across 30ml in the MCT format or 60ml in the liposomal format. The per-ml arithmetic is the customer's own to run, with the volume printed on each card and the checkout applying the printed figure exactly.",
+      p: "The two CBN cards print their prices to the cent, inside a catalog range of $79.95 to $145.90 across all eight oils. Both CBN bottles hold 9,000mg, so the price on the card is the number to compare — split across 30ml in the MCT format or 60ml in the liposomal format. The volume is printed on each card, and the checkout applies the printed price.",
     },
     {
       h2: "CBN delivery around Tulsa",
@@ -201,7 +201,7 @@ export const cat = {
     },
     {
       h2: "Sending a CBN bottle back",
-      p: "CBN returns follow the published policy without a category-specific clause. The window is 14 days from the delivery date; the bottle must be sealed and unused; the refund is issued as store credit; the customer pays the return postage. A bottle that came to a Tulsa address goes back under those four conditions, and the credit it leaves behind can be spent on any oil in the catalog, in either format, at the printed price.",
+      p: "CBN returns follow the published policy without a category-specific clause. The window is 14 days from the delivery date; the bottle must be unused, resalable and in its original packaging; the refund is issued as store credit; the customer pays the return postage. A bottle that came to a Tulsa address goes back under those four conditions, and the credit it leaves behind can be spent on any oil in the catalog, in either format, at the printed price.",
     },
   ],
 };

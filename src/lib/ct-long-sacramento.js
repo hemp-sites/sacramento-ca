@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Batch numbers make each bottle traceable",
-    p: "Traceability starts with a short string of digits on the label. The batch number ties an individual bottle to one production run and one lab report, which is what makes the paperwork checkable rather than general. A customer in Sacramento can quote the number before ordering and read the report for the batch that would ship; after delivery, the number on the label and the number on the report still match. Nothing about this depends on the delivery address.",
+    p: "Traceability starts with a short string of digits on the label. The batch number ties an individual bottle to one production run and one lab report, which is what makes the paperwork checkable rather than general. A customer in Sacramento can quote the number and read the report for that batch; the number on the label and the number on the report match. Nothing about this depends on the delivery address.",
   },
   {
     h2: "Comparing the MCT and liposomal formats",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "Returns and store credit, step by step",
-    p: "The 14-day return clock starts on the delivery date. The product must go back sealed and unused, which is why the seal on a new bottle is worth leaving intact until a decision is made. The refund returns as store credit instead of going back to the original payment method, and return postage is the customer's to pay. These conditions apply to every product in the catalog and to every address in the delivery area, from Sacramento out to Roseville and beyond.",
+    p: "The 14-day return clock starts on the delivery date. The product must go back unused, resalable and in its original packaging, which is why the seal on a new bottle is worth leaving intact until a decision is made. The refund returns as store credit instead of going back to the original payment method, and return postage is the customer's to pay. These conditions apply to every product in the catalog and to every address in the delivery area, from Sacramento out to Roseville and beyond.",
   },
   {
     h2: "Full spectrum and broad spectrum, side by side",
@@ -88,7 +88,7 @@ export const cat = {
     },
     {
       h2: "The batch number on a full spectrum bottle",
-      p: "Every full spectrum bottle leaves production with a batch number printed on its label. That number connects the bottle to one production run and to the single Certificate of Analysis written for it. A Sacramento customer can quote the number before checkout and read the report first, or check it after the parcel arrives; either way, the number on the label and the number on the document are the same.",
+      p: "Every full spectrum bottle leaves production with a batch number printed on its label. That number connects the bottle to one production run and to the single Certificate of Analysis written for it. A Sacramento customer can quote the number after the parcel arrives; the number on the label and the number on the document are the same.",
     },
     {
       h2: "Keeping a full spectrum bottle at home",
@@ -96,7 +96,7 @@ export const cat = {
     },
     {
       h2: "Returning a full spectrum order",
-      p: "The return window is 14 days from the delivery date, and it covers both bottles in this category. The product must come back sealed and unused. The refund arrives as store credit, with the customer paying return postage. There is no separate policy for full spectrum orders or for Sacramento addresses: one set of conditions governs every return from every community in the delivery area. Store credit can be spent on any product in the catalog.",
+      p: "The return window is 14 days from the delivery date, and it covers both bottles in this category. The product must come back unused, resalable and in its original packaging. The refund arrives as store credit, with the customer paying return postage. There is no separate policy for full spectrum orders or for Sacramento addresses: one set of conditions governs every return from every community in the delivery area. Store credit can be spent on any product in the catalog.",
     },
   ],
   "broad-spectrum-cbd-oil": [
@@ -110,11 +110,11 @@ export const cat = {
     },
     {
       h2: "The safety screens behind every broad spectrum batch",
-      p: "Potency is one panel of the Certificate of Analysis; the rest of the report covers contaminants. Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents, and those screens run alongside the HPLC potency results on the same document. Requesting the report takes the batch number from the bottle label, and the returned pages describe that specific batch, not a category-wide average. Any customer can make that request, before or after an order.",
+      p: "Potency is one panel of the Certificate of Analysis; the rest of the report covers contaminants. Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents, and those screens run alongside the HPLC potency results on the same document. Requesting the report takes the batch number from the bottle label, and the returned pages describe that specific batch, not a category-wide average. Any customer can make that request.",
     },
     {
       h2: "Broad spectrum prices, divided two ways",
-      p: "The broad spectrum cards print $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle. Divided by volume, those figures come to about $2.86 per ml and $2.27 per ml. Divided by content, both cover the same 9,000mg, so the per-milligram figure is nearly level between the two. The printed card prices are the ones applied at checkout, with no separate figures for particular addresses. Weight and address affect only the postage.",
+      p: "The broad spectrum cards print $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle. Divided by volume, those figures come to about $2.86 per ml and $2.27 per ml. Both hold 9,000mg, yet the price per milligram differs: the MCT bottle costs less per milligram than the liposomal bottle. The printed card prices are the ones applied at checkout, with no separate figures for particular addresses. Weight and address affect only the postage.",
     },
     {
       h2: "Having broad spectrum oil delivered in Sacramento",
@@ -130,7 +130,7 @@ export const cat = {
     },
     {
       h2: "Returns for broad spectrum orders",
-      p: "Broad spectrum bottles follow the catalog-wide return rules. The window is 14 days from the delivery date, the bottle must be sealed and unused, the refund goes out as store credit, and the return postage is the customer's. Whether the parcel landed in Sacramento or in a neighboring community, the conditions do not bend by product or by address, and the store credit applies to anything on the shelf. The same terms apply to every product.",
+      p: "Broad spectrum bottles follow the catalog-wide return rules. The window is 14 days from the delivery date, the bottle must be unused, in its original packaging and resalable, the refund goes out as store credit, and the return postage is the customer's. Whether the parcel landed in Sacramento or in a neighboring community, the conditions do not bend by product or by address, and the store credit applies to anything on the shelf. The same terms apply to every product.",
     },
   ],
   "cbg-oil": [
@@ -155,8 +155,8 @@ export const cat = {
       p: "Either CBG bottle ships to Sacramento and the surrounding communities on the standard terms. Checkout calculates the postage from the weight, the dimensions and the address, so the figure is specific to each order. Dispatch usually happens within 2 business days of payment, and the tracked transit that follows runs 2 to 7 days. Parcels bound for Citrus Heights, Elk Grove and Roseville ship under the same conditions as city addresses.",
     },
     {
-      h2: "Checking a CBG batch before or after buying",
-      p: "The report for any CBG batch is available on request, and the timing is the customer's choice. Send the batch number from the label and the Certificate of Analysis for that production run comes back. Reading it before checkout confirms the cannabigerol line and the trace THC entry; reading it after delivery confirms the same numbers against the bottle in hand. The request process does not depend on ordering history.",
+      h2: "Checking a CBG batch",
+      p: "The report for any CBG batch is available on request, and the timing is the customer's choice. Send the batch number from the label and the Certificate of Analysis for that production run comes back. Reading it confirms the cannabigerol line and the trace THC entry against the bottle in hand. The request process does not depend on ordering history.",
     },
     {
       h2: "Handling and storing CBG oil",
@@ -164,7 +164,7 @@ export const cat = {
     },
     {
       h2: "CBG orders and the return window",
-      p: "A CBG order carries the same 14-day return window as everything else in the catalog. The count starts at delivery, the bottle must return sealed and unused, and the refund arrives as store credit rather than a payment reversal. Return postage sits with the customer. Those four conditions apply whether the order went to a Sacramento address or to one of the neighboring communities on the delivery list. Store credit can be spent on any of the eight oils.",
+      p: "A CBG order carries the same 14-day return window as everything else in the catalog. The count starts at delivery, the bottle must return in its original packaging, unused and resalable, and the refund arrives as store credit rather than a payment reversal. Return postage sits with the customer. Those four conditions apply whether the order went to a Sacramento address or to one of the neighboring communities on the delivery list. Store credit can be spent on any of the eight oils.",
     },
   ],
   "cbn-oil": [
@@ -178,7 +178,7 @@ export const cat = {
     },
     {
       h2: "The CBN certificate, panel by panel",
-      p: "A CBN Certificate of Analysis opens with the HPLC potency panel, where the cannabinol value for the batch sits next to a non-detect entry for delta-9 THC. The report then lists the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Any customer can request it by quoting the batch number printed on the bottle, and the request works before the order is placed and after the parcel arrives. Each batch receives its own report.",
+      p: "A CBN Certificate of Analysis opens with the HPLC potency panel, where the cannabinol value for the batch sits next to a non-detect entry for delta-9 THC. The report then lists the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Any customer can request it by quoting the batch number printed on the bottle, and the request works once the parcel arrives. Each batch receives its own report.",
     },
     {
       h2: "What CBN costs in this catalog",
@@ -186,7 +186,7 @@ export const cat = {
     },
     {
       h2: "CBN delivery to Sacramento and nearby",
-      p: "Both CBN bottles ship to Sacramento under the published delivery terms. Postage is worked out at checkout from the weight, the dimensions and the address; dispatch usually happens within 2 business days; the tracked transit takes 2 to 7 days. The delivery area also includes Elk Grove, Roseville, Citrus Heights and the other communities on the local delivery list, and the terms hold at every address on it. A tracking link follows by email.",
+      p: "Both CBN bottles ship to Sacramento under the published delivery terms. Postage is worked out at checkout from the weight, the dimensions and the address; dispatch usually happens within 2 business days; the tracked transit takes 2 to 7 days. The delivery area also includes Elk Grove, Roseville, Citrus Heights and other nearby addresses, and the terms hold at every one of them. A tracking link follows by email.",
     },
     {
       h2: "Batch numbers on CBN isolate bottles",
@@ -198,7 +198,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN order",
-      p: "CBN orders can be returned within the same window as the rest of the catalog: 14 days from the delivery date. A sealed, unused bottle qualifies, the refund lands as store credit, and the customer covers the postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
+      p: "CBN orders can be returned within the same window as the rest of the catalog: 14 days from the delivery date. An unused, resalable bottle in its original packaging qualifies, the refund lands as store credit, and the customer covers the postage. The window is counted from delivery rather than from the order date, which matters when transit runs long, and the rules are identical for Sacramento customers and for the neighboring communities.",
     },
   ],
 };

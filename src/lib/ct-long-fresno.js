@@ -20,7 +20,7 @@ export const home = [
   },
   {
     h2: "Traceability from bottle to report",
-    p: "Traceability in this catalog runs through one printed element: the batch number on the label. That number ties a bottle to a single lab report, so a customer in Fresno can hold the bottle, read the number and request the Certificate of Analysis that matches it. The chain needs nothing else: no customer account, no order history, no product name. A number on a label and a report that answers to it. The label also confirms the compound and the carrier.",
+    p: "Traceability in this catalog runs through one printed element: the batch number on the label. That number ties a bottle to a single lab report, so a customer in Fresno can hold the bottle, read the number and request the Certificate of Analysis that matches it. To request a report, email us the product name and batch number. A number on a label and a report that answers to it. The label also confirms the compound and the carrier.",
   },
   {
     h2: "MCT versus liposomal in plain numbers",
@@ -36,7 +36,7 @@ export const home = [
   },
   {
     h2: "The return window and store credit",
-    p: "Returns run on a 14-day clock that starts on the delivery date. The bottle must come back sealed and unused. The refund arrives as store credit, with the customer paying the return postage. Those are the complete conditions, printed on the Shipping and Returns page and applied without local variations: an order delivered in Fresno, Clovis or Sanger follows the same three rules, and the credit applies to any product in the catalog. No restocking fee appears in the policy.",
+    p: "Returns run on a 14-day clock that starts on the delivery date. The bottle must come back unused, in its original packaging and resalable. The refund arrives as store credit, with the customer paying the return postage. These conditions are printed on the Shipping and Returns page and applied without local variations: an order delivered in Fresno, Clovis or Sanger follows the same three rules, and the credit applies to any product in the catalog.",
   },
   {
     h2: "Full spectrum against broad spectrum",
@@ -68,7 +68,7 @@ export const cat = {
   "full-spectrum-cbd-oil": [
     {
       h2: "What this category contains",
-      p: "Full spectrum CBD oil is the first group in the catalog, and it lists two products. Both bottles hold 9,000mg. One uses an MCT carrier at 300mg per ml in a 30ml bottle; the other uses a liposomal carrier at 150mg per ml in a 60ml bottle. Full spectrum here means the whole-plant profile of the hemp extract stays in, trace THC included, within the federal ceiling of 0.3% delta-9 THC. The cards below print the prices.",
+      p: "Full spectrum CBD oil comes in two products. Both bottles hold 9,000mg. One uses an MCT carrier at 300mg per ml in a 30ml bottle; the other uses a liposomal carrier at 150mg per ml in a 60ml bottle. Full spectrum here means the whole-plant profile of the hemp extract stays in, trace THC included, within the federal ceiling of 0.3% delta-9 THC. The cards below print the prices.",
     },
     {
       h2: "The potency panel for full spectrum batches",
@@ -84,11 +84,11 @@ export const cat = {
     },
     {
       h2: "Sending a full spectrum bottle back",
-      p: "For this category, the 14-day return clock starts at the delivery date. A bottle qualifies only if it is sealed and unused, the refund comes through as store credit, and the customer pays the return postage. Those are the only conditions: no separate rule exists for full spectrum products, and an order delivered anywhere from Fresno to Clovis follows the identical procedure. The credit can be spent on any product in the catalog.",
+      p: "For this category, the 14-day return clock starts at the delivery date. A bottle qualifies only if it is unused, in its original packaging and resalable, the refund comes through as store credit, and the customer pays the return postage. Those are the only conditions: no separate rule exists for full spectrum products, and an order delivered anywhere from Fresno to Clovis follows the identical procedure. The credit can be spent on any product in the catalog.",
     },
     {
       h2: "Trace THC inside the federal definition",
-      p: "The 2018 Farm Bill defines hemp as cannabis containing no more than 0.3% delta-9 THC by dry weight, and full spectrum oils sit inside that definition by keeping trace THC in the extract. The measured value appears on the potency panel of the batch Certificate of Analysis, so the limit is a printed figure a customer can read rather than a description in a product blurb. Request the report by batch number before ordering.",
+      p: "The 2018 Farm Bill defines hemp as cannabis containing no more than 0.3% delta-9 THC by dry weight, and full spectrum oils sit inside that definition by keeping trace THC in the extract. The measured value appears on the potency panel of the batch Certificate of Analysis, so the limit is a printed figure a customer can read rather than a description in a product blurb. Request the report by the batch number on the bottle.",
     },
     {
       h2: "The two carriers, compared side by side",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "Where the non-detect reading appears",
-      p: "On a broad spectrum Certificate of Analysis, the HPLC potency panel lists the measured CBD and the remaining minor cannabinoids, and the delta-9 THC line reads non-detect for the batch. The same report adds screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it works the same way as everywhere in this catalog: send the batch number printed on the bottle, and the matching document is returned. Ask before checkout and the report arrives before payment.",
+      p: "On a broad spectrum Certificate of Analysis, the HPLC potency panel lists the measured CBD and the remaining minor cannabinoids, and the delta-9 THC line reads non-detect for the batch. The same report adds screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it works the same way as everywhere in this catalog: send the batch number printed on the bottle, and the matching document is returned. Ask by batch number and the report arrives by email.",
     },
     {
       h2: "The price figures in this category",
@@ -118,7 +118,7 @@ export const cat = {
     },
     {
       h2: "Returns for broad spectrum bottles",
-      p: "Fourteen days from the delivery date is the window for sending a broad spectrum bottle back, and the same conditions apply as elsewhere: the bottle comes back sealed and unused, the refund is issued as store credit, and the return postage falls to the customer. The policy has no category-specific version, so a bottle delivered in Fresno or Fig Garden is returned under the identical terms as one delivered anywhere else in the area. The credit applies to the whole catalog.",
+      p: "Fourteen days from the delivery date is the window for sending a broad spectrum bottle back, and the same conditions apply as elsewhere: the bottle comes back in its original packaging, unused and resalable, the refund is issued as store credit, and the return postage falls to the customer. The policy has no category-specific version, so a bottle delivered in Fresno or Fig Garden is returned under the identical terms as one delivered anywhere else in the area. The credit applies to the whole catalog.",
     },
     {
       h2: "One refinement step away from full spectrum",
@@ -130,7 +130,7 @@ export const cat = {
     },
     {
       h2: "Checking a broad spectrum batch before it ships",
-      p: "The Certificate of Analysis for a broad spectrum batch can be requested before any money changes hands. Send the batch number from the listing or the bottle, and the report arrives by email: potency panel, the non-detect THC line, and the four safety screens. A Fresno customer can therefore read the lab result for the exact batch first, then place the order, with the report and the bottle matching by number.",
+      p: "The Certificate of Analysis for a broad spectrum batch can be requested before any money changes hands. Send the batch number from your bottle, and the report arrives by email: potency panel, the non-detect THC line, and the four safety screens. A Fresno customer can therefore read the lab result for the exact batch first, then place the order, with the report and the bottle matching by number.",
     },
   ],
   "cbg-oil": [
@@ -144,7 +144,7 @@ export const cat = {
     },
     {
       h2: "What the two CBG bottles cost",
-      p: "The category carries two printed prices, both to the cent and both within the catalog range of $79.95 to $145.90. Dividing the price of the 30ml MCT bottle by 30 and the price of the 60ml liposomal bottle by 60 produces a cost per milliliter for each, which is the useful figure when the totals match at 9,000mg. Every printed figure is the checkout figure for a Fresno order. The printed cards are the source of record.",
+      p: "The category carries two printed prices, both to the cent and both within the catalog range of $79.95 to $145.90. Dividing the price of the 30ml MCT bottle by 30 and the price of the 60ml liposomal bottle by 60 produces a cost per milliliter for each, which is the useful figure when the totals match at 9,000mg. Every printed figure is the checkout figure for a Fresno order. ",
     },
     {
       h2: "CBG orders on the Fresno delivery routes",
@@ -152,7 +152,7 @@ export const cat = {
     },
     {
       h2: "The return procedure for CBG products",
-      p: "CBG bottles follow the standard return procedure. The window is 14 days starting on the delivery date, the bottle must arrive back sealed and unused, the refund takes the form of store credit, and the customer pays the return postage. Nothing in those rules mentions a compound or a carrier, because the procedure is written for the catalog as a whole, from Fresno out to every covered community. Store credit works on any of the eight oils.",
+      p: "CBG bottles follow the standard return procedure. The window is 14 days starting on the delivery date, the bottle must arrive back unused, resalable and in its original packaging, the refund takes the form of store credit, and the customer pays the return postage. Nothing in those rules mentions a compound or a carrier, because the procedure is written for the catalog as a whole, from Fresno out to every covered community. Store credit works on any of the eight oils.",
     },
     {
       h2: "Why CBG cultivars are grown on purpose",
@@ -164,7 +164,7 @@ export const cat = {
     },
     {
       h2: "From the CBG label to the lab report",
-      p: "The label on a CBG bottle states the compound, the carrier, the volume, the total and the batch number, in that order of usefulness. The batch number is the one that opens the documentation: quoted to customer service, it returns the Certificate of Analysis for the exact batch, potency panel and safety screens included. A bottle delivered in Fresno carries the same number lookup as one delivered in Clovis. Requests are answered before or after purchase.",
+      p: "The label on a CBG bottle states the compound, the carrier, the volume, the total content and the batch number. The batch number is the one that opens the documentation: quoted to customer service, it returns the Certificate of Analysis for the exact batch, potency panel and safety screens included. A bottle delivered in Fresno carries the same number lookup as one delivered in Clovis. Support answers each request.",
     },
   ],
   "cbn-oil": [
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "What the CBN Certificate of Analysis reports",
-      p: "A CBN isolate report leads with the measured CBN line on the HPLC potency panel and shows delta-9 THC as non-detect for the batch. The remaining pages carry the screens for heavy metals, mycotoxins, pesticides and residual solvents. Every report is tied to the batch number printed on the bottle and is provided on request, which lets a customer check the non-detect line before ordering a single bottle. The report is issued per production batch.",
+      p: "A CBN isolate report leads with the measured CBN line on the HPLC potency panel and shows delta-9 THC as non-detect for the batch. The remaining pages carry the screens for heavy metals, mycotoxins, pesticides and residual solvents. Every report is tied to the batch number printed on the bottle and is provided on request, which lets a customer check the non-detect line for that bottle. The report is issued per production batch.",
     },
     {
       h2: "The price span for CBN bottles",
@@ -186,7 +186,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN isolate bottle",
-      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. The return window spans 14 days from delivery, applies to sealed and unused bottles, and settles as store credit credit, and the customer pays the return postage. Those conditions cover the entire procedure, and they read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
+      p: "The rules for returning a CBN bottle are the catalog rules, unchanged. The return window spans 14 days from delivery, applies to unused, resalable bottles in the original packaging, and is refunded as store credit, and the customer pays the return postage. Those conditions read the same for a parcel delivered in downtown Fresno as for one delivered in Sanger or Clovis. The store credit can be applied to any future order on the site.",
     },
     {
       h2: "Isolate means the rest is removed",

@@ -20,7 +20,7 @@ const slots = products.map((p, i) => ({
   code: codes[i],
   name: `9,000mg ${cardName(p)}`,
   price: fmt(priceOf(p)),
-  pmg: `$${pmg(p)}/MG MEASURED`,
+  pmg: `$${pmg(p)}/MG`,
   href: `/products/${p.id}/`,
 }));
 ---
@@ -56,7 +56,7 @@ const slots = products.map((p, i) => ({
 <div class="strip">
   <div><h2>One strength, four compounds</h2><p>All bottles at 9,000mg — MCT 300mg/ml or liposomal 150mg/ml.</p></div>
   <div><h2>Paperwork before the listing</h2><p>Batch COA on request by batch number.</p></div>
-  <div><h2>No subscription traps</h2><p>{scrub("Postage at checkout; dispatch within 2 business days; 14-day returns.")}</p></div>
+  <div><h2>No subscription traps</h2><p>{scrub("Postage at checkout; dispatch usually within 2 business days; 14-day returns.")}</p></div>
 </div>
 </div>
 </div>

@@ -26,7 +26,7 @@ export const dist = {
     },
     {
       h2: "What happens when the parcel lands",
-      p: "When the parcel lands, the bottle inside stays sealed until first use. Storage calls for room temperature, an upright position and a spot away from direct sunlight; a kitchen cupboard meets all three conditions. The cap should be screwed tight between uses. Because a return is only accepted for sealed and unused product, keeping the bottle unopened preserves every option while the contents settle after the journey from the dispatch point up the hill above Long Beach.",
+      p: "When the parcel lands, the bottle inside stays sealed until first use. Storage calls for room temperature, an upright position and a spot away from direct sunlight; a kitchen cupboard meets all three conditions. The cap should be screwed tight between uses. Because a change-of-mind return is only accepted for unused, resalable product in its original packaging, do not open a bottle you might return.",
     },
     {
       h2: "Paperwork keyed to a batch number",
@@ -34,7 +34,7 @@ export const dist = {
     },
     {
       h2: "The 14-day return routine",
-      p: "Returns follow a fixed routine anywhere in the region, and the hill is no exception. The request must go in within 14 days of the delivery date. The bottle must come back sealed and unused, store credit settles the refund, and return postage falls to the customer. Those four conditions are the whole policy. Credit from a returned order can be applied to any of the eight oils on a later purchase.",
+      p: "Returns follow a fixed routine anywhere in the region, and the hill is no exception. The request must go in within 14 days of the delivery date. The bottle must come back in its original packaging, unused and resalable, store credit settles the refund, and return postage falls to the customer. Damage and defects are handled apart from these points, under a 90-day warranty. Credit from a returned order can be applied to any of the eight oils on a later purchase.",
     },
   ],
   "lakewood-ca": [
@@ -60,7 +60,7 @@ export const dist = {
     },
     {
       h2: "Unboxing and storing an oil delivery",
-      p: "When the box arrives, check the label against the order, then decide where the bottle will live. Room temperature, an upright stance and protection from direct sunlight are the three storage rules, and a shelf inside a closed cupboard satisfies all of them at once. Keep the seal intact until the first use. Sealed and unused bottles remain eligible for the return window, which is worth remembering during the first two weeks. The routine holds for every product on the shelf.",
+      p: "When the box arrives, check the label against the order, then decide where the bottle will live. Room temperature, an upright stance and protection from direct sunlight are the three storage rules, and a shelf inside a closed cupboard satisfies all of them at once. Keep the seal intact until the first use. Unused, resalable bottles in their original packaging remain eligible for the return window, which is worth remembering during the first two weeks. The routine holds for every product on the shelf.",
     },
     {
       h2: "Certificates of Analysis on request",
@@ -68,13 +68,13 @@ export const dist = {
     },
     {
       h2: "When a bottle needs to go back",
-      p: "A return begins inside 14 days of delivery and ends with store credit in the account. Between those two points sit three fixed conditions: the bottle must be sealed, it must be unused, and the return postage is paid by the customer rather than the shop. A Lakewood return follows exactly the same steps as one from any other covered community, with no local variations added at any stage of the process. Every product qualifies under it.",
+      p: "A return begins inside 14 days of delivery and ends with store credit in the account. Between those two points sit three fixed conditions: the bottle must be unused and resalable, it must be in its original packaging, and the return postage is paid by the customer rather than the shop. A Lakewood return follows exactly the same steps as one from any other covered community, with no local variations added at any stage of the process. Every product qualifies under it.",
     },
   ],
   "norwalk-ca": [
     {
       h2: "Norwalk, where the 5 meets the 91",
-      p: "Norwalk lies in Los Angeles County under the primary ZIP code 90650, with additional codes such as 90651 and 90652 covering other parts of the city. Two major routes serve the area: Interstate 5, the Santa Ana Freeway, and State Route 91, which crosses the region on an east-west path. The city sits well north of Long Beach, part of the corridor of communities stretching inland from the coast. The streets between those routes mix residential and commercial uses.",
+      p: "Norwalk lies in Los Angeles County under the primary ZIP code 90650. Two major routes serve the area: Interstate 5, the Santa Ana Freeway, and State Route 91, which crosses the region on an east-west path. The city sits well north of Long Beach, part of the corridor of communities stretching inland from the coast. The streets between those routes mix residential and commercial uses.",
     },
     {
       h2: "The road connection to the coast",
@@ -102,13 +102,13 @@ export const dist = {
     },
     {
       h2: "Store credit explained for returns",
-      p: "The refund route for returned orders runs through store credit rather than a payment reversal. To use it, the request must be made within 14 days of the delivery date, the bottle must return sealed and unused, and the customer covers the return postage. Once the parcel arrives and the conditions are met, the credit lands in the account and can be spent on any of the eight oils whenever the next order goes out. The terms apply to every address equally.",
+      p: "The refund route for returned orders runs through store credit rather than a payment reversal. To use it, the request must be made within 14 days of the delivery date, the bottle must return unused, in its original packaging and resalable, and the customer covers the return postage. Once the parcel arrives and the conditions are met, the credit lands in the account and can be spent on any of the eight oils whenever the next order goes out. The terms apply to every address equally.",
     },
   ],
   "downey-ca": [
     {
       h2: "Downey basics: county, ZIP and freeway",
-      p: "Downey is a Los Angeles County city covered by ZIP codes 90240, 90241 and 90242, with 90239 serving a small corner as well. Interstate 5, the Santa Ana Freeway, runs through the northeastern part of the city on its way between Los Angeles and Orange County. The city sits inland and northeast of Long Beach, across a stretch of the county occupied by Paramount, Bellflower and other neighbors closer to the coast. The distance from the coast is covered by ordinary regional roads.",
+      p: "Downey is a Los Angeles County city covered by ZIP codes 90240, 90241 and 90242. Interstate 5, the Santa Ana Freeway, runs through the northeastern part of the city on its way between Los Angeles and Orange County. The city sits inland and northeast of Long Beach, across a stretch of the county occupied by Paramount, Bellflower and other neighbors closer to the coast. The distance from the coast is covered by ordinary regional roads.",
     },
     {
       h2: "Position on the map relative to the coast",
@@ -132,17 +132,17 @@ export const dist = {
     },
     {
       h2: "From batch number to lab report",
-      p: "The batch number on the label connects one bottle to one production run and one set of measured results. The third-party Certificate of Analysis for that run covers potency — the measured cannabinoids — and then the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it is a matter of quoting the number by email. The report that comes back describes that batch specifically, not the product line in general terms. The exchange costs nothing and repeats freely.",
+      p: "The batch number on the label connects one bottle to one production run and one set of measured results. The third-party Certificate of Analysis for that run covers potency — the measured cannabinoids — and then the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Requesting it is a matter of quoting the number by email. The report that comes back describes that batch specifically, not the product line in general terms. ",
     },
     {
       h2: "Return terms in plain words",
-      p: "Four phrases define a return. First, the request goes in within 14 days of the delivery date. Second, the bottle is sealed and unused when it ships back. Third, the refund is issued as store credit. Fourth, the return postage is paid by the customer. A Downey order follows those terms exactly as a Long Beach or Bellflower order does, and the credit applies to anything on the shelf afterward. Requests go through the same email address in every case.",
+      p: "Four phrases define a return. First, the request goes in within 14 days of the delivery date. Second, the bottle is in its original packaging, unused and resalable when it ships back. Third, the refund is issued as store credit. Fourth, the return postage is paid by the customer. A Downey order follows those terms exactly as a Long Beach or Bellflower order does, and the credit applies to anything on the shelf afterward. Requests go through the same email address in every case.",
     },
   ],
   "seal-beach-ca": [
     {
       h2: "Seal Beach on the Orange County coast",
-      p: "Seal Beach is a coastal city in Orange County, the first community across the county line southeast of Los Angeles. Its single ZIP code, 90740, covers the whole city, from the shoreline neighborhoods to the inland streets near Los Alamitos. Pacific Coast Highway, State Route 1, runs along the edge of town, tying the beach communities together along one of the most recognizable roads in Southern California. The city is compact, and one postal code covers it from end to end.",
+      p: "Seal Beach is a coastal city in Orange County, just across the Los Angeles County line. Its single ZIP code, 90740, covers the whole city, from the shoreline neighborhoods to the inland streets near Los Alamitos. Pacific Coast Highway, State Route 1, runs along the edge of town, tying the beach communities together along one of the most recognizable roads in Southern California. The city is compact, and one postal code covers it from end to end.",
     },
     {
       h2: "From the shoreline to the city next door",
@@ -154,7 +154,7 @@ export const dist = {
     },
     {
       h2: "Ordering options for coastal customers",
-      p: "The full catalog is open to every Seal Beach order: eight oils, each holding 9,000mg. Full spectrum CBD, broad spectrum CBD, CBG and CBN make up the four compounds, and each comes as a 30ml MCT bottle or a 60ml liposomal bottle. Prices span $79.95 to $145.90 across the eight cards, and every figure is printed to the cent. The same selection shows for every address in the delivery area. Every bottle carries the same 9,000mg figure as its match.",
+      p: "The full catalog is open to every Seal Beach order: eight oils, each holding 9,000mg. Full spectrum CBD, broad spectrum CBD, CBG and CBN make up the four compounds, and each comes as a 30ml MCT bottle or a 60ml liposomal bottle. Prices span $79.95 to $145.90 across the eight cards, and every figure is printed to the cent. The same selection shows for every address in the delivery area. ",
     },
     {
       h2: "MCT and liposomal, side by side",
@@ -162,15 +162,15 @@ export const dist = {
     },
     {
       h2: "Care of a delivered bottle",
-      p: "Coastal light is bright, so the storage advice earns its place here: keep the bottle away from direct sunlight, at room temperature, standing upright, and sealed until first use. A cupboard or drawer near the kitchen works in any season. Replace the cap firmly after each opening. The unbroken seal also matters for returns — the 14-day window covers sealed and unused bottles only, and the countdown starts on the delivery date. Those habits suit every season along the coast.",
+      p: "Coastal light is bright, so the storage advice earns its place here: keep the bottle away from direct sunlight, at room temperature, standing upright, and sealed until first use. A cupboard or drawer near the kitchen works in any season. Replace the cap firmly after each opening. The unbroken seal also matters for returns — the 14-day window covers unused, resalable bottles in the original packaging only, and the countdown starts on the delivery date. Those habits suit every season along the coast.",
     },
     {
       h2: "Batch documentation for any order",
-      p: "Every bottle carries a batch number, and every batch number has a third-party Certificate of Analysis behind it. The report lists the measured cannabinoids for the run, then the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Any Seal Beach customer can request it by email — before ordering or after delivery — and the reply attaches the exact document for the batch, not a sample or a summary sheet. Requests are not limited to once per order.",
+      p: "Every bottle carries a batch number, and every batch number has a third-party Certificate of Analysis behind it. The report lists the measured cannabinoids for the run, then the safety screens: heavy metals, mycotoxins, pesticides and residual solvents. Any Seal Beach customer can request it by email and the reply attaches the exact document for the batch, not a sample or a summary sheet. Requests are not limited to once per order.",
     },
     {
       h2: "Closing the loop with a return",
-      p: "A return closes the loop in four steps. The request goes in within 14 days of delivery. The bottle ships back sealed and unused. The customer pays the return postage. The refund arrives as store credit, usable against any product on the shelf. The sequence is the same from the coast to the furthest inland address in the delivery area, and no part of it changes with the season or the product chosen. The policy prints once and applies everywhere.",
+      p: "A return closes the loop in four steps. The request goes in within 14 days of delivery. The bottle ships back unused, resalable and in its original packaging. The customer pays the return postage. The refund arrives as store credit, usable against any product on the shelf. The sequence is the same from the coast to the furthest inland address in the delivery area, and no part of it changes with the season or the product chosen. The policy prints once and applies everywhere.",
     },
   ],
   "los-alamitos-ca": [
@@ -192,25 +192,25 @@ export const dist = {
     },
     {
       h2: "The two-carrier question",
-      p: "Every compound comes down to the same two-carrier decision. The MCT bottle concentrates 9,000mg into 30ml, which yields 300mg per milliliter. The liposomal bottle spreads 9,000mg across 60ml, which yields 150mg per milliliter. One is smaller and denser; the other is larger and lighter per drop of volume. The labels print both numbers, and the price difference between the pair sits alongside them on each product card. The labels carry both numbers on the same panel, which keeps the choice honest and quick.",
+      p: "Every compound comes down to the same two-carrier decision. The MCT bottle concentrates 9,000mg into 30ml, which yields 300mg per milliliter. The liposomal bottle spreads 9,000mg across 60ml, which yields 150mg per milliliter. One is smaller and denser; the other is larger and less concentrated. The labels print both numbers, and the price difference between the pair sits alongside them on each product card. The labels carry both numbers on the same panel, which keeps the choice honest and quick.",
     },
     {
       h2: "Receiving day basics",
-      p: "On the day the parcel reaches Los Alamitos, the bottle inside is still factory-sealed, and it stays that way until first use. Room temperature storage, an upright position and a shaded spot complete the handling routine. The cap goes back on tightly every time. Keeping the seal intact preserves the return option, since the window covers sealed and unused bottles only, and the label batch number remains the reference for any paperwork request. Nothing more is needed for storage.",
+      p: "On the day the parcel reaches Los Alamitos, the bottle inside is still factory-sealed, and it stays that way until first use. Room temperature storage, an upright position and a shaded spot complete the handling routine. The cap goes back on tightly every time. Keeping the seal intact preserves the return option, since the window covers unused and resalable bottles in their original packaging only, and the label batch number remains the reference for any paperwork request. Nothing more is needed for storage.",
     },
     {
       h2: "Asking for a Certificate of Analysis",
-      p: "The Certificate of Analysis for any batch is one email away. Quote the batch number printed on the bottle label — or the product name and batch before ordering — and the reply carries the third-party report for that run. The document shows the measured cannabinoid values and the safety screens covering heavy metals, mycotoxins, pesticides and residual solvents. Residents of Los Alamitos receive the same document, with the same numbers, as any other customer.",
+      p: "The Certificate of Analysis for any batch is one email away. Quote the batch number printed on the bottle label and the reply carries the third-party report for that run. The document shows the measured cannabinoid values and the safety screens covering heavy metals, mycotoxins, pesticides and residual solvents. Residents of Los Alamitos receive the same document, with the same numbers, as any other customer.",
     },
     {
       h2: "Returns handled with store credit",
-      p: "Returns are settled in store credit throughout the delivery area. The request window is 14 days from the delivery date, and the bottle must come back sealed and unused, with the return postage paid by the customer. Once those conditions are met, the credit posts to the account and can be applied to any of the eight oils on a future order from Los Alamitos or anywhere else the delivery area covers. The terms are the same for every product and every format.",
+      p: "Returns are settled in store credit throughout the delivery area. The request window is 14 days from the delivery date, and the bottle must come back unused, in its original packaging and resalable, with the return postage paid by the customer. Once those conditions are met, the credit posts to the account and can be applied to any of the eight oils on a future order from Los Alamitos or anywhere else the delivery area covers. The terms are the same for every product and every format.",
     },
   ],
   "carson-ca": [
     {
       h2: "Carson along the San Diego Freeway",
-      p: "Carson is a Los Angeles County city north of the harbor area, covered by ZIP codes that include 90745, 90746 and 90747. Interstate 405, the San Diego Freeway, runs through the city on its north-south path between the coast and the inland communities. The city sits directly inland from Long Beach, with the boundary between them running through ordinary streets. Of those codes, 90745 is the primary one for the city. The list also includes 90749 and 90810, which serve other pockets.",
+      p: "Carson is a Los Angeles County city north of the harbor area, covered by ZIP codes that include 90745, 90746 and 90747. Interstate 405, the San Diego Freeway, runs through the city on its north-south path between the coast and the inland communities. The city sits directly inland from Long Beach, with the boundary between them running through ordinary streets. Of those codes, 90745 is the primary one for the city. The list also includes 90810, which serves another pocket.",
     },
     {
       h2: "Carson relative to its port city neighbor",
@@ -234,17 +234,17 @@ export const dist = {
     },
     {
       h2: "Every batch has a number",
-      p: "Traceability begins with the batch number on each label. That number ties the bottle to one production run, and the run to a third-party Certificate of Analysis. The report carries the measured cannabinoids for the batch plus the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Any Carson customer can request the document by email with the number in hand, before buying or after the parcel has arrived. The exchange happens by email and carries no fee of any kind.",
+      p: "Traceability begins with the batch number on each label. That number ties the bottle to one production run, and the run to a third-party Certificate of Analysis. The report carries the measured cannabinoids for the batch plus the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Any Carson customer can request the document by email with the number in hand. The exchange happens by email and carries no fee of any kind.",
     },
     {
       h2: "If an order must come back",
-      p: "A return begins with a request inside 14 days of the delivery date and ends with store credit. The bottle ships back sealed and unused, and the return postage is paid by the customer rather than deducted from the refund. Those terms apply to every product on the shelf and every address in the delivery area, Carson included, and the credit once posted can fund any of the eight oils on a later order. The credit then posts to the account.",
+      p: "A return begins with a request inside 14 days of the delivery date and ends with store credit. The bottle ships back in its original packaging, unused and resalable, and the return postage is paid by the customer rather than deducted from the refund. Those terms apply to every product on the shelf and every address in the delivery area, Carson included, and the credit once posted can fund any of the eight oils on a later order. The credit then posts to the account.",
     },
   ],
   "bellflower-ca": [
     {
       h2: "Bellflower under the Artesia Freeway",
-      p: "Bellflower is a Los Angeles County city covered mainly by ZIP code 90706, with 90707 serving part of the area as well. State Route 91, the Artesia Freeway, passes east to west through the southern portion of the city, giving residents a direct route toward the coast in one direction and toward the inland counties in the other. The city sits north of Long Beach, inland from the harbor. The freeway bridges over the surface streets mark the route plainly for anyone driving it.",
+      p: "Bellflower is a Los Angeles County city covered mainly by ZIP code 90706. State Route 91, the Artesia Freeway, passes east to west through the southern portion of the city, giving residents a direct route toward the coast in one direction and toward the inland counties in the other. The city sits north of Long Beach, inland from the harbor. The freeway bridges over the surface streets mark the route plainly for anyone driving it.",
     },
     {
       h2: "The run down to the coast",
@@ -264,15 +264,15 @@ export const dist = {
     },
     {
       h2: "From doorstep to cupboard",
-      p: "After the parcel reaches the doorstep, the bottle belongs in a cupboard rather than on a windowsill. The storage rules are room temperature, an upright position and no direct sunlight, with the seal left intact until first use. The cap goes back on tight after every opening. Keeping the seal unbroken also protects the return option for the first 14 days, since the window covers sealed and unused bottles only. The whole routine takes a few seconds each time.",
+      p: "After the parcel reaches the doorstep, the bottle belongs in a cupboard rather than on a windowsill. The storage rules are room temperature, an upright position and no direct sunlight, with the seal left intact until first use. The cap goes back on tight after every opening. Keeping the seal unbroken also protects the return option for the first 14 days, since the window covers unused, resalable bottles in the original packaging only. The whole routine takes a few seconds each time.",
     },
     {
       h2: "Traceability through batch numbers",
-      p: "The number printed on each label identifies the production batch behind that bottle. Every batch has a third-party Certificate of Analysis on file, listing the measured cannabinoid values and the safety screens — heavy metals, mycotoxins, pesticides and residual solvents. A Bellflower customer emails the batch number and receives the matching report, whether the request comes before the order or months after delivery. The service is free and unlimited. Every batch, old or new, has its report on file.",
+      p: "The number printed on each label identifies the production batch behind that bottle. Every batch has a third-party Certificate of Analysis on file, listing the measured cannabinoid values and the safety screens — heavy metals, mycotoxins, pesticides and residual solvents. A Bellflower customer emails the batch number and receives the matching report. The service is free and unlimited. Every batch, old or new, has its report on file.",
     },
     {
       h2: "A short guide to sending items back",
-      p: "The return policy fits in one sentence with room to spare: request within 14 days of delivery, send the bottle back sealed and unused, pay the return postage, and take the refund as store credit. The credit applies to the whole shelf, so a returned CBD bottle can fund a CBG or CBN order later. Bellflower follows those terms identically to every other city the delivery area covers. Every product on the shelf qualifies under those same terms, in both formats.",
+      p: "The return policy fits in one sentence with room to spare: request within 14 days of delivery, send the bottle back unused, resalable and in its original packaging, pay the return postage, and take the refund as store credit. The credit applies to the whole shelf, so a returned CBD bottle can fund a CBG or CBN order later. Bellflower follows those terms identically to every other city the delivery area covers. Every product on the shelf qualifies under those same terms, in both formats.",
     },
   ],
   "paramount-ca": [
@@ -298,15 +298,15 @@ export const dist = {
     },
     {
       h2: "Unpacking and storage habits",
-      p: "The box reaches Paramount, comes open, and the bottle goes somewhere sensible: upright, at room temperature, out of direct sunlight, sealed until first use. A cupboard shelf meets all conditions at once. Tighten the cap after each use and keep the label intact — the batch number printed there is what any later paperwork request will quote. During the first 14 days the seal is also the return window, kept open by simply not breaking it.",
+      p: "After a Paramount box is opened, put the bottle somewhere sensible: upright, at room temperature, out of direct sunlight, sealed until first use. A cupboard shelf meets all conditions at once. Tighten the cap after each use and keep the label intact — the batch number printed there is what any later paperwork request will quote. During the first 14 days the seal is also the return window, kept open by simply not breaking it.",
     },
     {
       h2: "Lab paperwork without the wait",
-      p: "The third-party Certificate of Analysis for any batch is available on request, and the exchange happens by email. Quote the batch number from the bottle label, and the reply carries the report for that production run: the measured cannabinoids in the potency panel, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. Paramount customers can request reports before ordering or after delivery, as many times as needed. The exchange is by email and carries no charge.",
+      p: "The third-party Certificate of Analysis for any batch is available on request, and the exchange happens by email. Quote the batch number from the bottle label, and the reply carries the report for that production run: the measured cannabinoids in the potency panel, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. Paramount customers can request reports after delivery, as many times as needed. The exchange is by email and carries no charge.",
     },
     {
       h2: "Returns without the friction",
-      p: "The return process has four fixed points and no exceptions by address. The request lands within 14 days of the delivery date. The bottle returns sealed and unused. Return postage is paid by the customer. The refund is issued as store credit, spendable on any of the eight oils. Paramount is covered by those terms exactly as written, the same as every other community in the Long Beach delivery area. The credit posts once the parcel is received back.",
+      p: "The return process has four fixed points and no exceptions by address. The request lands within 14 days of the delivery date. The bottle returns unused, in its original packaging and resalable. Return postage is paid by the customer. The refund is issued as store credit, spendable on any of the eight oils. Paramount is covered by those terms exactly as written, the same as every other community in the Long Beach delivery area. The credit posts once the parcel is received back.",
     },
   ],
   "cypress-ca": [
@@ -332,7 +332,7 @@ export const dist = {
     },
     {
       h2: "Looking after a fresh delivery",
-      p: "A delivery to Cypress ends with the same handling advice given everywhere: keep the bottle sealed until first use, store it upright at room temperature, and keep it away from direct sunlight. A cupboard or a closed drawer handles all three requirements. Screw the cap tight after each opening. The seal also guards the return option during the first 14 days, since only sealed and unused bottles qualify for store credit. The label batch number stays the reference throughout.",
+      p: "A delivery to Cypress ends with the same handling advice given everywhere: keep the bottle sealed until first use, store it upright at room temperature, and keep it away from direct sunlight. A cupboard or a closed drawer handles all three requirements. Screw the cap tight after each opening. The seal also guards the return option during the first 14 days, since only unused, resalable bottles in their original packaging qualify for store credit. The label batch number stays the reference throughout.",
     },
     {
       h2: "COA requests by email",
@@ -340,7 +340,7 @@ export const dist = {
     },
     {
       h2: "The return path, briefly",
-      p: "Returns run through four steps from any address. Request inside 14 days of the delivery date. Ship the bottle back sealed and unused. Pay the return postage from your own pocket. Receive store credit against any product on the shelf. A Cypress order follows that path the same as an order from Long Beach or Los Alamitos, and the credit lands without further conditions attached. The credit covers any of the eight oils in either format.",
+      p: "Returns run through four steps from any address. Request inside 14 days of the delivery date. Ship the bottle back in its original packaging, unused and resalable. Pay the return postage from your own pocket. Receive store credit against any product on the shelf. A Cypress order follows that path the same as an order from Long Beach or Los Alamitos, and the credit lands without further conditions attached. The credit covers any of the eight oils in either format.",
     },
   ],
   "rossmoor-ca": [
@@ -370,11 +370,11 @@ export const dist = {
     },
     {
       h2: "Matching a number to a report",
-      p: "Every bottle label in Rossmoor carries a batch number, and behind every batch number sits a third-party Certificate of Analysis. The report covers the measured cannabinoids for that production run and the safety screens — heavy metals, mycotoxins, pesticides and residual solvents. Email the number and the document comes back, before purchase or after it, as many times as wanted. There is no fee and no waiting period beyond the email exchange. The report matches the number exactly, batch for batch.",
+      p: "Every bottle label in Rossmoor carries a batch number, and behind every batch number sits a third-party Certificate of Analysis. The report covers the measured cannabinoids for that production run and the safety screens — heavy metals, mycotoxins, pesticides and residual solvents. Email the number and the document comes back, as many times as wanted. There is no fee and no waiting period beyond the email exchange. The report matches the number exactly, batch for batch.",
     },
     {
       h2: "Credit for returned bottles",
-      p: "The return terms read the same from every address in the delivery area. The request goes in within 14 days of the delivery date, the bottle must be sealed and unused on its way back, the customer pays the return postage, and the refund is issued as store credit. Rossmoor follows the terms as written, and the credit can be spent on any of the eight oils once it posts. The window, the condition of the bottle and the postage rule never vary.",
+      p: "The return terms read the same from every address in the delivery area. The request goes in within 14 days of the delivery date, the bottle must be unused, resalable and in its original packaging on its way back, the customer pays the return postage, and the refund is issued as store credit. Rossmoor follows the terms as written, and the credit can be spent on any of the eight oils once it posts. The window, the condition of the bottle and the postage rule never vary.",
     },
   ],
   "cerritos-ca": [
@@ -400,7 +400,7 @@ export const dist = {
     },
     {
       h2: "Receiving, then storing",
-      p: "Receiving is straightforward: the box arrives, the label gets checked against the order, and the bottle goes into storage sealed. Room temperature, an upright position and a shaded spot are the conditions, and a kitchen cupboard satisfies them all. The cap goes back on tightly after each use. Keep the label intact — the batch number there is what any Certificate of Analysis request will quote, before or after purchase. The batch number stays on the label as long as the bottle is kept.",
+      p: "Receiving is straightforward: the box arrives, the label gets checked against the order, and the bottle goes into storage sealed. Room temperature, an upright position and a shaded spot are the conditions, and a kitchen cupboard satisfies them all. The cap goes back on tightly after each use. Keep the label intact — the batch number there is what any Certificate of Analysis request will quote. The batch number stays on the label as long as the bottle is kept.",
     },
     {
       h2: "Batch numbers on every label",
@@ -408,7 +408,7 @@ export const dist = {
     },
     {
       h2: "Return windows and credits",
-      p: "Four conditions govern returns from Cerritos, the same four that govern them everywhere. The request must arrive within 14 days of the delivery date. The bottle must be sealed and unused. The return postage is a customer cost. The refund is store credit, valid across the whole catalog. Meet the conditions and the credit posts after the parcel is received, ready to fund any of the eight oils on a later order. Those conditions print once and repeat for every return in the area.",
+      p: "Four conditions govern returns from Cerritos, the same four that govern them everywhere. The request must arrive within 14 days of the delivery date. The bottle must be unused, in its original packaging and resalable. The return postage is a customer cost. The refund is store credit, valid across the whole catalog. Meet the conditions and the credit posts after the parcel is received, ready to fund any of the eight oils on a later order. Those conditions print once and repeat for every return in the area.",
     },
   ],
   "artesia-ca": [
@@ -438,11 +438,11 @@ export const dist = {
     },
     {
       h2: "Reports tied to production runs",
-      p: "Each Certificate of Analysis belongs to a production run, not to a product line in general. The batch number on the bottle label names the run, and quoting it by email brings the matching third-party report: the measured cannabinoids in the potency panel, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. Artesia customers can request the report before ordering or long after delivery, at any time. The request route is email, and the reply carries the document itself.",
+      p: "Each Certificate of Analysis belongs to a production run, not to a product line in general. The batch number on the bottle label names the run, and quoting it by email brings the matching third-party report: the measured cannabinoids in the potency panel, followed by the screens for heavy metals, mycotoxins, pesticides and residual solvents. Artesia customers can request the report long after delivery, at any time. The request route is email, and the reply carries the document itself.",
     },
     {
       h2: "How a return resolves",
-      p: "A return resolves in a fixed way from every covered address. The request is made within 14 days of the delivery date, the bottle travels back sealed and unused, the customer pays the return postage, and the refund posts as store credit. Artesia follows those terms without local additions, and the credit can support any later order from the eight-oil shelf, in whichever format the next purchase needs. The four conditions are fixed, and none of them varies with the address or the product.",
+      p: "A return resolves in a fixed way from every covered address. The request is made within 14 days of the delivery date, the bottle travels back in its original packaging, unused and resalable, the customer pays the return postage, and the refund posts as store credit. Artesia follows those terms without local additions, and the credit can support any later order from the eight-oil shelf, in whichever format the next purchase needs. The four conditions are fixed, and none of them varies with the address or the product.",
     },
   ],
   "hawaiian-gardens-ca": [
@@ -468,15 +468,15 @@ export const dist = {
     },
     {
       h2: "Receiving, opening, storing",
-      p: "The sequence after delivery is worth following in order. Receive the box, check the label against the order, and store the bottle sealed until first use. Room temperature, an upright stance and no direct sunlight are the storage conditions, met by any ordinary cupboard. Tighten the cap after each use. While the seal stays intact, the 14-day return window stays open, since sealed and unused bottles are the only ones eligible. The sequence repeats for every delivery, whatever the product on board.",
+      p: "The sequence after delivery is worth following in order. Receive the box, check the label against the order, and store the bottle sealed until first use. Room temperature, an upright stance and no direct sunlight are the storage conditions, met by any ordinary cupboard. Tighten the cap after each use. While the seal stays intact, the 14-day return window stays open, since unused, resalable bottles in the original packaging are the only ones eligible. The sequence repeats for every delivery, whatever the product on board.",
     },
     {
       h2: "Batch identity and its uses",
-      p: "The batch number on the label is small and easy to overlook, but it carries the identity of the production run behind the bottle. Every run has a third-party Certificate of Analysis, and the report lists the measured cannabinoids plus the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Hawaiian Gardens customers request it by email — quoting the batch number — before buying or after delivery, as often as needed. The number is all the request needs.",
+      p: "The batch number on the label is small and easy to overlook, but it carries the identity of the production run behind the bottle. Every run has a third-party Certificate of Analysis, and the report lists the measured cannabinoids plus the safety screens for heavy metals, mycotoxins, pesticides and residual solvents. Hawaiian Gardens customers request it by email — quoting the batch number — as often as needed. The number is all the request needs.",
     },
     {
       h2: "Returning under standard terms",
-      p: "The return terms are standard across the delivery area, and Hawaiian Gardens is no exception. Requests go in within 14 days of the delivery date. Bottles return sealed and unused. Return postage is paid by the customer. Refunds post as store credit, spendable on any of the eight oils. The sequence is identical to the one followed from Long Beach or Cerritos, with nothing added or removed for the smaller city. Every bottle and every format stands on the same four conditions.",
+      p: "The return terms are standard across the delivery area, and Hawaiian Gardens is no exception. Requests go in within 14 days of the delivery date. Bottles return unused, resalable and in their original packaging. Return postage is paid by the customer. Refunds post as store credit, spendable on any of the eight oils. The sequence is identical to the one followed from Long Beach or Cerritos, with nothing added or removed for the smaller city. Every bottle and every format stands on the same four conditions.",
     },
   ],
   "compton-ca": [
@@ -490,7 +490,7 @@ export const dist = {
     },
     {
       h2: "Carrier routes into 90220",
-      p: "Postage on a Compton order is calculated at checkout from the weight, the dimensions and the delivery address, and the figure appears with the order total before payment. The order normally ships within 2 business days being placed. The tracked transit that follows runs 2 to 7 days, and the tracking link reaches the inbox after the first scan. The route into the city is a standard regional carrier path. The ZIP code is served like any other in the covered area.",
+      p: "Postage on a Compton order is calculated at checkout from the weight, the dimensions and the delivery address, and the figure appears with the order total before payment. The order normally ships within 2 business days of being placed. The tracked transit that follows runs 2 to 7 days, and the tracking link reaches the inbox after the first scan. The route into the city is a standard regional carrier path. The ZIP code is served like any other in the covered area.",
     },
     {
       h2: "Placing an order from Compton",
@@ -505,12 +505,12 @@ export const dist = {
       p: "The delivery day routine is short. Sign for or receive the box, check the label against the order, and put the bottle somewhere it will keep: sealed until first use, upright, at room temperature, away from direct sunlight. A cupboard covers the requirements. Tighten the cap after each opening, and keep the label readable for the batch number. The unbroken seal keeps the return window open for the first 14 days. Storage and documentation both reference the same label.",
     },
     {
-      h2: "Certificates available before ordering",
+      h2: "Certificates available by batch number",
       p: "A Certificate of Analysis can be requested before an order is even placed. Each production batch has a third-party report covering the measured cannabinoids and the safety screens — heavy metals, mycotoxins, pesticides and residual solvents. Compton customers email the product name and batch number, or the number alone from an existing bottle, and the document comes back. Requests are unlimited and free, before or after delivery. The report arrives as the document itself, matched to the batch number quoted.",
     },
     {
       h2: "Returns and credits, end to end",
-      p: "The return route runs end to end the same way from Compton as from any covered city. The request is made within 14 days of delivery. The bottle ships back sealed and unused, with the return postage paid by the customer. The refund is issued as store credit, which then applies to any of the eight oils. Nothing in the policy varies by address, product or season. The credit lands after the parcel comes back, and it applies to the full shelf.",
+      p: "The return route runs end to end the same way from Compton as from any covered city. The request is made within 14 days of delivery. The bottle ships back unused, in its original packaging and resalable, with the return postage paid by the customer. The refund is issued as store credit, which then applies to any of the eight oils. Nothing in the policy varies by address, product or season. The credit lands after the parcel comes back, and it applies to the full shelf.",
     },
   ],
 };

@@ -31,11 +31,11 @@ export const dist = {
     },
     {
       h2: "Batch numbers on Fountain bottles",
-      p: "Every bottle that ships to Fountain carries a batch number on its label, and that number is the key to the laboratory paperwork. The Certificate of Analysis for the batch lists the measured cannabinoid profile plus the screens for heavy metals, pesticides, and residual solvents. Send the product name and the batch number by email and the matching report comes back, before purchase or after delivery — the request process is the same at any point.",
+      p: "Every bottle that ships to Fountain carries a batch number on its label, and that number is the key to the laboratory paperwork. The Certificate of Analysis for the batch lists the measured cannabinoid profile plus the screens for heavy metals, pesticides, and residual solvents. Send the product name and the batch number by email and the matching report comes back — the request process is the same at any point.",
     },
     {
       h2: "Fountain returns in four lines",
-      p: "The return policy is four conditions long. A return request goes in within 14 days of the delivery date. The bottle must still be sealed and unused. Store credit, rather than the original payment method, is how the refund arrives. The customer pays the return postage. Those four lines apply to every category in the catalog and to every address in the delivery area, including Fountain, so the decision rests on the same terms anywhere.",
+      p: "The return policy is four conditions long. A return request goes in within 14 days of the delivery date. The bottle must still be in its original packaging, unused and resalable. Store credit, rather than the original payment method, is how the refund arrives. The customer pays the return postage. Those four lines apply to every category in the catalog and to every address in the delivery area, including Fountain, so the decision rests on the same terms anywhere.",
     },
   ],
   "monument-co": [
@@ -69,7 +69,7 @@ export const dist = {
     },
     {
       h2: "Sending an order back from Monument",
-      p: "Four rules govern a return from Monument, and none of them is local. The request must be made within 14 days of delivery. The product must be sealed and unused when it goes back. The refund lands as store credit, not as a payment reversal. Return postage is paid by the customer. The credit can be spent on any of the eight oils, including the other format of the same category, so a format change is one exchange away.",
+      p: "Four rules govern a return from Monument, and none of them is local. The request must be made within 14 days of delivery. The product must be unused, resalable and in its original packaging when it goes back. The refund lands as store credit, not as a payment reversal. Return postage is paid by the customer. The credit can be spent on any of the eight oils, including the other format of the same category, so a format change is one exchange away.",
     },
   ],
   "woodland-park-co": [
@@ -99,11 +99,11 @@ export const dist = {
     },
     {
       h2: "Lab paperwork for a Woodland Park bottle",
-      p: "The batch number printed on a label ties that bottle to one production run, and the run has its own Certificate of Analysis. Woodland Park customers request the report by sending the product name and batch number; the document that comes back carries the potency panel along with the screens for heavy metals, pesticides, and residual solvents. The same request works before checkout and months after delivery, because the report is keyed to the batch rather than the order.",
+      p: "The batch number printed on a label ties that bottle to one production run, and the run has its own Certificate of Analysis. Woodland Park customers request the report by sending the product name and batch number; the document that comes back carries the potency panel along with the screens for heavy metals, pesticides, and residual solvents. The same request works months after delivery, because the report is keyed to the batch rather than the order.",
     },
     {
       h2: "Woodland Park returns and credit",
-      p: "A Woodland Park return follows the same four conditions as any other. The request goes in within 14 days of the delivery date. The bottle must be sealed and unused when it leaves the house. The refund is paid as store credit, and the return postage is the customer's cost. Store credit issued this way applies to the full catalog, so a return of one format can fund the other, whichever category the original bottle came from.",
+      p: "A Woodland Park return follows the same four conditions as any other. The request goes in within 14 days of the delivery date. The bottle must be unused, in its original packaging and resalable when it leaves the house. The refund is paid as store credit, and the return postage is the customer's cost. Store credit issued this way applies to the full catalog, so a return of one format can fund the other, whichever category the original bottle came from.",
     },
   ],
   "pueblo-co": [
@@ -133,17 +133,17 @@ export const dist = {
     },
     {
       h2: "Batch reports for Pueblo purchases",
-      p: "Every purchase is covered by batch paperwork, and the paperwork is available before or after the sale. The number printed beside the product name on the label identifies the production batch, and quoting it by email returns the Certificate of Analysis for that batch — the potency measurements plus the heavy metals, pesticide, and residual solvent screens. A Pueblo customer can collect a report for each bottle in an order, since the batches are documented individually.",
+      p: "Every purchase is covered by batch paperwork, and the paperwork is sent on request. The number printed beside the product name on the label identifies the production batch, and quoting it by email returns the Certificate of Analysis for that batch — the potency measurements plus the heavy metals, pesticide, and residual solvent screens. A Pueblo customer can collect a report for each bottle in an order, since the batches are documented individually.",
     },
     {
       h2: "Pueblo return rules",
-      p: "Returns run on one policy for the whole delivery area, and Pueblo is inside it. The request window is 14 days from the delivery date, the bottle must be sealed and unused, the refund arrives as store credit, and the customer pays the postage to send it back. Nothing in those four conditions changes with distance from the Springs or with the product category, so the same rules answer a return from any Pueblo ZIP code.",
+      p: "Returns run on one policy for the whole delivery area, and Pueblo is inside it. The request window is 14 days from the delivery date, the bottle must be in its original packaging, unused and resalable, the refund arrives as store credit, and the customer pays the postage to send it back. Nothing in those four conditions changes with distance from the Springs or with the product category, so the same rules answer a return from any Pueblo ZIP code.",
     },
   ],
   "security-widefield-co": [
     {
       h2: "Security-Widefield by the numbers",
-      p: "Security-Widefield is an unincorporated community and census-designated place in El Paso County, just south of Colorado Springs and between that city and Fountain. Several ZIP codes serve the area — 80817, 80906, 80911, 80913 and 80925 among them — because the place grew as a set of neighborhoods rather than one incorporated town. The census-designated status means it is tracked as a unit for population counts while remaining outside any municipal boundary. The same roads connect it to both neighbors.",
+      p: "Security-Widefield is an unincorporated community and census-designated place in El Paso County, just south of Colorado Springs and between that city and Fountain. Several ZIP codes serve the area — 80817, 80911 and 80925 among them — because the place grew as a set of neighborhoods rather than one incorporated town. The census-designated status means it is tracked as a unit for population counts while remaining outside any municipal boundary. The same roads connect it to both neighbors.",
     },
     {
       h2: "South of the city, between two towns",
@@ -171,13 +171,13 @@ export const dist = {
     },
     {
       h2: "The Security-Widefield return window",
-      p: "The return procedure is fixed across the delivery area. A request made within 14 days of the delivery date qualifies, provided the bottle is still sealed and unused. The refund is issued as store credit, and the customer covers the cost of shipping the product back. Security-Widefield addresses follow those conditions exactly as Colorado Springs and Fountain addresses do, and the credit applies to any product on the eight-oil list once it is issued on the next order.",
+      p: "The return procedure is fixed across the delivery area. A request made within 14 days of the delivery date qualifies, provided the bottle is still unused, resalable and in its original packaging. The refund is issued as store credit, and the customer covers the cost of shipping the product back. Security-Widefield addresses follow those conditions exactly as Colorado Springs and Fountain addresses do, and once issued, the credit applies to any product on the eight-oil list.",
     },
   ],
   "canon-city-co": [
     {
       h2: "Canon City in Fremont County",
-      p: "Canon City is a city in Fremont County, southwest of the Colorado Springs area, and its addresses carry ZIP codes led by 81212, with 81215 and 81246 also serving the surrounding delivery points. The Arkansas River flows through the city on its way east across the county, the same watercourse that later passes through Pueblo. US Highway 50 runs through Canon City as a main corridor, tying the town into the regional road network in every direction.",
+      p: "Canon City is a city in Fremont County, southwest of the Colorado Springs area, and its addresses carry ZIP code 81212. The Arkansas River flows through the city on its way east across the county, the same watercourse that later passes through Pueblo. US Highway 50 runs through Canon City as a main corridor, tying the town into the regional road network in every direction.",
     },
     {
       h2: "Routes west to Canon City",
@@ -205,7 +205,7 @@ export const dist = {
     },
     {
       h2: "The Canon City return window",
-      p: "Returns from Canon City run on the standard four conditions. The request must be made within 14 days of the delivery date. The product must be sealed and unused. The refund is issued as store credit, and the customer pays the postage for the trip back. The window and the conditions match those printed for every other address in the delivery area, and the credit can be spent on any oil in the catalog whenever the next order goes in.",
+      p: "Returns from Canon City run on the standard four conditions. The request must be made within 14 days of the delivery date. The product must be unused, in its original packaging and resalable. The refund is issued as store credit, and the customer pays the postage for the trip back. The window and the conditions match those printed for every other address in the delivery area, and the credit can be spent on any oil in the catalog whenever the next order goes in.",
     },
   ],
   "cimarron-hills-co": [
@@ -227,7 +227,7 @@ export const dist = {
     },
     {
       h2: "Carrier strengths: 300 versus 150",
-      p: "The two carriers in the catalog are easy to tell apart by their numbers. The MCT bottle holds 30ml at 300mg per ml, and the liposomal bottle holds 60ml at 150mg per ml. Multiply either pair and the answer is 9,000mg, the cannabinoid total that every bottle in the catalog shares. Cimarron Hills buyers can therefore compare the two cards on price and on volume, without weighing any difference in strength between the formats. The choice is a format choice, nothing more.",
+      p: "The two carriers in the catalog are easy to tell apart by their numbers. The MCT bottle holds 30ml at 300mg per ml, and the liposomal bottle holds 60ml at 150mg per ml. Multiply either pair and the answer is 9,000mg, the cannabinoid total that every bottle in the catalog shares. Cimarron Hills buyers can therefore compare the two cards on price and on volume, keeping in mind that each bottle holds 9,000mg while the MCT oil has 300mg per ml and the liposomal oil 150mg per ml. The choice is a format choice, nothing more.",
     },
     {
       h2: "Where a Cimarron Hills bottle lives",
@@ -235,11 +235,11 @@ export const dist = {
     },
     {
       h2: "Certificates behind Cimarron Hills orders",
-      p: "The laboratory side of an order is handled by request. Every production batch has a Certificate of Analysis, and the report lists the potency panel along with the screens for heavy metals, pesticides, and residual solvents. A Cimarron Hills customer emails the product name and the batch number from the label and receives the report that matches. The request can be made before ordering to compare batches or after delivery to check the exact bottle in hand.",
+      p: "The laboratory side of an order is handled by request. Every production batch has a Certificate of Analysis, and the report lists the potency panel along with the screens for heavy metals, pesticides, and residual solvents. A Cimarron Hills customer emails the product name and the batch number from the label and receives the report that matches. The request takes the batch number from the bottle, so it checks the exact bottle in hand.",
     },
     {
       h2: "Cimarron Hills returns, step by step",
-      p: "A return from Cimarron Hills runs through the same checklist as any other. First, the request must be logged within 14 days of the delivery date. Second, the bottle must be sealed and unused. Third, the refund is issued as store credit rather than a payment reversal. Fourth, the return postage is paid by the customer. Store credit from the return spends on any of the eight oils in the catalog whenever the next order is placed.",
+      p: "A return from Cimarron Hills runs through the same checklist as any other. First, the request must be logged within 14 days of the delivery date. Second, the bottle must be in its original packaging, unused and resalable. Third, the refund is issued as store credit rather than a payment reversal. Fourth, the return postage is paid by the customer. Store credit from the return spends on any of the eight oils in the catalog whenever the next order is placed.",
     },
   ],
   "manitou-springs-co": [
@@ -273,7 +273,7 @@ export const dist = {
     },
     {
       h2: "Returns from Manitou Springs",
-      p: "The return terms are the same at the foot of the mountains as anywhere else in the delivery area. Fourteen days from the delivery date is the window, the bottle must be sealed and unused, the refund lands as store credit, and the customer pays the return postage. A Manitou Springs return can fund any of the eight oils on a later order, including the other carrier format of the same category, at no extra conditions.",
+      p: "The return terms are the same at the foot of the mountains as anywhere else in the delivery area. Fourteen days from the delivery date is the window, the bottle must be unused, resalable and in its original packaging, the refund lands as store credit, and the customer pays the return postage. A Manitou Springs return can fund any of the eight oils on a later order, including the other carrier format of the same category.",
     },
   ],
   "gleneagle-co": [
@@ -307,13 +307,13 @@ export const dist = {
     },
     {
       h2: "Gleneagle returns to the same shelf",
-      p: "A return from Gleneagle follows the published conditions. The request goes in within 14 days of delivery, the bottle is sealed and unused, store credit is the refund form, and the customer pays to ship it back. Because the credit is store credit, the money stays on the same shelf that filled the original order, and it can be applied to any of the eight oils on the next purchase at the ordinary printed price.",
+      p: "A return from Gleneagle follows the published conditions. The request goes in within 14 days of delivery, the bottle is unused, in its original packaging and resalable, store credit is the refund form, and the customer pays to ship it back. Because the credit is store credit, the money stays on the same shelf that filled the original order, and it can be applied to any of the eight oils on the next purchase at the ordinary printed price.",
     },
   ],
   "stratmoor-co": [
     {
       h2: "Stratmoor south of the city line",
-      p: "Stratmoor is a census-designated place in El Paso County sitting just south of the Colorado Springs city limits, with ZIP codes 80906, 80910, 80911 and 80913 serving its addresses. The city of Colorado Springs borders it on the north, east, and west, and the Fort Carson Military Reservation lies along its southern edge. Interstate 25 runs close by, which keeps the community tied to the same north-south corridor as the city around it and to the interstate traffic south of it.",
+      p: "Stratmoor is a census-designated place in El Paso County sitting just south of the Colorado Springs city limits, with ZIP codes 80906 and 80911 serving its addresses. The city of Colorado Springs borders it on the north, east, and west, and the Fort Carson Military Reservation lies along its southern edge. Interstate 25 runs close by, which keeps the community tied to the same north-south corridor as the city around it and to the interstate traffic south of it.",
     },
     {
       h2: "Stratmoor and the interstate corridor",
@@ -321,7 +321,7 @@ export const dist = {
     },
     {
       h2: "Address formats in Stratmoor",
-      p: "Stratmoor addresses appear under several ZIP codes, and the checkout handles all of them the same way: the postage figure is computed from the weight, the dimensions, and the address as entered, so an order to 80910 is priced by the same rules as one to 80911. After checkout, dispatch usually happens within 2 business days and the tracked leg takes 2 to 7 days. The tracking link covers every route the parcel travels from dispatch to the door.",
+      p: "Stratmoor addresses appear under several ZIP codes, and the checkout handles all of them the same way: the postage figure is computed from the weight, the dimensions, and the address as entered, so an order to 80906 is priced by the same rules as one to 80911. After checkout, dispatch usually happens within 2 business days and the tracked leg takes 2 to 7 days. The tracking link covers every route the parcel travels from dispatch to the door.",
     },
     {
       h2: "Eight options for a Stratmoor basket",
@@ -341,7 +341,7 @@ export const dist = {
     },
     {
       h2: "Stratmoor returns and store credit",
-      p: "The return conditions for Stratmoor match the rest of the delivery area. A request within 14 days of the delivery date starts the process; the bottle must be sealed and unused; the refund is issued as store credit; and the customer pays the return postage. Four conditions, no local variations, and the credit applies across the whole catalog once it lands in the account. The credit from a Stratmoor return then spends on any of the eight oils on any later order.",
+      p: "The return conditions for Stratmoor match the rest of the delivery area. A request within 14 days of the delivery date starts the process; the bottle must be in its original packaging, unused and resalable; the refund is issued as store credit; and the customer pays the return postage. Four conditions, no local variations, and the credit applies across the whole catalog once it lands in the account. The credit from a Stratmoor return then spends on any of the eight oils on any later order.",
     },
   ],
   "palmer-lake-co": [
@@ -351,7 +351,7 @@ export const dist = {
     },
     {
       h2: "Palmer Lake via Interstate 25",
-      p: "The route between Palmer Lake and Colorado Springs runs along the Interstate 25 corridor, the same road that carries traffic between the region's towns. The distance north of Monument is small, so a delivery run that reaches Monument typically continues to Palmer Lake on the same leg. For shipping purposes the town sits inside the standard delivery area: usual dispatch within 2 business days, tracked transit of 2 to 7 days, postage from the checkout calculation.",
+      p: "The route between Palmer Lake and Colorado Springs runs along the Interstate 25 corridor, the same road that carries traffic between the region's towns. The distance north of Monument is small, so a delivery run that reaches Monument typically continues to Palmer Lake on the same leg. For shipping purposes the town sits inside the standard delivery area: usual dispatch usually within 2 business days, tracked transit of 2 to 7 days, postage from the checkout calculation.",
     },
     {
       h2: "Delivery details for Palmer Lake",
@@ -375,7 +375,7 @@ export const dist = {
     },
     {
       h2: "Returning from Palmer Lake",
-      p: "Returning a bottle from Palmer Lake takes four steps in the published order. Ask within 14 days of the delivery date. Keep the bottle sealed and unused. Accept the refund as store credit rather than a card reversal. Pay the return postage. Those steps match the policy everywhere in the delivery area, and the credit they produce spends on any of the eight oils in the catalog in either carrier format. The steps are short, and none of them depends on the ZIP code.",
+      p: "Returning a bottle from Palmer Lake takes four steps in the published order. Ask within 14 days of the delivery date. Keep the bottle unused, resalable and in its original packaging. Accept the refund as store credit rather than a card reversal. Pay the return postage. Those steps match the policy everywhere in the delivery area, and the credit they produce spends on any of the eight oils in the catalog in either carrier format. The steps are short, and none of them depends on the ZIP code.",
     },
   ],
   "black-forest-co": [
@@ -409,7 +409,7 @@ export const dist = {
     },
     {
       h2: "Black Forest returns without fuss",
-      p: "A return from Black Forest is governed by the same four conditions as the rest of the delivery area. The request window is 14 days from delivery, the bottle must be sealed and unused, the refund comes through as store credit, with the customer covering return postage. Nothing in the policy singles out any address or category. The store credit produced by a return applies to the whole eight-oil catalog in either carrier format.",
+      p: "A return from Black Forest is governed by the same four conditions as the rest of the delivery area. The request window is 14 days from delivery, the bottle must be unused, in its original packaging and resalable, the refund comes through as store credit, with the customer covering return postage. Nothing in the policy singles out any address or category. The store credit produced by a return applies to the whole eight-oil catalog in either carrier format.",
     },
   ],
   "peyton-co": [
@@ -443,7 +443,7 @@ export const dist = {
     },
     {
       h2: "Peyton returns, plainly stated",
-      p: "Stated plainly, a Peyton return works like this: the request is made within 14 days of delivery, the bottle goes back sealed and unused, the refund is issued as store credit, and the postage for the return is the customer's. Those four points are the whole of it, they apply across the catalog, and they are the same points that govern a return from downtown Colorado Springs or any other part of the delivery area.",
+      p: "Stated plainly, a Peyton return works like this: the request is made within 14 days of delivery, the bottle goes back in its original packaging, unused and resalable, the refund is issued as store credit, and the postage for the return is the customer's. For a damaged or defective bottle there is also a 90-day warranty.",
     },
   ],
   "calhan-co": [
@@ -469,7 +469,7 @@ export const dist = {
     },
     {
       h2: "Calhan cupboards and storage",
-      p: "A cupboard in Calhan does the same job as one anywhere in the delivery area. Every bottle stays sealed until first use and then lives at room temperature, away from direct sunlight, upright with the cap tight. The advice holds for the CBD, CBG, and CBN lines and for both carriers, and it never calls for refrigeration. The batch number on the label stays legible in ordinary storage, ready for a report request before or after the sale.",
+      p: "A cupboard in Calhan does the same job as one anywhere in the delivery area. Every bottle stays sealed until first use and then lives at room temperature, away from direct sunlight, upright with the cap tight. The advice holds for the CBD, CBG, and CBN lines and for both carriers, and it never calls for refrigeration. The batch number on the label stays legible in ordinary storage, ready for a report request.",
     },
     {
       h2: "COA requests from Calhan",
@@ -477,7 +477,7 @@ export const dist = {
     },
     {
       h2: "Calhan return procedure",
-      p: "The return procedure for Calhan is the catalog's standard one. Send the request within 14 days of the delivery date. Keep the bottle sealed and unused for the trip back. Take the refund as store credit rather than a payment reversal, and pay the return postage. Four conditions, applied identically across the delivery area, and the resulting credit spends on any of the eight oils in either carrier format. The procedure has no steps that depend on the distance from the city.",
+      p: "The return procedure for Calhan is the catalog's standard one. Send the request within 14 days of the delivery date. Keep the bottle unused, resalable and in its original packaging for the trip back. Take the refund as store credit rather than a payment reversal, and pay the return postage. Four conditions, applied identically across the delivery area, and the resulting credit spends on any of the eight oils in either carrier format. The procedure has no steps that depend on the distance from the city.",
     },
   ],
   "green-mountain-falls-co": [
@@ -491,7 +491,7 @@ export const dist = {
     },
     {
       h2: "Deliveries up the pass to Green Mountain Falls",
-      p: "A delivery to Green Mountain Falls runs under the standard terms regardless of elevation. Postage is computed at checkout from the parcel weight, the dimensions, and the address; the order usually leaves dispatch within 2 business days; and the tracked leg takes 2 to 7 days. The tracking link is emailed when the parcel ships, so the trip up the pass is visible stage by stage. Both counties' addresses inside 80819 receive the same treatment.",
+      p: "A delivery to Green Mountain Falls runs under the standard terms regardless of elevation. Postage is computed at checkout from the parcel weight, the dimensions, and the address; the order usually leaves dispatch usually within 2 business days; and the tracked leg takes 2 to 7 days. The tracking link is emailed when the parcel ships, so the trip up the pass is visible stage by stage. Both counties' addresses inside 80819 receive the same treatment.",
     },
     {
       h2: "Ordering from Green Mountain Falls",
@@ -511,13 +511,13 @@ export const dist = {
     },
     {
       h2: "Green Mountain Falls returns",
-      p: "A return from Green Mountain Falls runs on the catalog-wide conditions. The request must be made within 14 days of the delivery date, the bottle must be sealed and unused, store credit is the refund form, and the customer pays to ship it back. The four conditions govern every address in the delivery area from the pass to the plains, and the credit they produce applies to all eight oils in either format on the next order.",
+      p: "A return from Green Mountain Falls runs on the catalog-wide conditions. The request must be made within 14 days of the delivery date, the bottle must be unused, in its original packaging and resalable, store credit is the refund form, and the customer pays to ship it back. The four conditions govern every address in the delivery area from the pass to the plains, and the credit they produce applies to all eight oils in either format on the next order.",
     },
   ],
   "florence-co": [
     {
       h2: "Florence on the Arkansas south side",
-      p: "Florence is a city in eastern Fremont County, sitting on the south side of the Arkansas River, with ZIP codes 81226 and 81290 serving its addresses. United States Route 50 passes through the area and connects the city with the rest of the county's road network, including the route toward Canon City. The river forms the northern edge of town geography, and the county extends east from there across open ground. Both ZIP codes sit inside the delivery area.",
+      p: "Florence is a city in eastern Fremont County, sitting on the south side of the Arkansas River, with ZIP code 81226 serving its addresses. United States Route 50 passes through the area and connects the city with the rest of the county's road network, including the route toward Canon City. The river forms the northern edge of town geography, and the county extends east from there across open ground. Both ZIP codes sit inside the delivery area.",
     },
     {
       h2: "Reaching Florence from the Springs",
@@ -525,7 +525,7 @@ export const dist = {
     },
     {
       h2: "How Florence orders ship",
-      p: "Florence orders ship under the standard process. The checkout calculates postage from the weight, the dimensions, and the address, whether the parcel is bound for 81226 or 81290. Handling before dispatch usually takes up to 2 business days, tracked transit adds 2 to 7 days, and the tracking number reaches the buyer when the parcel leaves. The same process, figure for figure, governs orders from Fremont County and from El Paso County alike across the delivery area.",
+      p: "Florence orders ship under the standard process. The checkout calculates postage from the weight, the dimensions, and the address, for any address in the 81226 area. Handling before dispatch usually takes up to 2 business days, tracked transit adds 2 to 7 days, and the tracking number reaches the buyer when the parcel leaves. The same process, figure for figure, governs orders from Fremont County and from El Paso County alike across the delivery area.",
     },
     {
       h2: "The catalog as seen from Florence",
@@ -541,11 +541,11 @@ export const dist = {
     },
     {
       h2: "Batch checks for Florence bottles",
-      p: "Batch checks start with the label and end with a laboratory report. Every Florence bottle carries a batch number; the Certificate of Analysis for that batch lists the cannabinoid potency panel and the screens for heavy metals, pesticides, and residual solvents. The report is available on request, before or after purchase, to anyone who quotes the product name and the batch number. The testing is third-party and the results belong to the batch that was tested, no other.",
+      p: "Batch checks start with the label and end with a laboratory report. Every Florence bottle carries a batch number; the Certificate of Analysis for that batch lists the cannabinoid potency panel and the screens for heavy metals, pesticides, and residual solvents. The report is available on request, to anyone who quotes the product name and the batch number. The testing is third-party and the results belong to the batch that was tested, no other.",
     },
     {
       h2: "Florence returns and refunds",
-      p: "Refunds on Florence returns are store credit, issued when the four conditions are met. The request arrives within 14 days of the delivery date. The bottle is sealed and unused. The customer pays the return postage. The credit then spends on any product in the catalog — either format of any of the four categories — on a later order, at the printed price. The conditions mirror the policy everywhere in the delivery area, from Canon City to Colorado Springs.",
+      p: "Refunds on Florence returns are store credit, issued when the four conditions are met. The request arrives within 14 days of the delivery date. The bottle is in its original packaging, unused and resalable. The customer pays the return postage. The credit then spends on any product in the catalog — either format of any of the four categories — on a later order, at the printed price. The conditions mirror the policy everywhere in the delivery area, from Canon City to Colorado Springs.",
     },
   ],
 };

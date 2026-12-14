@@ -46,7 +46,7 @@ const E = [
   'The FDA has not yet evaluated these statements.',
   'Statements on this page are not evaluated by the FDA.',
   'No evaluation by the Food and Drug Administration (FDA) has been made of these statements.',
-  'The statements here lack evaluation by the FDA.',
+  'The FDA has not reviewed or evaluated the statements here.',
 ];
 // --- FDA intent cores (one per site; pairwise 8-word-shingle-disjoint) --------
 const I = [
@@ -58,11 +58,11 @@ const I = [
   'This product is not intended in any way to diagnose, treat, cure, or prevent disease.',
   'This product carries no intent to diagnose, treat, cure, or prevent any ailment.',
   'This product is not to be used to diagnose, treat, cure, or prevent disease.',
-  'It is not intended for the diagnosis, treatment, curing and prevention of any disease.',
-  'It is not meant for diagnosing, treating, curing, or preventing health conditions.',
-  'The product is not designed for diagnosing, treating, curing, or preventing conditions.',
-  'The product is not to be relied on to diagnose, treat, cure, or prevent illness.',
-  'The product must not be used for diagnosing, treating, curing, or preventing disease.',
+  'These products are not intended to diagnose, treat, cure, or prevent any disease.',
+  'Our products are not meant to diagnose, treat, cure, or prevent any disease.',
+  'The product is not designed to diagnose, treat, cure, or prevent any disease.',
+  'This product is not intended to diagnose, treat, cure, or prevent illness of any kind.',
+  'No product here is intended to diagnose, treat, cure, or prevent any disease.',
   'The product was never intended to diagnose, treat, cure, or prevent illness.',
 ];
 // --- framing sentence cores ----------------------------------------------------
@@ -144,18 +144,18 @@ const SRV = [
 
 // --- ship: postage at checkout, dispatch 2 business days, tracked 2 to 7 days ----
 const SHP = [
-  'Postage is calculated at checkout, orders are dispatched within 2 business days, and tracked delivery takes 2 to 7 days.',
+  'Postage is calculated at checkout, orders are usually dispatched within 2 business days, and tracked delivery takes 2 to 7 days.',
   'Shipping cost is computed at checkout from weight, dimensions and address; dispatch usually happens within two business days, and the tracked leg runs two to seven days.',
   'The postage is worked out at checkout for your exact address, parcels usually leave within 2 business days, and transit is tracked over a 2 to 7 day span.',
   'Checkout shows the postage for the order before payment; dispatch usually occurs within 2 business days and delivery is tracked for 2 to 7 days.',
   'No flat rate applies: postage is set at checkout by weight, dimensions and destination, orders ship within two business days, and tracking covers the 2 to 7 day transit.',
   'The shipping fee is determined at checkout per address, dispatch normally happens inside 2 business days, and the parcel is tracked for two to seven days in transit.',
-  'Postage is figured at checkout from the order details; orders go out within 2 business days and arrive in 2 to 7 days with tracking.',
+  'Postage is figured at checkout from the order details; orders usually go out within 2 business days and arrive in 2 to 7 days with tracking.',
   'At checkout the exact postage is displayed; the order is usually dispatched within two business days, with 2 to 7 days of tracked delivery after that.',
-  'Shipping is priced at checkout by address and order contents, dispatch takes place within 2 business days, and tracked transit lasts 2 to 7 days.',
-  'The postage is quoted at checkout before you pay; parcels are dispatched within 2 business days and then tracked for two to seven days on the way.',
+  'Shipping is priced at checkout by address and order contents, dispatch usually takes place within 2 business days, and tracked transit lasts 2 to 7 days.',
+  'The postage is quoted at checkout before you pay; parcels are usually dispatched within 2 business days and then tracked for two to seven days on the way.',
   'Checkout totals the postage for your address; orders usually ship within two business days, then spend 2 to 7 days in tracked transit.',
-  'Postage is assessed at checkout per parcel, dispatch happens within 2 business days, and the tracked journey runs 2 to 7 days.',
+  'Postage is assessed at checkout per parcel, dispatch usually happens within 2 business days, and the tracked journey runs 2 to 7 days.',
   'The shipping cost is displayed at checkout and is final; orders leave within two business days and take 2 to 7 days tracked to arrive.',
   'At checkout you see the exact postage; dispatch usually happens within 2 business days, followed by 2 to 7 days of tracked delivery.',
 ];
@@ -669,9 +669,10 @@ export const parasOf = (s) => {
   if (Array.isArray(s.ps) && s.ps.length) return s.ps.filter(Boolean);
   const p = (s.p || '').trim();
   if (!p) return [];
-  const PROTECT = /(U\.S\.|Mr\.|Dr\.|St\.|Mt\.|vs\.|e\.g\.|i\.e\.|No\.|Inc\.|Ave\.|Rd\.|Hwy\.)\s/g;
+  const PROTECT = /(U\.S\.|Mr\.|Dr\.|St\.|Mt\.|vs\.|e\.g\.|i\.e\.|No\.|Inc\.|Ave\.|Rd\.|Hwy\.|(?<![\w.])[A-Z]\.)\s/g;
   const tmp = p.replace(PROTECT, (m) => m.replace(/\./g, '\x01'));
-  const sents = tmp.match(/[^.!?]+[.!?]+["')\]]*\s*|[^.!?]+$/g) || [tmp];
+  // Ділимо лише там, де після крапки є пробіл: інакше рвуться $79.95, 7.5mg, 0.3%.
+  const sents = tmp.split(/(?<=[.!?]["')\]]?)\s+/).filter(Boolean);
   const n = sents.length;
   if (n <= 1) return [p];
   const groups = n <= 2 ? n : (n <= 4 ? 2 : 3);

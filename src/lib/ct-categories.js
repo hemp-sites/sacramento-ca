@@ -1,3 +1,4 @@
+import { returnTerms, withTerms } from './ct-terms.js';
 // Hand-written UNIQUE category-page and about-page content per site. Owner: agent fix-uniq-categories.
 // categoryFacts[siteKey][categorySlug] carries the hand-written data
 //   { intro: {h2, p}, shipping: [...], returns: [...] }
@@ -32,7 +33,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The bottle must come back sealed and unused.',
+        'The bottle must come back unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -47,7 +48,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days counted from the delivery date.',
-        'Products must be returned sealed and unused.',
+        'Products must be returned unused, in their original packaging and resalable.',
         'The refund goes out as store credit.',
         'The customer covers the return postage.',
       ]
@@ -62,7 +63,7 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from delivery to request a return.',
-        'The product must be sealed and unused when returned.',
+        'A returned product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -77,7 +78,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of the delivery date.',
-        'Send the product back sealed and unused.',
+        'Send the product back unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return postage falls on the customer.',
       ]
@@ -94,14 +95,14 @@ export const categoryFacts = {
       ],
       [
         'The return window runs 14 days from the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
     ),
     'broad-spectrum-cbd-oil': catEntry(
       'Broad Spectrum CBD Oil in Colorado Springs',
-      'In Colorado Springs the broad spectrum line is the full spectrum pair with one documented change: delta-9 THC refined down to non-detect on the batch COA. Both bottles are 9,000mg — the 30ml MCT at $85.90 and the 60ml liposomal at $135.90 — and everything else in the profile stays comparable to full spectrum. Ask support for the COA of your batch number before or after ordering.',
+      'In Colorado Springs the broad spectrum line is the full spectrum pair with one documented change: delta-9 THC refined down to non-detect on the batch COA. Both bottles are 9,000mg — the 30ml MCT at $85.90 and the 60ml liposomal at $135.90 — and everything else in the profile stays comparable to full spectrum. Ask support for the COA of your batch number.',
       [
         'Shipping cost is worked out at checkout for the exact Colorado Springs address.',
         'Orders are usually dispatched within 2 business days.',
@@ -109,7 +110,7 @@ export const categoryFacts = {
       ],
       [
         'You can return a product within 14 days of delivery.',
-        'It must be sealed and unused.',
+        'It must be unused, resalable and in its original packaging.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -124,7 +125,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are open for 14 days from the delivery date.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be unused, resalable and in its original packaging.',
         'Refunds go out as store credit.',
         'The customer covers return shipping.',
       ]
@@ -139,7 +140,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Product must be returned sealed and unused.',
+        'Product must be returned unused, resalable and in its original packaging.',
         'The refund is issued as store credit.',
         'Return postage is on the customer.',
       ]
@@ -156,7 +157,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -171,7 +172,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be in their original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -186,14 +187,14 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from the delivery date to request a return.',
-        'The product must go back sealed and unused.',
+        'The product must go back in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
     ),
     'cbn-oil': catEntry(
       'CBN Isolate Oil delivered to Fresno',
-      'CBN oil in the Fresno catalog is a purified isolate with a non-detect THC line on every batch report: 9,000mg in the 30ml MCT bottle at $95.90 (300mg per ml, 15mg per drop) or the 60ml liposomal bottle at $145.90 (150mg per ml, 7.5mg per drop). CBN exists only as THC oxidizes, so the isolate format is the clean single-cannabinoid option; the COA is available on request by batch number.',
+      'CBN oil in the Fresno catalog is a purified isolate with a non-detect THC line on every batch report: 9,000mg in the 30ml MCT bottle at $95.90 (300mg per ml, 15mg per drop) or the 60ml liposomal bottle at $145.90 (150mg per ml, 7.5mg per drop). This CBN isolate contains a single cannabinoid; the COA is available on request by batch number.',
       [
         'The shipping cost is calculated at checkout for your Fresno address.',
         'Dispatch usually happens within 2 business days after payment.',
@@ -201,7 +202,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be in its original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -218,7 +219,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from the delivery date.',
-        'Products must be returned sealed and unused.',
+        'Products must be returned unused, in their original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -233,7 +234,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are open within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -248,7 +249,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -263,7 +264,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -280,7 +281,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -295,7 +296,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, resalable and in their original packaging.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -310,7 +311,7 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from the delivery date to request a return.',
-        'The product must go back sealed and unused.',
+        'The product must go back unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -325,7 +326,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be unused, resalable and in its original packaging.',
         'The refund is issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -342,14 +343,14 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from the delivery date.',
-        'Products must be returned sealed and unused.',
+        'Products must be returned in their original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
     ),
     'broad-spectrum-cbd-oil': catEntry(
       'Broad Spectrum CBD Oil in Louisville, THC removed',
-      'Louisville\'s broad spectrum pair costs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC refined to non-detect on the batch COA. Apart from that one documented step, the profile matches full spectrum — CBD, minor cannabinoids and terpenes stay comparable — and the report is available on request by batch number before or after ordering.',
+      'Louisville\'s broad spectrum pair costs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC refined to non-detect on the batch COA. Apart from that one documented step, the profile matches full spectrum — CBD, minor cannabinoids and terpenes stay comparable — and the report is available on request by batch number.',
       [
         'Shipping cost is worked out at checkout for the exact Louisville address.',
         'Dispatch usually happens within 2 business days of payment.',
@@ -357,7 +358,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are open within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be in its original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -372,7 +373,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -387,7 +388,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be in its original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -404,7 +405,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -419,7 +420,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, in their original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -434,7 +435,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -449,7 +450,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -466,14 +467,14 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
     ),
     'broad-spectrum-cbd-oil': catEntry(
       'Broad Spectrum CBD Oil in Raleigh',
-      'In Raleigh the broad spectrum pair runs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC at non-detect on the batch COA. That single refinement step is the documented difference from full spectrum; the rest of the plant profile stays comparable, and the certificate is available on request by batch number before or after purchase.',
+      'In Raleigh the broad spectrum pair runs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC at non-detect on the batch COA. That single refinement step is the documented difference from full spectrum; the rest of the plant profile stays comparable, and the certificate is available on request by batch number.',
       [
         'Shipping cost is computed at checkout for the exact Raleigh address.',
         'Dispatch usually happens within 2 business days of payment.',
@@ -481,7 +482,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, resalable and in their original packaging.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -496,7 +497,7 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from the delivery date to request a return.',
-        'The product must go back sealed and unused.',
+        'The product must go back unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -511,7 +512,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be unused, resalable and in its original packaging.',
         'The refund is issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -528,7 +529,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -543,7 +544,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be in their original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -558,7 +559,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -573,7 +574,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be in its original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -582,7 +583,7 @@ export const categoryFacts = {
   sacto: {
     'full-spectrum-cbd-oil': catEntry(
       'Full Spectrum CBD Oil from Sacto CBD',
-      'Sacto CBD, the second Sacramento shop on this network, lists two full spectrum 9,000mg bottles: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). The extract keeps the native plant profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, documents the measured values.',
+      'Sacto CBD offers two full spectrum 9,000mg bottles: the 30ml MCT oil at $79.95 (300mg per ml, 15mg per drop) and the 60ml liposomal at $129.95 (150mg per ml, 7.5mg per drop). The extract keeps the native plant profile with trace THC under the 0.3% federal limit, and the batch COA, available on request by batch number, documents the measured values.',
       [
         'The postage for a Sacramento address is calculated at checkout from weight, dimensions and address.',
         'Orders are usually dispatched within 2 business days.',
@@ -590,7 +591,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -605,7 +606,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, in their original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -620,7 +621,7 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from the delivery date to request a return.',
-        'The product must go back sealed and unused.',
+        'The product must go back unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -635,7 +636,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -652,7 +653,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -667,7 +668,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, resalable and in their original packaging.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -682,7 +683,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, resalable and in its original packaging.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -697,7 +698,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be unused, resalable and in its original packaging.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -714,14 +715,14 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
     ),
     'broad-spectrum-cbd-oil': catEntry(
       'Broad Spectrum CBD Oil in Tulsa',
-      'In Tulsa the broad spectrum line costs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC at non-detect on the batch COA. Apart from that one refinement step, the plant profile matches full spectrum, and the certificate is available on request by batch number before or after ordering.',
+      'In Tulsa the broad spectrum line costs $85.90 for the 30ml MCT bottle and $135.90 for the 60ml liposomal bottle, both 9,000mg, with delta-9 THC at non-detect on the batch COA. Apart from that one refinement step, the plant profile matches full spectrum, and the certificate is available on request by batch number.',
       [
         'Shipping cost is computed at checkout for the exact Tulsa address.',
         'Dispatch usually happens within 2 business days of payment.',
@@ -729,7 +730,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be in their original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -744,7 +745,7 @@ export const categoryFacts = {
       ],
       [
         'You have 14 days from the delivery date to request a return.',
-        'The product must go back sealed and unused.',
+        'The product must go back in its original packaging, unused and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -759,7 +760,7 @@ export const categoryFacts = {
       ],
       [
         'Returns must start within 14 days of delivery.',
-        'The bottle must be sealed and unused.',
+        'The bottle must be in its original packaging, unused and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is paid by the customer.',
       ]
@@ -776,7 +777,7 @@ export const categoryFacts = {
       ],
       [
         'Returns are accepted within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer pays the return postage.',
       ]
@@ -791,7 +792,7 @@ export const categoryFacts = {
       ],
       [
         'The return window is 14 days from delivery.',
-        'Returned bottles must be sealed and unused.',
+        'Returned bottles must be unused, in their original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return postage is paid by the customer.',
       ]
@@ -806,7 +807,7 @@ export const categoryFacts = {
       ],
       [
         'You can request a return within 14 days of the delivery date.',
-        'The product must be sealed and unused.',
+        'The product must be unused, in its original packaging and resalable.',
         'Refunds are issued as store credit.',
         'The customer covers the return postage.',
       ]
@@ -821,7 +822,7 @@ export const categoryFacts = {
       ],
       [
         'The 14-day return window starts on the delivery date.',
-        'Returned product must be sealed and unused.',
+        'Returned product must be unused, in its original packaging and resalable.',
         'The refund is issued as store credit.',
         'Return shipping is on the customer.',
       ]
@@ -833,7 +834,7 @@ export const categoryFacts = {
 // About pages: per-site unique sections rendered by about.astro.
 // aboutFacts[siteKey] = [ {h2, p}, ... ] — 5 sections per site.
 // ---------------------------------------------------------------------------
-export const aboutFacts = {
+const rawAboutFacts = {
   albuquerque: [
     {
       h2: 'The catalog behind Albuquerque CBD Oil',
@@ -845,11 +846,11 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns from Albuquerque',
-      p: 'If a bottle is not right for you, request a return within 14 days of the delivery date. The product must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. Those four conditions are the complete policy.',
+      p: 'If a bottle is not right for you, request a return within 14 days of the delivery date. The product must be unused, in its original packaging and resalable, the refund is issued as store credit, and the return postage is paid by the customer. Damaged or defective items are covered separately by a 90-day warranty.',
     },
     {
       h2: 'Batch documentation on request',
-      p: 'Each production batch has its own third-party Certificate of Analysis covering HPLC potency plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Email support with the product name and the batch number from the label — before ordering or after delivery — and the report for that exact batch is sent back.',
+      p: 'Each production batch has its own third-party Certificate of Analysis covering HPLC potency plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Email support with the product name and the batch number from the label and the report for that exact batch is sent back.',
     },
     {
       h2: 'Why order from this shop',
@@ -858,7 +859,7 @@ export const aboutFacts = {
   ],
   coloradosprings: [
     {
-      h2: 'What Colorado Springs CBD Oil stocks',
+      h2: 'Our eight oils for Colorado Springs',
       p: 'Eight oils make up the entire catalog, all 9,000mg per bottle: full spectrum and broad spectrum CBD plus CBG and CBN. Half are 30ml MCT bottles at 300mg per ml, half are 60ml liposomal bottles at 150mg per ml, and each product card shows its price to the cent — from $79.95 up to $145.90 across the shelf. Every batch COA is available on request by batch number.',
     },
     {
@@ -867,15 +868,15 @@ export const aboutFacts = {
     },
     {
       h2: 'The return policy, in four rules',
-      p: 'Returns are accepted within 14 days of the delivery date; the product must be sealed and unused; the refund is issued as store credit; and the return postage is paid by the customer. No restocking fee and no address-specific variations.',
+      p: 'Returns are accepted within 14 days of the delivery date; the product must be in its original packaging, unused and resalable; the refund is issued as store credit; and the return postage is paid by the customer. There are no address-specific variations.',
     },
     {
       h2: 'Getting the COA for a batch',
-      p: 'A Certificate of Analysis is issued per production batch by an independent third-party laboratory. Write to support with the batch number printed on your bottle and the report — potency panel plus safety screens — is sent on request, whether you have ordered yet or not.',
+      p: 'A Certificate of Analysis is issued per production batch by an independent third-party laboratory. Write to support with the batch number printed on your bottle and the report — potency panel plus safety screens — is sent on request.',
     },
     {
       h2: 'Why shop here',
-      p: 'One small catalog with full documentation per batch, prices computed and printed per product, and delivery terms that are identical from the first click to the doorstep: postage at checkout, dispatch within 2 business days, tracked transit of 2 to 7 days, and a 14-day return window.',
+      p: 'One small catalog with full documentation per batch, prices computed and printed per product, and delivery terms that are identical from the first click to the doorstep: postage at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days, and a 14-day return window.',
     },
   ],
   fresno: [
@@ -889,7 +890,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Sending a product back from Fresno',
-      p: 'The return window is 14 days counted from the delivery date. The bottle must go back sealed and unused, the refund is issued as store credit, and the customer covers the return postage. The same rules apply to every order in the delivery area.',
+      p: 'The return window is 14 days counted from the delivery date. The bottle must go back unused, resalable and in its original packaging, the refund is issued as store credit, and the customer covers the return postage. The same rules apply to every order in the delivery area.',
     },
     {
       h2: 'Lab reports keyed to the batch',
@@ -897,7 +898,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Fresno CBD Oil',
-      p: 'A fixed, small shelf means every bottle can be documented before listing: eight 9,000mg oils, batch-matched COAs on request, exact prices to the cent, and one set of published shipping and return terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'A fixed, small shelf means every bottle can be documented before listing: eight 9,000mg oils, batch-matched COAs on request, exact prices to the cent, and one set of published shipping and return terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   kansascity: [
@@ -911,15 +912,15 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns from Kansas City',
-      p: 'Request a return within 14 days of the delivery date, with the product sealed and unused. The refund is issued as store credit and the return postage is on the customer — the complete return policy, with no local variations.',
+      p: 'Request a return within 14 days of the delivery date, with the product unused, in its original packaging and resalable. The refund is issued as store credit and the return postage is on the customer, with no local variations.',
     },
     {
       h2: 'COA per batch, on request',
-      p: 'Each production batch gets its own Certificate of Analysis from an independent laboratory, covering potency and the safety screens. Email support with the batch number printed on the bottle — before or after ordering — and the report for that batch is sent to you.',
+      p: 'Each production batch gets its own Certificate of Analysis from an independent laboratory, covering potency and the safety screens. Email support with the batch number printed on the bottle and the report for that batch is sent to you.',
     },
     {
       h2: 'Why order here',
-      p: 'Small catalog, full paperwork: eight documented 9,000mg oils instead of an undocumented wall of SKUs, exact prices printed per product, and fixed logistics terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
+      p: 'Small catalog, full paperwork: eight documented 9,000mg oils instead of an undocumented wall of SKUs, exact prices printed per product, and fixed logistics terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
     },
   ],
   longbeach: [
@@ -933,15 +934,15 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns to Long Beach',
-      p: 'Within 14 days of the delivery date you can return a product; it must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. Those are the only conditions.',
+      p: 'Within 14 days of the delivery date you can return a product; it must be in its original packaging, unused and resalable, the refund is issued as store credit, and the return postage is paid by the customer. Those are the only conditions.',
     },
     {
       h2: 'Batch reports on request',
-      p: 'Every batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel and the safety screens. Send support the batch number from your bottle label and the report for that exact batch is emailed back, before or after purchase.',
+      p: 'Every batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel and the safety screens. Send support the batch number from your bottle label and the report for that exact batch is emailed back.',
     },
     {
       h2: 'Why order from Long Beach CBD Oil',
-      p: 'Eight documented oils, not eighty undocumented ones: every bottle is 9,000mg, every price is printed to the cent, every batch has a COA on request, and every order follows the same published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'Eight documented oils, not eighty undocumented ones: every bottle is 9,000mg, every price is printed to the cent, every batch has a COA on request, and every order follows the same published terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   louisville: [
@@ -955,15 +956,15 @@ export const aboutFacts = {
     },
     {
       h2: 'The 14-day return window in Louisville',
-      p: 'Returns are counted from the delivery date: 14 days, product sealed and unused, refund issued as store credit, return postage paid by the customer. The terms do not differ between Louisville addresses.',
+      p: 'Returns are counted from the delivery date: 14 days, product unused, resalable and in its original packaging, refund issued as store credit, return postage paid by the customer. The terms do not differ between Louisville addresses.',
     },
     {
       h2: 'Certificate of Analysis per batch',
-      p: 'An independent third-party laboratory issues a COA for each production batch — potency plus heavy metals, mycotoxins, pesticides and residual solvents. Write to support with the batch number on the bottle and the report for that batch is sent on request, before you order or after delivery.',
+      p: 'An independent third-party laboratory issues a COA for each production batch — potency plus heavy metals, mycotoxins, pesticides and residual solvents. Write to support with the batch number on the bottle and the report for that batch is sent on request.',
     },
     {
       h2: 'Why order from this shop',
-      p: 'Documentation first: a fixed shelf of eight 9,000mg oils whose batch reports can be requested by batch number, prices printed to the cent on each card, and one set of terms — postage at checkout, dispatch within 2 business days, tracked 2 to 7 days, 14-day returns — for every order in the Louisville area.',
+      p: 'Documentation first: a fixed shelf of eight 9,000mg oils whose batch reports can be requested by batch number, prices printed to the cent on each card, and one set of terms — postage at checkout, dispatch usually within 2 business days, tracked 2 to 7 days, 14-day returns — for every order in the Louisville area.',
     },
   ],
   omaha: [
@@ -977,7 +978,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns from Omaha',
-      p: 'You have 14 days from the delivery date to request a return. The product must be sealed and unused, the refund is issued as store credit, and the return postage is on the customer. The policy is identical for every covered address.',
+      p: 'You have 14 days from the delivery date to request a return. The product must be unused, in its original packaging and resalable, the refund is issued as store credit, and the return postage is on the customer. The policy is identical for every covered address.',
     },
     {
       h2: 'Lab documentation, batch by batch',
@@ -985,7 +986,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Omaha CBD Oil',
-      p: 'A deliberately small, fully documented shelf — eight 9,000mg oils with batch COAs on request — combined with plain published terms: postage calculated at checkout, dispatch within 2 business days, tracked transit of 2 to 7 days, and a 14-day return window with store-credit refunds.',
+      p: 'A deliberately small, fully documented shelf — eight 9,000mg oils with batch COAs on request — combined with plain published terms: postage calculated at checkout, dispatch usually within 2 business days, tracked transit of 2 to 7 days, and a 14-day return window with store-credit refunds.',
     },
   ],
   raleigh: [
@@ -999,15 +1000,15 @@ export const aboutFacts = {
     },
     {
       h2: 'Returning an order in Raleigh',
-      p: 'The return window is 14 days from the delivery date; the product must be sealed and unused; the refund is issued as store credit; and the customer pays the return postage. No local exceptions to these rules.',
+      p: 'The return window is 14 days from the delivery date; the product must be in its original packaging, unused and resalable; the refund is issued as store credit; and the customer pays the return postage. No local exceptions to these rules.',
     },
     {
       h2: 'COA on request by batch number',
-      p: 'Every batch has its own Certificate of Analysis from an independent laboratory — potency measured by HPLC, plus panels for heavy metals, mycotoxins, pesticides and residual solvents. Quote the batch number printed on the bottle to support and the report for that exact batch is sent, before or after ordering.',
+      p: 'Every batch has its own Certificate of Analysis from an independent laboratory — potency measured by HPLC, plus panels for heavy metals, mycotoxins, pesticides and residual solvents. Quote the batch number printed on the bottle to support and the report for that exact batch is sent.',
     },
     {
       h2: 'Why order from Raleigh CBD Oil',
-      p: 'A small shelf kept honest by paperwork: eight 9,000mg oils, batch-keyed lab reports on request, exact prices to the cent, and fixed logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked in transit, 14-day return window with store-credit refund.',
+      p: 'A small shelf kept honest by paperwork: eight 9,000mg oils, batch-keyed lab reports on request, exact prices to the cent, and fixed logistics — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked in transit, 14-day return window with store-credit refund.',
     },
   ],
   sacramento: [
@@ -1021,21 +1022,21 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns in Sacramento',
-      p: 'Within 14 days of the delivery date a product can be returned; it must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. The same four rules apply across the whole delivery area.',
+      p: 'Within 14 days of the delivery date a product can be returned; it must be unused, resalable and in its original packaging, the refund is issued as store credit, and the return postage is paid by the customer. The same four rules apply across the whole delivery area.',
     },
     {
       h2: 'Batch COAs, on request',
-      p: 'Each production batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel and safety screens (heavy metals, mycotoxins, pesticides, residual solvents). Email support with the batch number from the bottle — before or after ordering — and the report for that exact batch is sent.',
+      p: 'Each production batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel and safety screens (heavy metals, mycotoxins, pesticides, residual solvents). Email support with the batch number from the bottle and the report for that exact batch is sent.',
     },
     {
       h2: 'Why order from Sacramento CBD Oil',
-      p: 'Eight documented 9,000mg oils rather than a large undocumented range: batch-matched COAs on request, exact prices to the cent on every card, and one published set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
+      p: 'Eight documented 9,000mg oils rather than a large undocumented range: batch-matched COAs on request, exact prices to the cent on every card, and one published set of terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
     },
   ],
   sacto: [
     {
       h2: 'What Sacto CBD carries',
-      p: 'Sacto CBD keeps the same eight-oil format as a deliberate standard: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml. Prices to the cent are printed per product, and the batch number on every bottle keys its Certificate of Analysis, available on request.',
+      p: 'Sacto CBD carries eight oils: 9,000mg bottles of full spectrum CBD, broad spectrum CBD, CBG and CBN, each in a 30ml MCT bottle at 300mg per ml or a 60ml liposomal bottle at 150mg per ml. Prices to the cent are printed per product, and the batch number on every bottle keys its Certificate of Analysis, available on request.',
     },
     {
       h2: 'Shipping terms at Sacto CBD',
@@ -1043,7 +1044,7 @@ export const aboutFacts = {
     },
     {
       h2: 'The return rules at Sacto CBD',
-      p: 'Returns run on four fixed conditions: 14 days from the delivery date, product sealed and unused, refund issued as store credit, and return postage paid by the customer. They are the same for every order shipped to the Sacramento area.',
+      p: 'Returns run on four fixed conditions: 14 days from the delivery date, product unused, in its original packaging and resalable, refund issued as store credit, and return postage paid by the customer. They are the same for every order shipped to the Sacramento area.',
     },
     {
       h2: 'Batch reports, keyed by number',
@@ -1051,7 +1052,7 @@ export const aboutFacts = {
     },
     {
       h2: 'Why order from Sacto CBD',
-      p: 'The shop runs on verifiable facts rather than a big catalog: eight 9,000mg oils with batch COAs on request, prices to the cent printed on each card, and fixed terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, and a 14-day return window.',
+      p: 'The shop runs on verifiable facts rather than a big catalog: eight 9,000mg oils with batch COAs on request, prices to the cent printed on each card, and fixed terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, and a 14-day return window.',
     },
   ],
   tucson: [
@@ -1065,15 +1066,15 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns from Tucson',
-      p: 'The window is 14 days from the delivery date, the product must be sealed and unused, the refund is issued as store credit, and the return postage is on the customer. The policy is one policy for the whole delivery area.',
+      p: 'The window is 14 days from the delivery date, the product must be in its original packaging, unused and resalable, the refund is issued as store credit, and the return postage is on the customer. The same policy applies throughout our delivery area.',
     },
     {
       h2: 'Lab reports per batch',
-      p: 'Each batch receives a Certificate of Analysis from an independent third-party laboratory covering HPLC potency and the safety screens — heavy metals, mycotoxins, pesticides, residual solvents. Send support the batch number from the label, before ordering or after delivery, and the report for that exact batch is sent back.',
+      p: 'Each batch receives a Certificate of Analysis from an independent third-party laboratory covering HPLC potency and the safety screens — heavy metals, mycotoxins, pesticides, residual solvents. Send support the batch number from the label, and the report for that exact batch is sent back.',
     },
     {
       h2: 'Why order from Tucson CBD Oil',
-      p: 'A compact catalog with complete paperwork: eight 9,000mg oils whose batch reports are on request by batch number, exact prices to the cent, and fixed published terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns.',
+      p: 'A compact catalog with complete paperwork: eight 9,000mg oils whose batch reports are on request by batch number, exact prices to the cent, and fixed published terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, 14-day returns.',
     },
   ],
   tulsa: [
@@ -1087,15 +1088,15 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns from Tulsa',
-      p: 'Request a return within 14 days of the delivery date; the product must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. Those four conditions are the entire policy.',
+      p: 'Request a return within 14 days of the delivery date; the product must be unused, resalable and in its original packaging, the refund is issued as store credit, and the return postage is paid by the customer. The 90-day warranty separately covers items that arrive damaged or prove defective.',
     },
     {
       h2: 'COA by batch number',
-      p: 'Each production batch gets a Certificate of Analysis from a third-party laboratory: potency by HPLC plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Email support with the batch number printed on the bottle and the report for that exact batch is sent on request, before or after purchase.',
+      p: 'Each production batch gets a Certificate of Analysis from a third-party laboratory: potency by HPLC plus screens for heavy metals, mycotoxins, pesticides and residual solvents. Email support with the batch number printed on the bottle and the report for that exact batch is sent on request.',
     },
     {
       h2: 'Why order from Tulsa CBD Oil',
-      p: 'Eight fully documented 9,000mg oils instead of an undocumented long list: batch COAs on request, prices to the cent on every product card, and one set of terms — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
+      p: 'Eight fully documented 9,000mg oils instead of an undocumented long list: batch COAs on request, prices to the cent on every product card, and one set of terms — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked transit, 14-day return window.',
     },
   ],
   virginiabeach: [
@@ -1109,15 +1110,27 @@ export const aboutFacts = {
     },
     {
       h2: 'Returns in Virginia Beach',
-      p: 'Within 14 days of the delivery date you can send a product back; it must be sealed and unused, the refund is issued as store credit, and the return postage is on the customer. No address-specific variations exist.',
+      p: 'Within 14 days of the delivery date you can send a product back; it must be unused, in its original packaging and resalable, the refund is issued as store credit, and the return postage is on the customer. No address-specific variations exist.',
     },
     {
       h2: 'Batch documentation on request',
-      p: 'Every production batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel plus heavy-metal, mycotoxin, pesticide and residual-solvent screens. Quote the batch number on the bottle to support — before or after ordering — and the report for that batch is sent.',
+      p: 'Every production batch is tested by an independent third-party laboratory and receives a Certificate of Analysis with the HPLC potency panel plus heavy-metal, mycotoxin, pesticide and residual-solvent screens. Quote the batch number on the bottle to support and the report for that batch is sent.',
     },
     {
       h2: 'Why order from Virginia Beach CBD Oil',
-      p: 'A small, fully documented shelf: eight 9,000mg oils with batch COAs on request, prices printed to the cent, and one published set of logistics — postage at checkout, dispatch within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
+      p: 'A small, fully documented shelf: eight 9,000mg oils with batch COAs on request, prices printed to the cent, and one published set of logistics — postage at checkout, dispatch usually within 2 business days, 2 to 7 days tracked, 14-day returns with store-credit refunds.',
     },
   ],
 };
+
+for (const [key, cats] of Object.entries(categoryFacts)) {
+  for (const entry of Object.values(cats)) {
+    const list = Array.isArray(entry) ? entry : [];
+    const ret = list.find((s) => s.h2 === 'Return terms for this category');
+    if (ret) ret.list = [...ret.list, returnTerms(key)];
+  }
+}
+
+export const aboutFacts = Object.fromEntries(
+  Object.entries(rawAboutFacts).map(([key, sections]) => [key, withTerms(sections, key)]),
+);

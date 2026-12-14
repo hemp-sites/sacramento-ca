@@ -8,7 +8,7 @@ export const dist = {
   "jeffersontown-ky": [
     {
       h2: "Jeffersontown at a glance: county, ZIPs and roads",
-      p: "Jeffersontown is an independent city inside Jefferson County, Kentucky, in the southeastern metro area. Addresses across the community carry ZIP codes 40220, 40223, 40269, 40291 and 40299. Interstate 64 passes to the north, with Hurstbourne Parkway waiting at Exit 15 and Blankenbaker Parkway at Exit 17. Taylorsville Road, signed KY 155, runs through the commercial districts as a main local route. Hurstbourne Parkway ties the area to the neighboring eastern suburbs of the same county.",
+      p: "Jeffersontown is an independent city inside Jefferson County, Kentucky, in the southeastern metro area. Addresses across the community carry ZIP codes 40220, 40223, 40291 and 40299. Interstate 64 passes to the north, with Hurstbourne Parkway waiting at Exit 15 and Blankenbaker Parkway at Exit 17. Taylorsville Road, signed KY 155, runs through the commercial districts as a main local route. Hurstbourne Parkway ties the area to the neighboring eastern suburbs of the same county.",
     },
     {
       h2: "Routes from Louisville to Jeffersontown",
@@ -16,7 +16,7 @@ export const dist = {
     },
     {
       h2: "Shipping to Jeffersontown addresses",
-      p: "Orders bound for 40220, 40223, 40269, 40291 or 40299 ship on the standard schedule. Checkout states the postage, computed from parcel weight, dimensions and the delivery address, before payment clears. The order normally ships within 2 business days being confirmed. The carrier then logs a tracked transit leg of 2 to 7 days. A tracking link is emailed once the box is actually moving. The carrier reads the street and the code, not the neighborhood name on the label.",
+      p: "Orders bound for 40220, 40223, 40291 or 40299 ship on the standard schedule. Checkout states the postage, computed from parcel weight, dimensions and the delivery address, before payment clears. The order normally ships within 2 business days after confirmation. The carrier then logs a tracked transit leg of 2 to 7 days. A tracking link is emailed once the box is actually moving. The carrier reads the street and the code, not the neighborhood name on the label.",
     },
     {
       h2: "What Jeffersontown customers can order",
@@ -36,21 +36,21 @@ export const dist = {
     },
     {
       h2: "Returns from Jeffersontown",
-      p: "A bottle that needs to go back follows one published procedure from a Jeffersontown address. The window is 14 days, counted from the delivery date the carrier records on its own scan. The product must come back sealed and unused, the same condition it arrived in. The refund lands as store credit rather than as a reversal to the original payment method. Return postage is paid by the customer, which is the last of the four conditions.",
+      p: "A bottle that needs to go back follows one published procedure from a Jeffersontown address. The window is 14 days, counted from the delivery date the carrier records on its own scan. The product must come back unused, resalable and in its original packaging, the same condition it arrived in. The refund lands as store credit rather than as a reversal to the original payment method. Return postage is paid by the customer, which is the last of the four conditions.",
     },
   ],
   "new-albany-in": [
     {
       h2: "Where New Albany sits in Floyd County",
-      p: "New Albany is a city in Floyd County, Indiana, on the north side of the Ohio River. Its addresses use ZIP codes 47150 and 47151 across the city. Interstate 265 runs along the northern edge of town as the regional bypass. The Ohio River forms the southern boundary and puts Louisville directly across the water. The river carries barge traffic past the city, while the interstate carries everything else. A parcel crossing the water toward these codes keeps the same tracking as any regional shipment.",
+      p: "New Albany is a city in Floyd County, Indiana, on the north side of the Ohio River. Its addresses use ZIP code 47150 across the city. Interstate 265 runs along the northern edge of town as the regional bypass. The Ohio River forms the southern boundary and puts Louisville directly across the water. The river carries barge traffic past the city, while the interstate carries everything else. A parcel crossing the water toward these codes keeps the same tracking as any regional shipment.",
     },
     {
       h2: "New Albany across the Ohio River",
-      p: "New Albany sits on the north bank of the Ohio River, facing Louisville across the water. The drive between the two downtowns is short once a bridge is crossed in the middle. Interstate 265 arcs past the city on the Indiana side as the outer bypass. Orders routed north over the river follow the same dispatch habit and the same transit figure. The crossing adds no extra step at checkout, where postage follows parcel weight, dimensions and address.",
+      p: "New Albany sits on the north bank of the Ohio River, facing Louisville across the water. The two downtowns are a short drive apart. Interstate 265 arcs past the city on the Indiana side as the outer bypass. Orders routed north over the river follow the same dispatch habit and the same transit figure. The crossing adds no extra step at checkout, where postage follows parcel weight, dimensions and address.",
     },
     {
       h2: "Orders bound for New Albany",
-      p: "An order addressed to 47150 or 47151 is processed with the same sequence as any Kentucky-side order. Checkout computes the postage from the parcel weight, its dimensions and the delivery address, and the figure appears before payment. Dispatch typically follows the order within 2 business days being received. The tracked transit leg then runs 2 to 7 days into Floyd County. A tracking link by email follows the box across the river and up the local streets.",
+      p: "An order addressed to 47150 is processed with the same sequence as any Kentucky-side order. Checkout computes the postage from the parcel weight, its dimensions and the delivery address, and the figure appears before payment. Orders usually ship within 2 business days. The tracked transit leg then runs 2 to 7 days into Floyd County. A tracking link by email follows the box across the river and up the local streets.",
     },
     {
       h2: "The full catalog for New Albany shoppers",
@@ -66,11 +66,11 @@ export const dist = {
     },
     {
       h2: "New Albany: paperwork on request",
-      p: "Every batch tied to a New Albany order has a Certificate of Analysis on file, matched to the batch number. The report opens with measured cannabinoid values and continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents. Send the product name and batch number by email, and the specific document for that run comes back. The service works before an order is placed and after the parcel is delivered. One number, one report, every time.",
+      p: "Every batch tied to a New Albany order has a Certificate of Analysis on file, matched to the batch number. The report opens with measured cannabinoid values and continues with the screens for heavy metals, mycotoxins, pesticides and residual solvents. Send the product name and batch number by email, and the specific document for that run comes back. The service is still open after the parcel is delivered. One number, one report, every time.",
     },
     {
       h2: "New Albany: the 14-day return window",
-      p: "Returns from Floyd County run on the same published policy as returns from anywhere on the list. A request inside 14 days of the recorded delivery date starts the process off. The bottle must return sealed and unused, in the condition the carrier handed over. The refund arrives as store credit, applied to the account rather than the original payment method. Return postage is on the customer, which completes the fourth condition of the policy.",
+      p: "Returns from Floyd County run on the same published policy as returns from anywhere on the list. A request inside 14 days of the recorded delivery date starts the process off. The bottle must return unused, in its original packaging and resalable, in the condition the carrier handed over. The refund arrives as store credit, applied to the account rather than the original payment method. Return postage is on the customer, which completes the fourth condition of the policy.",
     },
   ],
   "clarksville-in": [
@@ -104,17 +104,17 @@ export const dist = {
     },
     {
       h2: "Clarksville: sending a bottle back",
-      p: "The return path from Clarksville is the published one, with no local amendment. Fourteen days from the recorded delivery date is the window for a request. The bottle travels back sealed and unused, in its original condition. Store credit is the refund form, posted to the account for a future order. Return postage is paid by the customer rather than deducted from the refund. An Indiana return and a Kentucky return follow the identical four conditions, so nothing extra needs confirming locally.",
+      p: "The return path from Clarksville is the published one, with no local amendment. Fourteen days from the recorded delivery date is the window for a request. The bottle travels back in its original packaging, unused and resalable, in its original condition. Store credit is the refund form, posted to the account for a future order. Return postage is paid by the customer rather than deducted from the refund. An Indiana return and a Kentucky return follow the identical four conditions, so nothing extra needs confirming locally.",
     },
   ],
   "shively-ky": [
     {
       h2: "Shively on the map in Jefferson County",
-      p: "Shively is a city in Jefferson County, Kentucky, five miles southwest of downtown Louisville. Its addresses use ZIP codes 40216 and 40256 across the city. The community centers on the junction of US 60 and the Dixie Highway, signed US 31W. The town hall itself stands on Dixie Highway, which is the commercial spine of the area. Local traffic runs along that road past the storefronts daily. Parcels addressed to either code sort through the same Jefferson County carrier facilities.",
+      p: "Shively is a city in Jefferson County, Kentucky, five miles southwest of downtown Louisville. Its addresses use ZIP code 40216 across the city. The community centers on the junction of US 60 and the Dixie Highway, signed US 31W. The town hall itself stands on Dixie Highway, which is the commercial spine of the area. Local traffic runs along that road past the storefronts daily. Parcels addressed to either code sort through the same Jefferson County carrier facilities.",
     },
     {
       h2: "The drive between Louisville and Shively",
-      p: "Five miles of city streets separate downtown Louisville from Shively, with the Dixie Highway as the most direct line. The short hop means a parcel leaving on the usual schedule spends little tracked time on the final leg. The 2 to 7 day carrier window still applies, because every shipment moves on the same terms regardless of distance. The order normally ships within 2 business days being placed. Nothing about the short drive appears as a separate line at checkout.",
+      p: "Five miles of city streets separate downtown Louisville from Shively, with the Dixie Highway as the most direct line. The short hop means a parcel leaving on the usual schedule spends little tracked time on the final leg. The 2 to 7 day carrier window still applies, because every shipment moves on the same terms regardless of distance. The order normally ships within 2 business days of being placed. Nothing about the short drive appears as a separate line at checkout.",
     },
     {
       h2: "Deliveries to Shively",
@@ -134,17 +134,17 @@ export const dist = {
     },
     {
       h2: "Shively: verifying a batch by email",
-      p: "Verification starts with the label and the short string of characters printed there. That batch number identifies the production run, and quoting it by email brings back the matching Certificate of Analysis. The report shows the measured cannabinoid values first, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Shively buyer can ask before ordering or after the parcel arrives, and receives the same matched document either way. The reply is keyed to the run, not to the product name alone.",
+      p: "Verification starts with the label and the short string of characters printed there. That batch number identifies the production run, and quoting it by email brings back the matching Certificate of Analysis. The report shows the measured cannabinoid values first, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. A Shively buyer can ask once the parcel arrives, and receives the document matched to the bottle. The reply is keyed to the run, not to the product name alone.",
     },
     {
       h2: "Shively returns, in four rules",
-      p: "Four conditions govern a return from Shively, and together they are the whole policy. The request falls within 14 days of the recorded delivery date on the carrier scan. The bottle comes back sealed and unused, as it was handed over. The refund is issued as store credit against a future order on the account. The customer pays the return postage, which is the final condition. Those rules print once for the whole delivery area and repeat identically at this address.",
+      p: "Four conditions govern a return from Shively,. The request falls within 14 days of the recorded delivery date on the carrier scan. The bottle comes back unused, resalable and in its original packaging, as it was handed over. The refund is issued as store credit against a future order on the account. The customer pays the return postage, which is the final condition. Those rules print once for the whole delivery area and repeat identically at this address.",
     },
   ],
   "st-matthews-ky": [
     {
       h2: "St. Matthews and its corner of Jefferson County",
-      p: "St. Matthews is a city in Jefferson County, Kentucky, about seven miles east of downtown Louisville. Its addresses carry ZIP code 40207 at the center of the community. The city grew around the crossing of Breckinridge Lane, Shelbyville Road and Westport Road. I-264, the Watterson Expressway, runs along its south and east sides today. That interchange geometry places the city in the northwest quadrant of the I-64 and I-264 junction. The road names double as the local address system for most directions.",
+      p: "St. Matthews is a city in Jefferson County, Kentucky, about seven miles east of downtown Louisville. Its addresses carry ZIP code 40207 at the center of the community. The city grew around the crossing of Breckinridge Lane, Shelbyville Road and Westport Road. I-264, the Watterson Expressway, runs along its south and east sides today.  The road names double as the local address system for most directions.",
     },
     {
       h2: "Getting from downtown Louisville to St. Matthews",
@@ -152,7 +152,7 @@ export const dist = {
     },
     {
       h2: "How orders reach St. Matthews",
-      p: "Every St. Matthews order follows the standard sequence from click to doorstep. The checkout screen shows the postage, computed from the parcel weight, its dimensions and the delivery address, before payment. Dispatch typically follows the order within 2 business days clearing. The carrier then records 2 to 7 days of tracked transit toward 40207. A tracking link in an email reports each scan between the warehouse and the doorstep. The figures printed at checkout are the figures charged after it.",
+      p: "Every St. Matthews order follows the standard sequence from click to doorstep. The checkout screen shows the postage, computed from the parcel weight, its dimensions and the delivery address, before payment. Orders usually ship within 2 business days. The carrier then records 2 to 7 days of tracked transit toward 40207. A tracking link in an email reports each scan between the warehouse and the doorstep. The figures printed at checkout are the figures charged after it.",
     },
     {
       h2: "What St. Matthews shoppers find in stock",
@@ -172,7 +172,7 @@ export const dist = {
     },
     {
       h2: "St. Matthews: refunds as store credit",
-      p: "A return from 40207 runs on the published four-point policy, start to finish. The request lands within 14 days of the delivery date on the carrier record. The bottle returns sealed and unused, in the condition it was handed over. The refund posts as store credit, and the customer covers the return postage. Those conditions are the same at a St. Matthews address as at any other in the area. No local exception exists, so nothing extra needs checking.",
+      p: "A return from 40207 runs on the published four-point policy, start to finish. The request lands within 14 days of the delivery date on the carrier record. The bottle returns unused, in its original packaging and resalable, in the condition it was handed over. The refund posts as store credit, and the customer covers the return postage. Those conditions are the same at a St. Matthews address as at any other in the area. No local exception exists, so nothing extra needs checking.",
     },
   ],
   "mount-washington-ky": [
@@ -198,7 +198,7 @@ export const dist = {
     },
     {
       h2: "Mount Washington: parcel arrival and storage",
-      p: "When a parcel reaches a Mount Washington address, the routine is deliberately storage-friendly. Keep the bottle sealed until first use, then store it at room temperature out of direct sunlight. A cupboard or drawer does the job, with the cap tight between uses. The label stays the printed record of content and batch number for the run. Nothing about a Bullitt County address changes the handling guidance by a word. Ordinary care is the entire requirement, every single time.",
+      p: "When a parcel reaches a Mount Washington address, storage is simple. Keep the bottle sealed until first use, then store it at room temperature out of direct sunlight. A cupboard or drawer does the job, with the cap tight between uses. The label stays the printed record of content and batch number for the run. Nothing about a Bullitt County address changes the handling guidance by a word. Ordinary care is the entire requirement, every single time.",
     },
     {
       h2: "Mount Washington: reports keyed to batches",
@@ -206,7 +206,7 @@ export const dist = {
     },
     {
       h2: "Mount Washington: how a return works",
-      p: "The return procedure from 40047 matches the published policy, word for word. A request made within 14 days of the recorded delivery date opens the process. The bottle goes back sealed and unused, in the condition it arrived in. Store credit is the refund form, and return postage is a customer cost. A Bullitt County return is handled exactly like one from Jefferson County, under the same conditions. The four points print once and repeat locally without amendment.",
+      p: "The return procedure from 40047 matches the published policy, word for word. A request made within 14 days of the recorded delivery date opens the process. The bottle goes back in its original packaging, unused and resalable, in the condition it arrived in. Store credit is the refund form, and return postage is a customer cost. A Bullitt County return is handled exactly like one from Jefferson County, under the same conditions. The four points print once and repeat locally without amendment.",
     },
   ],
   "prospect-ky": [
@@ -236,11 +236,11 @@ export const dist = {
     },
     {
       h2: "Prospect: the batch number on the label",
-      p: "The batch number printed on a Prospect bottle ties it to one production run and one report. Email the product name and that number, and the matching Certificate of Analysis comes back for that run. The document lists the measured cannabinoid values, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. The service runs on request, before or after ordering, and never returns a generic product-line sheet. The number on the label is the reference the reply is keyed to.",
+      p: "The batch number printed on a Prospect bottle ties it to one production run and one report. Email the product name and that number, and the matching Certificate of Analysis comes back for that run. The document lists the measured cannabinoid values, then the screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is sent on request and is never a generic product-line sheet. The number on the label is the reference the reply is keyed to.",
     },
     {
       h2: "Prospect: the return policy in practice",
-      p: "Returns from Prospect follow the four published conditions, start to finish. A request inside 14 days of the recorded delivery date qualifies for the process. The bottle must come back sealed and unused, exactly as it was handed over. The refund posts as store credit, and the return postage is paid by the customer. An address on the Jefferson or Oldham side of the city boundary makes no difference to those conditions. The policy is one policy for the whole area.",
+      p: "Returns from Prospect follow the four published conditions, start to finish. A request inside 14 days of the recorded delivery date qualifies for the process. The bottle must come back unused, resalable and in its original packaging, exactly as it was handed over. The refund posts as store credit, and the return postage is paid by the customer. An address on the Jefferson or Oldham side of the city boundary makes no difference to those conditions. The policy is one policy for the whole area.",
     },
   ],
   "anchorage-ky": [
@@ -274,13 +274,13 @@ export const dist = {
     },
     {
       h2: "Anchorage: unchanged bottles, store credit",
-      p: "A return from Anchorage rests on four printed conditions, all of them published. The request is made within 14 days of the recorded delivery date. The bottle returns sealed and unused, as it arrived. The refund is issued as store credit toward a later order. The customer pays the return postage, which completes the set. The city lines on the map do not alter a word of it, and no local procedure exists to look up.",
+      p: "A return from Anchorage rests on four printed conditions, all of them published. The request is made within 14 days of the recorded delivery date. The bottle returns unused, in its original packaging and resalable, as it arrived. The refund is issued as store credit toward a later order. The customer pays the return postage, which completes the set. The city lines on the map do not alter a word of it, and no local procedure exists to look up.",
     },
   ],
   "middletown-ky": [
     {
       h2: "Middletown basics: county and ZIP",
-      p: "Middletown is a city in Jefferson County, Kentucky, twelve to fifteen miles east of downtown Louisville. Its addresses use ZIP code 40243, with 40253 also covering parts of the surrounding area. Shelbyville Road is the major thoroughfare through the city, carrying traffic and commerce along its length. The road doubles as the main street and the address line for many local businesses. Parcels addressed to either code sort through Jefferson County carrier routes on the eastern side of the metro.",
+      p: "Middletown is a city in Jefferson County, Kentucky, twelve to fifteen miles east of downtown Louisville. Its addresses use ZIP code 40243. Shelbyville Road is the major thoroughfare through the city, carrying traffic and commerce along its length. The road doubles as the main street and the address line for many local businesses. Parcels addressed to either code sort through Jefferson County carrier routes on the eastern side of the metro.",
     },
     {
       h2: "Middletown and the Shelbyville Road corridor",
@@ -296,7 +296,7 @@ export const dist = {
     },
     {
       h2: "Middletown: 30ml MCT or 60ml liposomal",
-      p: "The carrier defines the two formats available in Middletown orders. The MCT bottle measures 30ml at 300mg per ml; the liposomal bottle measures 60ml at 150mg per ml. Both contain 9,000mg total, so a buyer choosing between them reads volume, concentration and price off the two cards. Whichever format is picked, the order ships and tracks like any other. Strength stays out of the decision entirely, since the totals match. The format choice repeats in each of the four categories.",
+      p: "The two formats available in Middletown orders differ by carrier. The MCT bottle measures 30ml at 300mg per ml; the liposomal bottle measures 60ml at 150mg per ml. Both contain 9,000mg total, so a buyer choosing between them reads volume, concentration and price off the two cards. Whichever format is picked, the order ships and tracks like any other. Strength stays out of the decision entirely, since the totals match. The format choice repeats in each of the four categories.",
     },
     {
       h2: "Middletown: storing the delivered oil",
@@ -308,7 +308,7 @@ export const dist = {
     },
     {
       h2: "Middletown: return conditions",
-      p: "Four conditions govern a Middletown return, published once for the area. The request falls inside 14 days of the delivery date on the carrier record. The bottle must be sealed and unused when it travels back. The refund arrives as store credit toward a future order. Return postage is paid by the customer, not deducted from the refund. A Jefferson County address needs no separate reading of those rules. That is the whole of it, locally and everywhere else.",
+      p: "Four conditions govern a Middletown return, published once for the area. The request falls inside 14 days of the delivery date on the carrier record. The bottle must be in its original packaging, unused and resalable when it travels back. The refund arrives as store credit toward a future order. Return postage is paid by the customer, not deducted from the refund. A Jefferson County address needs no separate reading of those rules. The same holds locally and everywhere else.",
     },
   ],
   "fern-creek-ky": [
@@ -338,11 +338,11 @@ export const dist = {
     },
     {
       h2: "Fern Creek: matching a batch to its report",
-      p: "The batch number printed on a Fern Creek bottle matches one production run and one Certificate of Analysis. Request it by email with the product name and the number from the label, and the report for that run is sent. The document leads with measured cannabinoid values and adds the heavy metals, mycotoxins, pesticides and residual solvents screens. The service works before ordering and after delivery, with the same matched result. The reply is keyed to the run on the label.",
+      p: "The batch number printed on a Fern Creek bottle matches one production run and one Certificate of Analysis. Request it by email with the product name and the number from the label, and the report for that run is sent. The document leads with measured cannabinoid values and adds the heavy metals, mycotoxins, pesticides and residual solvents screens. The service stays open after delivery, with the same matched result. The reply is keyed to the run on the label.",
     },
     {
       h2: "Fern Creek: the return procedure",
-      p: "A return from 40291 is one procedure, published in four points. The window opens on the delivery date and closes 14 days later. The bottle goes back sealed and unused, just as it arrived. The refund posts as store credit, not as a card reversal. The customer pays the return postage, which is the last condition. A Fern Creek address is treated under exactly the same ones as every other covered community. Nothing in those four points changes at this doorstep.",
+      p: "A return from 40291 is one procedure, published in four points. The window opens on the delivery date and closes 14 days later. The bottle goes back unused, resalable and in its original packaging, just as it arrived. The refund posts as store credit, not as a card reversal. The customer pays the return postage, which is the last condition. A Fern Creek address follows the same return conditions as every other covered community. Nothing in those four points changes at this doorstep.",
     },
   ],
   "fairdale-ky": [
@@ -376,7 +376,7 @@ export const dist = {
     },
     {
       h2: "Fairdale: returning an order",
-      p: "Returning an order from Fairdale follows the four published conditions. The request is inside 14 days of the recorded delivery date. The bottle is sealed and unused when it goes back. The refund lands as store credit for a future order. Return postage is a customer cost, as it is everywhere in the area. The same four sentences apply here as across the delivery area, with no southern-district variation. No step in the process is handled differently here.",
+      p: "Returning an order from Fairdale follows the four published conditions. The request is inside 14 days of the recorded delivery date. The bottle is unused, in its original packaging and resalable when it goes back. The refund lands as store credit for a future order. Return postage is a customer cost, as it is everywhere in the area. The same four sentences apply here as across the delivery area, with no southern-district variation. No step in the process is handled differently here.",
     },
   ],
   "lyndon-ky": [
@@ -394,7 +394,7 @@ export const dist = {
     },
     {
       h2: "What Lyndon shoppers can put in a cart",
-      p: "Lyndon shoppers can cart any of the eight catalog oils, each at 9,000mg. Four categories hold the shelf: full spectrum CBD, broad spectrum CBD, CBG and CBN, two formats apiece. Prices print from $79.95 to $145.90 across the eight cards, each figure to the cent. Carrier, volume and content are stated on every listing in plain figures. The selection is complete for this ZIP, matching every other covered community. Nothing is withheld from a cart here.",
+      p: "Lyndon shoppers can order any of the eight catalog oils, each at 9,000mg. Four categories hold the shelf: full spectrum CBD, broad spectrum CBD, CBG and CBN, two formats apiece. Prices print from $79.95 to $145.90 across the eight cards, each figure to the cent. Carrier, volume and content are stated on every listing in plain figures. The selection is complete for this ZIP, matching every other covered community. Nothing is withheld from a cart here.",
     },
     {
       h2: "Lyndon: concentration and volume",
@@ -410,7 +410,7 @@ export const dist = {
     },
     {
       h2: "Lyndon: the four return conditions",
-      p: "The return conditions print once and apply in Lyndon exactly as written. A request qualifies inside 14 days of the recorded delivery date. The bottle returns sealed and unused, as it was handed over. The refund is store credit on the account. The customer pays the return postage, which completes the four. No provision exists for handling this ZIP differently from any other. Anyone comparing notes with a shopper in another suburb will find the identical four points.",
+      p: "The return conditions print once and apply in Lyndon exactly as written. A request qualifies inside 14 days of the recorded delivery date. The bottle returns in its original packaging, unused and resalable, as it was handed over. The refund is store credit on the account. The customer pays the return postage, which completes the four. No provision exists for handling this ZIP differently from any other. Anyone comparing notes with a shopper in another suburb will find the identical four points.",
     },
   ],
   "crestwood-ky": [
@@ -444,7 +444,7 @@ export const dist = {
     },
     {
       h2: "Crestwood: what a return requires",
-      p: "A Crestwood return requires four things, printed once for the area. The request must be made within 14 days of the recorded delivery date. Only a sealed, unused bottle qualifies for the trip back. The refund is paid as store credit on the account. The return postage is covered by the customer, as everywhere else. This Oldham County ZIP is served under the same wording as the rest of the map. Read once, they apply here without a footnote.",
+      p: "A Crestwood return requires four things, printed once for the area. The request must be made within 14 days of the recorded delivery date. Only an unused, resalable bottle in its original packaging qualifies for the trip back. The refund is paid as store credit on the account. The return postage is covered by the customer, as everywhere else. This Oldham County ZIP is served under the same wording as the rest of the map. Read once, they apply here without a footnote.",
     },
   ],
   "shepherdsville-ky": [
@@ -478,21 +478,21 @@ export const dist = {
     },
     {
       h2: "Shepherdsville: the standard return path",
-      p: "The standard return path runs from Shepherdsville like from anywhere on the map. The window is 14 days, counted from the delivery date the carrier records. The bottle returns sealed and unused, in the condition it arrived. Store credit is the refund form, posted for a future order. Return postage is a customer cost, as published. The Bullitt County seat is served by exactly those four conditions. Four conditions, one paragraph, and the same reply at every address on the list.",
+      p: "The standard return path runs from Shepherdsville like from anywhere on the map. The window is 14 days, counted from the delivery date the carrier records. The bottle returns unused, in its original packaging and resalable, in the condition it arrived. Store credit is the refund form, posted for a future order. Return postage is a customer cost, as published. The Bullitt County seat is served by exactly those four conditions. ",
     },
   ],
   "jeffersonville-in": [
     {
       h2: "Jeffersonville, Indiana geography",
-      p: "Jeffersonville is a city in Clark County, Indiana, using ZIP codes 47130 and 47131. The Big Four Bridge, a former railroad crossing rebuilt as a pedestrian and bicycle path, connects the city with Louisville across the Ohio River. Interstate 65 also serves the area, carrying vehicle and freight traffic past the east side. The two states meet across the water at the downtown edge. A parcel addressed to either code moves across the river like any metro shipment.",
+      p: "Jeffersonville is a city in Clark County, Indiana, using ZIP code 47130. The Big Four Bridge, a former railroad crossing rebuilt as a pedestrian and bicycle path, connects the city with Louisville across the Ohio River. Interstate 65 also serves the area, carrying vehicle and freight traffic past the east side. The two states meet across the water at the downtown edge. A parcel addressed to either code moves across the river like any metro shipment.",
     },
     {
       h2: "Jeffersonville across the Big Four Bridge",
-      p: "Jeffersonville faces Louisville across the Ohio River, joined by the Big Four Bridge for pedestrians and cyclists. The highway bridges carry everything else across the water, minutes apart from each other. Orders run on the standard schedule across it: dispatch usually within 2 business days, tracked transit 2 to 7 days. Postage is set at checkout from parcel weight, dimensions and address, not by the river. The crossing never appears as a separate step or fee. The terms on both banks are the same terms.",
+      p: "Jeffersonville faces Louisville across the Ohio River, joined by the Big Four Bridge for pedestrians and cyclists. Cars and trucks cross on the highway bridges. Orders run on the standard schedule across it: dispatch usually within 2 business days, tracked transit 2 to 7 days. Postage is set at checkout from parcel weight, dimensions and address, not by the river. The crossing never appears as a separate step or fee. The terms on both banks are the same terms.",
     },
     {
       h2: "Deliveries across the river in Jeffersonville",
-      p: "A delivery to 47130 or 47131 follows the published sequence, river or no river. Checkout computes the postage from weight, dimensions and delivery address, and shows it before payment clears. The warehouse usually ships within 2 business days. The tracked transit leg then runs 2 to 7 days, ending at a Jeffersonville doorstep with the delivery scan logged. The tracking link is emailed at shipment for the whole run. Each scan between the banks appears under it.",
+      p: "A delivery to 47130 follows the published sequence, river or no river. Checkout computes the postage from weight, dimensions and delivery address, and shows it before payment clears. The warehouse usually ships within 2 business days. The tracked transit leg then runs 2 to 7 days, ending at a Jeffersonville doorstep with the delivery scan logged. The tracking link is emailed at shipment for the whole run. Each scan between the banks appears under it.",
     },
     {
       h2: "What Jeffersonville buyers can order",
@@ -508,11 +508,11 @@ export const dist = {
     },
     {
       h2: "Jeffersonville: the COA process",
-      p: "The Certificate of Analysis process is the same on both riverbanks. The batch number on the label is the reference; quoting it with the product name by email brings the report for that run. It lists the measured cannabinoid values and the heavy metals, mycotoxins, pesticides and residual solvents screens. A Jeffersonville request is answered before ordering or after delivery, matched to the exact batch. The reply is keyed to the number, never to the product line alone.",
+      p: "The Certificate of Analysis process is the same on both riverbanks. The batch number on the label is the reference; quoting it with the product name by email brings the report for that run. It lists the measured cannabinoid values and the heavy metals, mycotoxins, pesticides and residual solvents screens. A Jeffersonville request is answered with the report matched to the exact batch. The reply is keyed to the number, never to the product line alone.",
     },
     {
       h2: "Jeffersonville: returns across the river",
-      p: "Returns from Jeffersonville use the published procedure, river notwithstanding. The window spans the 14 days after the recorded delivery date. The bottle goes back sealed and unused, as it arrived. Store credit is the refund, and the customer pays the return postage. An Indiana return is not handled differently from a Kentucky one at any step. The four conditions are the complete answer locally. Fourteen days, sealed and unused, store credit, customer postage: the full set.",
+      p: "Returns from Jeffersonville use the published procedure, river notwithstanding. The window spans the 14 days after the recorded delivery date. The bottle goes back in its original packaging, unused and resalable, as it arrived. Store credit is the refund, and the customer pays the return postage. An Indiana return is not handled differently from a Kentucky one at any step. The four conditions are the complete answer locally. Fourteen days, in its original packaging, unused and resalable, store credit, customer postage: the full set.",
     },
   ],
   "sellersburg-in": [
@@ -546,13 +546,13 @@ export const dist = {
     },
     {
       h2: "Sellersburg: going back within two weeks",
-      p: "Going back within two weeks is the rule for a Sellersburg return, as everywhere. Fourteen days from the recorded delivery date is the window, and the bottle must be sealed and unused. The refund posts as store credit toward a later order. Return postage is paid by the customer, which completes the four conditions. The wording is published once and repeats for this ZIP without change. There is nothing local to confirm first. Any buyer here can check the wording before ordering.",
+      p: "A Sellersburg return must be requested within 14 days of receipt, as everywhere. Fourteen days from the recorded delivery date is the window, and the bottle must be unused, resalable and in its original packaging. The refund posts as store credit toward a later order. Return postage is paid by the customer, which completes the four conditions. The wording is published once and repeats for this ZIP without change. There is nothing local to confirm first. Any buyer here can check the wording before ordering.",
     },
   ],
   "la-grange-ky": [
     {
       h2: "La Grange, seat of Oldham County",
-      p: "La Grange is the county seat of Oldham County, Kentucky, using ZIP codes 40031 and 40032. The city sits near Interstate 71, the highway linking the county with Louisville to the southwest and points northeast. US Route 42 also passes through the area as the local through-road. The two codes cover the town and its immediate surroundings. Parcels addressed to either sort through Oldham County, at the outer edge of the delivery area. The county seat status shows in its road and mail connections.",
+      p: "La Grange is the county seat of Oldham County, Kentucky, using ZIP code 40031. The city sits near Interstate 71, the highway linking the county with Louisville to the southwest and points northeast. US Route 42 also passes through the area as the local through-road. The two codes cover the town and its immediate surroundings. Parcels addressed to either sort through Oldham County, at the outer edge of the delivery area. The county seat status shows in its road and mail connections.",
     },
     {
       h2: "La Grange up Interstate 71",
@@ -560,7 +560,7 @@ export const dist = {
     },
     {
       h2: "Parcels to La Grange",
-      p: "Parcels to 40031 and 40032 move like all others in the delivery area. Checkout shows the postage, calculated from parcel weight, dimensions and the delivery address, before payment. The parcel normally ships inside 2 business days of checkout. The carrier then records 2 to 7 days of tracked transit up the corridor. The emailed tracking link reports the run from origin to doorstep. The distance changes nothing in the sequence. The two codes are served identically through the same corridor.",
+      p: "Parcels to 40031 move like all others in the delivery area. Checkout shows the postage, calculated from parcel weight, dimensions and the delivery address, before payment. The parcel normally ships inside 2 business days of checkout. The carrier then records 2 to 7 days of tracked transit up the corridor. The emailed tracking link reports the run from origin to doorstep. The distance changes nothing in the sequence. The two codes are served identically through the same corridor.",
     },
     {
       h2: "The La Grange order sheet",
@@ -576,11 +576,11 @@ export const dist = {
     },
     {
       h2: "La Grange: documentation per batch",
-      p: "Documentation runs per batch, not per product line. Each La Grange bottle carries a batch number, and that number pulls its own Certificate of Analysis: the measured cannabinoid values plus the heavy metals, mycotoxins, pesticides and residual solvents screens. The request is an email with the product name and the label number. It is answered before an order or after the delivery, identically. One number brings back one report, matched exactly. No public link is involved; the report travels by reply.",
+      p: "Documentation runs per batch, not per product line. Each La Grange bottle carries a batch number, and that number identifies its own Certificate of Analysis: the measured cannabinoid values plus the heavy metals, mycotoxins, pesticides and residual solvents screens. The request is an email with the product name and the label number. It is answered before an order or after the delivery, identically. One number brings back one report, matched exactly. No public link is involved; the report travels by reply.",
     },
     {
       h2: "La Grange: one return policy everywhere",
-      p: "One return policy applies everywhere, La Grange included. The window is 14 days from the recorded delivery date. A sealed, unused bottle is what travels back to the warehouse. The refund is store credit, and the return postage is the customer's. An Oldham County return is processed under the same four conditions as a Jefferson County one, so nothing local needs confirming first. The policy reads the same at every doorstep. The same four points close every local question about returns.",
+      p: "One return policy applies everywhere, La Grange included. The window is 14 days from the recorded delivery date. An unused, resalable bottle in the original packaging is what travels back to the warehouse. The refund is store credit, and the return postage is the customer's. An Oldham County return is processed under the same four conditions as a Jefferson County one, so nothing local needs confirming first. The policy reads the same at every doorstep. The same four points close every local question about returns.",
     },
   ],
 };

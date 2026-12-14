@@ -32,11 +32,11 @@ export const home = [
   },
   {
     h2: "Handling a bottle once it arrives",
-    p: "The label carries the facts worth keeping: the compound, the total content, the volume, the concentration per ml and the batch number. Store the bottle with the cap closed, at room temperature and away from direct sunlight, a practical point in an Arizona climate. Keep it sealed until you have decided to keep it, because the return policy requires unused, sealed product. The batch number stays readable as long as the label stays on the bottle.",
+    p: "The label carries the facts worth keeping: the compound, the total content, the volume, the concentration per ml and the batch number. Store the bottle with the cap closed, at room temperature and away from direct sunlight, a practical point in an Arizona climate. If you may return the bottle, do not open it. The batch number stays readable as long as the label stays on the bottle.",
   },
   {
     h2: "How store credit works after a return",
-    p: "The 14-day return clock starts on the delivery date, and only sealed, unused bottles qualify. When the bottle comes back under those conditions, store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. The credit then applies to any product in the eight-bottle catalog, in either carrier, for a future order from Tucson or any nearby address on the delivery list. The same three conditions apply everywhere in the delivery area.",
+    p: "The 14-day return clock starts on the delivery date, and only unused, resalable bottles in their original packaging qualify. When the bottle comes back under those conditions, store credit, rather than the original payment method, is how the refund arrives. Return postage is paid by the customer. The credit then applies to any product in the eight-bottle catalog, in either carrier, for a future order from Tucson or any nearby address on the delivery list. The same three conditions apply everywhere in the delivery area.",
   },
   {
     h2: "Full spectrum and broad spectrum, drawn apart",
@@ -80,7 +80,7 @@ export const cat = {
     },
     {
       h2: "Where the trace THC sits",
-      p: "Under the 2018 Farm Bill, hemp is defined as cannabis with no more than 0.3% delta-9 THC. Full spectrum keeps the plant profile intact, so a measured trace of THC remains in the extract, inside that federal boundary. The batch Certificate of Analysis prints the measured value, so the figure is checkable rather than assumed. Anyone ordering to Tucson can read the number before paying. Ask support for the report by batch number.",
+      p: "Under the 2018 Farm Bill, hemp is defined as cannabis with no more than 0.3% delta-9 THC. Full spectrum keeps the plant profile intact, so a measured trace of THC remains in the extract, inside that federal boundary. The batch Certificate of Analysis prints the measured value, so the figure is checkable rather than assumed. Anyone ordering to Tucson can request the report that carries the number. Ask support for the report by batch number.",
     },
     {
       h2: "What the two full spectrum cards cost",
@@ -92,7 +92,7 @@ export const cat = {
     },
     {
       h2: "Returns for full spectrum bottles",
-      p: "If a full spectrum bottle needs to go back, the window is 14 days counted from the delivery date. The bottle must be sealed and unused, the refund comes through as store credit, with the customer covering return postage. Those are the complete conditions for this category, and they match the terms printed for the rest of the catalog, whether the order went to Tucson or beyond. The credit works toward any of the eight oils.",
+      p: "If a full spectrum bottle needs to go back, the window is 14 days counted from the delivery date. The bottle must be in its original packaging, unused and resalable, the refund comes through as store credit, with the customer covering return postage. Items that are damaged or defective fall under the 90-day warranty. The credit works toward any of the eight oils.",
     },
     {
       h2: "Storing the bottle you keep",
@@ -106,7 +106,7 @@ export const cat = {
     },
     {
       h2: "Non-detect, on the report",
-      p: "The phrase to look for on a broad spectrum Certificate of Analysis is non-detect: the HPLC potency panel does not report THC above the lab's detection limit for that batch. The rest of the profile stays on the panel as measured values. Request the report by quoting the batch number printed on the bottle, before ordering or after, and the document describes the exact batch. Heavy metals, mycotoxins, pesticides and residual solvents are screened on the same report.",
+      p: "The phrase to look for on a broad spectrum Certificate of Analysis is non-detect: the HPLC potency panel does not report THC above the lab's detection limit for that batch. The rest of the profile stays on the panel as measured values. Request the report by quoting the batch number printed on the bottle, and the document describes the exact batch. Heavy metals, mycotoxins, pesticides and residual solvents are screened on the same report.",
     },
     {
       h2: "Weighing the two formats",
@@ -114,7 +114,7 @@ export const cat = {
     },
     {
       h2: "What broad spectrum costs here",
-      p: "The category spans $85.90 to $135.90 between its two cards. Reading the range as arithmetic: the MCT bottle works out to a per-milliliter figure of its price divided by 30, the liposomal bottle of its price divided by 60. Postage sits outside both numbers, because checkout computes it from the parcel's weight, dimensions and the delivery address, including every address in the Tucson delivery area. Postage to Marana and Vail addresses is computed the same way.",
+      p: "The category spans $85.90 to $135.90 between its two cards. Per milliliter, the MCT bottle price is divided by 30 and the liposomal bottle price by 60. Postage sits outside both numbers, because checkout computes it from the parcel's weight, dimensions and the delivery address, including every address in the Tucson delivery area. Postage to Marana and Vail addresses is computed the same way.",
     },
     {
       h2: "Getting broad spectrum delivered in Tucson",
@@ -122,15 +122,15 @@ export const cat = {
     },
     {
       h2: "Sending a broad spectrum bottle back",
-      p: "Returns in this category follow the catalog-wide rules. The window lasts 14 days from the delivery date. A qualifying bottle is sealed and unused. The refund is issued as store credit, and return postage is on the customer. A Tucson customer returning a broad spectrum bottle therefore receives credit usable toward any of the eight oils, including either format of this category or any of the other three categories. No restocking fee applies.",
+      p: "Returns in this category follow the catalog-wide rules. The window lasts 14 days from the delivery date. A qualifying bottle is in its original packaging, unused and resalable. The refund is issued as store credit, and return postage is on the customer. A Tucson customer returning a broad spectrum bottle therefore receives credit usable toward any of the eight oils, including either format of this category or any of the other three categories.",
     },
     {
       h2: "The label on a broad spectrum bottle",
       p: "Each bottle in this category prints its facts directly: 9,000mg total, the volume, the concentration per ml, the carrier type and the batch number. That last item matters most over time, because the Certificate of Analysis for the exact production run is filed under it. Storage is the same for both formats: cap closed, room temperature, away from direct sunlight, which suits a Tucson cupboard as well as any shelf.",
     },
     {
-      h2: "What stays in the extract",
-      p: "Broad spectrum keeps the parts of the hemp profile other than THC: CBD, the minor cannabinoids and the terpenes all appear as measured values on the batch report. The removal step is what separates this category from the full spectrum row of the catalog, and the Certificate of Analysis documents the difference line by line. Request the report by batch number, and the comparison can be made on paper before any money changes hands.",
+      h2: "What broad spectrum keeps",
+      p: "Broad spectrum keeps the parts of the hemp profile other than THC: CBD, the minor cannabinoids and the terpenes all appear as measured values on the batch report. Unlike full spectrum oil, this category has its THC removed to non-detect, and the Certificate of Analysis documents the difference line by line. Request the report by batch number, and the comparison can be made on paper before any money changes hands.",
     },
   ],
   "cbg-oil": [
@@ -148,7 +148,7 @@ export const cat = {
     },
     {
       h2: "Requesting the report for a CBG batch",
-      p: "The batch number printed on every CBG bottle is the reference support needs. Send that number in a message and the Certificate of Analysis for the exact production run comes back, whether the request arrives before an order or long after delivery. The report and the bottle share the number, so there is no ambiguity about which document describes which liquid. The service is available to every customer in the Tucson delivery area.",
+      p: "The batch number printed on every CBG bottle is the reference support needs. Send that number in a message and the Certificate of Analysis for the exact production run comes back. The report and the bottle share the number, so there is no ambiguity about which document describes which liquid. The service is available to every customer in the Tucson delivery area.",
     },
     {
       h2: "Prices across the CBG row",
@@ -160,11 +160,11 @@ export const cat = {
     },
     {
       h2: "Bringing a CBG bottle back",
-      p: "The returns policy treats a CBG bottle like any other product in the catalog. Fourteen days from the delivery date is the window, the bottle must still be sealed and unused, and the refund arrives as store credit. Return postage is the customer's cost. Store credit from a returned CBG bottle can be spent on any of the eight oils in the catalog, in either of the two carriers. No exceptions apply to this category.",
+      p: "The returns policy treats a CBG bottle like any other product in the catalog. Fourteen days from the delivery date is the window, the bottle must still be unused, in its original packaging and resalable, and the refund arrives as store credit. Return postage is the customer's cost. Store credit from a returned CBG bottle can be spent on any of the eight oils in the catalog, in either of the two carriers. No exceptions apply to this category.",
     },
     {
       h2: "Handling and storing a CBG oil",
-      p: "A CBG bottle keeps best with the cap closed and the contents at room temperature, away from direct sunlight. The label records the total of 9,000mg, the concentration per ml and the batch number, and those printed facts are the ones that matter when checking paperwork later. Whether the bottle is MCT-based or liposomal, the storage guidance is the same for both formats in this category. An ordinary cupboard in a Tucson home does the job.",
+      p: "A CBG bottle keeps best with the cap closed and the contents at room temperature, away from direct sunlight. The label records the total of 9,000mg, the concentration per ml and the batch number, and those printed facts are the ones that matter when checking paperwork later. Whether the bottle is MCT-based or liposomal, follow the storage instructions on each bottle label. An ordinary cupboard in a Tucson home does the job.",
     },
   ],
   "cbn-oil": [
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "Isolate, spelled out on paper",
-      p: "An isolate is a single purified compound, and the paperwork shows it: the HPLC potency panel on a CBN Certificate of Analysis reports cannabinol as the measured cannabinoid, with THC at non-detect for the batch. The same report carries the screens for heavy metals, mycotoxins, pesticides and residual solvents. Ask for the document with the batch number from the bottle, and it arrives by email on request. Requests are accepted before or after ordering.",
+      p: "An isolate is a single purified compound, and the paperwork shows it: the HPLC potency panel on a CBN Certificate of Analysis reports cannabinol as the measured cannabinoid, with THC at non-detect for the batch. The same report carries the screens for heavy metals, mycotoxins, pesticides and residual solvents. Ask for the document with the batch number from the bottle, and it arrives by email on request. Support accepts these requests by email.",
     },
     {
       h2: "The two CBN bottles, side by side",
@@ -190,7 +190,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBN isolate bottle",
-      p: "Fourteen days from the delivery date is the return window for this category. The bottle must come back sealed and unused; a CBN isolate that has been opened no longer qualifies. The refund is store credit rather than a payment reversal, and the customer covers the return postage. The credit applies across the whole catalog, so a returned CBN bottle can fund any of the other seven oils. The window starts at delivery, not at purchase.",
+      p: "Fourteen days from the delivery date is the return window for this category. The bottle must come back unused, in its original packaging and resalable; a CBN isolate that has been opened no longer qualifies. The refund is store credit rather than a payment reversal, and the customer covers the return postage. The credit applies across the whole catalog, so a returned CBN bottle can fund any of the other seven oils. The window starts at delivery, not at purchase.",
     },
     {
       h2: "Reading a CBN label",

@@ -14,11 +14,11 @@ export const districtFacts = {
       },
       {
         h2: "Delivery addresses in Clovis",
-        p: "Orders shipped to Clovis have postage calculated at checkout by weight, dimensions and address. Dispatch happens within 2 business days, and tracked transit takes 2 to 7 days, with the tracking link emailed after shipment.",
+        p: "Orders shipped to Clovis have postage calculated at checkout by weight, dimensions and address. Dispatch usually happens within 2 business days, and tracked transit takes 2 to 7 days, with the tracking link emailed after shipment.",
       },
       {
         h2: "Returns from Clovis",
-        p: "The 14-day return window runs from the delivery date. Returned product must be sealed and unused, the refund is issued as store credit, and return postage is paid by the customer.",
+        p: "The 14-day return window runs from the delivery date. Returned product must be unused, resalable and in its original packaging, the refund is issued as store credit, and return postage is paid by the customer.",
       },
       {
         h2: "The catalog shipped to Clovis",
@@ -36,19 +36,19 @@ export const districtFacts = {
       },
       {
         h2: "Sanger's place in the eastern valley",
-        p: "Sanger sits in the eastern San Joaquin Valley in Fresno County, between Fresno to the west and the Sierra foothills to the east. State Route 99 is reachable to the west and State Route 180 crosses the city, connecting it with Fresno and the mountain communities.",
+        p: "Sanger sits in the eastern San Joaquin Valley in Fresno County, between Fresno to the west and the Sierra foothills to the east. ",
       },
       {
         h2: "Shipping to Sanger",
-        p: "Postage for Sanger addresses is calculated at checkout, dispatch happens within 2 business days, and tracked transit runs 2 to 7 days.",
+        p: "Postage for Sanger addresses is calculated at checkout, dispatch usually happens within 2 business days, and tracked transit runs 2 to 7 days.",
       },
       {
         h2: "The 9,000mg oil range",
-        p: "Eight oils, each 9,000mg per bottle, are available to Sanger addresses — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Product cards print prices to the cent, from $79.95 for a 30ml bottle to $145.90 for a 60ml liposomal bottle.",
+        p: "Eight oils, each 9,000mg per bottle, are available to Sanger addresses — full spectrum CBD, broad spectrum CBD, CBG and CBN, each in MCT and liposomal formats. Product cards print prices to the cent, from $79.95 for a 30ml bottle to $145.90 for a 60ml liposomal bottle.",
       },
       {
         h2: "Returns and COA",
-        p: "Returns are accepted within 14 days of delivery for sealed, unused product, refunded as store credit with return postage paid by the customer. Each batch's Certificate of Analysis is available on request by batch number.",
+        p: "Returns are accepted within 14 days of delivery for unused, resalable product in its original packaging, refunded as store credit with return postage paid by the customer. Each batch's Certificate of Analysis is available on request by batch number.",
       },
     ],
     "reedley": [
@@ -58,15 +58,15 @@ export const districtFacts = {
       },
       {
         h2: "Ordering from Reedley",
-        p: "Checkout calculates postage for the exact Reedley address; orders are dispatched within 2 business days and spend 2 to 7 days in tracked transit.",
+        p: "Checkout calculates postage for the exact Reedley address; orders are usually dispatched within 2 business days and spend 2 to 7 days in tracked transit.",
       },
       {
         h2: "Eight oils, one potency",
-        p: "The catalog for Reedley holds eight cannabinoid oils at 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN, and liposomal versions. Prices to the cent are printed on every product card, ranging from $79.95 to $145.90.",
+        p: "The catalog for Reedley holds eight cannabinoid oils at 9,000mg per bottle — full spectrum CBD, broad spectrum CBD, CBG and CBN, each in MCT and liposomal formats. Prices to the cent are printed on every product card, ranging from $79.95 to $145.90.",
       },
       {
         h2: "Return window and batch reports",
-        p: "The 14-day return window starts at delivery; returns must be sealed and unused, refunded as store credit, with the customer paying return postage. The Certificate of Analysis for any batch is available on request by batch number.",
+        p: "The 14-day return window starts at delivery; returns must be unused, resalable and in its original packaging, refunded as store credit, with the customer paying return postage. The Certificate of Analysis for any batch is available on request by batch number.",
       },
     ],
     "selma": [
@@ -76,15 +76,15 @@ export const districtFacts = {
       },
       {
         h2: "Delivery terms for Selma",
-        p: "Postage is worked out at checkout per address, dispatch happens within 2 business days, and tracked transit takes 2 to 7 days.",
+        p: "Postage is worked out at checkout per address, dispatch usually happens within 2 business days, and tracked transit takes 2 to 7 days.",
       },
       {
         h2: "What ships to Selma",
-        p: "The eight-oil catalog — every bottle 9,000mg, covering full spectrum, broad spectrum, CBG, CBN and liposomal formats — ships to Selma addresses. Prices to the cent span $79.95 to $145.90 across the range.",
+        p: "The eight-oil catalog — every bottle 9,000mg, covering full spectrum CBD, broad spectrum CBD, CBG and CBN, each in MCT and liposomal formats — ships to Selma addresses. Prices to the cent span $79.95 to $145.90 across the range.",
       },
       {
         h2: "Returns and COA by batch",
-        p: "Sealed, unused returns within 14 days of delivery are refunded as store credit, with return postage on the customer. Each batch COA is available on request by the batch number printed on the bottle.",
+        p: "Returns of unused, resalable product in original packaging within 14 days of delivery are refunded as store credit, with return postage on the customer. Each batch COA is available on request by the batch number printed on the bottle.",
       },
     ],
     "madera": [
@@ -98,7 +98,7 @@ export const districtFacts = {
       },
       {
         h2: "Shipping to Madera addresses",
-        p: "Postage is calculated at checkout by weight, dimensions and address; dispatch happens within 2 business days; tracked transit takes 2 to 7 days.",
+        p: "Postage is calculated at checkout by weight, dimensions and address; dispatch usually happens within 2 business days; tracked transit takes 2 to 7 days.",
       },
       {
         h2: "Catalog and pricing",
@@ -106,7 +106,7 @@ export const districtFacts = {
       },
       {
         h2: "Returns and batch COA",
-        p: "The 14-day return window runs from delivery for sealed, unused product; the refund is store credit and return postage is paid by the customer. Batch Certificates of Analysis are available on request by batch number.",
+        p: "The 14-day return window runs from delivery for unused, resalable product in the original packaging; the refund is store credit and return postage is paid by the customer. Batch Certificates of Analysis are available on request by batch number.",
       },
     ],
     "hanford": [
@@ -120,15 +120,15 @@ export const districtFacts = {
       },
       {
         h2: "Delivery to Hanford",
-        p: "Postage is calculated at checkout for the exact address, dispatch happens within 2 business days, and tracked transit takes 2 to 7 days, with tracking emailed after shipment.",
+        p: "Postage is calculated at checkout for the exact address, dispatch usually happens within 2 business days, and tracked transit takes 2 to 7 days, with tracking emailed after shipment.",
       },
       {
         h2: "The eight-oil 9,000mg shelf",
-        p: "Orders to Hanford ship from a catalog of eight oils, each 9,000mg per bottle — full spectrum, broad spectrum, CBG, CBN and liposomal formats. Prices to the cent range from $79.95 to $145.90.",
+        p: "Orders to Hanford ship from a catalog of eight oils, each 9,000mg per bottle — full spectrum CBD, broad spectrum CBD, CBG and CBN, each in MCT and liposomal formats. Prices to the cent range from $79.95 to $145.90.",
       },
       {
         h2: "Returns and COA",
-        p: "Returns within 14 days of delivery, sealed and unused, are refunded as store credit with customer-paid return postage; the batch Certificate of Analysis is available on request by batch number.",
+        p: "Returns within 14 days of delivery, in its original packaging, unused and resalable, are refunded as store credit with customer-paid return postage; the batch Certificate of Analysis is available on request by batch number.",
       },
     ],
   },

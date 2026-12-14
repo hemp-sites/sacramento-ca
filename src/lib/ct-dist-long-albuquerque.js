@@ -12,7 +12,7 @@ export const dist = {
     },
     {
       h2: "Routes into the city from the northwest",
-      p: "Drivers heading from Rio Rancho toward Albuquerque cross the Rio Grande and pick up the city grid on the other side, with US 550 and NM 528 feeding the way. The postal system works in the opposite direction for online orders: a bottle leaves the warehouse, joins a carrier network, and travels to a street address in 87124 or 87144. Distance changes the transit time slightly, never the published terms of sale. The checkout sees only the address, and the carrier does the rest.",
+      p: "Drivers heading from Rio Rancho toward Albuquerque cross the Rio Grande and pick up the city grid on the other side, with US 550 and NM 528 feeding the way. Online orders are shipped with tracking to street addresses in ZIP codes 87124 and 87144. Distance changes the transit time slightly, never the published terms of sale. The checkout sees only the address, and the carrier does the rest.",
     },
     {
       h2: "Postage and tracking for a Rio Rancho order",
@@ -32,11 +32,11 @@ export const dist = {
     },
     {
       h2: "The batch number and its Certificate of Analysis",
-      p: "A batch number is printed on the label of every bottle shipped to Rio Rancho, and that number ties the bottle to one specific production run. Each run has its own third-party Certificate of Analysis, listing measured cannabinoid values alongside screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: quote the product name and batch number to support, and the document arrives by email, before or after purchase. The report is not posted as a public link anywhere.",
+      p: "A batch number is printed on the label of every bottle shipped to Rio Rancho, and that number ties the bottle to one specific production run. Each run has its own third-party Certificate of Analysis, listing measured cannabinoid values alongside screens for heavy metals, mycotoxins, pesticides and residual solvents. The report is available on request: quote the product name and batch number to support, and the document arrives by email. The report is not posted as a public link anywhere.",
     },
     {
       h2: "A 14-day window for returns",
-      p: "Returns run on a 14-day clock that starts on the delivery date, not the order date. The bottle must come back sealed and unused, the refund is issued as store credit rather than to a payment card, and the customer covers the return postage. Those four conditions apply to every order delivered in Rio Rancho on the same basis as the rest of the delivery area, with no separate local procedure to follow. Nothing in the policy depends on which bottle comes back.",
+      p: "Returns run on a 14-day clock that starts on the delivery date, not the order date. The bottle must come back in its original packaging, unused and resalable, the refund is issued as store credit rather than to a payment card, and the customer covers the return postage. Those four conditions apply to every order delivered in Rio Rancho on the same basis as the rest of the delivery area, with no separate local procedure to follow. Nothing in the policy depends on which bottle comes back.",
     },
   ],
   "los-lunas-nm": [
@@ -62,15 +62,15 @@ export const dist = {
     },
     {
       h2: "Unboxing and storing the oil",
-      p: "When the parcel arrives in Los Lunas, the handling advice is simple and short. Leave the seal intact until first use, hold the bottle at room temperature, and keep it away from direct sunnlight. A cupboard, a drawer or a pantry shelf meets all three requirements. The oil needs no refrigeration, and a bottle kept upright with the cap tight stores cleanly until the label is needed for a batch question.",
+      p: "When the parcel arrives in Los Lunas, the handling advice is simple and short. Leave the seal intact until first use, hold the bottle at room temperature, and keep it away from direct sunlight. A cupboard, a drawer or a pantry shelf meets all three requirements. The oil needs no refrigeration, and a bottle kept upright with the cap tight stores cleanly until the label is needed for a batch question.",
     },
     {
       h2: "Requesting the lab report for a batch",
-      p: "The label of every bottle carries a batch number, and that number identifies the specific production run the liquid came from. Each run holds a third-party Certificate of Analysis with a potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. A Los Lunas customer can request the report before ordering or after delivery by quoting the batch number to support, and the document arrives by email. Any bottle from the same batch carries the same report.",
+      p: "The label of every bottle carries a batch number, and that number identifies the specific production run the liquid came from. Each run holds a third-party Certificate of Analysis with a potency panel and screens for heavy metals, mycotoxins, pesticides and residual solvents. A Los Lunas customer can request the report by quoting the batch number to support, and the document arrives by email. Any bottle from the same batch carries the same report.",
     },
     {
       h2: "Store credit and the return rules",
-      p: "The return window lasts 14 days from the delivery date. A bottle that needs to go back must be sealed and unused, and store credit, rather than the original payment method, is how the refund arrives. The customer pays the return postage. Those rules hold for every address in the delivery area, a Los Lunas doorstep included, and the credit from a completed return can be spent on any of the eight oils. Any of the four categories can be the replacement choice.",
+      p: "The return window lasts 14 days from the delivery date. A bottle that needs to go back must be unused, resalable and in its original packaging, and store credit, rather than the original payment method, is how the refund arrives. The customer pays the return postage. Those rules hold for every address in the delivery area, a Los Lunas doorstep included, and the credit from a completed return can be spent on any of the eight oils. Any of the four categories can be the replacement choice.",
     },
   ],
   "belen-nm": [
@@ -84,7 +84,7 @@ export const dist = {
     },
     {
       h2: "How a parcel reaches Belen",
-      p: "Every Belen order passes through the same sequence. The checkout calculates the postage from the weight, the dimensions and the delivery address, and displays the figure before payment. Dispatch usually follows within 2 business days. The carrier then takes the parcel for 2 to 7 days of tracked transit, and the tracking link emailed after shipment shows the progress down the corridor to a 87002 street address. The link updates at each carrier scan until the parcel lands.",
+      p: "Every Belen order passes through the same sequence. The checkout calculates the postage from the weight, the dimensions and the delivery address, and displays the figure before payment. Dispatch usually follows within 2 business days. The carrier then takes the parcel for 2 to 7 days of tracked transit, and the tracking link emailed after shipment shows the progress down the corridor to an 87002 street address. The link updates at each carrier scan until the parcel lands.",
     },
     {
       h2: "Ordering CBD, CBG or CBN oil",
@@ -104,7 +104,7 @@ export const dist = {
     },
     {
       h2: "Sending a bottle back within 14 days",
-      p: "The return window opens on the delivery date and runs 14 days. Within it, a bottle can go back if it is still sealed and unused, and the refund arrives as store credit for any of the eight oils. Those conditions are the whole policy, and they apply to a Belen address exactly as they apply to Albuquerque, Los Lunas or any other point in the delivery area. The buyer covers the return postage. The policy text is the same at every checkout.",
+      p: "The return window opens on the delivery date and runs 14 days. Within it, a bottle can go back if it is still unused, in its original packaging and resalable, and the refund arrives as store credit for any of the eight oils. A separate 90-day warranty applies to damaged or defective items. The buyer covers the return postage. The policy text is the same at every checkout.",
     },
   ],
   "bernalillo-nm": [
@@ -114,7 +114,7 @@ export const dist = {
     },
     {
       h2: "North on NM 313 to Albuquerque",
-      p: "NM 313 carries traffic south from Bernalillo into Albuquerque, and the interstate parallels the corridor a short distance east. For an online order the direction reverses: the parcel leaves the warehouse and travels north to a 87004 address, usually within the same tracked window of 2 to 7 days that covers the whole delivery area. The distance is short enough that the delivery experience matches a metro address in nearly all respects. Carrier scans update the link until the parcel is delivered.",
+      p: "NM 313 carries traffic south from Bernalillo into Albuquerque, and the interstate parallels the corridor a short distance east. For an online order the direction reverses: the parcel leaves the warehouse and travels north to an 87004 address, usually within the same tracked window of 2 to 7 days that covers the whole delivery area. The distance is short enough that the delivery experience matches a metro address in nearly all respects. Carrier scans update the link until the parcel is delivered.",
     },
     {
       h2: "Delivery to addresses in ZIP 87004",
@@ -134,11 +134,11 @@ export const dist = {
     },
     {
       h2: "A batch number on every Bernalillo bottle",
-      p: "Traceability rests on the batch number printed on each label. The number names the production run, and each run has a third-party Certificate of Analysis with measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. Support sends the report on request, before or after an order, when quoted the number. A bottle delivered to 87004 and a bottle delivered anywhere else from the same batch share the same report. The request process is identical for every category on the shelf.",
+      p: "Traceability rests on the batch number printed on each label. The number names the production run, and each run has a third-party Certificate of Analysis with measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. Support sends the report on request, when quoted the number. A bottle delivered to 87004 and a bottle delivered anywhere else from the same batch share the same report. The request process is identical for every category on the shelf.",
     },
     {
       h2: "The conditions for a refund",
-      p: "Four conditions govern every return. The request falls within 14 days of the delivery date. The bottle comes back sealed and unused. The refund lands as store credit instead of reversing the original payment. Return postage rests with the buyer. Bernalillo orders follow these four lines exactly as Albuquerque orders do, and the credit can be applied to any bottle on the shelf. The credit lands in an account usable at the same checkout.",
+      p: "Four conditions govern every return. The request falls within 14 days of the delivery date. The bottle comes back in its original packaging, unused and resalable. The refund lands as store credit instead of reversing the original payment. Return postage rests with the buyer. Bernalillo orders follow these four lines exactly as Albuquerque orders do, and the credit can be applied to any bottle on the shelf. The credit lands in an account usable at the same checkout.",
     },
   ],
   "corrales-nm": [
@@ -148,7 +148,7 @@ export const dist = {
     },
     {
       h2: "From the village to the city",
-      p: "Corrales Road carries traffic south out of the village into Albuquerque's north side, and NM 448 also connects the community with Rio Rancho to the northwest. An online order runs the same corridor in reverse, from the warehouse to a 87048 address. The distance is small, and the tracked transit window of 2 to 7 days covers it with room to spare. Geography touches the order once, at the postage calculation. The corridor to Rio Rancho heads northwest from the same road.",
+      p: "Corrales Road carries traffic south out of the village into Albuquerque's north side, and NM 448 also connects the community with Rio Rancho to the northwest. An online order runs the same corridor in reverse, from the warehouse to an 87048 address. The distance is small, and the tracked transit window of 2 to 7 days covers it with room to spare. Geography touches the order once, at the postage calculation. The corridor to Rio Rancho heads northwest from the same road.",
     },
     {
       h2: "Shipping to Corrales addresses",
@@ -172,7 +172,7 @@ export const dist = {
     },
     {
       h2: "Returns handled in store credit",
-      p: "A return from Corrales follows the catalog policy without local variation. The window is 14 days from the delivery date, the bottle must be sealed and unused, store credit is the refund form, and the customer pays to ship it back. Credit from a completed return can go toward any of the eight oils, and the four conditions apply identically to every other community in the delivery area. The credit can fund any later order from the same shelf.",
+      p: "A return from Corrales follows the catalog policy without local variation. The window is 14 days from the delivery date, the bottle must be unused, resalable and in its original packaging, store credit is the refund form, and the customer pays to ship it back. Credit from a completed return can go toward any of the eight oils, and the four conditions apply identically to every other community in the delivery area. The credit can fund any later order from the same shelf.",
     },
   ],
   "edgewood-nm": [
@@ -202,11 +202,11 @@ export const dist = {
     },
     {
       h2: "The report behind the batch number",
-      p: "Each label prints a batch number that names one production run, and each run carries a third-party Certificate of Analysis. The report lists measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. It is not posted as a public link; it goes out on request by email when a customer quotes the product name and batch number, whether the request comes before an order or months after delivery. The report header repeats the batch number for confirmation.",
+      p: "Each label prints a batch number that names one production run, and each run carries a third-party Certificate of Analysis. The report lists measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. It is not posted as a public link; it goes out on request by email when a customer quotes the product name and batch number. The report header repeats the batch number for confirmation.",
     },
     {
       h2: "What happens if an order comes back",
-      p: "Returns from Edgewood run on the catalog rules. The window is 14 days from the delivery date, the bottle must arrive sealed and unused, the refund comes through as store credit, with the customer covering return postage. The credit applies to any of the eight oils. The distance east does not change the policy; the same four conditions cover every address from this town to downtown Albuquerque. Store credit from a return covers any future bottle choice.",
+      p: "Returns from Edgewood run on the catalog rules. The window is 14 days from the delivery date, the bottle must arrive unused, in its original packaging and resalable, the refund comes through as store credit, with the customer covering return postage. The credit applies to any of the eight oils. The distance east does not change the policy; the same four conditions cover every address from this town to downtown Albuquerque. Store credit from a return covers any future bottle choice.",
     },
   ],
   "south-valley-nm": [
@@ -240,7 +240,7 @@ export const dist = {
     },
     {
       h2: "Fourteen days from the delivery date",
-      p: "The return policy gives every order 14 days from the delivery date. Within that window a bottle can be returned sealed and unused, with the refund issued as store credit and the return postage paid by the customer. The credit can be spent on any of the eight oils on the shelf. An unincorporated address in Bernalillo County follows the same four conditions as an address inside the city limits. Every line of the policy prints the same for the area.",
+      p: "The return policy gives every order 14 days from the delivery date. Within that window a bottle can be returned in its original packaging, unused and resalable, with the refund issued as store credit and the return postage paid by the customer. The credit can be spent on any of the eight oils on the shelf. An unincorporated address in Bernalillo County follows the same four conditions as an address inside the city limits. Every line of the policy prints the same for the area.",
     },
   ],
   "north-valley-nm": [
@@ -269,12 +269,12 @@ export const dist = {
       p: "Once a delivery lands in the North Valley, the bottle goes into storage on three conditions: sealed until first use, room temperature, and away from direct sunlight. A kitchen cupboard or a shelf in a closed pantry satisfies all of them, and no refrigeration is needed. An upright bottle with a tight cap keeps its label readable, and the label holds the batch number used to request lab paperwork. The label also prints the total content for reference.",
     },
     {
-      h2: "Checking a batch before or after ordering",
-      p: "Every production batch is tested by a third-party laboratory, and the resulting Certificate of Analysis is keyed to the batch number on the label. The report prints measured cannabinoid values plus screens for heavy metals, mycotoxins, pesticides and residual solvents. A North Valley shopper can ask for the document before paying or after the parcel arrives; either way, the batch number is the only reference support needs. Support answers each request with the matching document by email.",
+      h2: "Checking a batch",
+      p: "Every production batch is tested by a third-party laboratory, and the resulting Certificate of Analysis is keyed to the batch number on the label. The report prints measured cannabinoid values plus screens for heavy metals, mycotoxins, pesticides and residual solvents. A North Valley shopper can ask for the document; either way, the batch number is the only reference support needs. Support answers each request with the matching document by email.",
     },
     {
-      h2: "The sealed-and-unused return standard",
-      p: "Returns hold to one standard across the delivery area. The window runs 14 days from delivery, the bottle must come back sealed and unused, the refund settles as store credit, and return postage is the customer's to cover. A North Valley order follows those conditions like any other, and the store credit from a completed return can be applied to any bottle in the catalog, from CBD to CBN. Store credit applies at the same checkout on the next order.",
+      h2: "The unused-and-resalable return standard",
+      p: "Returns hold to one standard across the delivery area. The window runs 14 days from delivery, the bottle must come back unused, resalable and in its original packaging, the refund settles as store credit, and return postage is the customer's to cover. A North Valley order follows those conditions like any other, and the store credit from a completed return can be applied to any bottle in the catalog, from CBD to CBN. Store credit applies at the same checkout on the next order.",
     },
   ],
   "los-ranchos-nm": [
@@ -304,11 +304,11 @@ export const dist = {
     },
     {
       h2: "Batch numbers and their matching reports",
-      p: "A batch number printed on a label names one production run, and one report belongs to each run. The third-party Certificate of Analysis carries a potency panel with measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. Los Ranchos customers request it by email with the product name and batch number, before purchase or after delivery, and the document comes back the same way. Any bottle can be checked this way before the first order.",
+      p: "A batch number printed on a label names one production run, and one report belongs to each run. The third-party Certificate of Analysis carries a potency panel with measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. Los Ranchos customers request it by email with the product name and batch number, and the document comes back the same way. Any bottle can be checked this way before the first order.",
     },
     {
       h2: "Return postage and the 14-day clock",
-      p: "The return clock starts on the day the parcel is delivered and runs 14 days. Inside that window the bottle can be returned sealed and unused, store credit is the refund form, and the customer pays to ship it back. Village boundaries make no difference to the policy; an order delivered to Los Ranchos follows the same four conditions as one delivered anywhere else in the delivery area. Fourteen days give room for a decision after the parcel lands.",
+      p: "The return clock starts on the day the parcel is delivered and runs 14 days. Inside that window the bottle can be returned unused, in its original packaging and resalable, store credit is the refund form, and the customer pays to ship it back. Village boundaries make no difference to the policy; an order delivered to Los Ranchos follows the same four conditions as one delivered anywhere else in the delivery area. Fourteen days give room for a decision after the parcel lands.",
     },
   ],
   "tijeras-nm": [
@@ -338,11 +338,11 @@ export const dist = {
     },
     {
       h2: "Documentation keyed to each batch",
-      p: "Third-party testing produces a Certificate of Analysis for each production batch, and the report is keyed to the batch number printed on the bottle label. The document lists the measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. A Tijeras customer can request it by email with the product name and batch number, before ordering or after the parcel arrives, and receive the exact run report. The request works the same before an order and after one.",
+      p: "Third-party testing produces a Certificate of Analysis for each production batch, and the report is keyed to the batch number printed on the bottle label. The document lists the measured cannabinoid values and screens for heavy metals, mycotoxins, pesticides and residual solvents. A Tijeras customer can request it by email with the product name and batch number, and receive the exact run report. The request works the same before an order and after one.",
     },
     {
       h2: "If a Tijeras order needs a return",
-      p: "Returns follow the catalog policy from canyon to river valley alike. Returns run 14 days from the delivery date on bottles that stay sealed and unused, with store credit as the refund credit, and the customer pays the return postage. The credit can be put toward any of the eight oils. No address in the delivery area, Tijeras included, carries a different or additional procedure. The same four conditions cover the canyon villages and the valley.",
+      p: "Returns follow the catalog policy from canyon to river valley alike. Returns run 14 days from the delivery date on bottles that stay in their original packaging, unused and resalable, with store credit as the refund, and the customer pays the return postage. The credit can be put toward any of the eight oils. No address in the delivery area, Tijeras included, carries a different or additional procedure. The same four conditions cover the canyon villages and the valley.",
     },
   ],
   "placitas-nm": [
@@ -372,11 +372,11 @@ export const dist = {
     },
     {
       h2: "A COA for the exact batch",
-      p: "A Certificate of Analysis exists for each production batch, matched to the batch number printed on the bottle. The report opens with measured cannabinoid values and continues through screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request rather than posted publicly: a Placitas customer emails the product name and batch number to support, before or after ordering, and the document arrives by email. Support replies by email with the report for the named run.",
+      p: "A Certificate of Analysis exists for each production batch, matched to the batch number printed on the bottle. The report opens with measured cannabinoid values and continues through screens for heavy metals, mycotoxins, pesticides and residual solvents. It is available on request rather than posted publicly: a Placitas customer emails the product name and batch number to support, and the document arrives by email. Support replies by email with the report for the named run.",
     },
     {
       h2: "Returns: the short version",
-      p: "The short version of the return policy has four parts. Fourteen days from the delivery date. Sealed and unused. Store credit rather than a card refund. Return postage paid by the customer. Placitas orders follow the four parts exactly as orders from Albuquerque or Bernalillo do, and the credit from a completed return can be spent on any bottle in the eight-oil catalog. The window, the seal and the credit apply identically at every address.",
+      p: "The short version of the return policy has four parts. Fourteen days from the delivery date. Unused, resalable and in original packaging. Store credit rather than a card refund. Return postage paid by the customer. Placitas orders follow the four parts exactly as orders from Albuquerque or Bernalillo do, and the credit from a completed return can be spent on any bottle in the eight-oil catalog. The window, the seal and the credit apply identically at every address.",
     },
   ],
   "bosque-farms-nm": [
@@ -390,7 +390,7 @@ export const dist = {
     },
     {
       h2: "Getting a parcel to 87068",
-      p: "A Bosque Farms order is calculated for postage at checkout from the parcel weight, its dimensions and the delivery address, with the figure displayed before payment. Dispatch usually takes place within 2 business days. The carrier takes the parcel for 2 to 7 days of tracked transit, and the tracking link emailed at shipment follows it along the river road to a 87068 address. Each scan from dispatch to delivery shows up in the online tracking record.",
+      p: "A Bosque Farms order is calculated for postage at checkout from the parcel weight, its dimensions and the delivery address, with the figure displayed before payment. Dispatch usually takes place within 2 business days. The carrier takes the parcel for 2 to 7 days of tracked transit, and the tracking link emailed at shipment follows it along the river road to an 87068 address. Each scan from dispatch to delivery shows up in the online tracking record.",
     },
     {
       h2: "The shelf: CBD, CBG and CBN",
@@ -402,15 +402,15 @@ export const dist = {
     },
     {
       h2: "Receiving the order and storing it",
-      p: "When the parcel reaches Bosque Farms, storage keeps to three rules: the bottle stays sealed until first use, it holds at room temperature, and it stays away from direct sunlight. A pantry shelf or cupboard covers all three, and refrigeration is unnecessary. The bottle stores best upright with the cap tight, keeping the label legible for the batch number that lab paperwork depends on. A bottle held upright and sealed keeps until the day it opens.",
+      p: "When the parcel reaches Bosque Farms, storage keeps to three rules: the bottle stays sealed until first use, it holds at room temperature, and it stays away from direct sunlight. A pantry shelf or cupboard covers all three, and refrigeration is unnecessary. The bottle stores best upright with the cap tight, keeping the label legible for the batch number that lab paperwork depends on. ",
     },
     {
       h2: "Batch numbers open the lab report",
-      p: "The batch number on each label is the key to the batch paperwork. Every production run carries a third-party Certificate of Analysis listing measured cannabinoid values alongside screens for heavy metals, mycotoxins, pesticides and residual solvents. A Bosque Farms customer requests the report by emailing the product name and batch number to support, before ordering or after delivery, and the document for that exact run returns by email. The report belongs to the run, so any bottle from it matches.",
+      p: "The batch number on each label is the key to the batch paperwork. Every production run carries a third-party Certificate of Analysis listing measured cannabinoid values alongside screens for heavy metals, mycotoxins, pesticides and residual solvents. A Bosque Farms customer requests the report by emailing the product name and batch number to support, and the document for that exact run returns by email. The report belongs to the run, so any bottle from it matches.",
     },
     {
       h2: "The return policy in four rules",
-      p: "Four rules govern a return from Bosque Farms, the same four that govern every address in the area. The request comes within 14 days of the delivery date. The bottle is sealed and unused. The refund is issued as store credit. Postage for the return is a customer cost. Credit from a completed return can be spent on any of the eight oils in the catalog. The four rules print the same for every address on the map.",
+      p: "Four rules govern a return from Bosque Farms, the same four that govern every address in the area. The request comes within 14 days of the delivery date. The bottle is unused, in its original packaging and resalable. The refund is issued as store credit. Postage for the return is a customer cost. Credit from a completed return can be spent on any of the eight oils in the catalog. The four rules print the same for every address on the map.",
     },
   ],
   "cedar-crest-nm": [
@@ -424,7 +424,7 @@ export const dist = {
     },
     {
       h2: "Transit and tracking for ZIP 87008",
-      p: "An order addressed to Cedar Crest is priced for postage at checkout from the weight, the dimensions and the delivery address, and the figure shows before payment. Dispatch usually comes within 2 business days of the order being placed. The tracked transit leg takes 2 to 7 days, and the emailed tracking link marks each scan as the parcel climbs toward a 87008 address in the foothills. Nothing about the foothill address changes the postage rules or window.",
+      p: "An order addressed to Cedar Crest is priced for postage at checkout from the weight, the dimensions and the delivery address, and the figure shows before payment. Dispatch usually comes within 2 business days of the order being placed. The tracked transit leg takes 2 to 7 days, and the emailed tracking link marks each scan as the parcel climbs toward an 87008 address in the foothills. Nothing about the foothill address changes the postage rules or window.",
     },
     {
       h2: "What goes into a Cedar Crest cart",
@@ -440,11 +440,11 @@ export const dist = {
     },
     {
       h2: "From batch number to lab report",
-      p: "Each production batch receives third-party testing, and the resulting Certificate of Analysis is keyed to the batch number printed on the bottle label. The report lists the measured cannabinoid values and carries screens for heavy metals, mycotoxins, pesticides and residual solvents. A Cedar Crest customer can request the exact document by emailing support the product name and batch number, whether before an order or after delivery. The report describes that run and every bottle drawn from it.",
+      p: "Each production batch receives third-party testing, and the resulting Certificate of Analysis is keyed to the batch number printed on the bottle label. The report lists the measured cannabinoid values and carries screens for heavy metals, mycotoxins, pesticides and residual solvents. A Cedar Crest customer can request the exact document by emailing support the product name and batch number. The report describes that run and every bottle drawn from it.",
     },
     {
-      h2: "Fourteen days, sealed and unused",
-      p: "The return terms for Cedar Crest match the terms everywhere else in the delivery area. The window is 14 days from the delivery date. The bottle must come back sealed and unused. The refund comes through as store credit, with the customer covering return postage. Store credit from a completed return applies to any of the eight oils, from the CBD categories to CBG and CBN. The credit then applies across the whole catalog afterward.",
+      h2: "Fourteen days, unused, in its original packaging and resalable",
+      p: "The return terms for Cedar Crest match the terms everywhere else in the delivery area. The window is 14 days from the delivery date. The bottle must come back in its original packaging, unused and resalable. The refund comes through as store credit, with the customer covering return postage. Store credit from a completed return applies to any of the eight oils, from the CBD categories to CBG and CBN. The credit then applies across the whole catalog afterward.",
     },
   ],
   "sandia-park-nm": [
@@ -478,7 +478,7 @@ export const dist = {
     },
     {
       h2: "The terms of a store-credit refund",
-      p: "A return from Sandia Park is refunded in store credit under the catalog terms. The request must fall within 14 days of the delivery date, the bottle must be sealed and unused, and the customer covers the return postage. The credit can be applied to any of the eight oils on the shelf. The mountain location changes none of the conditions; the policy reads the same for every address. Any request inside the window gets the same handling as any other.",
+      p: "A return from Sandia Park is refunded in store credit under the catalog terms. The request must fall within 14 days of the delivery date, the bottle must be unused, resalable and in its original packaging, and the customer covers the return postage. The credit can be applied to any of the eight oils on the shelf. The mountain location changes none of the conditions; the policy reads the same for every address. Any request inside the window gets the same handling as any other.",
     },
   ],
 };

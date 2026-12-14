@@ -18,23 +18,23 @@ export function homeFaq(city, state, pageKey) {
       a: [
         `Orders are usually dispatched within 2 business days and then spend 2 to 7 days in tracked transit. The exact postage for your address is computed at checkout before payment.`,
         `Dispatch normally happens within 2 business days, and the tracked transit leg runs 2 to 7 days. A tracking link is emailed once the parcel ships.`,
-        `Count on dispatch within 2 business days and 2 to 7 days of tracked transit to ${city} addresses. Postage is calculated at checkout from weight, dimensions and address.`,
+        `Count on dispatch usually within 2 business days and 2 to 7 days of tracked transit to ${city} addresses. Postage is calculated at checkout from weight, dimensions and address.`,
       ],
     },
     {
-      q: [`How do I get the lab report for my bottle?`, `Where is the Certificate of Analysis?`, `Can I see third-party test results before ordering?`],
+      q: [`How do I get the lab report for my bottle?`, `Where is the Certificate of Analysis?`, `Can I see third-party test results for my bottle?`],
       a: [
         `Every bottle carries a batch number; quote it by email and the Certificate of Analysis for that batch is sent on request. The report lists the potency panel and the contaminant screens.`,
-        `The lab report is issued per production batch. Email the batch number printed on the bottle and the matching report is sent back, before or after purchase.`,
+        `The lab report is issued per production batch. Email the batch number printed on the bottle and the matching report is sent back.`,
         `Each batch has its own Certificate of Analysis from an independent lab. The batch number on the label is the lookup key, and the report arrives on request.`,
       ],
     },
     {
       q: [`What is the return policy?`, `How do returns work?`, `Can I send a bottle back?`],
       a: [
-        `The return window runs 14 days from the delivery date. The bottle must be sealed and unused, the refund is issued as store credit, and return postage is paid by the customer.`,
-        `Returns are accepted within 14 days of delivery for sealed, unused product. The refund arrives as store credit, and the customer covers return postage.`,
-        `A bottle can come back within 14 days of delivery if it is sealed and unused. Store credit settles the refund, and the customer pays the return postage.`,
+        `The return window runs 14 days from the delivery date. The bottle must be unused, resalable and in its original packaging, the refund is issued as store credit, and return postage is paid by the customer. Original shipping is not refunded; damaged or defective items have a 90-day warranty.`,
+        `Returns are accepted within 14 days of delivery for unused, resalable product in the original packaging. The refund arrives as store credit, and the customer covers return postage; the original shipping cost is not refunded. A 90-day warranty covers damaged or defective items.`,
+        `A bottle can come back within 14 days of delivery if it is in its original packaging, unused and resalable. Store credit settles the refund, and the customer pays the return postage, while original shipping is not refunded. Damaged or defective items fall under a 90-day warranty.`,
       ],
     },
     {
@@ -79,11 +79,11 @@ export function catFaq(catKey, catTitle, city, priceRange, pageKey) {
       ],
     },
     {
-      q: [`Can a bottle from this category be returned?`, `What if the bottle is not right for me?`, `How do returns work for this category?`],
+      q: [`Can a bottle from this category be returned?`, `What if I want to return a bottle?`, `How do returns work for this category?`],
       a: [
-        `Yes — within 14 days of the delivery date, sealed and unused. The refund is issued as store credit, and return postage is paid by the customer.`,
-        `The 14-day return window from delivery covers this category like the rest of the catalog: sealed and unused product, store-credit refund, customer-paid return postage.`,
-        `A return can start within 14 days of delivery. The bottle must be sealed and unused; store credit settles the refund, with return postage on the customer.`,
+        `Request the return within 14 days of the delivery date; the bottle must be unused, in its original packaging and resalable. The refund is issued as store credit, return postage is paid by the customer and original shipping is not refunded. Damaged or defective items carry a 90-day warranty.`,
+        `The 14-day return window from delivery covers this category like the rest of the catalog: unused and resalable product in its original packaging, store-credit refund, customer-paid return postage and no refund of original shipping; damaged or defective items have a 90-day warranty.`,
+        `A return can start within 14 days of delivery. The bottle must be unused, resalable and in its original packaging; store credit settles the refund, with return postage on the customer and original shipping not refunded. A separate 90-day warranty covers damaged or defective items.`,
       ],
     },
   ];
@@ -97,15 +97,15 @@ export function prodFaq(catKey, catName, city, pageKey) {
     {
       q: [`How much is in one drop of this bottle?`, `What serving does the dropper give?`, `How do I read the concentration on the label?`],
       a: [
-        `The dropper is marked, and the concentration fixes the arithmetic: divide the per-ml figure by the drop count the dropper holds. The label prints the total, the volume and the batch number.`,
-        `One drop follows from the concentration printed on the label, and the dropper is marked so a serving can be measured consistently. The batch number sits on the same label.`,
-        `The label states the total content and the bottle volume; the drop size comes from dividing the per-ml figure by the number of drops per ml the dropper delivers.`,
+        `The dropper is marked, and the concentration fixes the arithmetic: a drop of the MCT oil holds 15mg of cannabinoids and a drop of the liposomal oil holds 7.5mg. The label prints the total, the volume and the batch number.`,
+        `One drop holds 15mg in the MCT bottle and 7.5mg in the liposomal bottle. The batch number sits on the same label.`,
+        `The label states the total content and the bottle volume; one drop holds 15mg in the 30ml MCT format and 7.5mg in the 60ml liposomal format.`,
       ],
     },
     {
-      q: [`How do I verify this exact bottle?`, `Can I see the batch report before buying?`, `What testing backs this product?`],
+      q: [`How do I verify this exact bottle?`, `Can I see the batch report for my bottle?`, `What testing backs this product?`],
       a: [
-        `Email the batch number printed on the bottle label and the Certificate of Analysis for that batch is sent on request, before or after ordering. The report carries the potency panel and the contaminant screens.`,
+        `Email the batch number printed on the bottle label and the Certificate of Analysis for that batch is sent on request. The report carries the potency panel and the contaminant screens.`,
         `The batch number on the label keys the third-party report for the exact batch. Requesting it by email works before checkout and after delivery alike.`,
         `Every production batch is tested by an independent lab for potency and contaminants. The report is available on request and matches the batch number on your bottle.`,
       ],
@@ -143,11 +143,11 @@ export function locFaq(locName, pageKey) {
       ],
     },
     {
-      q: [`Can a delivery to ${locName} be returned?`, `What happens if the bottle is not right?`, `How do returns work here?`],
+      q: [`Can a delivery to ${locName} be returned?`, `What if I need to return a bottle?`, `How do returns work here?`],
       a: [
-        `Within 14 days of the delivery date, a sealed and unused bottle can come back. The refund is issued as store credit, and return postage is paid by the customer.`,
-        `The 14-day return window from delivery covers ${locName} orders like any other: sealed and unused product, store-credit refund, customer-paid return postage.`,
-        `A return from ${locName} starts within 14 days of delivery. The bottle must be sealed and unused; store credit settles the refund.`,
+        `Within 14 days of the delivery date, an unused and resalable bottle in its original packaging can come back. The refund is issued as store credit, return postage is paid by the customer and original shipping is not refunded. Damaged or defective items carry a 90-day warranty.`,
+        `The 14-day return window from delivery covers ${locName} orders like any other: unused, resalable product in its original packaging, store-credit refund, customer-paid return postage and no refund of original shipping; damaged or defective items have a 90-day warranty.`,
+        `A return from ${locName} starts within 14 days of delivery. The bottle must be unused, in its original packaging and resalable; store credit settles the refund. You pay the return postage, original shipping is not refunded, and damaged or defective items have a 90-day warranty.`,
       ],
     },
   ];

@@ -8,7 +8,7 @@
 export const home = [
   {
     h2: "How your order travels to a Kansas City address",
-    p: "Every order placed on this site is packed and dispatched to Kansas City, Missouri, and to the surrounding communities such as Overland Park, Olathe and Independence. Dispatch usually happens within 2 business days of payment, and the parcel then spends 2 to 7 days in tracked transit with a tracking number. The postage is not a flat fee: checkout calculates it from the weight, the dimensions and the delivery address, so the exact figure is visible before payment.",
+    p: "We ship to Kansas City, Missouri, and to surrounding communities such as Overland Park, Olathe and Independence. Dispatch usually happens within 2 business days of payment, and the parcel then spends 2 to 7 days in tracked transit with a tracking number. The postage is not a flat fee: checkout calculates it from the weight, the dimensions and the delivery address, so the exact figure is visible before payment.",
   },
   {
     h2: "How the shelf of eight oils is organized",
@@ -32,11 +32,11 @@ export const home = [
   },
   {
     h2: "Keeping a bottle after it arrives",
-    p: "The label carries the facts worth keeping: the total content, the bottle size, the batch number and the price paid at checkout. Store it at room temperature, upright with the cap closed, and away from direct sunlight; a cupboard shelf in a Kansas City home meets those conditions without any special equipment or preparation. Keeping the bottle sealed also matters if a return might become necessary at a later date.",
+    p: "The label carries the facts worth keeping: the total content, the bottle size and the batch number. Store it at room temperature, upright with the cap closed, and away from direct sunlight; a cupboard shelf in a Kansas City home meets those conditions without any special equipment or preparation. Keeping the bottle sealed also matters if a return might become necessary at a later date.",
   },
   {
-    h2: "Returns and store credit, without fine print",
-    p: "The 14-day return clock starts on the delivery date, and the window is counted from delivery, not from the order date. The product must come back sealed and unused, the refund is issued as store credit rather than to a payment card, and the return postage is paid by the customer. Those conditions apply to every address in the delivery area, from Kansas City out to Independence and Grandview. The store credit can be put toward any of the eight oils on the shelf.",
+    h2: "Returns and store credit",
+    p: "The 14-day return clock starts on the delivery date, and the window is counted from delivery, not from the order date. The product must come back unused, in its original packaging and resalable, the refund is issued as store credit rather than to a payment card, and the return postage is paid by the customer. Those conditions apply to every address in the delivery area, from Kansas City out to Independence and Grandview. The store credit can be put toward any of the eight oils on the shelf.",
   },
   {
     h2: "Full spectrum and broad spectrum: one measured line apart",
@@ -76,7 +76,7 @@ export const cat = {
     },
     {
       h2: "Screens that sit behind the potency numbers",
-      p: "A Certificate of Analysis is more than its cannabinoid figures. Each report for these full spectrum oils also carries screens for heavy metals, mycotoxins, pesticides and residual solvents, run on the same batch as the potency panel. The full document is available on request and keyed to the batch number on the bottle, so a reader sees the whole set of results rather than a single line, before or after ordering.",
+      p: "A Certificate of Analysis is more than its cannabinoid figures. Each report for these full spectrum oils also carries screens for heavy metals, mycotoxins, pesticides and residual solvents, run on the same batch as the potency panel. The full document is available on request and keyed to the batch number on the bottle, so a reader sees the whole set of results rather than a single line.",
     },
     {
       h2: "Prices across the two full spectrum bottles",
@@ -88,11 +88,11 @@ export const cat = {
     },
     {
       h2: "Tracing a full spectrum bottle to its batch",
-      p: "The batch number on the label of a full spectrum bottle is the link between that bottle and its production run. Send the number by email and the matching Certificate of Analysis comes back on request, before purchase or after it. Because the number is printed on the bottle itself, the check works from any kitchen table in Kansas City or anywhere else the parcel lands. The number on the report always matches the number on the bottle.",
+      p: "The batch number on the label of a full spectrum bottle is the link between that bottle and its production run. Send the number by email and the matching Certificate of Analysis comes back on request. Because the number is printed on the bottle itself, the check works from any kitchen table in Kansas City or anywhere else the parcel lands. The number on the report always matches the number on the bottle.",
     },
     {
       h2: "Returning a full spectrum order",
-      p: "If a full spectrum bottle needs to go back, the return window is 14 days from the delivery date. The product has to arrive sealed and unused, the refund is paid as store credit, and return postage sits with the customer. The store credit can be applied to any of the eight oils, which makes an exchange within the catalog a single step. The same rules cover deliveries in Kansas City and every neighboring community on the delivery list.",
+      p: "If a full spectrum bottle needs to go back, the return window is 14 days from the delivery date. The product has to arrive unused, resalable and in its original packaging, the refund is paid as store credit, and return postage sits with the customer. The store credit can be applied to any of the eight oils, which makes an exchange within the catalog a single step. The same rules cover deliveries in Kansas City and every neighboring community on the delivery list.",
     },
     {
       h2: "Full spectrum and the federal definition of hemp",
@@ -110,7 +110,7 @@ export const cat = {
     },
     {
       h2: "Safety screens on every broad spectrum batch",
-      p: "Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents alongside the potency work, and the results are collected on the same Certificate of Analysis. The report is available on request, keyed to the batch number on the bottle. A customer in Olathe or Lee's Summit who asks for the document receives the full panel set, not an extract or a summary. The request can be made before or after ordering.",
+      p: "Each broad spectrum batch is screened for heavy metals, mycotoxins, pesticides and residual solvents alongside the potency work, and the results are collected on the same Certificate of Analysis. The report is available on request, keyed to the batch number on the bottle. A customer in Olathe or Lee's Summit who asks for the document receives the full panel set, not an extract or a summary. The request takes one email.",
     },
     {
       h2: "Prices in the broad spectrum category",
@@ -122,11 +122,11 @@ export const cat = {
     },
     {
       h2: "Batch numbers on broad spectrum bottles",
-      p: "Every broad spectrum bottle carries a batch number on its label, and that number opens the paperwork for the production run the bottle came from. Quote the number by email and the Certificate of Analysis for the exact batch is sent on request. The check is available to a buyer in Kansas City before checkout and to a recipient in Overland Park after the parcel arrives. One number, one report, one bottle.",
+      p: "Every broad spectrum bottle carries a batch number on its label, and that number opens the paperwork for the production run the bottle came from. Quote the number by email and the Certificate of Analysis for the exact batch is sent on request. The check is available to a recipient in Kansas City or Overland Park once the parcel arrives. One number, one report, one bottle.",
     },
     {
       h2: "The return window for broad spectrum bottles",
-      p: "Returns for this category follow the standard policy: 14 days counted from the delivery date, product sealed and unused, refund issued as store credit, return postage paid by the customer. The conditions are the same for a delivery in Kansas City and for one in Shawnee or Liberty. Store credit from a returned broad spectrum bottle can be spent on any product in the catalog. The window is fixed and does not extend.",
+      p: "Returns for this category follow the standard policy: 14 days counted from the delivery date, product unused, in its original packaging and resalable, refund issued as store credit, return postage paid by the customer. The conditions are the same for a delivery in Kansas City and for one in Shawnee or Liberty. Store credit from a returned broad spectrum bottle can be spent on any product in the catalog. The window is fixed and does not extend.",
     },
     {
       h2: "How broad spectrum differs from the full spectrum shelf",
@@ -140,7 +140,7 @@ export const cat = {
     },
     {
       h2: "The CBG line on a potency panel",
-      p: "The HPLC potency panel for a CBG batch reports the measured cannabigerol content alongside the other cannabinoids in the extract. Because these oils come from CBG-rich cultivars, the CBG entry is the main figure on the report. The panel is part of the Certificate of Analysis, available on request against the batch number printed on the bottle, before ordering or after delivery. The same document carries the safety screens for the batch.",
+      p: "The HPLC potency panel for a CBG batch reports the measured cannabigerol content alongside the other cannabinoids in the extract. Because these oils come from CBG-rich cultivars, the CBG entry is the main figure on the report. The panel is part of the Certificate of Analysis, available on request against the batch number printed on the bottle. The same document carries the safety screens for the batch.",
     },
     {
       h2: "Screens for metals and contaminants on CBG batches",
@@ -160,7 +160,7 @@ export const cat = {
     },
     {
       h2: "Returning a CBG order",
-      p: "A CBG bottle qualifies for return within 14 days of the delivery date if it stays sealed and unused. The refund is issued as store credit, and the customer covers the cost of sending the bottle back. The policy is identical across the delivery area, so the conditions for a return from Kansas City match the conditions from Overland Park, Olathe or any other covered community. Store credit applies to the whole eight-oil catalog.",
+      p: "A CBG bottle qualifies for return within 14 days of the delivery date if it stays in its original packaging, unused and resalable. The refund is issued as store credit, and the customer covers the cost of sending the bottle back. The policy is identical across the delivery area, so the conditions for a return from Kansas City match the conditions from Overland Park, Olathe or any other covered community. Store credit applies to the whole eight-oil catalog.",
     },
     {
       h2: "CBG-rich cultivars and the mother cannabinoid",
@@ -174,7 +174,7 @@ export const cat = {
     },
     {
       h2: "Reading a CBN potency panel",
-      p: "For a CBN isolate batch, the HPLC potency panel shows the measured cannabinol content as the single cannabinoid of the product, and the delta-9 THC entry reads non-detect. The panel belongs to the Certificate of Analysis for that batch, which can be requested by quoting the batch number printed on the bottle. A buyer in Kansas City can read the report before paying, on the same terms as anywhere else.",
+      p: "For a CBN isolate batch, the HPLC potency panel shows the measured cannabinol content as the single cannabinoid of the product, and the delta-9 THC entry reads non-detect. The panel belongs to the Certificate of Analysis for that batch, which can be requested by quoting the batch number printed on the bottle. A buyer in Kansas City can request the report on the same terms as anywhere else.",
     },
     {
       h2: "Screens that come with a CBN batch report",
@@ -194,7 +194,7 @@ export const cat = {
     },
     {
       h2: "Returns for CBN orders",
-      p: "The return terms for CBN bottles match the store policy: 14 days beginning on the delivery date, the product sealed and unused, a refund in store credit, and return postage paid by the customer. The same terms hold for an address in Kansas City and for addresses in Grandview, Raymore or the other covered communities, so no local variation needs to be checked. Store credit from a CBN return applies to the full catalog.",
+      p: "The return terms for CBN bottles match the store policy: 14 days beginning on the delivery date, the product unused, resalable and in its original packaging, a refund in store credit, and return postage paid by the customer. The same terms hold for an address in Kansas City and for addresses in Grandview, Raymore or the other covered communities, so no local variation needs to be checked. Store credit from a CBN return applies to the full catalog.",
     },
     {
       h2: "What isolate means on a CBN label",

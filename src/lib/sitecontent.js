@@ -15,6 +15,7 @@ import YAML from 'yaml';
 import { customDistricts, customProducts, customCategories } from './customtext.js';
 import { scrubText, scrubSections } from './ct-phrases.js';
 import { homeLongAll, catLongAll } from './ct-long-all.js';
+import { withTerms } from './ct-terms.js';
 
 // recheck6/recheck7: replace the canonical shared clauses (FDA/returns/COA/
 // serving/shipping) embedded in the prose above with this site's unique
@@ -271,42 +272,42 @@ const RETURNS = {
       needs: [],
       render: (c, k) => ({
         h2: 'The 14-day return window',
-        p: `Returns are counted from the delivery date: the customer has 14 days to send a product back. The product must be sealed and unused, the refund is issued as store credit, and the customer covers the return postage. Those are the complete conditions, and they apply to orders delivered to ${c.name}, ${c.st} without local variation — the same is true all the way out to ${c.towns(k)}.`,
+        p: `Returns are counted from the delivery date: the customer has 14 days to send a product back. The product must be unused, resalable and in its original packaging, the refund is issued as store credit, and the customer covers the return postage. For a damaged or defective bottle there is also a 90-day warranty. These conditions apply to orders delivered to ${c.name}, ${c.st} without local variation — the same is true all the way out to ${c.towns(k)}.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Returning a product from ${c.name}`,
-        p: `If a bottle ordered to ${c.name}, ${c.st} does not suit, it can be returned within 14 days of the delivery date, provided it is sealed and unused. The refund goes out as store credit rather than to the original payment method, and the return postage is on the customer. The same applies to ${c.towns(k)} — no restocking fee or different local rule anywhere in the area.`,
+        p: `If a bottle ordered to ${c.name}, ${c.st} does not suit, it can be returned within 14 days of the delivery date, provided it is unused, in its original packaging and resalable. The refund goes out as store credit rather than to the original payment method, and the return postage is on the customer. The same applies to ${c.towns(k)} — no different local rule anywhere in the area.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `When an order to ${c.name} comes back`,
-        p: `A return must start within 14 days of delivery, with the product sealed and unused. The refund is issued as store credit and the customer covers the return postage — the same three rules for ${c.name} as for neighboring ${c.towns(k, 4)}, because the returns policy is one policy for the whole delivery area.`,
+        p: `A return must start within 14 days of delivery, with the product in its original packaging, unused and resalable. The refund is issued as store credit and the customer covers the return postage — the same three rules for ${c.name} as for neighboring ${c.towns(k, 4)}, because the returns policy is one policy for the whole delivery area.`,
       }),
     },
     {
       needs: [],
       render: (c, k) => ({
         h2: `How a return is processed`,
-        p: `The window is 14 days from the delivery date, the product must go back sealed and unused, the refund is issued as store credit, and the return postage falls on the customer. For an order delivered to ${c.name}, ${c.st}, that is the full procedure for ${c.name} and for ${c.towns(k)} alike — the Shipping & Returns page lists the same steps and nothing more.`,
+        p: `The window is 14 days from the delivery date, the product must go back unused, resalable and in its original packaging, the refund is issued as store credit, and the return postage falls on the customer. For an order delivered to ${c.name}, ${c.st}, these steps are the same for ${c.name} and for ${c.towns(k)} — the Shipping & Returns page lists the full terms, including the 90-day warranty for damaged or defective items.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Return terms from ${c.name}, ${c.st}`,
-        p: `Four fixed rules govern returns for ${c.name}: 14 days from delivery, product sealed and unused, refund as store credit, return postage on the customer. The same four rules appear on the pages of ${c.towns(k)}, because one policy covers the entire delivery area rather than each town separately.`,
+        p: `Four fixed rules govern returns for ${c.name}: 14 days from delivery, product unused, in its original packaging and resalable, refund as store credit, return postage on the customer. The same four rules appear on the pages of ${c.towns(k)}, because one policy covers the entire delivery area rather than each town separately.`,
       }),
     },
     {
       needs: [],
       render: (c, k) => ({
         h2: `If something needs to go back from ${c.name}`,
-        p: `Send it back within 14 days of the delivery date, sealed and unused. The refund is issued as store credit and the customer covers the return postage — two fixed rules, no restocking fee, and they are identical for orders delivered to ${c.name}, ${c.st} and everywhere else in the delivery area.`,
+        p: `Send it back within 14 days of the delivery date, in its original packaging, unused and resalable. The refund is issued as store credit and the customer covers the return postage — and these rules are identical for orders delivered to ${c.name}, ${c.st} and everywhere else in the delivery area.`,
       }),
     },
 
@@ -314,28 +315,28 @@ const RETURNS = {
       needs: [],
       render: (c, k) => ({
         h2: `Sending an order back from ${c.name}`,
-        p: `A return from ${c.name}, ${c.st} starts within 14 days of the delivery date. The bottle must be sealed and unused, the refund is issued as store credit, and the return postage is paid by the customer. Those conditions are the entire policy — no form differs for ${c.name} versus any other covered address.`,
+        p: `A return from ${c.name}, ${c.st} starts within 14 days of the delivery date. The bottle must be unused, in its original packaging and resalable, the refund is issued as store credit, and the return postage is paid by the customer. Damage and defects are handled apart from these points, under a 90-day warranty. No form differs for ${c.name} versus any other covered address.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: 'The return window, counted from delivery',
-        p: `The clock starts on the delivery date, not the order date: 14 days from delivery for an order to ${c.name}. Product sealed and unused, refund as store credit, return postage on the customer — and the identical rules are printed on the pages of ${c.towns(k)}.`,
+        p: `The clock starts on the delivery date, not the order date: 14 days from delivery for an order to ${c.name}. Product in its original packaging, unused and resalable, refund as store credit, return postage on the customer — and the identical rules are printed on the pages of ${c.towns(k)}.`,
       }),
     },
     {
       needs: [],
       render: (c, k) => ({
         h2: 'If the bottle is not right',
-        p: `Request the return within 14 days of delivery, keep the product sealed and unused, and the refund goes out as store credit with the customer covering the return postage. For ${c.name}, ${c.st} that is the complete procedure — the same one that applies across the whole delivery area.`,
+        p: `Request the return within 14 days of delivery, keep the product unused, resalable and in its original packaging, and the refund goes out as store credit with the customer covering the return postage. For ${c.name}, ${c.st} this is the same procedure that applies across the whole delivery area.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: 'Returns across the area',
-        p: `One returns policy covers ${c.name} and every neighboring community including ${c.towns(k, 4)}: 14 days from the delivery date, sealed and unused product, store-credit refund, return postage on the customer. There is no town-specific version to look up.`,
+        p: `One returns policy covers ${c.name} and every neighboring community including ${c.towns(k, 4)}: 14 days from the delivery date, unused, resalable product in the original packaging, store-credit refund, return postage on the customer. There is no town-specific version to look up.`,
       }),
     },
   ],
@@ -348,28 +349,28 @@ const LAB = {
       needs: [],
       render: (c, k) => ({
         h2: 'The batch report behind each bottle',
-        p: `Every bottle carries a printed batch number, and the Certificate of Analysis for that exact batch is available on request: email support with the batch number and the report is sent, before purchase if you ask first. Because the report is keyed to the batch, its measured values describe the liquid in the specific bottle — including any bottle shipped to ${c.name}, ${c.st} or to ${c.towns(k)}.`,
+        p: `Every bottle carries a printed batch number, and the Certificate of Analysis for that exact batch is available on request: email support with the batch number and the report is sent. Because the report is keyed to the batch, its measured values describe the liquid in the specific bottle — including any bottle shipped to ${c.name}, ${c.st} or to ${c.towns(k)}.`,
       }),
     },
     {
       needs: ['nearby'],
       render: (c, k) => ({
-        h2: 'Checking the batch before you order',
-        p: `The batch number printed on the label is the key to the paperwork: quote it to support and the matching Certificate of Analysis comes back on request, whether you have ordered yet or not. This holds for delivery to ${c.name} and equally for the neighboring communities such as ${rot(c.nearby, c.pos + k + strHash(SITE_KEY))[0]}.`,
+        h2: 'Checking the batch behind a bottle',
+        p: `The batch number printed on the label is the key to the paperwork: quote it to support and the matching Certificate of Analysis comes back on request. This holds for delivery to ${c.name} and equally for the neighboring communities such as ${rot(c.nearby, c.pos + k + strHash(SITE_KEY))[0]}.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: 'Lab documentation on request',
-        p: `Each production batch receives its own Certificate of Analysis, available on request by quoting the batch number on the bottle — before or after ordering. For an address in ${c.name}, ${c.st}, that is how the measured content of the exact bottle destined for that address can be checked in advance, just as for ${c.towns(k)}.`,
+        p: `Each production batch receives its own Certificate of Analysis, available on request by quoting the batch number on the bottle. For an address in ${c.name}, ${c.st}, that is how the measured content of the exact bottle destined for that address can be checked in advance, just as for ${c.towns(k)}.`,
       }),
     },
     {
       needs: [],
       render: (c, k) => ({
         h2: 'Why the batch number matters',
-        p: `A Certificate of Analysis is issued per production batch, not per product line, and it is available on request keyed to the batch number printed on the bottle. Quote that number to support — before or after ordering — and the report for your exact batch is sent to ${c.name}, ${c.st} customers the same way as to ${c.towns(k)}.`,
+        p: `A Certificate of Analysis is issued per production batch, not per product line, and it is available on request keyed to the batch number printed on the bottle. Quote that number to support and the report for your exact batch is sent to ${c.name}, ${c.st} customers the same way as to ${c.towns(k)}.`,
       }),
     },
     {
@@ -383,7 +384,7 @@ const LAB = {
       needs: [],
       render: (c, k) => ({
         h2: 'Requesting the COA for a batch',
-        p: `The Certificate of Analysis is available on request and keyed to the batch number on the bottle: email support with that number and the report for the exact batch is sent, whether the order is going to ${c.name}, ${c.st} or anywhere else in the delivery area. Ask before checkout and it arrives before you pay.`,
+        p: `The Certificate of Analysis is available on request and keyed to the batch number on the bottle: email support with that number and the report for the exact batch is sent, whether the order is going to ${c.name}, ${c.st} or anywhere else in the delivery area. The batch number on the bottle is all the request needs.`,
       }),
     },
 
@@ -398,7 +399,7 @@ const LAB = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: 'Lab paperwork, on request',
-        p: `Every batch has its own Certificate of Analysis, available on request by quoting the batch number on the bottle — before purchase if you write first. That offer stands for delivery to ${c.name}, ${c.st} and equally for ${c.towns(k)}; the measured values on the report are the ones that apply to your bottle.`,
+        p: `Every batch has its own Certificate of Analysis, available on request by quoting the batch number on the bottle. That offer stands for delivery to ${c.name}, ${c.st} and equally for ${c.towns(k)}; the measured values on the report are the ones that apply to your bottle.`,
       }),
     },
     {
@@ -412,7 +413,7 @@ const LAB = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: 'Checking before the parcel ships',
-        p: `Ask support for the batch COA before checkout and it arrives before you pay — the report is keyed to the batch number on the label and covers the exact bottle destined for ${c.name} or any of ${c.towns(k, 4)}. The number on the report and the number on the bottle always match.`,
+        p: `Ask support for the batch COA by the number on your bottle — the report is keyed to the batch number on the label and covers the exact bottle destined for ${c.name} or any of ${c.towns(k, 4)}. The number on the report and the number on the bottle always match.`,
       }),
     },
   ],
@@ -503,14 +504,14 @@ const NEARBY = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Also delivering around ${c.name}`,
-        p: `The delivery area is wider than one community: the same checkout, the same dispatch happening within 2 business days and the same tracked 2 to 7 day transit cover ${c.towns(k, 4)} as well as ${c.name}. Each of those communities has its own page under Delivery Areas, and the terms on those pages match this one.`,
+        p: `The delivery area is wider than one community: the same checkout, the same dispatch usually happening within 2 business days and the same tracked 2 to 7 day transit cover ${c.towns(k, 4)} as well as ${c.name}. Each of those communities has its own page under Delivery Areas, and the terms on those pages match this one.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Communities near ${c.name}, ${c.st}`,
-        p: `${c.towns(k, 4)} are part of the same delivery area as ${c.name}. A parcel to any of them is packed and dispatched under the same conditions — postage worked out at checkout, dispatch happening within 2 business days, 2 to 7 days tracked in transit — so neighboring pages differ in name, not in terms.`,
+        p: `${c.towns(k, 4)} are part of the same delivery area as ${c.name}. A parcel to any of them is packed and dispatched under the same conditions — postage worked out at checkout, dispatch usually happening within 2 business days, 2 to 7 days tracked in transit — so neighboring pages differ in name, not in terms.`,
       }),
     },
     {
@@ -524,21 +525,21 @@ const NEARBY = {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Delivery routes through ${c.name}`,
-        p: `Parcels addressed to ${c.name}, ${c.st} travel the same routes as parcels for ${c.towns(k)}: dispatch happening within 2 business days after checkout, then 2 to 7 days in tracked transit, with the postage worked out at checkout per address. The Delivery Areas index lists each covered community with its own page.`,
+        p: `Parcels addressed to ${c.name}, ${c.st} travel the same routes as parcels for ${c.towns(k)}: dispatch usually happening within 2 business days after checkout, then 2 to 7 days in tracked transit, with the postage worked out at checkout per address. The Delivery Areas index lists each covered community with its own page.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Beyond ${c.name} itself`,
-        p: `The service area extends past ${c.name} to include ${c.towns(k, 4)} and the other communities on the Delivery Areas page. Every one of them gets the same eight-oil catalog, the same batch-number-keyed COA on request, and the same dispatch within 2 business days and 2 to 7 days of tracked transit.`,
+        p: `The service area extends past ${c.name} to include ${c.towns(k, 4)} and the other communities on the Delivery Areas page. Every one of them gets the same eight-oil catalog, the same batch-number-keyed COA on request, and the same dispatch usually within 2 business days and 2 to 7 days of tracked transit.`,
       }),
     },
     {
       needs: ['nearbyLine'],
       render: (c, k) => ({
         h2: `Service area around ${c.name}`,
-        p: `The delivery area around ${c.name}, ${c.st} also includes ${c.towns(k, 4)}. Each of those communities is served with the same eight-oil catalog, the same checkout and the same terms — dispatch happening within 2 business days, tracked transit of 2 to 7 days, postage worked out at checkout; every covered community ships under those same published terms.`,
+        p: `The delivery area around ${c.name}, ${c.st} also includes ${c.towns(k, 4)}. Each of those communities is served with the same eight-oil catalog, the same checkout and the same terms — dispatch usually happening within 2 business days, tracked transit of 2 to 7 days, postage worked out at checkout; every covered community ships under those same published terms.`,
       }),
     },
 
@@ -576,13 +577,13 @@ const NEARBY = {
 export function districtContent(loc, site) {
   // Пріоритет: hand-written унікальний контент (аудит4, пункт 1) — якщо є, віддаємо його.
   const custom = customDistricts[SITE_KEY]?.[loc.slug];
-  if (custom && custom.length) return scr(custom);
+  if (custom && custom.length) return withTerms(scr(custom), SITE_KEY);
   const c = districtCtx(loc, site);
   const slots = [PLACE, SHIP, RETURNS, LAB, CATALOG, NEARBY];
   const sections = slots.map((slot, i) => pick(slot.variants, c, i).render(c, i));
   // Обертання порядку секцій: одні сторінки починаються з географії, інші з доставки, інші з каталогу
   const rotN = strHash(`${SITE_KEY}|${loc.slug}|order`) % sections.length;
-  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  return withTerms(scr(sections.slice(rotN).concat(sections.slice(0, rotN))), SITE_KEY);
 }
 
 // ---------------------------------------------------------------------------
@@ -631,14 +632,14 @@ export function homeExtra(site) {
           needs: ['nearbyLine'],
           render: () => ({
             h2: `Delivery across ${c.city || 'the delivery area'} and beyond`,
-            p: `Orders to ${c.citySuffix} — and to nearby communities such as ${c.nearbyLine} — usually get dispatched within 2 business days and then spend 2 to 7 days in tracked transit, with the postage worked out at checkout for the exact address. Returns are possible within 14 days of delivery: sealed and unused product, store-credit refund, return shipping paid by the customer.`,
+            p: `Orders to ${c.citySuffix} — and to nearby communities such as ${c.nearbyLine} — are usually dispatched within 2 business days and then spend 2 to 7 days in tracked transit, with the postage worked out at checkout for the exact address. Returns are possible within 14 days of delivery: unused, resalable product in its original packaging, store-credit refund, return shipping paid by the customer.`,
           }),
         },
         {
           needs: [],
           render: () => ({
             h2: 'How ordering works here',
-            p: `Checkout calculates the shipping cost from weight, dimensions and address, then dispatch usually happens within 2 business days, with tracking for the 2 to 7 day transit. The 14-day return window runs from the delivery date and works as store credit for sealed, unused product, with return postage on the customer. These terms cover ${c.citySuffix} and the surrounding communities listed under Delivery Areas.`,
+            p: `Checkout calculates the shipping cost from weight, dimensions and address, then dispatch usually happens within 2 business days, with tracking for the 2 to 7 day transit. The 14-day return window runs from the delivery date and works as store credit for unused, resalable product in the original packaging, with return postage on the customer. These terms cover ${c.citySuffix} and the surrounding communities listed under Delivery Areas.`,
           }),
         },
       ],
@@ -669,15 +670,15 @@ export function homeExtra(site) {
           needs: ['priceMin'],
           render: () => ({
             h2: 'Market facts behind the shelf',
-            p: `Every figure in this table is attributed to a named source and year — survey data describes the market, not our products, and the catalog row is computed from the product cards.`,
+            
             table: {
               head: ['Fact', 'Figure', 'Source'],
               rows: [
                 ['US adults who say they use CBD products', '14% → 21.1%', 'Gallup (2019); Frontiers in Public Health (2023)'],
-                ['Cited pain as a reason for use', '40%', 'Gallup (2019)'],
-                ['Cited anxiety as a reason', '20%', 'Gallup (2019)'],
-                ['Cited sleep problems as a reason', '11%', 'Gallup (2019)'],
-                ['Catalog price per mg of cannabinoids', `$${(parseFloat(String(c.priceMin).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}–$${(parseFloat(String(c.priceMax).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}`, 'products.yaml, bottle price divided by the labeled 9,000mg'],
+                
+                
+                
+                ['Catalog price per mg of cannabinoids', `$${(parseFloat(String(c.priceMin).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}–$${(parseFloat(String(c.priceMax).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}`, 'Bottle price divided by the labeled 9,000mg'],
               ],
             },
           }),
@@ -690,7 +691,7 @@ export function homeExtra(site) {
   const sections = slots.filter((sl) => !(isClassic && sl.key === 'homeFacts')).map((slot, i) => slot.variants[(siteOff + i) % slot.variants.length].render(c));
   const rotN = strHash(`${SITE_KEY}|home|order`) % sections.length;
   const base = scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
-  return base.concat(scr(homeLongAll[SITE_KEY] || []));
+  return withTerms(base.concat(scr(homeLongAll[SITE_KEY] || [])), SITE_KEY);
 }
 
 // ---------------------------------------------------------------------------
@@ -719,7 +720,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Reading the label of a full spectrum oil',
-        p: `The label prints the total content (9,000mg per bottle), the bottle size, the manufacturing date and the batch number. That batch number is the key to the third-party lab report for the exact bottle, available on request before or after purchase.`,
+        p: `The label prints the total content (9,000mg per bottle), the bottle size, the manufacturing date and the batch number. That batch number is the key to the third-party lab report for the exact bottle, available on request.`,
       }),
     },
     {
@@ -749,7 +750,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Delivery for full spectrum orders',
-        p: `Postage is worked out at checkout by weight, dimensions and address; dispatch usually happens within 2 business days and the tracked leg runs 2 to 7 days. Returns are accepted within 14 days of delivery — sealed and unused product, store-credit refund, return postage on the customer.`,
+        p: `Postage is worked out at checkout by weight, dimensions and address; dispatch usually happens within 2 business days and the tracked leg runs 2 to 7 days. Returns are accepted within 14 days of delivery — unused, resalable product in the original packaging, store-credit refund, return postage on the customer.`,
       }),
     },
     {
@@ -805,7 +806,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Ordering terms for this category',
-        p: `Shipping cost is calculated at checkout from weight, dimensions and address; orders are usually dispatched within 2 business days and arrive in 2 to 7 days with tracking. The 14-day return window runs from delivery — sealed and unused product, store-credit refund, return postage on the customer.`,
+        p: `Shipping cost is calculated at checkout from weight, dimensions and address; orders are usually dispatched within 2 business days and arrive in 2 to 7 days with tracking. The 14-day return window runs from delivery — unused, resalable product in its original packaging, store-credit refund, return postage on the customer.`,
       }),
     },
     {
@@ -867,7 +868,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Delivery and returns for CBG orders',
-        p: `Postage is worked out at checkout per address; dispatch usually happens within 2 business days; tracked transit runs 2 to 7 days. Returns within 14 days of delivery: sealed and unused, store-credit refund, return postage on the customer.`,
+        p: `Postage is worked out at checkout per address; dispatch usually happens within 2 business days; tracked transit runs 2 to 7 days. Returns within 14 days of delivery: in its original packaging, unused and resalable, store-credit refund, return postage on the customer.`,
       }),
     },
     {
@@ -935,7 +936,7 @@ const CAT_INTRO = {
     {
       render: () => ({
         h2: 'Delivery and returns for CBN orders',
-        p: `Shipping cost is calculated at checkout from weight, dimensions and address; dispatch usually happens within 2 business days and the tracked leg takes 2 to 7 days. The 14-day return window from delivery applies — sealed and unused, store-credit refund, return postage on the customer.`,
+        p: `Shipping cost is calculated at checkout from weight, dimensions and address; dispatch usually happens within 2 business days and the tracked leg takes 2 to 7 days. The 14-day return window from delivery applies — unused, in its original packaging and resalable, store-credit refund, return postage on the customer.`,
       }),
     },
     {
@@ -949,7 +950,7 @@ const CAT_INTRO = {
 
 export function categoryExtra(cat, site) {
   const custom = customCategories[SITE_KEY]?.[cat.slug];
-  if (custom) return scr(custom).concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || []));
+  if (custom) return withTerms(scr(custom).concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || [])), SITE_KEY);
   const geo = (site.geo || 'us').toLowerCase();
   const sym = (readYaml('products.yaml').currency || {})[geo] === 'AUD' ? 'A$' : '$';
   const items = (cat.products || []).map((p) => {
@@ -981,23 +982,23 @@ export function categoryExtra(cat, site) {
   const products = productsVariants[seed('products') % productsVariants.length];
 
   const docVariants = [
-    { h2: 'Documentation and delivery', p: `The Certificate of Analysis for each batch is available on request — quote the batch number printed on the bottle to support. Postage is worked out at checkout; dispatch usually happens within 2 business days and the tracked leg runs 2 to 7 days; returns are accepted within 14 days of delivery (sealed and unused, store-credit refund, return postage on the customer).` },
-    { h2: 'Before and after you order', p: `Before ordering, email support with the batch number to receive that batch's Certificate of Analysis. After ordering, the postage is worked out at checkout, dispatch usually happens within 2 business days, and the tracked leg takes 2 to 7 days. If a product must come back, the window is 14 days from delivery, sealed and unused, refunded as store credit with return postage on the customer.` },
-    { h2: 'Paperwork first, parcel second', p: `Every batch's COA is available on request keyed to the batch number on the label — ask before checkout and it arrives before you pay. The parcel then follows the published terms: postage calculated at checkout, dispatch usually within 2 business days, 2 to 7 days tracked in transit, and a 14-day return window (sealed and unused, store credit, customer-paid return postage).` },
-    { h2: 'How buying works here', p: `Pick a product, check out with the postage computed for your address, and the order is usually dispatched within 2 business days, tracked for 2 to 7 days in transit. The batch COA is available on request by batch number at any point, and returns run on the 14-day-from-delivery window with a store-credit refund for sealed, unused product.` },
-    { h2: 'Lab report and logistics', p: `The Certificate of Analysis is issued per production batch and sent on request when you quote the batch number from the bottle. Logistics are fixed: shipping calculated at checkout by weight, dimensions and address; dispatch usually within 2 business days; 2 to 7 days of tracked transit; returns within 14 days of delivery as store credit for sealed, unused product with return postage on the customer.` },
-    { h2: 'What to expect with any order', p: `Checkout shows the exact postage for your address before payment. Dispatch usually happens within 2 business days, with a tracking link emailed at shipment and 2 to 7 days of transit. The batch COA is on request by batch number, and the 14-day return window (sealed, unused, store credit, return postage on the customer) covers every product in this category.` },
-    { h2: 'Terms that apply to this category', p: `All products below share one set of terms: postage worked out at checkout per address; dispatch usually within 2 business days; tracked transit of 2 to 7 days; batch Certificate of Analysis available on request by the number on the bottle; and a 14-day return window from delivery — sealed and unused, refund as store credit, return postage paid by the customer.` },
-    { h2: 'COA, shipping, returns — the short version', p: `Batch COA: available on request, keyed to the batch number on the bottle, before or after purchase. Shipping: calculated at checkout, dispatch usually within 2 business days, 2 to 7 days tracked. Returns: 14 days from delivery, sealed and unused, store-credit refund, customer-paid return postage.` },
-    { h2: 'The fine print, in plain sentences', p: `Every order's postage is computed at checkout from weight, dimensions and address — never a flat fee added later. Dispatch usually happens within 2 business days and transit runs 2 to 7 days with tracking. Each batch's Certificate of Analysis comes on request by batch number. Returns: within 14 days of the delivery date, product sealed and unused, refund as store credit, return postage on the customer.` },
-    { h2: 'Ordering, documented', p: `Before you pay you can request the batch COA by emailing support with the batch number from any bottle label. After you pay: postage was already calculated at checkout, dispatch usually happens within 2 business days, and the parcel is tracked for 2 to 7 days. If a product comes back, the rules are 14 days from delivery, sealed and unused, store-credit refund, return postage on the customer.` },
+    { h2: 'Documentation and delivery', p: `The Certificate of Analysis for each batch is available on request — quote the batch number printed on the bottle to support. Postage is worked out at checkout; dispatch usually happens within 2 business days and the tracked leg runs 2 to 7 days; returns are accepted within 14 days of delivery (in its original packaging, unused and resalable, store-credit refund, return postage on the customer).` },
+    { h2: 'After your order arrives', p: `Email support with the batch number to receive that batch's Certificate of Analysis. After ordering, the postage is worked out at checkout, dispatch usually happens within 2 business days, and the tracked leg takes 2 to 7 days. If a product must come back, the window is 14 days from delivery, unused, resalable and in its original packaging, refunded as store credit with return postage on the customer.` },
+    { h2: 'Paperwork first, parcel second', p: `Every batch's COA is available on request keyed to the batch number on the label. The parcel then follows the published terms: postage calculated at checkout, dispatch usually within 2 business days, 2 to 7 days tracked in transit, and a 14-day return window (unused, in its original packaging and resalable, store credit, customer-paid return postage).` },
+    { h2: 'How buying works here', p: `Pick a product, check out with the postage computed for your address, and the order is usually dispatched within 2 business days, tracked for 2 to 7 days in transit. The batch COA is available on request by batch number at any point, and returns run on the 14-day-from-delivery window with a store-credit refund for unused and resalable product in its original packaging.` },
+    { h2: 'Lab report and logistics', p: `The Certificate of Analysis is issued per production batch and sent on request when you quote the batch number from the bottle. Logistics are fixed: shipping calculated at checkout by weight, dimensions and address; dispatch usually within 2 business days; 2 to 7 days of tracked transit; returns within 14 days of delivery as store credit for unused, resalable product in its original packaging with return postage on the customer.` },
+    { h2: 'What to expect with any order', p: `Checkout shows the exact postage for your address before payment. Dispatch usually happens within 2 business days, with a tracking link emailed at shipment and 2 to 7 days of transit. The batch COA is on request by batch number, and the 14-day return window (unused, in its original packaging and resalable, store credit, return postage on the customer) covers every product in this category.` },
+    { h2: 'Terms that apply to this category', p: `All products below share one set of terms: postage worked out at checkout per address; dispatch usually within 2 business days; tracked transit of 2 to 7 days; batch Certificate of Analysis available on request by the number on the bottle; and a 14-day return window from delivery — in its original packaging, unused and resalable, refund as store credit, return postage paid by the customer.` },
+    { h2: 'COA, shipping, returns — the short version', p: `Batch COA: available on request, keyed to the batch number on the bottle. Shipping: calculated at checkout, dispatch usually within 2 business days, 2 to 7 days tracked. Returns: 14 days from delivery, unused, resalable and in its original packaging, store-credit refund, customer-paid return postage.` },
+    { h2: 'Terms in plain sentences', p: `Every order's postage is computed at checkout from weight, dimensions and address — never a flat fee added later. Dispatch usually happens within 2 business days and transit runs 2 to 7 days with tracking. Each batch's Certificate of Analysis comes on request by batch number. Returns: within 14 days of the delivery date, product unused, in its original packaging and resalable, refund as store credit, return postage on the customer.` },
+    { h2: 'Ordering, documented', p: `You can request the batch COA by emailing support with the batch number from any bottle label. After you pay: postage was already calculated at checkout, dispatch usually happens within 2 business days, and the parcel is tracked for 2 to 7 days. If a product comes back, the rules are 14 days from delivery, in its original packaging, unused and resalable, store-credit refund, return postage on the customer.` },
   ];
   const doc = docVariants[seed('doc') % docVariants.length];
 
   const sections = [intro, products, doc];
   const rotN = seed('order') % sections.length;
   const base = scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
-  return base.concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || []));
+  return withTerms(base.concat(scr(catLongAll[SITE_KEY]?.[cat.slug] || [])), SITE_KEY);
 }
 
 // ---------------------------------------------------------------------------
@@ -1018,25 +1019,25 @@ const P_SPECS = [
 ];
 
 const P_COA = [
-  { h2: 'How the batch COA works', r: (p) => `Every production batch gets its own Certificate of Analysis from an independent third-party lab. The batch number printed on your bottle is the key: email support with it — before or after ordering — and the report for that exact batch is sent back.` },
-  { h2: 'Verifying this bottle before you buy', r: (p) => `Write to support with the product name and the batch number from the label and the batch-matched COA comes back on request, whether you have ordered yet or not. The report's batch number matches the bottle, so its measured values describe the liquid you would receive.` },
+  { h2: 'How the batch COA works', r: (p) => `Every production batch gets its own Certificate of Analysis from an independent third-party lab. The batch number printed on your bottle is the key: email support with it and the report for that exact batch is sent back.` },
+  { h2: 'Verifying this bottle', r: (p) => `Write to support with the product name and the batch number from the label and the batch-matched COA comes back on request. The report's batch number matches the bottle, so its measured values describe the liquid you would receive.` },
   { h2: 'What the lab report contains', r: (p) => `The COA carries a potency panel (HPLC: measured CBD, CBG, CBN and delta-9 THC per ml and per container) and safety screens for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. It is available on request, keyed to the batch number on the bottle.` },
-  { h2: 'The batch number is the lookup key', r: (p) => `Batch numbers, not product names, key the lab paperwork. Quote the number printed on the ${p.label} bottle to support and the Certificate of Analysis for that exact batch is emailed to you — before purchase if you ask first.` },
+  { h2: 'The batch number is the lookup key', r: (p) => `Batch numbers, not product names, key the lab paperwork. Quote the number printed on the ${p.label} bottle to support and the Certificate of Analysis for that exact batch is emailed to you.` },
   { h2: 'Third-party testing, per batch', r: (p) => `An accredited independent laboratory tests each batch: HPLC potency plus panels for heavy metals, mycotoxins, pesticides and residual solvents. The resulting COA is available on request, and its batch number must match the one on your bottle — that match is what makes the report apply to this product.` },
-  { h2: 'Requesting the report for this batch', r: (p) => `Email support with the batch number from the bottle label and the matching Certificate of Analysis is sent on request — before checkout or after delivery. The report covers the exact batch, with the measured values for ${p.label}.` },
+  { h2: 'Requesting the report for this batch', r: (p) => `Email support with the batch number from the bottle label and the matching Certificate of Analysis is sent on request. The report covers the exact batch, with the measured values for ${p.label}.` },
   { h2: 'Why the COA is keyed to the batch', r: (p) => `A COA is issued per production batch, not per product line, so the number on the report has to equal the number on the bottle. For this ${p.catName.toLowerCase()}, the report — potency plus safety screens — is available on request by quoting that batch number to support.` },
   { h2: 'Lab documentation for this exact bottle', r: (p) => `The Certificate of Analysis for the batch in your order is available on request: email support with the batch number printed on the ${p.label} bottle. The HPLC panel and the contaminant screens on the report are the measured values for that batch.` },
 ];
 
 const P_SHIP = [
-  { h2: 'Delivery and returns for this product', r: (p) => `Shipping cost is calculated at checkout from the weight, dimensions and address${p.citySuffix ? ` — including addresses in ${p.citySuffix}` : ''}. Orders are usually dispatched within 2 business days and spend 2 to 7 days in transit with tracking. Returns: within 14 days of delivery, sealed and unused, refund as store credit, return postage paid by the customer.` },
+  { h2: 'Delivery and returns for this product', r: (p) => `Shipping cost is calculated at checkout from the weight, dimensions and address${p.citySuffix ? ` — including addresses in ${p.citySuffix}` : ''}. Orders are usually dispatched within 2 business days and spend 2 to 7 days in transit with tracking. Returns: within 14 days of delivery, in its original packaging, unused and resalable, refund as store credit, return postage paid by the customer.` },
   { h2: 'How this order ships', r: (p) => `Checkout computes the postage for your exact address, then the parcel is usually dispatched within 2 business days and tracked for the 2 to 7 day transit. A tracking link is emailed after shipment${p.citySuffix ? `, whether the destination is ${p.citySuffix} or another covered address` : ''}.` },
-  { h2: 'The return window on this bottle', r: (p) => `If ${p.label} is not right for you, request a return within 14 days of the delivery date; the product must be sealed and unused, the refund is issued as store credit, and the return postage is on the customer. Shipping itself is calculated at checkout; dispatch usually within 2 business days, transit 2 to 7 days tracked.` },
-  { h2: 'From checkout to your door', r: (p) => `Three fixed steps: postage worked out at checkout by weight, dimensions and address; dispatch usually within 2 business days; tracked transit of 2 to 7 days${p.citySuffix ? ` to ${p.citySuffix}` : ''}. After delivery the 14-day return window applies on the standard terms — sealed and unused, store-credit refund, customer-paid return postage.` },
+  { h2: 'The return window on this bottle', r: (p) => `If ${p.label} is not right for you, request a return within 14 days of the delivery date; the product must be unused, in its original packaging and resalable, the refund is issued as store credit, and the return postage is on the customer. Shipping itself is calculated at checkout; dispatch usually within 2 business days, transit 2 to 7 days tracked.` },
+  { h2: 'From checkout to your door', r: (p) => `Three fixed steps: postage worked out at checkout by weight, dimensions and address; dispatch usually within 2 business days; tracked transit of 2 to 7 days${p.citySuffix ? ` to ${p.citySuffix}` : ''}. After delivery the 14-day return window applies on the standard terms — in its original packaging, unused and resalable, store-credit refund, customer-paid return postage.` },
   { h2: 'Shipping terms for this product', r: (p) => `The terms are the published ones and do not change per product: shipping calculated at checkout; dispatch usually within 2 business days; 2 to 7 days in transit with a tracking number emailed at shipment. The full list is on the Shipping & Returns page.` },
-  { h2: 'Returns, in four rules', r: (p) => `14 days from the delivery date; product sealed and unused; refund issued as store credit; return postage paid by the customer. Those rules cover ${p.label} exactly as every other product in the catalog${p.citySuffix ? `, delivered to ${p.citySuffix} or anywhere else in the delivery area` : ''}.` },
-  { h2: 'What happens after you order', r: (p) => `Payment, then dispatch usually within 2 business days, then 2 to 7 days of tracked transit with the postage computed at checkout for the address${p.citySuffix ? ` in ${p.citySuffix}` : ''}. If the parcel disappoints, the 14-day return window (sealed, unused, store credit, customer-paid return shipping) is the way back.` },
-  { h2: 'Delivery details and the way back', r: (p) => `Postage: calculated at checkout per address. Dispatch: usually within 2 business days. Transit: 2 to 7 days, tracked, tracking link emailed. Returns: within 14 days of delivery, sealed and unused, store-credit refund, return postage on the customer.` },
+  { h2: 'Returns, in four rules', r: (p) => `14 days from the delivery date; product unused, in its original packaging and resalable; refund issued as store credit; return postage paid by the customer. Those rules cover ${p.label} exactly as every other product in the catalog${p.citySuffix ? `, delivered to ${p.citySuffix} or anywhere else in the delivery area` : ''}.` },
+  { h2: 'What happens after you order', r: (p) => `Payment, then dispatch usually within 2 business days, then 2 to 7 days of tracked transit with the postage computed at checkout for the address${p.citySuffix ? ` in ${p.citySuffix}` : ''}. If the parcel disappoints, the 14-day return window (in its original packaging, unused and resalable, store credit, customer-paid return shipping) is the way back.` },
+  { h2: 'Delivery details and the way back', r: (p) => `Postage: calculated at checkout per address. Dispatch: usually within 2 business days. Transit: 2 to 7 days, tracked, tracking link emailed. Returns: within 14 days of delivery, unused, resalable and in its original packaging, store-credit refund, return postage on the customer.` },
 ];
 
 const P_PRICE = [
@@ -1052,7 +1053,7 @@ const P_PRICE = [
 
 export function productExtra(p, site) {
   const custom = customProducts[SITE_KEY]?.[p.id];
-  if (custom && custom.length) return scr(custom);
+  if (custom && custom.length) return withTerms(scr(custom), SITE_KEY);
   const seed = strHash(`${SITE_KEY}|${p.id}|extra`);
   const slots = [P_SPECS, P_COA, P_SHIP, P_PRICE];
   const sections = slots.map((vars, i) => {
@@ -1060,7 +1061,7 @@ export function productExtra(p, site) {
     return { h2: v.h2, p: v.r(p) };
   });
   const rotN = seed % sections.length;
-  return scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
+  return withTerms(scr(sections.slice(rotN).concat(sections.slice(0, rotN))), SITE_KEY);
 }
 
 // ---------------------------------------------------------------------------
@@ -1107,7 +1108,7 @@ export function shippingCopy(site) {
     ],
     [
       `The return window is 14 days from the delivery date — for orders to ${cs || 'any covered address'} as well.`,
-      'Send the product back sealed and unused. Return shipping is paid by the customer, and the refund is issued as store credit; the original shipping cost is not refunded.',
+      'Send the product back in its original packaging, unused and resalable. Return shipping is paid by the customer, and the refund is issued as store credit; the original shipping cost is not refunded.',
       'If the parcel arrives damaged or the product is defective, a warranty claim can be raised within 90 days of delivery — contact us and we will resolve it.',
     ],
     [
