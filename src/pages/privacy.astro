@@ -1,19 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { site, SITE_KEY } from '../lib/data.js';
-import { displayCity } from '../lib/seo.js';
+import { displayCity, cityLabel } from '../lib/seo.js';
 import { serviceFor } from '../lib/ct-service.js';
 import { scrubText } from '../lib/ct-phrases.js';
 
 const svc = serviceFor(SITE_KEY);
 // recheck7: scrub every privacy paragraph so no canonical clause is shared across sites
 const privacy = svc.privacy.map((p) => scrubText(p, SITE_KEY));
+// Конкретна дата останньої зміни цієї сторінки за git log, а не рік.
+const updated = '2026-12-14';
 ---
 
-<BaseLayout title={`Privacy policy — ${site.brand}, CBD oil delivery in ${site.city}, ${site.state}`} description={`How ${site.brand} collects, uses and protects personal information: order data for CBD oil delivery, analytics, cookies and your rights under US privacy law.`}>
+<BaseLayout title={`Privacy policy — ${site.brand}, CBD oil delivery in ${cityLabel(site)}`} description={`How ${site.brand} collects, uses and protects personal information: order data for CBD oil delivery, analytics, cookies and your rights under US privacy law.`}>
   <article class="max-w-3xl mx-auto px-4 py-14 leading-relaxed opacity-80">
-    <h1 class="text-4xl font-bold tracking-tight text-base-content">Privacy policy for the {displayCity(site)} store</h1>
-    <p class="mt-2 text-sm">Last updated: {new Date().getFullYear()}</p>
+    <h1 class="text-4xl font-bold tracking-tight text-base-content">Privacy policy for the {displayCity(site) ?? 'United States'} store</h1>
+    <p class="mt-2 text-sm">Last updated: {updated}</p>
 
     <div class="mt-8 space-y-6">
       {privacy.map((p) => <p>{p}</p>)}

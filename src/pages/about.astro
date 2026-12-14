@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { site, SITE_KEY } from '../lib/data.js';
-import { displayCity } from '../lib/seo.js';
+import { site, products, SITE_KEY } from '../lib/data.js';
+import { displayCity, cityLabel } from '../lib/seo.js';
 import { aboutFacts } from '../lib/customtext.js';
 import { phraseFor, scrubText } from '../lib/ct-phrases.js';
 
@@ -20,10 +20,10 @@ const benefits = (site.benefits || [])
   .map((b) => ({ ...b, text: scrubText(capAfterQuestion(b.text), SITE_KEY) }));
 ---
 
-<BaseLayout title={`About the shop — CBD oils, lab reports and delivery in ${site.city}, ${site.state}`} description={scrubText(`How ${site.brand} runs its shop: a catalog of 8 cannabinoid oils at 9,000mg per bottle, batch COAs available on request by batch number, and one published set of delivery and return terms.`, SITE_KEY)}>
+<BaseLayout title={`About the shop — CBD oils, lab reports and delivery in ${cityLabel(site)}`} description={scrubText(`How ${site.brand} runs its shop: a catalog of ${products.length} cannabinoid oils at 9,000mg per bottle, batch COAs available on request by batch number, and one published set of delivery and return terms.`, SITE_KEY)}>
   <section class="shell py-14">
     <p class="section-tag">About us</p>
-    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mt-3">About CBD oil delivery in {displayCity(site)}</h1>
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight mt-3">About CBD oil delivery in {displayCity(site) ?? 'the United States'}</h1>
 
     {facts.map((s) => (
       <div class="mt-10 w-full">

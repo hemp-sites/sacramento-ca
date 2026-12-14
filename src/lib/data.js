@@ -88,7 +88,14 @@ export const citySuffix = isCitySite ? (stateAbbr ? `${city}, ${stateAbbr}` : ci
 
 export const currencySymbol = catalog.currency?.[geo] === 'AUD' ? 'A$' : '$';
 export const products = (catalog.products || []).filter((p) => p.price_us || p.price_au);
-export const priceOf = (p) => p[`price_${geo}`] ?? p.price_us;
+// Ціна ринку: локальна ціна, якщо є. Для AUD-ринку НЕ підставляємо ціну USD під
+// знак A$ (аудит цін): краще «see product page», ніж неправдива валюта.
+export const priceOf = (p) => {
+  const local = p[`price_${geo}`];
+  if (local !== null && local !== undefined) return local;
+  if (catalog.currency?.[geo] === 'AUD') return null;
+  return p.price_us;
+};
 export const fmt = (v) => (v === null || v === undefined || v === '' ? null : `${currencySymbol}${Number(v).toFixed(2)}`);
 export const imgOf = (p) => (p.image ? `/products/${p.image.split('/').pop()}` : null);
 
@@ -149,7 +156,7 @@ const defaultFaqRaw = [
     q: 'What does a Certificate of Analysis (COA) actually show?',
     a: VA({
       fresno: 'Think of a COA as the passport for one production batch. The HPLC potency panel lists measured cannabinoids — CBD, CBG, CBN, THC — per serving and per container, and the quality screens cover heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. The one detail we never skip: the batch number on the report has to match the number printed on your bottle.',
-      sacramento: 'A COA is the source document every price here is computed from. Its HPLC potency panel gives the measured cannabinoid values — CBD, CBG, CBN, THC per serving and per container — and the quality panels screen for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. The batch number ties the report to your specific bottle; without that match, the measured value means nothing.',
+      sacramento: 'A COA is the document that makes any price checkable. Its HPLC potency panel gives the measured cannabinoid values — CBD, CBG, CBN, THC per serving and per container — and the quality panels screen for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. The batch number ties the report to your specific bottle; without that match, the measured value means nothing.',
       clovis: 'A COA is the lab report for one specific batch of oil. It shows what the lab measured — CBD, CBG, CBN and THC amounts per serving and per bottle — plus screens for the things you don\'t want in there: heavy metals like lead and mercury, mycotoxins, pesticides, leftover solvents. The batch number on it should match the one on your bottle, and with us it does.',
       default: 'A COA is the lab report for one specific production batch. The potency panel (HPLC) lists measured cannabinoids — CBD, CBG, CBN and THC — in mg per serving or per container. Quality reports also include screens for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. The batch number on the COA should match the batch printed on your bottle.',
     }),
@@ -191,12 +198,12 @@ const defaultFaqRaw = [
     }),
   },
   {
-    q: 'What do GMP-certified and FDA-registered facility actually mean?',
+    q: 'What do "GMP-certified" and "FDA-registered" mean on a label?',
     a: VA({
-      fresno: 'These two labels sit at the top of our six documentation checks, so we read them literally. GMP means the manufacturer runs a documented quality system: procedures, batch records, sanitation, training. FDA-registered means the facility itself is on file with the U.S. Food and Drug Administration and open to inspection. Neither is an endorsement — the pair, combined with third-party batch testing, is what gets a product onto our list.',
-      sacramento: 'For a buyer comparing prices, these two labels are a proxy for consistency cost. GMP certification means documented procedures, batch records and training — overhead that a cut-rate bottler skips. FDA registration puts the facility on the FDA\'s inspection list. Neither label proves content by itself; the third-party batch COA does, and that is the document our pricing keys to.',
-      clovis: 'Plain talk: GMP means the factory follows written procedures and keeps batch records — same recipe, same checks, every run. FDA-registered means the facility is on the FDA\'s books and can be inspected. Neither one is a gold star on its own. It\'s the combination — decent manufacturing plus an independent lab report for your actual batch — that earns a spot on our shelf.',
-      default: 'GMP (Good Manufacturing Practice) is a quality system covering documented procedures, batch records, equipment sanitation and personnel training. An FDA-registered facility is one that has registered its premises with the U.S. Food and Drug Administration, which allows FDA inspection. Registration itself is not an endorsement — the combination with third-party batch testing is what you rely on.',
+      fresno: 'They are manufacturing claims, and they are worth reading literally. GMP means the manufacturer runs a documented quality system: procedures, batch records, sanitation, training. FDA-registered means the facility itself is on file with the U.S. Food and Drug Administration and open to inspection. Neither is an endorsement of what is in the bottle — the third-party batch Certificate of Analysis is the document that states measured content, and that is the one to check.',
+      sacramento: 'They describe how a product was made, not what it contains. GMP certification means documented procedures, batch records and training; FDA registration puts the facility on the FDA\'s inspection list. Neither label proves content by itself, so neither should be priced in blindly — the third-party batch COA is the document that reports measured values.',
+      clovis: 'Plain talk: GMP means the factory follows written procedures and keeps batch records. FDA-registered means the facility is on the FDA\'s books and can be inspected. Neither one is a gold star on its own, and we would not treat them as one. What you can actually check is the independent lab report for your batch: ask for it by the number on the bottle.',
+      default: 'GMP (Good Manufacturing Practice) is a quality system covering documented procedures, batch records, equipment sanitation and personnel training. An FDA-registered facility is one that has registered its premises with the U.S. Food and Drug Administration, which allows FDA inspection. Registration itself is not an endorsement and does not certify product content; the third-party Certificate of Analysis for the batch is the document that reports measured values.',
     }),
   },
   {
@@ -209,6 +216,7 @@ const defaultFaqRaw = [
     }),
   },
   {
+    q: 'Will CBD show up on a drug test?',
     a: VA({
       fresno: 'This is a testing question, so the answer stays with the documents. Standard screens detect THC metabolites, not CBD. Full-spectrum batches contain trace THC within the 0.3% limit and regular use can accumulate; broad-spectrum and isolate batches read non-detect on their COAs. We publish the measured THC per batch precisely so a buyer with a test ahead can read the exact number — the outcome itself we never guarantee.',
     }),
@@ -234,17 +242,17 @@ const defaultFaqRaw = [
   {
     q: 'How fast do you ship, and what is the return policy?',
     a: VA({
-      fresno: 'Orders dispatch usually within 2 business days; shipping is calculated at checkout and runs 2 to 7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, refund without interrogation — the terms page lists the details.',
+      fresno: 'Orders dispatch usually within 2 business days; shipping is calculated at checkout and runs 2 to 7 days in transit with a tracking number emailed as soon as the parcel moves. Returns follow the same documented approach as everything else: 14 days from receipt, store-credit refund for sealed, unused product (return postage paid by the customer) — the terms page lists the details.',
       sacramento: 'The logistics numbers: usually dispatched within 2 business days, 2 to 7 days in transit, shipping calculated at checkout, tracking emailed at shipment. If the bottle doesn\'t earn its price back for you, 14 days from receipt is the return window (store-credit refund) — the terms are on the Shipping & Returns page.',
-      clovis: 'We pack and hand off your order within 2 business days, and Shipping is calculated at checkout and usually lands in 2 to 7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a refund. Details live on the Shipping & Returns page.',
-      default: 'Orders are packed and usually dispatched within 2 business days; shipping is calculated at checkout and usually takes 2 to 7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a refund — see Shipping & Returns for the details.',
+      clovis: 'We pack and hand off your order within 2 business days, and shipping is calculated at checkout and usually lands in 2 to 7 days in transit — tracking number hits your inbox the moment it ships. Not happy with it? You\'ve got 14 days from receipt to send it back for a store-credit refund (sealed and unused; you cover return postage). Details live on the Shipping & Returns page.',
+      default: 'Orders are packed and usually dispatched within 2 business days; shipping is calculated at checkout and usually takes 2 to 7 days with tracking. If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping paid by the customer) — see Shipping & Returns for the details.',
     }),
   },
   {
     q: 'Do you publish the lab report before I buy, or only after?',
     a: VA({
       fresno: 'Before. The verification standard we run means the batch COA exists and is matched to the label before a product is listed at all. Ask for the specific batch report by email — with the product name and batch number — and it comes back to you before you spend anything.',
-      sacramento: 'Before purchase — that is the point of per-mg pricing. A price computed from measured content is only checkable if the measurement is available up front, so every batch COA is available on request before the listing goes live. Email us the product name and batch number and the report comes back to you before you order.',
+      sacramento: 'Before purchase. Every batch COA is available on request before the listing goes live, so the measured values behind a bottle can be checked up front. Email us the product name and batch number and the report comes back to you before you order.',
       clovis: 'Before you buy, always. We don\'t list anything until its batch report is on file, and if you want to see it, just email us the product name and batch number — we\'ll send it over whether you\'ve bought anything yet or not.',
       default: 'Before. The batch Certificate of Analysis is matched to the label claim before a product is listed. Email us the product name and batch number and we will send you the report — before or after purchase.',
     }),
@@ -277,7 +285,7 @@ const PRODUCT_SHORTS = {
   '9000mg-full-spectrum-cbd-oil': V({
     tucson: "A workhorse bottle: 9,000mg of full-spectrum CBD in 30ml of MCT oil — 300mg per ml, 15mg a drop. CO2-extracted, batch-tested, and happiest on a cool shelf: in Tucson heat, a cupboard beats a windowsill.",
     fresno: 'Full-spectrum CBD at 300mg per ml, 15mg per drop, MCT base — listed only after its batch COA matched the label through all six documentation checks. 9,000mg per 30ml bottle.',
-    sacramento: '9,000mg full-spectrum CBD in a 30ml bottle — the price below is computed from the measured content on the batch certificate, not the label claim.',
+    sacramento: '9,000mg full-spectrum CBD in a 30ml bottle — the per-mg price below is the bottle price divided by the 9,000mg printed on the label.',
     clovis: 'One 30ml bottle, 9,000mg of full-spectrum CBD, 15mg a drop in an MCT base. The batch number on the label matches its lab report available on request — simple as that.',
     default: '9,000mg Full Spectrum CBD Oil: 300mg of CBD per ml, 15mg per drop, in a pure MCT base. CO2-extracted, third-party tested, COA on request.',
   }),
@@ -298,28 +306,28 @@ const PRODUCT_SHORTS = {
   '9000mg-cbn-oil': V({
     tucson: "Straight CBN isolate, nothing else: 300mg per ml, 15mg a drop, non-detect THC on the lab report. The lab report is the reference document: the batch COA lists the measured values, THC included. 9,000mg per 30ml.",
     fresno: 'Pure CBN isolate at 300mg per ml with non-detect THC on every batch COA — the assay value printed in full. CO2-extracted, MCT base, 9,000mg per 30ml.',
-    sacramento: '9,000mg of CBN isolate, THC-free on the batch certificate — minor-cannabinoid pricing computed from the document, not the brochure.',
+    sacramento: '9,000mg of CBN isolate, THC-free on the batch certificate — minor-cannabinoid pricing, with the batch report available on request.',
     clovis: 'Straight CBN, nothing else in it — the lab report reads non-detect THC, and we mean it: drug-test outcomes can\'t be guaranteed, so read the COA. 9,000mg in a 30ml bottle, 15mg a drop.',
     default: '9,000mg CBN Oil Isolate: 300mg per ml, 15mg per drop, THC-free in an MCT base. CO2-extracted, third-party lab tested, COA on request.',
   }),
   '9000mg-liposomal-cbd-oil': V({
     tucson: "The same full-spectrum CBD inside phospholipid bubbles that mix into water or juice. 9,000mg in the bigger 60ml bottle — 150mg per ml, 7.5mg a drop. Shake before use, and once it is open, it lives in the fridge.",
     fresno: 'Full-spectrum CBD in a liposomal phospholipid carrier — a formulation documented in the product specification, with the batch COA stating the measured 150mg per ml. 9,000mg per 60ml bottle, 7.5mg per drop.',
-    sacramento: 'The liposomal premium buys a phospholipid carrier instead of a plain oil — half the concentration per ml (150mg), twice the bottle. 9,000mg full-spectrum CBD, per-mg price computed from the batch certificate either way.',
+    sacramento: 'The liposomal premium buys a phospholipid carrier instead of a plain oil — half the concentration per ml (150mg), twice the bottle. 9,000mg full-spectrum CBD, per-mg price from the bottle price and the labeled 9,000mg either way.',
     clovis: 'Same full-spectrum CBD, wrapped in tiny phospholipid bubbles that spread differently than plain oil. 9,000mg in a bigger 60ml bottle — 150mg per ml, 7.5mg a drop — with your batch\'s report available on request.',
     default: 'Our 9,000mg Liposomal Full Spectrum CBD Oil delivers 150mg of CBD per ml — 7.5mg per drop. Whole-plant profile, batch COA on request.',
   }),
   '9000mg-broad-spectrum-liposomal-cbd-oil': V({
     tucson: "The liposomal bottle with the THC gone — non-detect on the batch report, full plant profile otherwise. 9,000mg in 60ml, 150mg per ml, 7.5mg a drop. Mixes into drinks; keep it cold once opened.",
     fresno: 'Broad-spectrum CBD, liposomal carrier, THC non-detect on the batch COA — the refinement and the formulation both documented. 150mg per ml, 7.5mg per drop, 9,000mg per 60ml.',
-    sacramento: 'Two documented properties, one bottle: THC reduced to non-detect on the certificate, and a liposomal carrier instead of plain oil. 9,000mg broad-spectrum CBD at 150mg per ml — priced per measured mg.',
+    sacramento: 'Two documented properties, one bottle: THC reduced to non-detect on the certificate, and a liposomal carrier instead of plain oil. 9,000mg broad-spectrum CBD at 150mg per ml, with the batch report available on request.',
     clovis: 'The liposomal bottle with the THC gone — non-detect on the lab report, full plant profile otherwise. 9,000mg in a 60ml bottle, 150mg per ml, 7.5mg a drop.',
     default: 'Our 9,000mg Liposomal Broad Spectrum CBD Oil delivers 150mg of CBD per ml — 7.5mg per drop. Non-detect THC, batch COA on request.',
   }),
   '9000mg-liposomal-cbg-oil': V({
     tucson: "CBG in a liposomal wrap — the plant's starting-block cannabinoid at 150mg per ml, 7.5mg a drop, 60ml bottle. Stir it into a drink instead of dropping it, and give it the fridge door after opening.",
     fresno: 'Full-spectrum CBG in a liposomal phospholipid carrier at 150mg per ml — the minor cannabinoid\'s assay value documented on every batch COA. 9,000mg per 60ml bottle, 7.5mg per drop.',
-    sacramento: 'CBG already prices high per produced mg; the liposomal carrier adds formulation cost — so the batch certificate that states the 150mg per ml is the document the price is computed from. 9,000mg per 60ml bottle.',
+    sacramento: 'CBG already prices high per produced mg; the liposomal carrier adds formulation cost. 9,000mg per 60ml bottle, and the batch report is available on request.',
     clovis: 'CBG inside a liposomal carrier — the plant\'s starting-block cannabinoid at 150mg per ml, 7.5mg a drop, in a 60ml bottle. The batch report for yours is on file, just ask.',
     default: 'Our 9,000mg Liposomal Full Spectrum CBG Oil delivers 150mg of cannabigerol per ml — 7.5mg per drop. Third-party batch tested.',
   }),
@@ -342,7 +350,7 @@ export const shortOf = (p) => {
   if (SITE_KEY === 'sacramento') {
     const pm = pricePerMgOf(p);
     if (pm) {
-      return scrubText(`${custom} At ${fmtPerMg(pm)} per measured mg, priced ${tierWord(pm)} the "bargain tier" (~$0.01/mg) of the Leafreport (2022) benchmark.`, SITE_KEY);
+      return scrubText(`${custom} At ${fmtPerMg(pm)} per mg, priced ${tierWord(pm)} the "bargain tier" (~$0.01/mg) of the Leafreport (2022) benchmark.`, SITE_KEY);
     }
   }
   return scrubText(custom, SITE_KEY);
@@ -360,56 +368,56 @@ const PRODUCT_META = {
   '9000mg-full-spectrum-cbd-oil': V({
     tucson: "9,000mg full-spectrum CBD, 300mg per ml, 15mg a drop in MCT. Batch report available on request. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.",
     fresno: '9,000mg full-spectrum CBD oil, 300mg per ml in MCT base. Batch COA matched to the label through six documentation checks. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg full-spectrum CBD, 300mg per ml. Price per mg computed from the batch certificate — benchmarked against the market average (Leafreport 2022).',
+    sacramento: '9,000mg full-spectrum CBD, 300mg per ml. Per-mg price from the bottle price and the labeled 9,000mg, benchmarked against the market average (Leafreport 2022).',
     clovis: '9,000mg full-spectrum CBD, 300mg per ml, 15mg a drop in MCT oil. Batch number matches its lab report available on request. Shipping calculated at checkout, 14-day return window.',
     default: '9,000mg full-spectrum CBD oil: 300mg per ml, 15mg per drop, MCT base. CO2-extracted, third-party tested, COA on request.',
   }),
   '9000mg-broad-spectrum-cbd-oil': V({
     tucson: "9,000mg broad-spectrum CBD, zero THC on the lab report. 300mg per ml in MCT. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.",
     fresno: '9,000mg broad-spectrum CBD, 300mg per ml, THC non-detect on every batch COA. CO2-extracted, third-party tested. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg broad-spectrum CBD, non-detect THC. Per-mg price computed from measured batch content and benchmarked against the market (Leafreport 2022).',
+    sacramento: '9,000mg broad-spectrum CBD, non-detect THC. Per-mg price from the bottle price and the labeled 9,000mg, benchmarked against the market (Leafreport 2022).',
     clovis: '9,000mg broad-spectrum CBD, 300mg per ml, zero THC on the lab report. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.',
     default: '9,000mg broad-spectrum CBD oil: 300mg per ml, 15mg per drop, THC-free. CO2-extracted, third-party tested, COA on request.',
   }),
   '9000mg-cbg-oil': V({
     tucson: "9,000mg full-spectrum CBG, 300mg per ml in MCT — the plant's starting-block cannabinoid. Lab report per batch. Shipping calculated at checkout, 14-day return window.",
     fresno: '9,000mg full-spectrum CBG oil at 300mg per ml, MCT base. CO2-extracted, batch COA on request. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.',
-    sacramento: '9,000mg full-spectrum CBG at 300mg per ml. Per-mg price computed from the measured batch content, benchmarked against the market (Leafreport 2022).',
+    sacramento: '9,000mg full-spectrum CBG at 300mg per ml. Per-mg price from the bottle price and the labeled 9,000mg, benchmarked against the market (Leafreport 2022).',
     clovis: '9,000mg full-spectrum CBG, 300mg per ml in MCT base. The plant\'s starting-block cannabinoid, lab report available on request. Shipping calculated at checkout, 14-day return window.',
     default: '9,000mg full-spectrum CBG oil: 300mg per ml, 15mg per drop, MCT base. CO2-extracted, third-party lab tested, COA on request.',
   }),
   '9000mg-cbn-oil': V({
     tucson: "9,000mg CBN isolate, 300mg per ml, non-detect THC on the COA. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.",
     fresno: '9,000mg CBN isolate, 300mg per ml, THC non-detect on the batch COA. CO2-extracted, third-party tested. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg CBN isolate, THC-free on the certificate. Per-mg price computed from measured batch content, benchmarked against the market (Leafreport 2022).',
+    sacramento: '9,000mg CBN isolate, THC-free on the certificate. Per-mg price from the bottle price and the labeled 9,000mg, benchmarked against the market (Leafreport 2022).',
     clovis: '9,000mg CBN isolate, 300mg per ml, non-detect THC on the lab report. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.',
     default: '9,000mg CBN oil isolate: 300mg per ml, 15mg per drop, THC-free in an MCT base. CO2-extracted, third-party lab tested, COA on request.',
   }),
   '9000mg-liposomal-cbd-oil': V({
     tucson: "9,000mg liposomal full-spectrum CBD, 150mg per ml in a 60ml bottle — mixes into drinks. Batch report available on request. Shipping calculated at checkout, 14-day return window.",
     fresno: '9,000mg liposomal full-spectrum CBD, 150mg per ml in a phospholipid carrier. 60ml bottle, batch COA on request. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg liposomal full-spectrum CBD, 150mg per ml, 60ml. Per-mg price computed from the measured batch content (Leafreport benchmark, 2022).',
+    sacramento: '9,000mg liposomal full-spectrum CBD, 150mg per ml, 60ml. Per-mg price from the bottle price and the labeled 9,000mg (Leafreport benchmark, 2022).',
     clovis: '9,000mg liposomal full-spectrum CBD, 150mg per ml in a 60ml bottle. Batch number matches its lab report. Shipping calculated at checkout, 14-day return window.',
     default: '9,000mg liposomal full-spectrum CBD oil: 150mg per ml, 7.5mg per drop. Whole-plant profile, batch COA on request.',
   }),
   '9000mg-broad-spectrum-liposomal-cbd-oil': V({
     tucson: "9,000mg liposomal broad-spectrum CBD, 150mg per ml, non-detect THC. 60ml bottle, lab report available on request. Shipping calculated at checkout, 14-day return window.",
     fresno: '9,000mg liposomal broad-spectrum CBD, 150mg per ml, THC non-detect on the batch COA. 60ml, third-party tested. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg liposomal broad-spectrum CBD, 150mg per ml, non-detect THC. Per-mg price computed from the measured batch content (Leafreport 2022).',
+    sacramento: '9,000mg liposomal broad-spectrum CBD, 150mg per ml, non-detect THC. Per-mg price from the bottle price and the labeled 9,000mg (Leafreport 2022).',
     clovis: '9,000mg liposomal broad-spectrum CBD, 150mg per ml, zero THC. 60ml bottle, lab report available on request. Shipping calculated at checkout, 14-day return window.',
     default: '9,000mg liposomal broad-spectrum CBD oil: 150mg per ml, 7.5mg per drop. Non-detect THC, batch COA on request.',
   }),
   '9000mg-liposomal-cbg-oil': V({
     tucson: "9,000mg liposomal CBG, 150mg per ml in a 60ml bottle. Batch report per bottle. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.",
     fresno: '9,000mg liposomal CBG oil, 150mg per ml in a phospholipid carrier. 60ml bottle, batch COA on request. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg liposomal CBG, 150mg per ml, 60ml bottle. Per-mg price computed from the measured batch content, benchmarked to the market (Leafreport 2022).',
+    sacramento: '9,000mg liposomal CBG, 150mg per ml, 60ml bottle. Per-mg price from the bottle price and the labeled 9,000mg, benchmarked to the market (Leafreport 2022).',
     clovis: '9,000mg liposomal CBG, 150mg per ml in a 60ml bottle. Lab report available on request for your batch. Shipping calculated at checkout, 14-day return window.',
     default: '9,000mg liposomal full-spectrum CBG oil: 150mg of cannabigerol per ml, 7.5mg per drop. Third-party batch tested.',
   }),
   '9000mg-liposomal-cbn-oil': V({
     tucson: "9,000mg liposomal CBN isolate, 150mg per ml, non-detect THC, 60ml. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.",
     fresno: '9,000mg liposomal CBN isolate, 150mg per ml, THC non-detect on the batch COA. 60ml, third-party tested. Shipping calculated at checkout, 14-day return window.',
-    sacramento: '9,000mg liposomal CBN isolate, 150mg per ml, 60ml. Per-mg price computed from the measured batch content (Leafreport benchmark, 2022).',
+    sacramento: '9,000mg liposomal CBN isolate, 150mg per ml, 60ml. Per-mg price from the bottle price and the labeled 9,000mg (Leafreport benchmark, 2022).',
     clovis: '9,000mg liposomal CBN isolate, 150mg per ml, 60ml bottle, non-detect THC. Shipping is calculated at checkout; dispatch within 2 business days, 14-day return window.',
     default: '9,000mg liposomal CBN isolate: 150mg of cannabinol per ml, 7.5mg per drop. Non-detect THC, third-party tested.',
   }),
@@ -522,7 +530,7 @@ const extractionSteps = () => ({
   ol: [
     'Hemp is grown on certified US farms under the 2018 Farm Bill program, with lot documentation for every harvest.',
     'Biomass is processed by supercritical CO2 extraction — pressurized carbon dioxide, no ethanol, no butane, no solvent residue left behind.',
-    'The extract is formulated in an MCT oil base or a liposomal base (organic sunflower lecithin) at a GMP-certified, FDA-registered facility.',
+    'The extract is formulated in an MCT oil base or a liposomal base (organic sunflower lecithin); every production batch is third-party tested.',
     'Every production batch is sampled and sent to an independent accredited third-party laboratory.',
     'The lab runs HPLC potency analysis plus safety screens: heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents.',
     'The batch-matched Certificate of Analysis is available on request — email us the product name and batch number and we send you the report; the number on it matches the number printed on your bottle.',
@@ -548,21 +556,19 @@ const coaSection = () => ({
 
 const servingSteps = (format) => ({
   h2: 'How to Measure a Serving',
-  p: format === 'lipo'
-    ? 'The liposomal format is taken by teaspoon and can be mixed into water or juice without separation:'
-    : 'The MCT oil format is taken sublingually with the included dropper:',
+  p: 'Follow the serving printed on the label. This is general label information, not medical advice:',
   ol: format === 'lipo'
     ? [
         'Shake the bottle well before pouring — the liposomal base settles between uses.',
-        'Measure one teaspoon (5ml) — the same measured amount every day keeps the intake consistent.',
+        'Measure the volume printed on the label; the same amount every time keeps things consistent.',
         'Take it directly or stir it into a liquid; the liposomal system disperses without clumping.',
         'Refrigerate after opening and finish the bottle within the period printed on the label.',
         'Note the batch number and email us to receive the matching COA before first use.',
       ]
     : [
-        'Shake the bottle, then squeeze the dropper bulb and draw oil to the 0.5ml or 1ml mark.',
-        'Place the oil under the tongue and hold it there for 30 to 60 seconds before swallowing.',
-        'Start with the smallest serving printed on the label and keep it consistent for two weeks before adjusting.',
+        'Shake the bottle before drawing oil with the included dropper.',
+        'Measure the serving printed on the label — the dropper is marked.',
+        'Take it as the label directs; if you take prescription medication, ask your physician first.',
         'Wipe the dropper after use and close the bottle tightly — oxidized oil degrades faster than properly stored oil.',
         'Note the batch number on the label and match it to the batch COA (available on request) before first use.',
       ],
@@ -664,7 +670,7 @@ const deliveryTable = () => ({
       ['Returns window', '14 days from receipt; sealed and unused; refund as store credit; return shipping paid by customer'],
       ['Lab reports', 'Available on request, keyed to the batch number on the bottle'],
       ['Product range', '8 cannabinoid oils, 9,000mg strength'],
-      ['Facility standard', 'GMP-certified, FDA-registered'],
+      ['Testing standard', 'Third-party lab report per batch, available on request'],
     ],
   },
 });
@@ -720,7 +726,7 @@ const faqBlock = (subject) => {
     tucson: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Go low and steady: the smallest serving printed on the label, held at the same amount for two weeks before you change anything. For scale — the 9,000mg bottles run 300mg per ml (about 15mg a drop) in MCT formats and 150mg per ml (7.5mg a drop) in liposomal oil, so one bottle covers months of small servings. Label information, not medical advice — check with your doctor if you take prescriptions.',
+        p: 'Follow the serving printed on the label. For scale: the 9,000mg bottles run 300mg per ml (about 15mg a drop) in MCT formats and 150mg per ml (7.5mg a drop) in liposomal oil, so one bottle covers months at a small serving. Label information, not medical advice — check with your doctor if you take prescriptions.',
       },
       {
         h2: 'Is there a lab report for every batch?',
@@ -728,13 +734,13 @@ const faqBlock = (subject) => {
       },
       {
         h2: `What is the return policy ${where}?`,
-        p: 'If a product is not right for you, return it within 14 days of receipt for a refund. Orders are usually dispatched within 2 business days and ships with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
+        p: 'If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping is paid by the customer). Orders are usually dispatched within 2 business days and ship with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
       },
     ],
     fresno: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Start from the smallest serving printed on the label and hold it constant for two weeks — consistent serving sizes are what make batch certificates comparable over time. Our 9,000mg bottles measure 300mg per ml (about 15mg per drop) in MCT formats, 150mg per ml (7.5mg per drop) in liposomal ones. At modest servings one bottle covers months. Label information, not medical advice — consult your physician if you take prescription medication.',
+        p: 'Follow the serving printed on the label. For scale: our 9,000mg bottles measure 300mg per ml (about 15mg per drop) in MCT formats, 150mg per ml (7.5mg per drop) in liposomal ones, so one bottle covers months at a modest serving. Label information, not medical advice — consult your physician if you take prescription medication.',
       },
       {
         h2: 'Is there a lab report for every batch?',
@@ -742,27 +748,27 @@ const faqBlock = (subject) => {
       },
       {
         h2: `What is the return policy ${where}?`,
-        p: 'If a product is not right for you, return it within 14 days of receipt for a refund. Orders are usually dispatched within 2 business days and ships with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
+        p: 'If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping is paid by the customer). Orders are usually dispatched within 2 business days and ship with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
       },
     ],
     sacramento: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Size the bottle from the serving math: 9,000mg bottles deliver 300mg per ml (15mg per drop) in MCT, 150mg per ml (7.5mg per drop) in liposomal oil — so at the smallest labeled serving a single bottle runs for months, which is where the low per-mg price compounds. Start small, hold steady two weeks, adjust once. Label information, not medical advice; consult your physician with prescription medication.',
+        p: 'Follow the serving printed on the label. Size the bottle from the math: 9,000mg bottles deliver 300mg per ml (15mg per drop) in MCT, 150mg per ml (7.5mg per drop) in liposomal oil — so at a small serving a single bottle runs for months, which is where the low per-mg price compounds. Label information, not medical advice; consult your physician with prescription medication.',
       },
       {
         h2: 'Is there a lab report for every batch?',
-        p: 'Every batch has one, and it is the document our prices are computed from: HPLC potency testing plus safety screens (heavy metals, mycotoxins, pesticides, residual solvents) by an accredited third-party laboratory, issued as a Certificate of Analysis whose batch number matches the print on your bottle. Ask support for your batch’s COA before ordering and it is sent over.',
+        p: 'Every batch has one, and it is the document to check a price against: HPLC potency testing plus safety screens (heavy metals, mycotoxins, pesticides, residual solvents) by an accredited third-party laboratory, issued as a Certificate of Analysis whose batch number matches the print on your bottle. Ask support for your batch’s COA before ordering and it is sent over.',
       },
       {
         h2: `What is the return policy ${where}?`,
-        p: 'If a product is not right for you, return it within 14 days of receipt for a refund. Orders are usually dispatched within 2 business days and ships with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
+        p: 'If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping is paid by the customer). Orders are usually dispatched within 2 business days and ship with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
       },
     ],
     clovis: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Go small at first: the smallest serving printed on the label, kept the same for a couple of weeks, then adjusted if you feel like it. For scale — our 9,000mg bottles hold 300mg per ml in the MCT versions (about 15mg a drop) or 150mg per ml in liposomal oil (7.5mg a drop), so one bottle goes a long way at modest servings. That is label info, not medical advice — loop in your doctor if you take prescriptions.',
+        p: 'Follow the serving printed on the label. For scale: our 9,000mg bottles hold 300mg per ml in the MCT versions (about 15mg a drop) or 150mg per ml in liposomal oil (7.5mg a drop), so one bottle goes a long way at a modest serving. That is label info, not medical advice — loop in your doctor if you take prescriptions.',
       },
       {
         h2: 'Is there a lab report for every batch?',
@@ -770,13 +776,13 @@ const faqBlock = (subject) => {
       },
       {
         h2: `What is the return policy ${where}?`,
-        p: 'If a product is not right for you, return it within 14 days of receipt for a refund. Orders are usually dispatched within 2 business days and ships with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
+        p: 'If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping is paid by the customer). Orders are usually dispatched within 2 business days and ship with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
       },
     ],
     default: [
       {
         h2: `How much ${subject} should I order ${where}?`,
-        p: 'Start from the smallest serving printed on the label and keep it consistent for a couple of weeks before adjusting. Our 9,000mg bottles work out to 300mg per ml (about 15mg per drop) for MCT-based oils, or 150mg per ml (7.5mg per drop) for liposomal formats. One bottle lasts months at modest servings, which is why most customers move to the larger size once they have settled on a routine. This is label information, not medical advice — consult your physician if you take prescription medication.',
+        p: 'Follow the serving printed on the label. Our 9,000mg bottles work out to 300mg per ml (about 15mg per drop) for MCT-based oils, or 150mg per ml (7.5mg per drop) for liposomal formats, so one bottle lasts months at a modest serving. This is label information, not medical advice — consult your physician if you take prescription medication.',
       },
       {
         h2: 'Is there a lab report for every batch?',
@@ -784,7 +790,7 @@ const faqBlock = (subject) => {
       },
       {
         h2: `What is the return policy ${where}?`,
-        p: 'If a product is not right for you, return it within 14 days of receipt for a refund. Orders are usually dispatched within 2 business days and ships with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
+        p: 'If a product is not right for you, return it within 14 days of receipt for a store-credit refund (sealed and unused; return shipping is paid by the customer). Orders are usually dispatched within 2 business days and ship with tracking' + (citySuffix ? ` to ${citySuffix}` : ' anywhere in the USA') + '. See the Shipping & Returns page for the full terms.',
       },
     ],
   });
@@ -823,11 +829,11 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'How to Use Full Spectrum CBD Oil',
         p: V({
-          tucson: 'Simple routine, same every day: 0.5 to 1ml under the tongue, held 30 to 60 seconds, smallest labeled serving first. Give it two weeks at one amount before adjusting — that consistency is what makes servings comparable bottle to bottle. MCT bottles are dropper-only; the liposomal one stirs into water or juice — shake it first, fridge after opening.',
-          fresno: 'The sublingual route is the documented standard for oils: 0.5 to 1ml under the tongue, held 30 to 60 seconds before swallowing. Start at the smallest serving printed on the label, hold that amount steady for two weeks, then adjust — consistency is what makes serving sizes comparable between bottles and batches. MCT oils are taken sublingually; the liposomal format works directly or stirred into a drink, shaken before use and refrigerated after opening.',
-          sacramento: 'Serving mechanics affect cost per mg, so measure properly: 0.5 to 1ml under the tongue, held 30 to 60 seconds. At 300mg per ml, a full 1ml serving delivers 300mg — and starting at the smallest labeled serving is what lets a 9,000mg bottle stretch to months of use, which is where the per-mg price advantage actually lands in your pocket. Liposomal bottles run at 150mg per ml and mix into drinks; refrigerate after opening.',
-          clovis: 'Keep it simple: half to one full dropper (0.5–1ml) under the tongue, hold it there for 30 to 60 seconds, swallow. Start with the smallest serving on the label, stay at that amount for two weeks, and only then decide whether to adjust. MCT bottles are dropper-only; the liposomal one goes straight into water or juice — shake it first and keep it in the fridge once opened.',
-          default: 'Place 0.5 to 1ml (half to one full dropper) under the tongue and hold for 30 to 60 seconds before swallowing — the sublingual route is the standard method for oils. Start with the smallest serving printed on the label, keep it consistent for two weeks, then adjust. MCT-based oils are taken sublingually; the liposomal format can be taken directly or mixed into a drink. Shake liposomal bottles before use and refrigerate after opening.',
+          tucson: 'Follow the serving printed on the label. MCT bottles are dropper-only; the liposomal one stirs into water or juice — shake it first, fridge after opening. This is label information, not medical advice.',
+          fresno: 'The label is the authority on serving: follow the serving printed on it. MCT oils are taken with the dropper; the liposomal format works directly or stirred into a drink, shaken before use and refrigerated after opening. This is general label information, not medical advice.',
+          sacramento: 'Follow the serving printed on the label. For cost per mg: at 300mg per ml an MCT bottle delivers 300mg per 1ml, while liposomal bottles run at 150mg per ml and mix into drinks; refrigerate after opening. This is label information, not medical advice.',
+          clovis: 'Follow the serving printed on the label. MCT bottles are dropper-only; the liposomal one goes straight into water or juice — shake it first and keep it in the fridge once opened. That is label info, not medical advice.',
+          default: 'Follow the serving printed on the label. MCT-based oils are taken with the dropper; the liposomal format can be taken directly or mixed into a drink. Shake liposomal bottles before use and refrigerate after opening. This is general label information, not medical advice.',
         }),
       },
       {
@@ -835,7 +841,7 @@ const CATEGORY_SECTIONS = {
         p: V({
           tucson: 'The oil starts with pressurized CO2 — it dissolves the cannabinoids out of the hemp, then evaporates completely as the pressure drops, leaving no solvent behind. After that an independent lab tests every batch: potency plus heavy metals, mycotoxins, pesticides and solvents. Want the report for your batch? Quote the batch number to support and it is sent over before you pay.',
           fresno: 'Extraction runs on pressurized carbon dioxide — supercritical CO2 pulls cannabinoids and terpenes from the biomass, then evaporates completely as pressure releases, so there is no solvent residue to test for. The testing chain after that is the part we watch closest: an accredited third-party laboratory runs HPLC potency plus screens for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents on every batch. Quote your batch number to support and the COA comes back to you before you order.',
-          sacramento: 'The production method explains part of the price: supercritical CO2 extraction costs more than ethanol but leaves no residual solvent — the CO2 simply evaporates when pressure drops. Every batch then goes through HPLC potency analysis and the full safety panel (heavy metals, mycotoxins, pesticides, residual solvents) at an accredited third-party laboratory, and that documented content is what our price-per-mg figures are computed from. Request the batch COA from support before you order.',
+          sacramento: 'The production method explains part of the price: supercritical CO2 extraction costs more than ethanol but leaves no residual solvent — the CO2 simply evaporates when pressure drops. Every batch then goes through HPLC potency analysis and the full safety panel (heavy metals, mycotoxins, pesticides, residual solvents) at an accredited third-party laboratory, and the price-per-mg figures here are the bottle price divided by the labeled 9,000mg. Request the batch COA from support before you order.',
           clovis: 'The oil in these bottles is extracted with pressurized CO2 — ordinary carbon dioxide held under pressure until it dissolves the cannabinoids out of the hemp, then it evaporates away completely and leaves nothing behind. An independent lab tests every batch afterwards: potency plus screens for heavy metals, mycotoxins, pesticides and solvents. Want to see the report for your batch? Ask support with the batch number and it gets sent over.',
           default: 'Supercritical CO2 extraction uses pressurized carbon dioxide to pull cannabinoids and terpenes from hemp biomass — when pressure releases, the CO2 evaporates completely, leaving no residual solvent to worry about. After extraction, an independent accredited laboratory runs HPLC potency analysis plus safety screens for heavy metals (lead, arsenic, cadmium, mercury), mycotoxins, pesticides and residual solvents. You can request the COA for any batch from support before you order — quote the batch number and the report is sent to you; the batch number on the report matches the number printed on your bottle.',
         }),
@@ -920,7 +926,7 @@ const CATEGORY_SECTIONS = {
       marketBlock(cat, 'broad-spectrum', V({
           tucson: 'Two numbers set the backdrop: the US hemp-CBD market is forecast at about $2.8 billion for 2025 (Brightfield Group), and 69% of CBD products sold online carried inaccurate CBD or THC values (JAMA, 2017). Reading the batch report is not paranoia — it is the habit that study recommends, and every batch here ships with one.',
           fresno: 'The industry’s documented weak spot makes this category’s paperwork load make sense: 69% of CBD products sold online carried inaccurate CBD or THC values (Bonn-Miller et al., JAMA, 2017), in a US market forecast at $2.8 billion for 2025 (Brightfield Group). Every batch here ships with its own measured COA because that study is the baseline risk any unchecked label carries.',
-          sacramento: 'Market size and market failure rate frame the price: US hemp-CBD retail is forecast at $2.8 billion for 2025 (Brightfield Group), yet 69% of products sold online carried inaccurate CBD or THC values (Bonn-Miller et al., JAMA, 2017). Measured content is the only comparable basis for per-mg pricing — which is why these pages compute price from the COA figures, not the label.',
+          sacramento: 'Market size and market failure rate frame the price: US hemp-CBD retail is forecast at $2.8 billion for 2025 (Brightfield Group), yet 69% of products sold online carried inaccurate CBD or THC values (Bonn-Miller et al., JAMA, 2017). Measured content is the only comparable basis for per-mg pricing, which is why the batch COA is available on request for every bottle.',
           clovis: 'Two market facts worth knowing before any CBD purchase: the US market is big — about $2.8 billion forecast for 2025 (Brightfield Group) — and a lot of what is sold online gets the numbers wrong: 69% of products carried inaccurate CBD or THC values (JAMA, 2017). Reading the batch report is not paranoia; it is the sensible habit that study recommends.',
           default: 'The $2.8 billion US hemp-CBD market forecast for 2025 (Brightfield Group, 2025) is dominated by non-pharmaceutical products like these, and mislabeling is the industry’s documented weak spot: 69% of CBD products sold online carried inaccurate CBD or THC values (Bonn-Miller et al., JAMA, 2017) — which is exactly why every batch here ships with its own measured COA rather than a label claim.',
         })),
@@ -968,11 +974,11 @@ const CATEGORY_SECTIONS = {
       {
         h2: 'How to Use CBG Oil',
         p: V({
-          tucson: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold 30 to 60 seconds, start small, adjust slowly.  If droppers are not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, back in the fridge.',
-          fresno: 'Servings follow the same documented method across the catalog: 0.5 to 1ml under the tongue, held 30 to 60 seconds, starting at the smallest labeled amount and adjusting gradually. CBG-led full spectrum formulas are typically placed in daily routines; the liposomal format disperses into water or juice if you prefer not to take oil directly. Shake the liposomal bottle before use, refrigerate after opening.',
-          sacramento: 'The serving math is identical to the CBD line, which keeps cost comparisons clean: 0.5 to 1ml sublingually, 30 to 60 seconds, smallest labeled serving first. At 300mg per ml the per-serving cost tracks the per-mg premium of CBG exactly, so routine cost is predictable. daily placement is the common pattern; the liposomal bottle can go into water or juice — shake before use, refrigerate after opening.',
-          clovis: 'Same habit as the CBD bottles: half to one dropper under the tongue, hold half a minute, swallow, start small and adjust slowly. The serving size is printed on the label. If holding oil under your tongue is not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge.',
-          default: 'Use the sublingual method: 0.5 to 1ml under the tongue, held for 30 to 60 seconds before swallowing. Start with the smallest serving on the label and adjust gradually. CBG-led full spectrum formulas are typically taken during the day; the liposomal CBG format can also be stirred into water or juice. Shake liposomal bottles before use and refrigerate after opening.',
+          tucson: 'Follow the serving printed on the label. If droppers are not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, back in the fridge. This is label information, not medical advice.',
+          fresno: 'Follow the serving printed on the label; this is general label information, not medical advice. CBG-led full spectrum formulas are typically kept in daily routines; the liposomal format disperses into water or juice if you prefer not to take oil directly. Shake the liposomal bottle before use, refrigerate after opening.',
+          sacramento: 'Follow the serving printed on the label. The serving math is identical to the CBD line, which keeps cost comparisons clean: at 300mg per ml the per-serving cost tracks the per-mg premium of CBG exactly, so routine cost is predictable. The liposomal bottle can go into water or juice — shake before use, refrigerate after opening. Label information, not medical advice.',
+          clovis: 'Follow the serving printed on the label. If droppers are not your thing, the liposomal bottle stirs into water or juice — shake it, pour it, and put it back in the fridge. That is label info, not medical advice.',
+          default: 'Follow the serving printed on the label. CBG-led full spectrum formulas are typically taken during the day; the liposomal CBG format can also be stirred into water or juice. Shake liposomal bottles before use and refrigerate after opening. This is general label information, not medical advice.',
         }),
       },
       {
@@ -981,7 +987,7 @@ const CATEGORY_SECTIONS = {
       },
       {
         h2: `Ordering CBG Oil ${kwWhere()}`,
-        p: `${kwShip()}${kwNearby()} MCT-based and liposomal CBG formats ships with tracking with a 14-day return window, and the batch COA is available on request — email us before checkout and we send it.`,
+        p: `${kwShip()}${kwNearby()} MCT-based and liposomal CBG formats ship with tracking under a 14-day return window, and the batch COA is available on request — email us before checkout and we send it.`,
       },
       marketBlock(cat, 'cbg', V({
           tucson: 'CBG tops the production-cost ladder — CBD, then CBN, then CBG (Canna Health, 2026) — and CBG-rich biomass trades at $0.37 per percentage-point of CBD per pound (Hemp Benchmarks, 2024). More plant per bottle, more handling steps — the price tag is biology and logistics, and the batch report is what confirms the premium actually bought the cannabinoid.',
@@ -1047,7 +1053,7 @@ const CATEGORY_SECTIONS = {
       },
       {
         h2: `Ordering CBN Oil ${kwWhere()}`,
-        p: `${kwShip()}${kwNearby()} CBN isolate ships with tracking with a 14-day return window.`,
+        p: `${kwShip()}${kwNearby()} CBN isolate ships with tracking under a 14-day return window.`,
       },
       marketBlock(cat, 'cbn', V({
           tucson: 'One chemistry fact runs this market: CBN appears as THC oxidizes (Harvard Health, 2021), so makers convert it deliberately. The same oxidized chemistry ages the oil faster than CBD — one more reason the manufacturing date on the label matters. Ours prints it per batch; check it, especially in a warm climate.',
@@ -1060,9 +1066,9 @@ const CATEGORY_SECTIONS = {
         h2: 'Who CBN Oil Fits',
         p: V({
           tucson: 'This bottle suits people who like short labels: one cannabinoid, no detectable THC, a report you can read in a minute. If you want the whole-plant mix instead, full spectrum is the trade-off.  The math is easy: one drop is 15mg, and a 30ml bottle holds about 600 drops.',
-          fresno: 'Choose the CBN isolate if a single-cannabinoid bottle with a non-detect THC line on every panel is the requirement, and if you are the kind of buyer who reads the certificate before paying — this is the most checkable product we carry. Skip it if you want the ; that trade is full spectrum\'s to offer. ',
+          fresno: 'Choose the CBN isolate if a single-cannabinoid bottle with a non-detect THC line on every panel is the requirement, and if you are the kind of buyer who reads the certificate before paying — this is the most checkable product we carry. Skip it if you want the whole-plant profile; that trade is full spectrum\'s to offer. ',
           sacramento: 'Value framing: an isolate is the purest unit of content per dollar you can audit — one cannabinoid, a non-detect THC line, a certificate per batch — and it prices between CBD and CBG because controlled conversion adds a step the plant does not do for free. It is the wrong purchase if the whole-plant profile is what you want; that is full spectrum\'s territory. ',
-          clovis: 'This bottle suits people who like their labels short: one cannabinoid, no detectable THC, a lab report you can read in a minute. If you are after the whole-plant mix instead, the full spectrum shelf is over there — that is the trade, plainly. Most customers tell us  The dosing is easy math too: one drop is 15mg, and a 30ml bottle holds about 600 of them.',
+          clovis: 'This bottle suits people who like their labels short: one cannabinoid, no detectable THC, a lab report you can read in a minute. If you are after the whole-plant mix instead, the full spectrum shelf is over there — that is the trade, plainly. The math is easy too: one drop is 15mg, and a 30ml bottle holds about 600 of them.',
           default: 'CBN isolate fits if you want a single-cannabinoid bottle with non-detect THC on every panel and you read COAs before buying — this is the most checkable product type we carry. It does not fit if you want a whole-plant profile; that is full spectrum, and the trade is trace THC versus a fuller panel. One drop equals 15mg, so a 30ml bottle holds about 600 drops.',
         }),
       },
