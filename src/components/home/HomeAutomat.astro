@@ -64,7 +64,7 @@ const slots = products.map((p, i) => ({
 <style>
 .lv{background:var(--a-bg,#15181d);color:var(--a-ink2,#e8e4da);font-family:'Archivo',sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.vhero{display:grid;grid-template-columns:minmax(0,1fr) .9fr;gap:56px;align-items:center;padding:58px 0 50px}
+.vhero{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding:58px 0 50px}
 .kicker{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:var(--a-accent,#d8a548);text-transform:uppercase;margin-bottom:18px}
 h1{font-size:58px;line-height:1.04;font-weight:800;letter-spacing:-.02em;color:#fff}
 h1 span{color:var(--a-accent,#d8a548)}
@@ -100,7 +100,7 @@ h1 span{color:var(--a-accent,#d8a548)}
 .strip{border-top:2px solid var(--a-line,#3a4048);margin-top:46px;padding:26px 0 54px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
 .strip h4{font-size:15px;letter-spacing:.06em;margin-bottom:6px;color:var(--a-ink,#dfe3dc)}
 .strip p{font-size:13.5px;color:var(--a-muted,#9aa09a);line-height:1.65}
-@media(max-width:960px){.vhero{grid-template-columns:minmax(0,1fr)}.lockers{grid-template-columns:repeat(2,minmax(0,1fr))}.strip{grid-template-columns:minmax(0,1fr)}.display{flex-wrap:wrap}.display .dname{white-space:normal;flex-basis:100%;order:3}}
+@media(max-width:960px){.lockers{grid-template-columns:repeat(2,minmax(0,1fr))}.strip{grid-template-columns:minmax(0,1fr)}.display{flex-wrap:wrap}.display .dname{white-space:normal;flex-basis:100%;order:3}}
 </style>
 
 <script>

@@ -1,5 +1,5 @@
 ---
-import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName, SITE_KEY } from '../../lib/data.js';
+import { site, products, priceOf, fmt, imgOf, srcsetOf, slugOf, citySuffix, productName, productAlt, SITE_KEY } from '../../lib/data.js';
 import { homeH1, cityFull } from '../../lib/seo.js';
 import { homeFor } from '../../lib/customtext.js';
 
@@ -26,14 +26,15 @@ const cardName = (p) => productName(p)
 <h1>{homeH1(site)}</h1>
 <p style="margin-top:12px;font-size:14px;opacity:.75">On offer in {cityFull(site)}: the complete 9,000mg range, prices to the cent.</p>
 <p class="lede">{home.marketP}</p></div>
-<div class="tbl"><div class="tr head"><span>SKU</span><span>Listing</span><span>Status</span><span style="text-align:right">Price</span><span style="text-align:right">$/mg measured</span><span></span></div>
-{products.map((p, i) => (
-  <div class="tr">
-    <span class="sk">{p.id}</span>
-    <span class="nm">9,000mg {cardName(p)}<small>{sizeOf(p)} · batch COA keyed to bottle</small></span>
-    <span class="sz2">listed · catalog</span><span class="pr">{fmt(priceOf(p))}</span>
-    <span class="mg2">${pmg(p)}/mg</span><a class="buy" href={`/products/${p.id}/`}>View</a>
-  </div>
+<div class="grid">
+{products.map((p) => (
+  <a class="card" href={`/products/${p.id}/`}>
+    {img(p) && <img src={img(p)} srcset={srcsetOf(img(p))} sizes="(max-width:700px) 46vw, 22vw" alt={productAlt(p)} width="288" height="200" loading="lazy" />}
+    <span class="cn">9,000mg {cardName(p)}</span>
+    <span class="cs">{sizeOf(p)} · batch COA keyed to bottle</span>
+    <span class="cp">{fmt(priceOf(p))} · <b>${pmg(p)}/mg</b></span>
+    <span class="buy">View →</span>
+  </a>
 ))}
 </div>
 <p class="note">{home.lede}</p>
@@ -53,18 +54,17 @@ const cardName = (p) => productName(p)
 h1{font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:1.05;letter-spacing:-.02em;color:#fff;max-width:22ch}
 h1 b{color:var(--m-accent,#3ddc84)}
 .lede{margin-top:20px;color:var(--m-muted2,#8a9799);line-height:1.7}
-.tbl{margin:34px 0 20px;border:1px solid var(--m-panel,#1e262c);overflow-x:auto}
-.tr{display:grid;grid-template-columns:44px minmax(0,1fr) 130px 110px 120px 110px;gap:14px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--m-panel,#1e262c)}
-.tr:last-child{border-bottom:0}
-.tr.head{font-size:12px;letter-spacing:.18em;color:var(--m-muted,#7d8a8c);text-transform:uppercase;background:var(--m-bg2,#10151a)}
-.tr:hover{background:var(--m-bg,#10161b)}
-.sk{color:var(--m-accent,#3ddc84);font-weight:700}.nm{color:var(--m-ink2,#e8edef)}
-.nm small{display:block;color:var(--m-muted4,#6d7a7c);font-size:12px;margin-top:2px}
-.sz2{color:var(--m-muted2,#8a9799)}.pr{color:#fff;font-weight:700;text-align:right}.mg2{text-align:right;color:var(--m-accent,#3ddc84);font-weight:700}
-.buy{border:1px solid var(--m-line,#2a3547);color:var(--m-ink,#dfe5e6);text-decoration:none;padding:7px 0;text-align:center;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:34px 0 20px}
+.card{border:1px solid var(--m-panel,#1e262c);border-radius:6px;padding:14px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;background:var(--m-bg2,#10151a)}
+.card:hover{border-color:var(--m-accent,#3ddc84)}
+.card img{width:100%;height:150px;object-fit:contain;background:#fff;border-radius:4px}
+.cn{font-weight:700;color:var(--m-ink2,#e8edef);line-height:1.35}
+.cs{font-size:12px;color:var(--m-muted4,#6d7a7c)}
+.cp{margin-top:auto;padding-top:6px;color:#fff;font-weight:700}.cp b{color:var(--m-accent,#3ddc84)}
+.buy{border:1px solid var(--m-line,#2a3547);color:var(--m-ink,#dfe5e6);text-decoration:none;padding:7px 0;text-align:center;border-radius:4px;margin-top:4px}
 .buy:hover{border-color:var(--m-accent,#3ddc84);color:var(--m-accent,#3ddc84)}
 .bars{display:flex;align-items:flex-end;gap:2px;height:20px}.bars i{width:5px;background:var(--m-accent-deep,#1f4d38);border-radius:1px}.bars i.h{background:var(--m-accent,#3ddc84)}
 .note{font-size:12px;color:var(--m-muted4,#6d7a7c);padding-bottom:60px;line-height:1.7;max-width:80ch}
-@media(max-width:1000px){.tr{grid-template-columns:44px minmax(0,1fr) minmax(0,110px) minmax(0,110px);min-width:480px}.tr .sz2,.tr .bars{display:none}.tr .buy{grid-column:2/-1;margin-top:8px}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
 
 </style>

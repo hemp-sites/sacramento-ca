@@ -662,6 +662,28 @@ const collapseRepeats = (s) => {
 };
 
 // Convenience for the current build's SITE_ID.
+// audit10b: секція — заголовок + ДЕКІЛЬКА різних абзаців, не один. parasOf(s):
+//бере s.ps, якщо задано, інакше ділить s.p на 2–3 абзаци по межах речень
+//(захищаючи абревіатури U.S. / St. / vs. тощо від помилкового поділу).
+export const parasOf = (s) => {
+  if (Array.isArray(s.ps) && s.ps.length) return s.ps.filter(Boolean);
+  const p = (s.p || '').trim();
+  if (!p) return [];
+  const PROTECT = /(U\.S\.|Mr\.|Dr\.|St\.|Mt\.|vs\.|e\.g\.|i\.e\.|No\.|Inc\.|Ave\.|Rd\.|Hwy\.)\s/g;
+  const tmp = p.replace(PROTECT, (m) => m.replace(/\./g, '\x01'));
+  const sents = tmp.match(/[^.!?]+[.!?]+["')\]]*\s*|[^.!?]+$/g) || [tmp];
+  const n = sents.length;
+  if (n <= 1) return [p];
+  const groups = n <= 2 ? n : (n <= 4 ? 2 : 3);
+  const per = Math.ceil(n / groups);
+  const out = [];
+  for (let i = 0; i < n; i += per) {
+    const t = sents.slice(i, i + per).join(' ').trim().replace(/\x01/g, '.');
+    if (t) out.push(t);
+  }
+  return out.length ? out : [p];
+};
+
 export const scrub = (text) => scrubText(text, SITE_KEY);
 
 // Per-site breadcrumb crumb label (kind: 'crumbHome' | 'crumbAreas'). The href

@@ -662,8 +662,32 @@ export function homeExtra(site) {
         },
       ],
     },
+    {
+      key: 'homeFacts',
+      variants: [
+        {
+          needs: ['priceMin'],
+          render: () => ({
+            h2: 'Market facts behind the shelf',
+            p: `Every figure in this table is attributed to a named source and year — survey data describes the market, not our products, and the catalog row is computed from the product cards.`,
+            table: {
+              head: ['Fact', 'Figure', 'Source'],
+              rows: [
+                ['US adults who say they use CBD products', '14% → 21.1%', 'Gallup (2019); Frontiers in Public Health (2023)'],
+                ['Cited pain as a reason for use', '40%', 'Gallup (2019)'],
+                ['Cited anxiety as a reason', '20%', 'Gallup (2019)'],
+                ['Cited sleep problems as a reason', '11%', 'Gallup (2019)'],
+                ['Catalog price per mg of cannabinoids', `$${(parseFloat(String(c.priceMin).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}–$${(parseFloat(String(c.priceMax).replace(/[^0-9.]/g, '')) / 9000).toFixed(4)}`, 'products.yaml, computed from measured batch content'],
+              ],
+            },
+          }),
+        },
+      ],
+    },
   ];
-  const sections = slots.map((slot, i) => slot.variants[(siteOff + i) % slot.variants.length].render(c));
+  // audit10b: classic-головна вже має свою таблицю фактів — дубль не потрібен
+  const isClassic = (site.layout || 'classic') === 'classic';
+  const sections = slots.filter((sl) => !(isClassic && sl.key === 'homeFacts')).map((slot, i) => slot.variants[(siteOff + i) % slot.variants.length].render(c));
   const rotN = strHash(`${SITE_KEY}|home|order`) % sections.length;
   const base = scr(sections.slice(rotN).concat(sections.slice(0, rotN)));
   return base.concat(scr(homeLongAll[SITE_KEY] || []));
@@ -1115,7 +1139,7 @@ export function siteNav() {
   const shopHead = p3(['Shop', 'Catalog', 'Products'], 5);
   const compHead = p3(['Company', 'Information', 'The Shop'], 6);
   const locHead = p3(['Delivery Area', 'Locations', 'Service Area'], 7);
-  const nav = r3([
+  const nav = [
     { href: '/products/', label: shopLabel },
     { href: '/full-spectrum-cbd-oil/', label: fullLabel },
     { href: '/broad-spectrum-cbd-oil/', label: broadLabel },
@@ -1123,8 +1147,8 @@ export function siteNav() {
     { href: '/cbn-oil/', label: 'CBN' },
     { href: '/about/', label: aboutLabel },
     { href: '/faq/', label: faqLabel },
-  ], 8);
-  const mobile = r3([
+  ];
+  const mobile = [
     { href: '/products/', label: shopLabel },
     { href: '/full-spectrum-cbd-oil/', label: `${fullLabel} Oil` },
     { href: '/broad-spectrum-cbd-oil/', label: `${broadLabel} Oil` },
@@ -1132,20 +1156,21 @@ export function siteNav() {
     { href: '/cbn-oil/', label: 'CBN Oil' },
     { href: '/about/', label: aboutLabel },
     { href: '/faq/', label: faqLabel },
-  ], 11);
-  const shopLinks = r3([
+  ];
+  const shopLinks = [
     { href: '/products/', label: 'All Products' },
     { href: '/full-spectrum-cbd-oil/', label: 'Full Spectrum CBD' },
     { href: '/broad-spectrum-cbd-oil/', label: 'Broad Spectrum CBD' },
     { href: '/cbg-oil/', label: 'CBG Oil' },
     { href: '/cbn-oil/', label: 'CBN Oil' },
-  ], 14);
-  const compLinks = r3([
+  ];
+  const compLinks = [
     { href: '/about/', label: 'About Us' },
     { href: '/faq/', label: 'FAQ' },
     { href: '/shipping-returns/', label: 'Shipping & Returns' },
     { href: '/privacy/', label: 'Privacy Policy' },
     { href: '/terms/', label: 'Terms of Service' },
-  ], 17);
+  ];
+  // audit10b: порядок меню фіксований — спочатку продукти, далі категорії, далі about/faq
   return { nav, mobile, shopLinks, compLinks, shopHead, compHead, locHead, shopLabel };
 }

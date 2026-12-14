@@ -22,6 +22,9 @@ const angle = SITE_ANGLE[SITE_KEY] || 'verification';
 const V = (variants) => variants[SITE_KEY] ?? variants.default;
 
 export const site = YAML.parse(read('site.yaml'));
+// audit10b: у yaml відповіді FAQ лежать під ключем `A:` — нормалізуємо до `a`,
+// інакше /faq/ і FAQ-блок на головній показують питання без відповідей
+if (Array.isArray(site.faq)) site.faq = site.faq.map((f) => (f && f.a === undefined && f.A !== undefined ? { ...f, a: f.A } : f));
 
 // Тема дизайну: ім'я з sites/<id>.yaml (theme.name) або дефолт за сайтом.
 // Пер-сайтові кольори theme.primary/secondary йдуть окремо inline-стилем (themeVars).
